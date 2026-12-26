@@ -1,0 +1,9 @@
+---
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../layouts/AiLayout.astro'
+import DocsScript from '@kition-websites/ui/chrome/DocsScript.astro'
+import DocsIndex from '../../components/pages/docs/Index'
+---
+<RoutePage layout={AiLayout} page={DocsIndex} route={{ pathname: '/docs' }}>
+  <DocsScript slot="scripts" />
+</RoutePage>

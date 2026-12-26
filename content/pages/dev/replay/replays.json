@@ -1,0 +1,261 @@
+[
+  {
+    "id": "note/meeting-notes",
+    "kit": "note",
+    "title": "Weekly Team Sync",
+    "file": "weekly-team-sync.md",
+    "sample": "note/weekly-team-sync",
+    "commit": "74d874062d",
+    "goal": "Write up the weekly sync, tick off the finished actions and comment on one decision.",
+    "commands": 5,
+    "kits": "0.2.10",
+    "frames": [
+      {
+        "img": "note-meeting-notes/1.webp",
+        "w": 742,
+        "h": 1334,
+        "say": "Write up the meeting notes",
+        "steps": [
+          {
+            "c": "note.write",
+            "a": "markdown: ---\ndate: 2026-11-09\nproject: T…"
+          }
+        ]
+      },
+      {
+        "img": "note-meeting-notes/2.webp",
+        "w": 742,
+        "h": 1334,
+        "say": "Tick off two finished action items",
+        "steps": [
+          {
+            "c": "task.set",
+            "a": "id: task:1, checked: true"
+          },
+          {
+            "c": "task.set",
+            "a": "id: task:4, checked: true"
+          }
+        ]
+      },
+      {
+        "img": "note-meeting-notes/3.webp",
+        "w": 742,
+        "h": 1334,
+        "say": "Mark the notes as reviewed",
+        "steps": [
+          {
+            "c": "property.set",
+            "a": "key: status, value: reviewed"
+          }
+        ]
+      },
+      {
+        "img": "note-meeting-notes/4.webp",
+        "w": 742,
+        "h": 1334,
+        "say": "Comment on the offline-data decision",
+        "steps": [
+          {
+            "c": "comment.add",
+            "a": "anchor: {quote}, body: Should we keep the last viewed …"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sheet/budget",
+    "kit": "sheet",
+    "title": "Household Budget",
+    "file": "household-budget.xlsx",
+    "sample": "sheet/household-budget",
+    "commit": "1711afdb90",
+    "goal": "Build a monthly household budget that compares planned and actual spending.",
+    "commands": 15,
+    "kits": "0.2.10",
+    "frames": [
+      {
+        "img": "sheet-budget/1.webp",
+        "w": 960,
+        "h": 327,
+        "say": "Enter the budget with variance formulas",
+        "steps": [
+          {
+            "c": "range.setValues",
+            "a": "range: A1, values: 2 rows"
+          },
+          {
+            "c": "range.setValues",
+            "a": "range: A4, values: 9 rows"
+          }
+        ]
+      },
+      {
+        "img": "sheet-budget/2.webp",
+        "w": 960,
+        "h": 345,
+        "say": "Format as a table with a total row",
+        "steps": [
+          {
+            "c": "table.formatAs",
+            "a": "range: A4:E11, style: TableStyleMedium2"
+          },
+          {
+            "c": "format.set",
+            "a": "range: A1:E12, style: {font}"
+          },
+          {
+            "c": "format.set",
+            "a": "range: A1, style: {font}"
+          },
+          {
+            "c": "format.set",
+            "a": "range: A2, style: {font}"
+          },
+          {
+            "c": "format.set",
+            "a": "range: B5:D12, style: {numberFormat}"
+          },
+          {
+            "c": "format.set",
+            "a": "range: E5:E12, style: {numberFormat}"
+          },
+          {
+            "c": "format.set",
+            "a": "range: A12:E12, style: {font, borders}"
+          }
+        ]
+      },
+      {
+        "img": "sheet-budget/3.webp",
+        "w": 960,
+        "h": 345,
+        "say": "Turn overspending red",
+        "steps": [
+          {
+            "c": "conditionalFormat.apply",
+            "a": "range: D5:D11, rule: {kind, operator, value, style}"
+          }
+        ]
+      },
+      {
+        "img": "sheet-budget/4.webp",
+        "w": 960,
+        "h": 316,
+        "say": "Add a planned vs actual column chart",
+        "steps": [
+          {
+            "c": "column.setWidth",
+            "a": "cols: A:A, width: 82.5"
+          },
+          {
+            "c": "column.setWidth",
+            "a": "cols: B:E, width: 61.5"
+          },
+          {
+            "c": "drawing.insert",
+            "a": "kind: chart, range: A4:C11, chart: {kind, grouping, title, legend}, fra…"
+          }
+        ]
+      },
+      {
+        "img": "sheet-budget/5.webp",
+        "w": 960,
+        "h": 316,
+        "say": "Add data bars and read the totals",
+        "steps": [
+          {
+            "c": "conditionalFormat.apply",
+            "a": "range: E5:E11, rule: {kind, color}"
+          },
+          {
+            "c": "sheet.read",
+            "a": "range: B12:E12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slide/quarterly-review",
+    "kit": "slide",
+    "title": "Quarterly Business Review",
+    "file": "quarterly-review.pptx",
+    "sample": "slide/quarterly-review",
+    "commit": "5d996078a8",
+    "goal": "Make a quarterly results slide with three KPI cards and a revenue chart by region.",
+    "commands": 9,
+    "kits": "0.2.10",
+    "frames": [
+      {
+        "img": "slide-quarterly-review/1.webp",
+        "w": 960,
+        "h": 540,
+        "say": "Set the fonts and a gradient background",
+        "steps": [
+          {
+            "c": "theme.fonts",
+            "a": "major: Bricolage Grotesque, minor: Inter"
+          },
+          {
+            "c": "slide.layout",
+            "a": "layout: blank"
+          },
+          {
+            "c": "slide.background",
+            "a": "gradient: {stops, angle}"
+          }
+        ]
+      },
+      {
+        "img": "slide-quarterly-review/2.webp",
+        "w": 960,
+        "h": 540,
+        "say": "Add the title and a one-line summary",
+        "steps": [
+          {
+            "c": "drawing.insert",
+            "a": "kind: textBox, text: Q3 Business Review, frame: {x, y, width, height}"
+          },
+          {
+            "c": "drawing.insert",
+            "a": "kind: textBox, text: Revenue grew in every region; t…, frame: {x, y, wi…"
+          }
+        ]
+      },
+      {
+        "img": "slide-quarterly-review/3.webp",
+        "w": 960,
+        "h": 540,
+        "say": "Add three KPI cards",
+        "steps": [
+          {
+            "c": "drawing.insert",
+            "a": "kind: shape, text: $4.82M / Revenue · +12%, geometry: {preset}, frame: …"
+          },
+          {
+            "c": "drawing.insert",
+            "a": "kind: shape, text: 38.4% / Gross margin · +1.6 pt, geometry: {preset}, …"
+          },
+          {
+            "c": "drawing.insert",
+            "a": "kind: shape, text: 1,920 / New customers · +240, geometry: {preset}, fr…"
+          }
+        ]
+      },
+      {
+        "img": "slide-quarterly-review/4.webp",
+        "w": 960,
+        "h": 540,
+        "say": "Insert a column chart of revenue by region",
+        "steps": [
+          {
+            "c": "drawing.insert",
+            "a": "kind: chart, frame: {x, y, width, height}, chart: {kind, title, categor…"
+          }
+        ]
+      }
+    ]
+  }
+]

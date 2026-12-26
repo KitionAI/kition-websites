@@ -1,0 +1,9 @@
+packages:
+  - 'packages/*'
+  - 'sites/*'
+  - 'content'
+
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+  - workerd

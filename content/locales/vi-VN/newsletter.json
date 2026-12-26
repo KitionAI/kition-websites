@@ -1,0 +1,58 @@
+{
+  "title": {
+    "source": "767e87ff68a2",
+    "text": "Nhận thông báo"
+  },
+  "text": {
+    "source": "3eb6c96eef69",
+    "text": "Một email khi có bản phát hành lớn. Không spam, và bạn có thể hủy đăng ký bất cứ lúc nào."
+  },
+  "email": {
+    "source": "969ccbd3cf63",
+    "text": "Email"
+  },
+  "interest": {
+    "source": "1b6fe741c853",
+    "text": "Bạn quan tâm đến gì? (không bắt buộc)"
+  },
+  "interestNone": {
+    "source": "a23a76c638a8",
+    "text": "Quan tâm đến… (không bắt buộc)"
+  },
+  "interests.desktop": {
+    "source": "37b9788d55d1",
+    "text": "Ứng dụng desktop"
+  },
+  "interests.team": {
+    "source": "5f2030b9037c",
+    "text": "Kition One cho nhóm"
+  },
+  "interests.developers": {
+    "source": "75bf4b1ce072",
+    "text": "Kit cho nhà phát triển"
+  },
+  "submit": {
+    "source": "a5b3a74811e6",
+    "text": "Báo cho tôi"
+  },
+  "sending": {
+    "source": "b8ed5279e897",
+    "text": "Đang gửi…"
+  },
+  "done": {
+    "source": "c38cd047ce4d",
+    "text": "Bạn đã có tên trong danh sách. Chúng tôi sẽ email cho bạn khi có bản phát hành lớn."
+  },
+  "error": {
+    "source": "156a1291468a",
+    "text": "Đã xảy ra lỗi. Vui lòng thử lại sau giây lát."
+  },
+  "tooMany": {
+    "source": "5f575f03ee5e",
+    "text": "Quá nhiều yêu cầu. Vui lòng thử lại sau."
+  },
+  "failed": {
+    "source": "7cfdd1f93398",
+    "text": "Đã xảy ra lỗi. Hãy thử lại, hoặc email trực tiếp cho chúng tôi."
+  }
+}

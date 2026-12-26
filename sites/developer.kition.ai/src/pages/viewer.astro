@@ -1,0 +1,16 @@
+---
+// /viewer: the viewer demo (a file read-only, and the mock assistant beside it) loads when it
+// scrolls into view.
+import DevLayout from '../layouts/DevLayout.astro'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import Viewer from '../components/pages/Viewer'
+import { ViewerDemo } from '../components/islands/ViewerDemo'
+
+const route = { pathname: '/viewer' }
+---
+<DevLayout seo={pageSeo(Viewer, route)}>
+  <Routed page={Viewer} route={route}>
+    <ViewerDemo slot="demo" client:visible />
+  </Routed>
+</DevLayout>

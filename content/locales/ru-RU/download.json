@@ -1,0 +1,98 @@
+{
+  "seo.title": {
+    "source": "305ee76ec7d9",
+    "text": "Скачать Kition Desktop"
+  },
+  "seo.description": {
+    "source": "b10b967b72af",
+    "text": "Скачайте Kition Desktop бесплатно для macOS (Apple silicon и Intel), Windows и Linux: 16 профессиональных kit и агент в одном приложении для компьютера. Kition Desktop {version}."
+  },
+  "seo.titleBefore": {
+    "source": "3fd20330a788",
+    "text": "Kition Desktop: первый выпуск в декабре 2026 года"
+  },
+  "seo.descriptionBefore": {
+    "source": "cd8270bdbbd7",
+    "text": "Kition Desktop — бесплатное приложение для macOS, Windows и Linux; первый публичный выпуск: {month}. Его исходный код открыт: собрать приложение из исходников можно уже сегодня."
+  },
+  "header.title": {
+    "source": "305ee76ec7d9",
+    "text": "Скачать Kition Desktop"
+  },
+  "header.subtitle": {
+    "source": "176f38fc9dc8",
+    "text": "Открытый профессиональный пакет для ИИ: 16 профессиональных kit и агент в одном бесплатном приложении для macOS, Windows и Linux."
+  },
+  "before": {
+    "source": "6458b4d1e804",
+    "text": "Первый публичный выпуск: {month}. Kition Desktop распространяется с открытым исходным кодом под лицензией Apache-2.0: до тех пор вы можете <a1>собрать его из исходников</a1>."
+  },
+  "languages": {
+    "source": "ae1cdac0adae",
+    "text": "Интерфейс Kition Desktop доступен на языках: {languages}."
+  },
+  "notYet": {
+    "source": "84d437c34bd5",
+    "text": "Интерфейс приложения пока только на английском: язык «{language}» ещё не поддерживается."
+  },
+  "installers.title": {
+    "source": "ffdf38d9ed6a",
+    "text": "Все установщики"
+  },
+  "installers.published": {
+    "source": "14a4c836f234",
+    "text": "Kition Desktop {version}, опубликован <date/>; работает на компьютерах с macOS, Windows или Linux. Kition Desktop находится в бета-версии, поддержка Linux экспериментальная. Мобильной версии нет."
+  },
+  "installers.systems.mac": {
+    "source": "ce24679c4e46",
+    "text": "macOS 13.3 или новее, Apple silicon (M1 и новее)"
+  },
+  "installers.systems.macIntel": {
+    "source": "90d2ccbf694a",
+    "text": "macOS 13.3 или новее, процессор Intel"
+  },
+  "installers.systems.windows": {
+    "source": "c253d3080600",
+    "text": "Windows, x64"
+  },
+  "installers.systems.linux": {
+    "source": "d5d9b91b3bef",
+    "text": "Linux, x64"
+  },
+  "installers.whichMac": {
+    "source": "0b2507fcb0a7",
+    "text": "Не знаете, какой у вас Mac? Меню Apple › Об этом Mac: чип Apple M1 или новее — это Apple silicon; процессор Intel — это Intel. Все файлы выпуска, включая файлы и подписи для обновления, лежат на <a1>GitHub</a1>; что изменилось — в <a2>списке изменений</a2>."
+  },
+  "after.title": {
+    "source": "4a30573b8025",
+    "text": "После установки"
+  },
+  "after.steps.0": {
+    "source": "8872e36fc045",
+    "text": "Начните с нового рабочего пространства, своей папки или примера рабочего пространства."
+  },
+  "after.steps.1": {
+    "source": "f350e540e443",
+    "text": "Используйте Kition Cloud, ключ своего провайдера или агента, который уже есть на вашем компьютере, либо работайте без ИИ."
+  },
+  "after.steps.2": {
+    "source": "a38ead6ed8a8",
+    "text": "Нажмите ⌘K в macOS или Ctrl+K в Windows и Linux, чтобы открыть палитру команд."
+  },
+  "after.guide": {
+    "source": "da8640314e40",
+    "text": "Нужна помощь? Загляните в <a1>руководство для начинающих</a1>."
+  },
+  "elsewhere.title": {
+    "source": "b3472f84f3eb",
+    "text": "Не на компьютере?"
+  },
+  "elsewhere.agent": {
+    "source": "3c35b205f78c",
+    "text": "Уже пользуетесь Claude Code, Codex, Cursor или DeepSeek Harness? Дайте им те же kit двумя командами: <a1>Kition в вашем агенте</a1>."
+  },
+  "elsewhere.sdk": {
+    "source": "40969148d2cf",
+    "text": "Создаёте продукт? Встраивайте редакторы или работайте с файлами из скриптов с помощью открытого <a1>Kition SDK</a1>."
+  }
+}

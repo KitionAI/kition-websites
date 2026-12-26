@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "Kition One 셀프 호스팅 — 요구 사항, 설치, 운영"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "자체 Linux 서버에서 Kition One 실행하기: 요구 사항, Docker Compose 또는 설치 스크립트로 설치, 아키텍처, 백업, 20명·50명·200명 기준 규모 산정."
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "자체 Linux 서버에서 Kition One 실행하기: 요구 사항, Docker Compose로 설치, 아키텍처, 백업, 20명·50명·200명 기준 규모 산정."
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "셀프 호스팅"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One · 셀프 호스팅"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "자체 서버에서 실행하세요"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "대부분의 팀은 Docker가 있는 Linux 서버 하나면 충분합니다. MySQL은 같은 Compose 파일에서 One 옆에 실행됩니다."
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "요구 사항"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "최대 20명 팀 기준 최소 사양입니다. One은 컨테이너로 실행되므로 서버에 Node, Rust, SDK를 설치할 필요가 없습니다."
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "서버 요구 사항"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 또는 ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "서버"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "Docker와 Docker Compose 2.29 이상이 설치된 Linux. 그 밖에 설치할 것은 없습니다"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "4코어 이상, {arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "메모리"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "8 GB 이상"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "디스크"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "시스템용 50 GB, 그리고 파일과 백업을 위한 여유 공간"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "데이터베이스"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0: Compose 파일이 실행하거나, 검증된 TLS로 연결하는 자체 MySQL 사용"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "파일 저장소"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "서버 디스크 또는 S3 호환 버킷(AWS S3, MinIO, Ceph, Cloudflare R2)"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "네트워크"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "HTTPS 프록시 뒤의 호스트 이름 두 개(앱과 kit 편집기), 직접 관리하는 인증서"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "설치"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "호스트 이름 두 개를 서버로 연결"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "하나는 앱용, 하나는 별도 오리진에서 실행되는 kit 편집기용입니다."
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "설치 실행"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "Docker Compose로, 또는 설정과 비밀 값을 대신 작성해 주는 설치 스크립트로."
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "Docker Compose로."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "<code>/setup</code> 열기"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "조직과 첫 소유자를 만든 뒤 팀을 초대하세요."
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "컨테이너 이미지와 설치 스크립트는 아직 공개되지 않았으며, 출시 때 나옵니다."
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "컨테이너 이미지는 아직 공개되지 않았으며, 출시 때 나옵니다."
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "설치 스크립트"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "아키텍처"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "모든 것이 사내 네트워크 안에서 실행됩니다. kit 편집기는 자체 호스트 이름에서 로드되므로, 파일의 편집기는 앱의 나머지 부분과 격리됩니다."
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "아키텍처: 브라우저는 HTTPS로 One 앱과 kit 패키지 오리진에 접속합니다. 서버에서는 One 앱이 계정, 스페이스, 권한, 실시간 편집을 담당합니다. 데이터는 MySQL과 디스크 또는 오브젝트 스토리지에 저장됩니다. AI 호출은 직접 선택한 모델 엔드포인트로만 갑니다."
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "사용자"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "자체 서버"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "내 데이터"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "브라우저"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "모든 최신 브라우저"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "사용 중인 ID 공급자"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC 또는 SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "One 앱"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "계정 · 스페이스 · 감사 · 실시간 편집"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "kit 패키지 오리진"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "편집기, 별도 오리진"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "메타데이터 · 감사"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "디스크 또는 오브젝트 스토리지"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "파일 내용 · 버전"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "모델 엔드포인트"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "선택 사항 · 직접 선택"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "운영"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "백업"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "Admin에서 매일 백업 시각과 보관 개수를 정하세요. One이 스스로 백업하고 모든 실행 기록을 남깁니다. 백업은 자체 도구로 서버 밖에 복사하세요."
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "업그레이드와 롤백"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "설치 스크립트가 먼저 백업한 뒤 새 이미지로 옮깁니다. 10분 안에 정상 상태가 되지 않으면 이전 버전과 업그레이드 전 백업이 복원됩니다."
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "상태 확인"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "모니터링을 상태 엔드포인트에 연결하거나, Operations 페이지에서 확인하세요."
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "지원 번들"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "클릭 한 번으로 버전과 상태 관찰 정보가 담긴 진단 파일을 내려받습니다. 파일 내용은 들어 있지 않습니다. 보낼지 여부는 관리자가 결정합니다."
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "Admin의 예약 백업: UTC 기준 매일 백업 시각, 보관할 백업 개수, Back up now. 그 아래에 기록된 백업 내역이 이어집니다."
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "규모 산정"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "팀 규모별 시작 사양"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "팀"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "메모리"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "디스크"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "데이터베이스"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people}명"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "같은 호스트의 MySQL"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "같은 호스트 또는 별도 MySQL"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "자체 백업을 갖춘 별도 MySQL"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "디스크 용량은 무엇보다 파일에 좌우됩니다. 디자인, 영상, CAD 파일은 크고, 버전과 백업이 더해집니다. 관리 콘솔에서 스페이스 할당량을 지켜보고, 가득 차기 전에 저장소를 늘리세요."
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "설치 계획을 함께 세우세요"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "환경을 알려 주시면 설치 계획을 도와드립니다."
+  }
+}

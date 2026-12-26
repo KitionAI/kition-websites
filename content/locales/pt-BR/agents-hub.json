@@ -1,0 +1,162 @@
+{
+  "ui.setup": {
+    "source": "a044b6731216",
+    "text": "Configurar"
+  },
+  "ui.other": {
+    "source": "507b1b211009",
+    "text": "Outras formas"
+  },
+  "ui.pick": {
+    "source": "7cafea620a42",
+    "text": "Escolha seu agente"
+  },
+  "ui.agents": {
+    "source": "279b44d2ab4b",
+    "text": "Agentes"
+  },
+  "ui.more": {
+    "source": "a044b6731216",
+    "text": "Configurar"
+  },
+  "ui.inDesktop": {
+    "source": "ea8cd3aa158e",
+    "text": "Quer ver o trabalho acontecer?"
+  },
+  "ui.inDesktopText": {
+    "source": "7c3a82dd2b04",
+    "text": "O Kition Desktop é grátis e executa o Codex, o Claude Code, o Gemini ou o Grok no AI Chat, com o plano que você já tem com eles. O documento muda na sua frente, e você também pode editá-lo."
+  },
+  "ui.inDesktopLink": {
+    "source": "b0b7f470a74b",
+    "text": "Obter o Kition Desktop"
+  },
+  "ui.forDevelopers": {
+    "source": "1b3515a8ff5b",
+    "text": "Está criando um produto?"
+  },
+  "ui.forDevelopersText": {
+    "source": "22c4cb6adb56",
+    "text": "No site para desenvolvedores você encontra como incorporar os editores, rodar scripts em servidor e a referência completa de comandos."
+  },
+  "ui.kition": {
+    "source": "5461f20d5ab6",
+    "text": "O comando kition"
+  },
+  "title": {
+    "source": "770d5f748160",
+    "text": "Kition para o seu agente de IA: Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "description": {
+    "source": "8c290c1fc136",
+    "text": "Deixe o agente que você já usa abrir, editar e conferir {kits} tipos de arquivo profissional (docx, xlsx, pptx, PDF, PSD, SVG, DXF e mais) com os próprios comandos e verificações de cada kit, e entregar rascunhos para você mesclar. Gratuito, sem chave."
+  },
+  "eyebrow": {
+    "source": "279b44d2ab4b",
+    "text": "Agentes"
+  },
+  "h1": {
+    "source": "afe140878512",
+    "text": "Dê arquivos reais ao seu agente"
+  },
+  "lede": {
+    "source": "fc3befdfd245",
+    "text": "Instale o kition uma vez e adicione-o ao agente que você usa. Arquivos de Word, Excel, PowerPoint, PDF e Photoshop passam então pelo próprio motor de cada kit: o agente edita com comandos reais, pede ao kit que confira o trabalho e pode deixar um rascunho para você revisar."
+  },
+  "sections.0.heading": {
+    "source": "662a7d1be7fb",
+    "text": "O que seu agente pode fazer"
+  },
+  "sections.0.list.0": {
+    "source": "9d96809ac7c7",
+    "text": "Abrir {kits} tipos de arquivo: documentos, planilhas, slides, PDF, imagens, vetores, diagramações, designs de interface, vídeo, motion, CAD, cenas 3D, quadros brancos, notas, tabelas e páginas web."
+  },
+  "sections.0.list.1": {
+    "source": "156cea1eaa99",
+    "text": "Editar com os comandos reais do kit, em vez de escrever um arquivo parecido: os ids e os parâmetros dos comandos vêm do kit."
+  },
+  "sections.0.list.2": {
+    "source": "2376b71f69b9",
+    "text": "Pedir ao kit que confira o trabalho (_check) e corrigir o que ele apontar, por código de erro, até não sobrar nenhum erro."
+  },
+  "sections.0.list.3": {
+    "source": "15f7ce7cb14b",
+    "text": "Trabalhar em um rascunho: o arquivo fica como está até você comparar e mesclar, ou descartar."
+  },
+  "sections.0.list.4": {
+    "source": "fec6fb9a7c90",
+    "text": "Um único repositório de kits para todos os agentes: um kit instalado uma vez serve igualmente ao Claude Code, Codex, Cursor e DeepSeek Harness."
+  },
+  "sections.1.heading": {
+    "source": "b5346eabec7e",
+    "text": "Dentro do Kition Desktop"
+  },
+  "sections.1.paras.0": {
+    "source": "05a53a47ea27",
+    "text": "O Kition Desktop funciona com os agentes que já estão no seu computador. No chat de IA, escolha Codex, Claude Code, Gemini ou Grok no lugar do agente do Kition. Cada um mantém seu próprio login e modelo, e tem as ferramentas dos kits sem instalar o kition."
+  },
+  "sections.1.paras.1": {
+    "source": "2e3bc1e02b90",
+    "text": "“Configurações › Agentes locais” mostra quais estão instalados, define o padrão e escolhe como o agente do próprio Kition edita um documento: “Editar diretamente” ou “Rascunho primeiro”. Os agentes do seu computador sempre editam diretamente."
+  },
+  "sections.2.heading": {
+    "source": "9c870aa6e5e9",
+    "text": "Como funciona"
+  },
+  "sections.2.paras.0": {
+    "source": "1d50f4be1e72",
+    "text": "Seu agente inicia o kition mcp, um servidor MCP sobre uma pasta de trabalho. Ele inicia o motor headless de cada kit e entrega ao agente as ferramentas do kit. Caminhos fora da pasta são recusados, e nenhum app do Kition precisa estar aberto."
+  },
+  "sections.2.paras.1": {
+    "source": "19fabbbcc6fb",
+    "text": "Quer acompanhar? O kition gateway abre um arquivo do espaço de trabalho no próprio editor do kit, no seu navegador; um kition mcp na mesma pasta repassa para ele, e cada edição do agente aparece no editor na hora."
+  },
+  "cards.claude-code.name": {
+    "source": "246ef8c1130d",
+    "text": "Claude Code"
+  },
+  "cards.claude-code.card": {
+    "source": "0c41dc5cf330",
+    "text": "Execute na pasta do seu projeto; também há um plugin para o Claude Code."
+  },
+  "cards.codex.name": {
+    "source": "616efbe96852",
+    "text": "Codex"
+  },
+  "cards.codex.card": {
+    "source": "115424369f33",
+    "text": "O Codex guarda o servidor para o seu usuário, em ~/.codex/config.toml."
+  },
+  "cards.cursor.name": {
+    "source": "2c014f8f8986",
+    "text": "Cursor"
+  },
+  "cards.cursor.card": {
+    "source": "d06f3d793aca",
+    "text": "Execute na pasta do seu projeto: ele adiciona o servidor em .cursor/mcp.json."
+  },
+  "cards.deepseek-harness.name": {
+    "source": "e562a9c52c7a",
+    "text": "DeepSeek Harness"
+  },
+  "cards.deepseek-harness.card": {
+    "source": "826fc742dd6c",
+    "text": "O plugin dele, @kition/dsh-kits: os editores dos kits na barra lateral, as edições do agente ao vivo e um cartão de revisão após cada turno."
+  },
+  "cards.mcp.name": {
+    "source": "cc9699bebf74",
+    "text": "Qualquer cliente MCP"
+  },
+  "cards.mcp.card": {
+    "source": "3e4aaa49fcfb",
+    "text": "Um servidor stdio sobre uma pasta de trabalho: registre este comando no seu cliente."
+  },
+  "cards.kition.name": {
+    "source": "5461f20d5ab6",
+    "text": "O comando kition"
+  },
+  "cards.kition.card": {
+    "source": "a3736526d273",
+    "text": "Baixe kits como o Docker baixa imagens: instale uma vez e todos os agentes os usam."
+  }
+}

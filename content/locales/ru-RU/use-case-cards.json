@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "Анимируйте заголовки и фигуры ключевыми кадрами"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "Соберите композицию из слоёв, текста, масок и эффектов, поручите агенту анимировать её ключевыми кадрами и экспортируйте результат как видео, GIF или Lottie."
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "Моушн-графика · Титульные карточки · Короткие анимации"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "Анимация"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "Иллюстрация композиции моушн-графики над таймлайном слоёв с ключевыми кадрами"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "Смонтируйте видео из своих клипов"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "Начните проект с клипа MP4, MOV или WebM, обрезайте и разрезайте его на таймлайне, добавляйте титры и переходы и экспортируйте видео."
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "Монтаж видео · Трейлеры · Клипы для соцсетей"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "Монтаж видео"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "Иллюстрация окна просмотра видео над таймлайном с разрезанным клипом и аудиоволной"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "Отретушируйте многослойный PSD"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "Откройте PSD или PSB, работайте со слоями, коррекциями, фильтрами и выделениями, сохраняйте в PSD и экспортируйте в PNG, JPEG, TIFF или WebP."
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "Ретушь фото · Изображения товаров · Коллажи"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "Обработка фото"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "Иллюстрация холста со стопкой слоёв изображения рядом с панелью слоёв"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "Редактируйте векторную графику на монтажных областях"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "Загрузите графику в SVG, AI или EPS и редактируйте фигуры, контуры, заливку и текст на монтажных областях, а агент добавит новые области за вас."
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "Иллюстрация · Иконки · Фирменная графика"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "Векторная иллюстрация"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "Иллюстрация векторной монтажной области с кривым контуром, его опорными точками и маркерами"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "Верстайте страницы с фреймами и стилями"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "Откройте файл IDML или макет .klayout и работайте со страницами, фреймами, материалами, стилями абзацев, образцами цвета и таблицами вместе с агентом."
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "Флаеры · Буклеты · Макеты страниц"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "Вёрстка"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "Иллюстрация разворота с текстовыми фреймами, фреймом изображения и образцами цвета"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "Создавайте слайды из файла PPTX"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": "Откройте файл .pptx или .kslide, и агент добавит слайды на основе макетов и заполнителей самого файла, а затем проверит их по превью."
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "Презентации · Отчёты · Питчи"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "Презентации"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "Иллюстрация списка слайдов рядом с текущим слайдом с заголовком, заполнителями и диаграммой"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "Подготовьте проверяемую справку о конкурентах"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "Начните с полного пакета доказательств, запустите агента на реальных файлах и изучите журнал инструментов и отчёт, прежде чем отчёт покинет рабочее пространство."
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "Маркетинговые исследования · Анализ конкурентов · Справки"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "Исследования и отчёты"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "Отчёт в Markdown, открытый в kit Note"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "Проверяйте правки ИИ в документах, прежде чем их принять"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "Пусть агент редактирует черновик реального файла; сравните его с документом, а затем примите черновик или отклоните."
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "Регламенты · Предложения · Длинные тексты"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "Проверка документов"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "Заметка в Markdown, открытая в kit Note"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "Превращайте чеки в структурированные записи"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "Прикрепите изображения чеков и извлеките продавца, адрес, категорию, структурированный JSON и полный текст OCR в редактируемые строки."
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "Финансовые операции · Расходы · Архивы документов"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "Извлечение данных"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "Таблица OCR чеков в Kition, извлекающая продавца, адрес, категорию, структурированные данные и простой текст из изображений чеков"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "Постройте полный конвейер материалов для продукта"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "Разверните один бриф продукта в варианты дизайна, ортогональные проекции, изображения функций, лайфстайл-снимки, мудборды и тексты для запуска."
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "Дизайн продуктов · Электронная коммерция · Кампании запуска"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "Креативное производство"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "Таблица материалов продукта в Kition, связывающая концепции с дизайнами, ортогональными проекциями, изображениями функций, лайфстайл-снимками, мудбордами и текстами для запуска"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "Создавайте материалы кампании пакетами"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "Превратите ключевое сообщение и портрет в связанные креативы 16:9 и 9:16, не теряя из виду, кто изображён, формат и статус согласования."
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "Авторы · Команды соцсетей · Медиаоперации"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "Производство кампаний"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "Таблица Kition, создающая связанные горизонтальные и вертикальные варианты обложек видео из сообщений, портретов, типов контента и эмоций"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "Анализируйте бизнес-данные и готовьте отчёт"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "Храните операционные метрики в типизированной таблице, поручите агенту рассчитать и объяснить тренд, а затем сохраните анализ как редактируемый управленческий документ."
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "Операции · Финансы · Отчётность для руководства"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "Бизнес-аналитика"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "kit Table и Doc в Kition"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "Превратите изображения чеков в структурированную таблицу для проверки"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "Храните каждое исходное изображение рядом с извлечёнными продавцом, адресом, категорией, JSON и текстом OCR, чтобы неполные значения можно было исправить."
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "Архивы чеков · Финансовые операции · Проверка OCR"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "Работа с таблицами"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "Изображения чеков в Kition рядом с извлечёнными продавцом, категорией, структурированными данными и текстом OCR"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "Создавайте тексты и изображения продукта из одной строки таблицы"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "Используйте структурированную концепцию как источник для вариантов дизайна, изображений продукта, стилистического направления и текстов запуска для каждого канала."
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "Концепции продуктов · Креативное производство · Материалы для запуска"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "Поля с ИИ"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "Строка концепции продукта в Kition, связанная со сгенерированными дизайном, лайфстайл-снимками, мудбордом и текстами для запуска"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "Создавайте обложки для YouTube и TikTok проверяемыми пакетами"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "Держите вместе исходные портреты, посылы видео, эмоции, компоновку, заголовки и горизонтальные и вертикальные варианты изображений."
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "Видеоблогеры · Соцсети · Проверка креативов"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "Пакетные креативы"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "Пакетная работа с обложками в Kition с горизонтальными и вертикальными вариантами креативов"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "Создайте простую CRM для клиентов с отдельным учётом коммерческих предложений"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "Отслеживайте этап отношений, услуги, стоимость, состояние, ответственного, следующий контакт и статус предложения, не сваливая всё в одну таблицу."
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "Консультанты · Фрилансеры · Небольшие сервисные команды"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "Работа с CRM"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "kit Table в Kition"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "Создайте карту исследования, где факты отделены от идей"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "Разнесите по отдельным ветвям выводы с источниками, возможные направления и открытые вопросы, прежде чем писать справку."
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "Планирование исследований · Поиск продуктовых идей · Тексты"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "Планирование на доске"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "Интеллект-карта на доске Kition"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "Опишите процесс согласования с наглядным циклом доработки"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "Превратите размытый регламент проверки в редактируемые состояния начала, действия, решения, доработки и завершения с подписанными ветками «да» и «нет»."
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "Операции · Редакционная проверка · Проектирование процессов"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "Процессы на доске"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "Блок-схема на доске Kition"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "ИИ-генератор таблиц: превратите текст или электронную таблицу в типизированную таблицу"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "Опишите нужную таблицу, вставьте список или импортируйте CSV либо лист Excel, и агент создаст типизированные поля, записи и представления, которые можно продолжать редактировать."
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "Операции · Исследования · Небольшие команды"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "Структурированные данные"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "Типизированная таблица в kit Table от Kition"
+  }
+}

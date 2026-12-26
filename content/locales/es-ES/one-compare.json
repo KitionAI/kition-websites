@@ -1,0 +1,46 @@
+{
+  "asOf": {
+    "source": "5061e77e507d",
+    "text": "noviembre de 2026"
+  },
+  "connections.note": {
+    "source": "0f7c956b1408",
+    "text": "Kition One se cobra por conexiones simultáneas; los demás, por persona. Para compararlos, estimamos una conexión simultánea por cada cuatro miembros del equipo. {examples}. Las {free} primeras conexiones simultáneas son gratis y después cuestan {price} cada una al año. Estos ejemplos suponen que la lectura en directo no supera la asignación incluida."
+  },
+  "connections.example": {
+    "source": "2d125af55513",
+    "text": "{people} personas equivalen a {connections} conexiones"
+  },
+  "connections.separator": {
+    "source": "0a07f6594619",
+    "text": ", "
+  },
+  "stacks": {
+    "source": "e56594f1ab0e",
+    "text": "Google Workspace y Lark incluyen además correo electrónico, chat y videollamadas, que One no tiene; el precio de One cubre el software, y el servidor en el que funciona lo gestionas tú."
+  },
+  "sources.notion": {
+    "source": "870c1dfe33d3",
+    "text": "Precios de Notion"
+  },
+  "sources.lark": {
+    "source": "807c435dbfef",
+    "text": "Planes de Lark"
+  },
+  "sources.larkPrivate": {
+    "source": "d5cca25f28da",
+    "text": "Lark sobre el autoalojamiento"
+  },
+  "sources.confluence": {
+    "source": "fb7164441801",
+    "text": "Precios de Confluence"
+  },
+  "sources.confluenceDc": {
+    "source": "fafd38a7dc36",
+    "text": "Fin de vida de Atlassian Data Center"
+  },
+  "sources.google": {
+    "source": "f60035782938",
+    "text": "Precios de Google Workspace"
+  }
+}

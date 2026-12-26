@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "写作。"
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "笔记与写作"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "Markdown 笔记，原样保存你写下的内容，只改动你编辑的部分，批注保存在文件旁边，可导出 HTML 或 PDF。"
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "整理。"
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "数据库与视图"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "带类型字段、AI 字段和多种视图的表格文档，导入 CSV、TSV 和 Excel 文件时自动推断类型，可导出 CSV 或 Markdown。"
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "勾画。"
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "无限白板"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "一块无限白板，可放置形状、文本、连接线、手绘笔迹、图片、框架，以及指向工作区其他文件的卡片，可导出为 PNG、SVG 或 PDF。"
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "起草。"
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "文档"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": "文字处理器，打开并保存 .docx 文件，可打开 .html 页面阅读，并导出 PDF 和逐页 PNG。"
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "计算。"
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "电子表格编辑"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": "电子表格，打开并保存 .xlsx 和 .xlsm 文件，可打开 .xls、.xlsb、.ods、.csv 等工作簿阅读，并可把工作表导出为 PDF、CSV、网页或 PNG。"
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "演示。"
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "幻灯片编辑"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "幻灯片编辑器，打开 PowerPoint .pptx 和 .kslide 文件，按原格式保存，并导出 PDF、PNG、JPEG、MP4 视频和文字大纲。"
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "批注。"
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "阅读、批注、填写 PDF"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "阅读、批注和编辑 PDF 文件，保存为 .pdf，并可导出 Word 文档、网页、文本，或把页面导出为 PNG、JPEG 图片。"
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "发布。"
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "网页"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": "带实时预览的网页编辑器，打开并保存 .html 和 .htm 文件，并可导出 MP4 视频。"
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "修图。"
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "照片编辑与修饰"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "分层图像编辑，打开并保存 PSD、PSB 和 .kphoto 文件，可导出扁平的 PNG、JPEG、TIFF 和 WebP 副本以及 MP4 视频。"
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "绘制。"
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "矢量插画"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": "矢量插画，打开并保存 .svg 和 .kvector 文件，读取 AI 和 EPS，并导出 SVG、PDF、AI、EPS、DXF、PNG 和其他图片格式。"
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "排版。"
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "版式与社交媒体图"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": "页面排版，打开 .klayout 和 IDML 文件，保存为 .klayout，并导出 PDF、PNG、JPEG、HTML、IDML 和 EPUB。"
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "做原型。"
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "界面设计"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": "界面设计与原型制作，打开并保存 .kdesign 文件，读取 .fig 和 Sketch 文件，并导出 SVG、PNG、JPEG、WebP、PDF、.fig 和 MP4 视频。"
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "剪辑。"
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "视频剪辑"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "在 .kfilm 项目中剪辑视频，可从 MP4、MOV 或 WebM 片段开始，导出 MP4、MOV、MXF 和 GIF、音频、静帧，以及供其他剪辑软件使用的时间线。"
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "做动画。"
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "动态图形与特效"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": "在 .kmotion 项目中制作动态图形和视觉特效，导出为 MP4、WebM、GIF 或 Lottie，也可导出帧和音频。"
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "制图。"
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "2D CAD 绘图"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "2D 绘图，打开并保存 DXF 文件，并导出 PDF、SVG 和 PNG。"
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "建模。"
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "3D 建模、动画、渲染"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": "在 .kscene 场景中进行 3D 建模、动画和渲染，导出 glTF、FBX、USD、OBJ 和 STL 模型、PNG 渲染图和 MP4 动画。"
+  }
+}

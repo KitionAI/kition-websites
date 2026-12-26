@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "키프레임으로 타이틀과 도형 애니메이션"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "레이어, 텍스트, 마스크, 이펙트로 컴포지션을 만들고, 에이전트가 키프레임으로 애니메이션을 넣게 한 뒤, 결과를 영상, GIF, Lottie로 내보내세요."
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "모션 그래픽 · 타이틀 카드 · 짧은 애니메이션"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "애니메이션"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "키프레임이 있는 레이어 타임라인 위의 모션 그래픽 컴포지션 일러스트"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "내 클립으로 영상 편집"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "MP4, MOV, WebM 클립으로 프로젝트를 시작하고, 타임라인에서 트리밍과 분할을 하고, 타이틀과 전환 효과를 넣은 뒤 영상을 내보내세요."
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "영상 편집 · 예고편 · 소셜 클립"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "영상 편집"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "분할된 클립과 오디오 파형이 있는 타임라인 위의 영상 뷰어 일러스트"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "레이어가 있는 PSD 보정"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "PSD나 PSB를 열고 레이어, 조정, 필터, 선택 영역으로 작업한 뒤 PSD로 저장하고 PNG, JPEG, TIFF, WebP로 내보내세요."
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "사진 보정 · 제품 이미지 · 합성"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "사진 편집"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "레이어 패널 옆에 이미지 레이어가 겹쳐진 캔버스 일러스트"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "아트보드에서 벡터 아트워크 편집"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "SVG, AI, EPS 아트워크를 가져와 아트보드에서 도형, 패스, 칠, 문자를 편집하세요. 아트보드는 에이전트가 추가해 줍니다."
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "일러스트레이션 · 아이콘 · 브랜드 그래픽"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "벡터 일러스트레이션"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "곡선 패스와 기준점, 핸들이 있는 벡터 아트보드 일러스트"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "프레임과 스타일로 페이지 레이아웃"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "IDML 파일이나 .klayout 레이아웃을 열고, 에이전트와 함께 페이지, 프레임, 스토리, 단락 스타일, 색상 견본, 표를 다루세요."
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "전단지 · 브로슈어 · 페이지 레이아웃"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "페이지 레이아웃"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "텍스트 프레임, 그림 프레임, 색상 견본이 있는 2페이지 레이아웃 일러스트"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "PPTX 파일로 슬라이드 만들기"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": ".pptx나 .kslide 파일을 열고, 에이전트가 파일 자체의 레이아웃과 개체 틀로 슬라이드를 추가하게 한 뒤 미리보기로 확인하세요."
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "프레젠테이션 · 보고서 · 피치"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "프레젠테이션"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "제목, 개체 틀, 차트가 있는 현재 슬라이드 옆의 슬라이드 목록 일러스트"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "검토 가능한 경쟁사 브리프 만들기"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "완전한 근거 자료 묶음에서 시작해 실제 파일로 에이전트를 실행하고, 워크스페이스 밖으로 내보내기 전에 도구 로그와 보고서를 확인하세요."
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "시장 조사 · 경쟁 분석 · 브리핑"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "리서치 및 보고"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "Note kit에서 연 Markdown 보고서"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "AI의 문서 변경을 확정 전에 검토"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "에이전트가 실제 파일의 초안을 편집하게 하고, 원래 문서와 비교한 뒤 초안을 병합하거나 버리세요."
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "정책 · 제안서 · 장문 콘텐츠"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "문서 검토"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "Note kit에서 연 Markdown 노트"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "영수증을 구조화된 기록으로"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "영수증 이미지를 첨부하고 판매처, 주소, 분류, 구조화된 JSON, 전체 OCR 텍스트를 편집 가능한 행으로 추출하세요."
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "재무 운영 · 경비 · 문서 보관"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "데이터 추출"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "영수증 이미지에서 판매처, 주소, 분류, 구조화된 데이터, 일반 텍스트를 추출하는 Kition 영수증 OCR 테이블"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "완전한 제품 에셋 파이프라인 만들기"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "제품 브리프 하나를 디자인 후보, 정투영도, 기능 이미지, 라이프스타일 사진, 스타일 보드, 출시 카피로 확장하세요."
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "제품 디자인 · 이커머스 · 출시 캠페인"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "크리에이티브 제작"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "콘셉트를 디자인, 정투영도, 기능 이미지, 라이프스타일 사진, 스타일 보드, 출시 카피와 연결한 Kition 제품 에셋 테이블"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "캠페인 에셋을 일괄 생성"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "핵심 메시지와 인물 사진을 서로 연결된 16:9와 9:16 크리에이티브 변형으로 만들고, 인물·형식·승인 상태가 한눈에 보이게 하세요."
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "크리에이터 · 소셜 팀 · 미디어 운영"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "캠페인 제작"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "메시지, 인물 사진, 콘텐츠 유형, 감정에서 서로 연결된 가로형과 세로형 영상 썸네일 변형을 생성하는 Kition 테이블"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "비즈니스 데이터를 분석하고 보고서 초안 작성"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "운영 지표를 타입이 있는 테이블에 두고, 에이전트가 추세를 계산하고 설명하게 한 뒤, 분석을 편집 가능한 경영 문서로 저장하세요."
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "운영 · 재무 · 경영진 보고"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "비즈니스 인텔리전스"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "Kition table과 doc kit"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "영수증 이미지를 구조화된 검토 테이블로 변환"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "추출한 상호, 주소, 분류, JSON, OCR 텍스트 옆에 원본 이미지를 함께 두어, 불완전한 값도 바로잡을 수 있게 하세요."
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "영수증 보관 · 재무 운영 · OCR 검토"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "테이블 워크플로"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "추출된 상호, 분류, 구조화된 데이터, OCR 텍스트 옆에 놓인 Kition 영수증 이미지"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "테이블 행 하나에서 제품 카피와 이미지 생성"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "구조화된 콘셉트를 원천으로 디자인 후보, 제품 이미지, 스타일 방향, 채널별 출시 카피를 만드세요."
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "제품 콘셉트 · 크리에이티브 제작 · 출시 에셋"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "AI 필드 워크플로"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "생성된 디자인, 라이프스타일, 스타일 보드, 출시 카피 결과와 연결된 Kition 제품 콘셉트 행"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "검토 가능한 일괄 작업으로 YouTube·TikTok 썸네일 생성"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "원본 인물 사진, 영상 메시지, 감정, 레이아웃, 제목, 가로형과 세로형 이미지 변형을 한곳에 모아 두세요."
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "영상 크리에이터 · 소셜 미디어 · 크리에이티브 검토"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "일괄 크리에이티브"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "가로형과 세로형 크리에이티브 변형을 만드는 Kition 일괄 썸네일 워크플로"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "견적 추적을 분리한 간단한 고객 CRM 만들기"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "모든 것을 한 테이블에 몰아넣지 않고도 관계 단계, 서비스, 금액, 건강도, 담당자, 후속 조치, 견적 상태를 추적하세요."
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "컨설턴트 · 프리랜서 · 소규모 서비스 팀"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "CRM 운영"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "Kition table kit"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "사실과 아이디어를 구분하는 리서치 마인드맵 만들기"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "브리프를 쓰기 전에 출처가 있는 발견, 가능한 방향, 해결되지 않은 질문을 각각 다른 가지로 나누세요."
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "리서치 기획 · 제품 탐색 · 글쓰기"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "화이트보드 기획"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "Kition 보드의 마인드맵"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "수정 루프가 보이는 승인 프로세스 그리기"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "모호한 검토 정책을 시작, 작업, 결정, 수정, 완료 상태와 예/아니요 경로 라벨이 있는 편집 가능한 흐름으로 바꾸세요."
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "운영 · 편집 검토 · 프로세스 설계"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "화이트보드 워크플로"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "Kition 보드의 순서도"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "AI 테이블 생성기: 텍스트나 스프레드시트를 타입이 있는 테이블로"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "필요한 테이블을 설명하거나, 목록을 붙여 넣거나, CSV 또는 Excel 시트를 가져오세요. 에이전트가 계속 편집할 수 있는 타입이 있는 필드, 레코드, 보기를 만들어 줍니다."
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "운영 · 리서치 · 소규모 팀"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "구조화된 데이터"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "Kition Table kit의 타입이 있는 테이블"
+  }
+}

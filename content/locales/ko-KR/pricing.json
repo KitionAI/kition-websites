@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "요금 — 무료 데스크톱 앱, 월 단위 컴퓨팅"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "Kition Desktop은 무료입니다. 호스팅 AI는 컴퓨팅을 월 단위로 대여해 사용합니다. ${rent}에 {rentCredits} 크레딧부터. 자신의 모델 키를 써도 됩니다."
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "데스크톱 앱은 무료입니다. 컴퓨팅은 필요할 때 대여하세요."
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "모든 kit은 무료인 Kition Desktop에서 실행됩니다. 호스팅 AI는 컴퓨팅을 월 단위로 대여해 사용합니다."
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "무엇을 하고 싶으신가요?"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "모든 Kition 제품과 각 제품의 대상, 비용"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "하고 싶은 일"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "사용할 것"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "가격"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "AI를 쓰든 안 쓰든, 내 컴퓨터의 파일 편집하기"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "무료"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "Claude Code, Codex, Cursor에 kit 연결하기"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "kition 명령어"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "무료"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "자체 키 없이 Kition의 모델로 에이전트 실행하기"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "Kition Cloud 크레딧"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "월 ${rent}부터"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "자체 서버에서 팀과 함께 편집하기"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One, 얼리 액세스 중"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "동시 연결 {free}개까지 무료, 그 이상은 연결 하나당 연 {connection}"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "내 제품에 편집기 넣기"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "무료, 키 불필요"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "모든 kit이 포함된 완전한 데스크톱 앱. 무료이며 유료 기능 등급이 없습니다."
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "무료"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "영구 무료"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "다운로드"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "macOS, Windows, Linux용 데스크톱 앱에 모든 kit 포함"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "기기에서 로컬로 파일 편집"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "자신의 모델 키 사용. 제공업체 요금이 부과될 수 있습니다."
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "유료 기능 등급 없음: 소프트웨어는 무료입니다"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "호스팅 AI"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "모델은 저희가 Kition Cloud에서 실행합니다. 컴퓨팅은 크레딧 단위로 매달 대여합니다."
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "${rent}부터"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "월 요금, {rentCredits} 크레딧 포함"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "대여 선택"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "매달 정해진 크레딧을 가장 낮은 크레딧당 가격으로"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "제공업체 키나 모델 설정 불필요"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "모델, 요청 크기, 생성하는 이미지에 따라 과금"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "한 달에 더 필요하면 크레딧 팩으로 충전하세요"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "각 요청의 사용량은 계정에서 확인할 수 있습니다."
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "월 단위 컴퓨팅 대여"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "정해진 가격에 정해진 크레딧을 매달 받으세요. 언제든 해지할 수 있습니다."
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "결제 주기"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "월간"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "연간"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "2개월분 할인"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "컴퓨팅 대여: 월 {credits} 크레딧"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "연간 결제 시 월 ${perMonth} — 2개월분 할인"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "또는 연 ${annual}(2개월분 할인)"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "컴퓨팅 대여"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "컴퓨팅 대여: 월 {credits} 크레딧"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "한 달에 더 필요하면 충전하세요."
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "크레딧 팩은 한 번만 결제합니다. 팩의 크레딧은 만료되지 않으며, 매달 받는 크레딧이 먼저 사용됩니다."
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} 크레딧"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "크레딧 팩 구매"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "자신의 모델 키 사용 가능 · 언제든 해지 · Stripe를 통한 안전한 결제"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "AI를 사용하는 세 가지 방법"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "앱은 AI 없이도 작동합니다. 에이전트가 필요할 때는 다음 중 하나를 고르세요. 언제든 바꿀 수 있습니다."
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "Kition Desktop에서 AI를 사용하는 방법과 각각의 비용"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "옵션"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "지불하는 것"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "필요한 것"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "월 단위 컴퓨팅, 더 필요하면 크레딧 팩"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "Kition 계정"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "자신의 제공업체 키"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "제공업체 요금만 내며, Kition에는 내지 않음"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "OpenAI, Anthropic, DeepSeek, Kimi 또는 호환 서비스의 키"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "내 컴퓨터의 에이전트"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "해당 에이전트에 이미 내는 비용만 내며, Kition에는 내지 않음"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "설치하고 로그인한 Codex, Claude Code, Gemini 또는 Grok"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "모델 제공업체 설정"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "크레딧 및 사용량"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "자주 묻는 질문"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "데스크톱 앱이 정말 무료인가요?"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "네. Kition Desktop과 그 안의 모든 kit은 무료이며 유료 기능 등급이 없습니다. 호스팅 AI를 사용하는 경우에만 요금을 부과합니다. 자신의 키를 쓰면 저희가 아니라 해당 제공업체에 비용을 냅니다."
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "크레딧이란 무엇인가요?"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "Kition Cloud의 과금 단위입니다. 대여하면 매달 정해진 양을 받습니다. 요청 하나에 드는 크레딧은 모델과 요청 크기에 따라 다르므로, 크레딧이 일정한 채팅 횟수나 이미지 수를 뜻하지는 않습니다."
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "크레딧을 다 쓰면 어떻게 되나요?"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "데스크톱 앱은 그대로 작동합니다. 크레딧 팩으로 충전하거나 대여의 다음 달을 기다리세요. AI를 자신의 키로 전환할 수도 있습니다."
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "컴퓨팅을 월 단위로 대여해야 하나요?"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "아니요. 앱은 호스팅 AI 없이도 작동하고, 자신의 키를 쓸 수 있습니다. 크레딧 팩만 살 수도 있습니다. ${pack}에 {packCredits} 크레딧입니다. 크레딧당 가격은 대여가 더 낮습니다."
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "쓰지 않은 크레딧은 이월되나요?"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "매달 받는 크레딧은 이월되지 않습니다. 연간 결제여도 매달 전체 수량으로 다시 시작합니다. 팩의 크레딧은 만료되지 않습니다."
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "어떻게 해지하나요?"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "계정의 Billing 페이지에서 언제든 해지할 수 있습니다. 대여는 결제한 기간이 끝날 때까지 유지되고 갱신되지 않습니다. 구매한 크레딧은 그대로 남습니다."
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "환불받을 수 있나요?"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "구매 번호와 문제 내용을 적어 support@kition.ai로 보내 주세요. 모든 요청은 사람이 직접 읽습니다."
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "AI 키가 따로 필요한가요?"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "아니요. Kition Cloud 크레딧, 자신의 키, 또는 이미 컴퓨터에 있는 에이전트를 사용할 수 있습니다. AI 요청에는 파일 내용이 포함될 수 있으며, 선택한 서비스로 전송됩니다."
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "팀은 얼마를 내나요?"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "직접 호스팅하는 워크스페이스인 Kition One은 동시 연결 {free}개까지 모든 기능이 무료입니다. 그 이상은 연결 하나당 연 {connection}입니다. 계정 수는 제한이 없습니다. 현재 얼리 액세스 중이며, one.kition.ai에서 신청하세요."
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "Kition SDK의 요금은 어떻게 되나요?"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "Kition SDK는 어떤 형태로든 무료이며 키가 필요 없습니다: developer.kition.ai/pricing."
+  }
+}

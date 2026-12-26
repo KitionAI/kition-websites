@@ -1,0 +1,15 @@
+/* The shared chrome for pages that have their own stylesheet (kition.ai/showcase): Tailwind's
+   theme and the utilities the shell (SiteShell), the header, the footer and the cookie banner use
+   (and nothing from the pages' own markup), the tokens behind them and their own classes. No
+   reset: the pages' stylesheet brings its own. The shell's root has the `dark` class for the dark
+   tokens. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "../chrome/";
+@source "../layouts/SiteShell.astro";
+@source "../lib/cookie-consent.ts";
+@source "../components/GithubMark.tsx";
+@import "./tokens.css";
+@import "./tokens-tw4.css";
+@import "./chrome-parts.css";

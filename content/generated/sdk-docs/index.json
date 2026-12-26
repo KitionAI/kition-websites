@@ -1,0 +1,5312 @@
+{
+  "source": "kition-sdk@sdk-v0.2.2026122601 (b6981ae)",
+  "pages": [
+    {
+      "slug": "overview",
+      "order": 0,
+      "title": "Kition SDK developer docs",
+      "nav": "Overview",
+      "description": "The Kition SDK puts real editors for docx, xlsx, pptx, PDF, PSD and more in your product: embed them, script them, run them headless, or hand them to an AI agent.",
+      "source": "kition-sdk docs/sdk/README.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Two programmable interfaces",
+          "id": "two-programmable-interfaces"
+        },
+        {
+          "depth": 2,
+          "text": "Ways in",
+          "id": "ways-in"
+        },
+        {
+          "depth": 2,
+          "text": "Getting the kits",
+          "id": "getting-the-kits"
+        },
+        {
+          "depth": 2,
+          "text": "Connecting an agent",
+          "id": "connecting-an-agent"
+        },
+        {
+          "depth": 2,
+          "text": "People and agents together",
+          "id": "people-and-agents-together"
+        },
+        {
+          "depth": 2,
+          "text": "The path a customer takes",
+          "id": "the-path-a-customer-takes"
+        },
+        {
+          "depth": 2,
+          "text": "Versions",
+          "id": "versions"
+        },
+        {
+          "depth": 2,
+          "text": "Licence",
+          "id": "licence"
+        }
+      ]
+    },
+    {
+      "slug": "architecture",
+      "order": 1,
+      "title": "Architecture: how an integration fits together, and why",
+      "nav": "Architecture",
+      "description": "The pieces of a Kition SDK integration (the embed, the kit editor in an iframe, the Kit UI protocol, your providers, the kition command line and the kits’ executables), how they talk when a document is opened, edited and saved, and why each is built so.",
+      "source": "kition-sdk docs/sdk/architecture.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "The pieces",
+          "id": "the-pieces"
+        },
+        {
+          "depth": 2,
+          "text": "Opening, editing and saving a document",
+          "id": "opening-editing-and-saving-a-document"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        },
+        {
+          "depth": 3,
+          "text": "An editor is a kit in an iframe that speaks a protocol",
+          "id": "an-editor-is-a-kit-in-an-iframe-that-speaks-a-protocol"
+        },
+        {
+          "depth": 3,
+          "text": "You implement the host services; Kition keeps no files and no accounts",
+          "id": "you-implement-the-host-services-kition-keeps-no-files-and-no-accounts"
+        },
+        {
+          "depth": 3,
+          "text": "The file is the document",
+          "id": "the-file-is-the-document"
+        },
+        {
+          "depth": 3,
+          "text": "One set of commands for people, programs and agents",
+          "id": "one-set-of-commands-for-people-programs-and-agents"
+        },
+        {
+          "depth": 3,
+          "text": "One engine, in the browser and headless",
+          "id": "one-engine-in-the-browser-and-headless"
+        },
+        {
+          "depth": 3,
+          "text": "One writer at a time: versions and conflicts, not merges",
+          "id": "one-writer-at-a-time-versions-and-conflicts-not-merges"
+        },
+        {
+          "depth": 3,
+          "text": "A comment's anchor is an opaque token",
+          "id": "a-comments-anchor-is-an-opaque-token"
+        },
+        {
+          "depth": 3,
+          "text": "Roles are enforced in the frame and at the host boundary",
+          "id": "roles-are-enforced-in-the-frame-and-at-the-host-boundary"
+        },
+        {
+          "depth": 2,
+          "text": "Where a document's data lives",
+          "id": "where-a-documents-data-lives"
+        },
+        {
+          "depth": 2,
+          "text": "Without a page: headless and agents",
+          "id": "without-a-page-headless-and-agents"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/architecture.svg",
+          "width": 960,
+          "height": 650
+        },
+        {
+          "src": "/docs/images/open-edit-save.svg",
+          "width": 960,
+          "height": 1287
+        }
+      ]
+    },
+    {
+      "slug": "agents-why",
+      "order": 2,
+      "title": "Why agents work well with Kition: the principles",
+      "nav": "Why agents work well",
+      "description": "Why an AI agent creates, edits and checks documents through Kition’s kits more reliably than by clicking through an editor or rewriting a file’s bytes: each principle with the problem it solves, what Kition does instead, the mechanism behind it and a real example.",
+      "source": "kition-sdk docs/sdk/agents-why.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Where agents struggle with documents",
+          "id": "where-agents-struggle-with-documents"
+        },
+        {
+          "depth": 2,
+          "text": "1. The same few tools on every kit",
+          "id": "1-the-same-few-tools-on-every-kit"
+        },
+        {
+          "depth": 2,
+          "text": "2. The agent reads the document's model, not pixels",
+          "id": "2-the-agent-reads-the-documents-model-not-pixels"
+        },
+        {
+          "depth": 2,
+          "text": "3. One name and one form for each value",
+          "id": "3-one-name-and-one-form-for-each-value"
+        },
+        {
+          "depth": 2,
+          "text": "4. Every call is checked first, and every error says what to do",
+          "id": "4-every-call-is-checked-first-and-every-error-says-what-to-do"
+        },
+        {
+          "depth": 2,
+          "text": "5. The kit computes the result and checks it",
+          "id": "5-the-kit-computes-the-result-and-checks-it"
+        },
+        {
+          "depth": 2,
+          "text": "6. Edits are transactions a person can review and take back",
+          "id": "6-edits-are-transactions-a-person-can-review-and-take-back"
+        },
+        {
+          "depth": 2,
+          "text": "7. A person and an agent work on the same open document",
+          "id": "7-a-person-and-an-agent-work-on-the-same-open-document"
+        },
+        {
+          "depth": 2,
+          "text": "8. The agent sees a small surface, not the whole editor",
+          "id": "8-the-agent-sees-a-small-surface-not-the-whole-editor"
+        },
+        {
+          "depth": 2,
+          "text": "9. What the agent is told comes from the kits themselves",
+          "id": "9-what-the-agent-is-told-comes-from-the-kits-themselves"
+        },
+        {
+          "depth": 2,
+          "text": "What this means for you",
+          "id": "what-this-means-for-you"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/agent-loop.svg",
+          "width": 960,
+          "height": 360
+        }
+      ]
+    },
+    {
+      "slug": "khp",
+      "order": 3,
+      "title": "KHP: how an agent talks to a kit",
+      "nav": "KHP",
+      "description": "The Kit Harness Protocol, the top of Kition’s three layers: the open protocol by which an AI agent uses a kit, what it promises the agent and the person who started it, how Kition implements it, and why it is built so.",
+      "source": "kition-sdk docs/sdk/khp.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Three layers, one picture",
+          "id": "three-layers-one-picture"
+        },
+        {
+          "depth": 2,
+          "text": "What KHP is",
+          "id": "what-khp-is"
+        },
+        {
+          "depth": 2,
+          "text": "A session",
+          "id": "a-session"
+        },
+        {
+          "depth": 2,
+          "text": "What KHP guarantees",
+          "id": "what-khp-guarantees"
+        },
+        {
+          "depth": 2,
+          "text": "How Kition implements it",
+          "id": "how-kition-implements-it"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        },
+        {
+          "depth": 3,
+          "text": "A kit is an MCP server",
+          "id": "a-kit-is-an-mcp-server"
+        },
+        {
+          "depth": 3,
+          "text": "The same few tools on every kit, not one tool per command",
+          "id": "the-same-few-tools-on-every-kit-not-one-tool-per-command"
+        },
+        {
+          "depth": 3,
+          "text": "Every command has a schema, and every result has one",
+          "id": "every-command-has-a-schema-and-every-result-has-one"
+        },
+        {
+          "depth": 3,
+          "text": "Absolute addresses, no hidden state",
+          "id": "absolute-addresses-no-hidden-state"
+        },
+        {
+          "depth": 3,
+          "text": "All steps or none",
+          "id": "all-steps-or-none"
+        },
+        {
+          "depth": 3,
+          "text": "The kit checks its own output",
+          "id": "the-kit-checks-its-own-output"
+        },
+        {
+          "depth": 3,
+          "text": "Drafts, and only a person merges",
+          "id": "drafts-and-only-a-person-merges"
+        },
+        {
+          "depth": 3,
+          "text": "The protocol says nothing about the inside",
+          "id": "the-protocol-says-nothing-about-the-inside"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/three-layers.svg",
+          "width": 960,
+          "height": 660
+        }
+      ]
+    },
+    {
+      "slug": "kca",
+      "order": 4,
+      "title": "KCA: what an agent can read and change",
+      "nav": "KCA",
+      "description": "The Kit Control API, the middle of Kition’s three layers: each kit’s commands, object types and fields, the one vocabulary for their values across the 16 kits, the checks that keep its names stable, and why each rule is what it is.",
+      "source": "kition-sdk docs/sdk/kca.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Where it sits",
+          "id": "where-it-sits"
+        },
+        {
+          "depth": 2,
+          "text": "What it is made of",
+          "id": "what-it-is-made-of"
+        },
+        {
+          "depth": 2,
+          "text": "Commands",
+          "id": "commands"
+        },
+        {
+          "depth": 2,
+          "text": "Objects",
+          "id": "objects"
+        },
+        {
+          "depth": 2,
+          "text": "One vocabulary in 16 kits",
+          "id": "one-vocabulary-in-16-kits"
+        },
+        {
+          "depth": 2,
+          "text": "What keeps the names stable",
+          "id": "what-keeps-the-names-stable"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        },
+        {
+          "depth": 3,
+          "text": "One API for people, programs and agents",
+          "id": "one-api-for-people-programs-and-agents"
+        },
+        {
+          "depth": 3,
+          "text": "Commands beside objects",
+          "id": "commands-beside-objects"
+        },
+        {
+          "depth": 3,
+          "text": "The namespace is the object, not the menu",
+          "id": "the-namespace-is-the-object-not-the-menu"
+        },
+        {
+          "depth": 3,
+          "text": "One name for one concept, and no aliases",
+          "id": "one-name-for-one-concept-and-no-aliases"
+        },
+        {
+          "depth": 3,
+          "text": "Named members, whole words, plain enum values",
+          "id": "named-members-whole-words-plain-enum-values"
+        },
+        {
+          "depth": 3,
+          "text": "No unit in a name, one unit per quantity",
+          "id": "no-unit-in-a-name-one-unit-per-quantity"
+        },
+        {
+          "depth": 3,
+          "text": "Ticks stored, seconds shown",
+          "id": "ticks-stored-seconds-shown"
+        },
+        {
+          "depth": 3,
+          "text": "Stability enforced by checks",
+          "id": "stability-enforced-by-checks"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/three-layers.svg",
+          "width": 960,
+          "height": 660
+        }
+      ]
+    },
+    {
+      "slug": "kdm",
+      "order": 5,
+      "title": "KDM: how a document is stored",
+      "nav": "KDM",
+      "description": "The Kit Data Model, the bottom of Kition’s three layers: a document as objects, every change a transaction with an author, undo and drafts on those changes, what goes into the person’s file and what the host keeps beside it, and why.",
+      "source": "kition-sdk docs/sdk/kdm.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Where it sits",
+          "id": "where-it-sits"
+        },
+        {
+          "depth": 2,
+          "text": "One table of objects",
+          "id": "one-table-of-objects"
+        },
+        {
+          "depth": 2,
+          "text": "The schema",
+          "id": "the-schema"
+        },
+        {
+          "depth": 2,
+          "text": "Every change is a transaction",
+          "id": "every-change-is-a-transaction"
+        },
+        {
+          "depth": 2,
+          "text": "Undo per author",
+          "id": "undo-per-author"
+        },
+        {
+          "depth": 2,
+          "text": "Drafts",
+          "id": "drafts"
+        },
+        {
+          "depth": 2,
+          "text": "What goes into the file",
+          "id": "what-goes-into-the-file"
+        },
+        {
+          "depth": 2,
+          "text": "What the host keeps beside the file",
+          "id": "what-the-host-keeps-beside-the-file"
+        },
+        {
+          "depth": 2,
+          "text": "How the format evolves",
+          "id": "how-the-format-evolves"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        },
+        {
+          "depth": 3,
+          "text": "One table of objects for every kit",
+          "id": "one-table-of-objects-for-every-kit"
+        },
+        {
+          "depth": 3,
+          "text": "Objects refer by id instead of nesting",
+          "id": "objects-refer-by-id-instead-of-nesting"
+        },
+        {
+          "depth": 3,
+          "text": "Ids made by the model, kept apart from the file format's",
+          "id": "ids-made-by-the-model-kept-apart-from-the-file-formats"
+        },
+        {
+          "depth": 3,
+          "text": "A plain model, one writer, one order",
+          "id": "a-plain-model-one-writer-one-order"
+        },
+        {
+          "depth": 3,
+          "text": "Every change has an origin",
+          "id": "every-change-has-an-origin"
+        },
+        {
+          "depth": 3,
+          "text": "Undo applies inverses instead of restoring a state",
+          "id": "undo-applies-inverses-instead-of-restoring-a-state"
+        },
+        {
+          "depth": 3,
+          "text": "Drafts merge by fields, and refuse what collides",
+          "id": "drafts-merge-by-fields-and-refuse-what-collides"
+        },
+        {
+          "depth": 3,
+          "text": "The file holds content only, in one encoding",
+          "id": "the-file-holds-content-only-in-one-encoding"
+        },
+        {
+          "depth": 3,
+          "text": "What cannot be expressed is kept, not dropped",
+          "id": "what-cannot-be-expressed-is-kept-not-dropped"
+        },
+        {
+          "depth": 3,
+          "text": "The schema only grows",
+          "id": "the-schema-only-grows"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/three-layers.svg",
+          "width": 960,
+          "height": 660
+        }
+      ]
+    },
+    {
+      "slug": "quick-start",
+      "order": 6,
+      "title": "Quick start: a real editor in your page",
+      "nav": "Quick start",
+      "description": "Install @kition/sdk, put the kit package (static files: the editor and its WebAssembly engine) on your own CDN, mount the editor on an element and save through your own storage: a working document editor in four steps.",
+      "source": null,
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Install",
+          "id": "1-install"
+        },
+        {
+          "depth": 2,
+          "text": "2. Host the kit package on your CDN",
+          "id": "2-host-the-kit-package-on-your-cdn"
+        },
+        {
+          "depth": 2,
+          "text": "3. Mount",
+          "id": "3-mount"
+        },
+        {
+          "depth": 2,
+          "text": "4. Save to your storage",
+          "id": "4-save-to-your-storage"
+        },
+        {
+          "depth": 2,
+          "text": "Where to go from here",
+          "id": "where-to-go-from-here"
+        }
+      ]
+    },
+    {
+      "slug": "embed",
+      "order": 7,
+      "title": "Embed in your page: kit editors with @kition/sdk/embed",
+      "nav": "Embed: in your page",
+      "description": "Mount a kit’s editor with KitionEmbed.mount over your storage and your users (the editor and its WebAssembly engine load from your CDN), check the document, and review an agent’s draft or let your agent work in the open editor.",
+      "source": "kition-sdk docs/sdk/embed.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Two modes: an editor, or a read-only viewer with your assistant",
+          "id": "two-modes"
+        },
+        {
+          "depth": 3,
+          "text": "Display permissions",
+          "id": "display-permissions"
+        },
+        {
+          "depth": 2,
+          "text": "Links, web addresses, and your shortcuts",
+          "id": "links-web-addresses-and-your-shortcuts"
+        },
+        {
+          "depth": 2,
+          "text": "The agent's draft, reviewed in your page",
+          "id": "drafts"
+        },
+        {
+          "depth": 2,
+          "text": "Your agent in the open editor (editor.agentPort)",
+          "id": "agent-port"
+        }
+      ]
+    },
+    {
+      "slug": "url",
+      "order": 8,
+      "title": "Embed by link: a kit editor in a signed iframe (@kition/sdk/embed/server)",
+      "nav": "Embed: by link",
+      "description": "Run @kition/sdk/embed/server, mint a signed iframe URL on your server for one person and one file, and answer the HMAC-signed callbacks that read and save the file in your storage. Single-user, free, no key.",
+      "source": "kition-sdk docs/sdk/url.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Run the embed server",
+          "id": "1-run-the-embed-server"
+        },
+        {
+          "depth": 2,
+          "text": "2. Mint the iframe URL",
+          "id": "2-mint-the-iframe-url"
+        },
+        {
+          "depth": 3,
+          "text": "A read-only viewer",
+          "id": "a-read-only-viewer"
+        },
+        {
+          "depth": 2,
+          "text": "3. Answer the callbacks",
+          "id": "3-answer-the-callbacks"
+        },
+        {
+          "depth": 2,
+          "text": "4. Hear the editor",
+          "id": "4-hear-the-editor"
+        },
+        {
+          "depth": 2,
+          "text": "Security notes",
+          "id": "security-notes"
+        }
+      ]
+    },
+    {
+      "slug": "viewer",
+      "order": 9,
+      "title": "Viewer: preview files read-only, and ask your assistant about them",
+      "nav": "Viewer",
+      "description": "Open an attachment read-only with no toolbar: the file name picks the kit, your storage only reads, and your assistant answers questions about the open document without being able to change it.",
+      "source": "kition-sdk docs/sdk/viewer.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Show a file",
+          "id": "show-a-file"
+        },
+        {
+          "depth": 3,
+          "text": "What a viewer may take out",
+          "id": "what-a-viewer-may-take-out"
+        },
+        {
+          "depth": 2,
+          "text": "The files it opens",
+          "id": "the-files-it-opens"
+        },
+        {
+          "depth": 2,
+          "text": "Ask your assistant about the document",
+          "id": "ask-your-assistant-about-the-document"
+        },
+        {
+          "depth": 2,
+          "text": "How much loads",
+          "id": "how-much-loads"
+        },
+        {
+          "depth": 2,
+          "text": "Without code in your page: URL embedding",
+          "id": "without-code-in-your-page-url-embedding"
+        }
+      ]
+    },
+    {
+      "slug": "comments",
+      "order": 10,
+      "title": "Comments: threads in the document, people from your product",
+      "nav": "Comments",
+      "description": "Comment threads in every kit wired to your product's people at three levels, with permissions, anchors, stored data, commands, errors and a reference.",
+      "source": "kition-sdk docs/sdk/comments.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Three levels",
+          "id": "three-levels"
+        },
+        {
+          "depth": 2,
+          "text": "L0: embed the editor",
+          "id": "l0-embed-the-editor"
+        },
+        {
+          "depth": 2,
+          "text": "L1: your people and your notices",
+          "id": "l1-your-people-and-your-notices"
+        },
+        {
+          "depth": 3,
+          "text": "The events",
+          "id": "the-events"
+        },
+        {
+          "depth": 2,
+          "text": "L2: threads your page keeps",
+          "id": "l2-threads-your-page-keeps"
+        },
+        {
+          "depth": 2,
+          "text": "People and identity",
+          "id": "people-and-identity"
+        },
+        {
+          "depth": 3,
+          "text": "identity.users must answer by the id it was asked",
+          "id": "identity-users-must-answer-by-the-id-it-was-asked"
+        },
+        {
+          "depth": 2,
+          "text": "Permissions",
+          "id": "permissions"
+        },
+        {
+          "depth": 2,
+          "text": "Anchors",
+          "id": "anchors"
+        },
+        {
+          "depth": 2,
+          "text": "Where the data lives",
+          "id": "where-the-data-lives"
+        },
+        {
+          "depth": 2,
+          "text": "Commands",
+          "id": "commands"
+        },
+        {
+          "depth": 2,
+          "text": "Errors",
+          "id": "errors"
+        },
+        {
+          "depth": 2,
+          "text": "Reference",
+          "id": "reference"
+        },
+        {
+          "depth": 3,
+          "text": "Events (editor.on)",
+          "id": "events-editor-on"
+        },
+        {
+          "depth": 3,
+          "text": "What you implement (identity, services)",
+          "id": "what-you-implement-identity-services"
+        },
+        {
+          "depth": 3,
+          "text": "What you call (editor)",
+          "id": "what-you-call-editor"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/comment-mention-notify.svg",
+          "width": 960,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "slug": "document-data",
+      "order": 11,
+      "title": "Document data: what a document keeps beside its file",
+      "nav": "Document data",
+      "description": "What a document keeps beside its file: the file id you give, its parts (KDM state, comments), one commit per version, unreadable data, workspaces.",
+      "source": "kition-sdk docs/sdk/document-data.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Three places, and what goes where",
+          "id": "three-places-and-what-goes-where"
+        },
+        {
+          "depth": 2,
+          "text": "The file's identity is yours: fileId",
+          "id": "the-files-identity-is-yours-fileid"
+        },
+        {
+          "depth": 2,
+          "text": "The parts",
+          "id": "the-parts"
+        },
+        {
+          "depth": 3,
+          "text": "The comments part",
+          "id": "the-comments-part"
+        },
+        {
+          "depth": 2,
+          "text": "One commit, one version",
+          "id": "one-commit-one-version"
+        },
+        {
+          "depth": 2,
+          "text": "Opening a document",
+          "id": "opening-a-document"
+        },
+        {
+          "depth": 2,
+          "text": "When the data does not read",
+          "id": "when-the-data-does-not-read"
+        },
+        {
+          "depth": 2,
+          "text": "On a workspace folder",
+          "id": "on-a-workspace-folder"
+        },
+        {
+          "depth": 2,
+          "text": "Sending a document to someone else",
+          "id": "sending-a-document-to-someone-else"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        },
+        {
+          "depth": 2,
+          "text": "For you",
+          "id": "for-you"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/document-data.svg",
+          "width": 960,
+          "height": 560
+        }
+      ]
+    },
+    {
+      "slug": "script",
+      "order": 12,
+      "title": "Script documents with the object model",
+      "nav": "Script",
+      "description": "Read and edit a document as typed objects with @kition/sdk/script: the same script runs in a page, in Node or against a headless kit.",
+      "source": "kition-sdk docs/sdk/script.md",
+      "headings": []
+    },
+    {
+      "slug": "headless",
+      "order": 13,
+      "title": "Headless kits: no page, no window",
+      "nav": "Headless",
+      "description": "Run a kit’s native engine with no window to open, edit, render and save files on servers, in batch jobs and in tests, from code or from an agent. Free, no key.",
+      "source": "kition-sdk docs/sdk/headless.md",
+      "headings": []
+    },
+    {
+      "slug": "cli",
+      "order": 14,
+      "title": "The kition command line: kits on demand",
+      "nav": "kition CLI",
+      "description": "kition installs kits from the kit index into a local store and runs them on a workspace folder, as Docker pulls and runs images: kit install, upgrade, add and pack, agent add, mcp, serve, gateway and doctor. Free, no key.",
+      "source": "kition-sdk docs/sdk/cli.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Installing it",
+          "id": "installing-it"
+        },
+        {
+          "depth": 2,
+          "text": "Commands",
+          "id": "commands"
+        },
+        {
+          "depth": 3,
+          "text": "Kits that are not in the index, and machines without a network",
+          "id": "kits-that-are-not-in-the-index-and-machines-without-a-network"
+        },
+        {
+          "depth": 2,
+          "text": "Local media",
+          "id": "local-media"
+        },
+        {
+          "depth": 3,
+          "text": "Signal operations",
+          "id": "signal-operations"
+        },
+        {
+          "depth": 2,
+          "text": "Your agent",
+          "id": "your-agent"
+        },
+        {
+          "depth": 3,
+          "text": "Kits installed on first use",
+          "id": "kits-installed-on-first-use"
+        },
+        {
+          "depth": 2,
+          "text": "The gateway",
+          "id": "the-gateway"
+        },
+        {
+          "depth": 3,
+          "text": "Editor packages",
+          "id": "editor-packages"
+        },
+        {
+          "depth": 2,
+          "text": "When something is wrong",
+          "id": "when-something-is-wrong"
+        },
+        {
+          "depth": 2,
+          "text": "The store",
+          "id": "the-store"
+        },
+        {
+          "depth": 2,
+          "text": "The kit index",
+          "id": "the-kit-index"
+        },
+        {
+          "depth": 2,
+          "text": "The registries",
+          "id": "the-registries"
+        },
+        {
+          "depth": 2,
+          "text": "Environment",
+          "id": "environment"
+        },
+        {
+          "depth": 2,
+          "text": "Building it",
+          "id": "building-it"
+        }
+      ]
+    },
+    {
+      "slug": "hosts",
+      "order": 15,
+      "title": "Hosts in any language: kition serve",
+      "nav": "Hosts (kition serve)",
+      "description": "Start kition serve on a workspace folder and open, edit, check and save files in any kit by sending JSON lines on its standard input, from Python, Node, Go or any language.",
+      "source": "kition-sdk docs/sdk/hosts.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Start it",
+          "id": "start-it"
+        },
+        {
+          "depth": 2,
+          "text": "Talk to it",
+          "id": "talk-to-it"
+        },
+        {
+          "depth": 2,
+          "text": "Errors",
+          "id": "errors"
+        },
+        {
+          "depth": 2,
+          "text": "Hosts that serve files themselves",
+          "id": "hosts-that-serve-files-themselves"
+        },
+        {
+          "depth": 2,
+          "text": "A desktop app on the gateway",
+          "id": "a-desktop-app-on-the-gateway"
+        }
+      ]
+    },
+    {
+      "slug": "agent",
+      "order": 16,
+      "title": "Agents: kit tools over MCP",
+      "nav": "Agents (MCP)",
+      "description": "kition mcp (npm install -g @kition/cli) gives Claude, Cursor or any MCP client each kit’s tools on a workspace: inspect, run, query, batch and check, with drafts a person reviews and merges.",
+      "source": "kition-sdk docs/sdk/agent.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Connect your agent",
+          "id": "connect-your-agent"
+        },
+        {
+          "depth": 3,
+          "text": "By hand",
+          "id": "by-hand"
+        },
+        {
+          "depth": 2,
+          "text": "The server",
+          "id": "the-server"
+        },
+        {
+          "depth": 3,
+          "text": "Instructions and kit resources",
+          "id": "instructions-and-kit-resources"
+        },
+        {
+          "depth": 3,
+          "text": "What a write changed",
+          "id": "what-a-write-changed"
+        },
+        {
+          "depth": 3,
+          "text": "What others changed",
+          "id": "what-others-changed"
+        },
+        {
+          "depth": 4,
+          "text": "A change made in the file",
+          "id": "a-change-made-in-the-file"
+        },
+        {
+          "depth": 4,
+          "text": "What a kit must provide for outside changes to be compared precisely",
+          "id": "what-a-kit-must-provide-for-outside-changes-to-be-compared-precisely"
+        },
+        {
+          "depth": 3,
+          "text": "Receipts, replacements and declarations",
+          "id": "receipts-replacements-and-declarations"
+        },
+        {
+          "depth": 2,
+          "text": "Editors attached to a gateway",
+          "id": "editors-attached-to-a-gateway"
+        },
+        {
+          "depth": 2,
+          "text": "Drafts",
+          "id": "drafts"
+        },
+        {
+          "depth": 2,
+          "text": "Open embed (agentPort)",
+          "id": "agent-port"
+        },
+        {
+          "depth": 2,
+          "text": "Kits outside the store",
+          "id": "kits-outside-the-store"
+        }
+      ]
+    },
+    {
+      "slug": "collab",
+      "order": 17,
+      "title": "Co-editing: part of Kition One",
+      "nav": "Co-editing",
+      "description": "The Kition SDK is single-user; co-editing is provided by Kition One. The sync protocol kition-sync/1 and its client and types stay open for hosts that build co-editing themselves.",
+      "source": "kition-sdk docs/sdk/collab.md",
+      "headings": []
+    },
+    {
+      "slug": "distribution",
+      "order": 18,
+      "title": "Distribution: the SDK release and the kit packages",
+      "nav": "Distribution",
+      "description": "What a Kition SDK release holds: kition on npm (@kition/cli), the TypeScript libraries in @kition/sdk, every kit as @kition/<kit> and @kition/<kit>-<platform>, and the kit index @kition/kits; how to verify and install them.",
+      "source": "kition-sdk docs/sdk/distribution.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "What a release holds",
+          "id": "what-a-release-holds"
+        },
+        {
+          "depth": 2,
+          "text": "kition and its installers",
+          "id": "kition-and-its-installers"
+        },
+        {
+          "depth": 2,
+          "text": "Linux: the glibc floor",
+          "id": "linux-the-glibc-floor"
+        },
+        {
+          "depth": 2,
+          "text": "Kit packages and the kit index",
+          "id": "kit-packages-and-the-kit-index"
+        },
+        {
+          "depth": 3,
+          "text": "The snapshot in each release",
+          "id": "the-snapshot-in-each-release"
+        },
+        {
+          "depth": 2,
+          "text": "Getting one",
+          "id": "getting-one"
+        },
+        {
+          "depth": 2,
+          "text": "Versions never change once published",
+          "id": "versions-never-change-once-published"
+        },
+        {
+          "depth": 2,
+          "text": "When a release stops half-way",
+          "id": "when-a-release-stops-half-way"
+        },
+        {
+          "depth": 2,
+          "text": "After a release",
+          "id": "after-a-release"
+        },
+        {
+          "depth": 2,
+          "text": "Making one locally",
+          "id": "making-one-locally"
+        }
+      ]
+    },
+    {
+      "slug": "architecture/map",
+      "order": 19,
+      "title": "Kition architecture: the map",
+      "nav": "Kition architecture",
+      "description": "The map of Kition's architecture: the layers, what each one owns, the rules that hold everywhere, and which page to read next.",
+      "source": "kition-sdk docs/architecture/README.md",
+      "group": "architecture",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "What Kition is",
+          "id": "what-kition-is"
+        },
+        {
+          "depth": 2,
+          "text": "Three questions, three layers",
+          "id": "three-questions-three-layers"
+        },
+        {
+          "depth": 2,
+          "text": "The runtime stack",
+          "id": "the-runtime-stack"
+        },
+        {
+          "depth": 2,
+          "text": "What holds everywhere",
+          "id": "what-holds-everywhere"
+        },
+        {
+          "depth": 2,
+          "text": "Where the code is",
+          "id": "where-the-code-is"
+        },
+        {
+          "depth": 2,
+          "text": "Which page next",
+          "id": "which-page-next"
+        }
+      ]
+    },
+    {
+      "slug": "architecture/hosts",
+      "order": 20,
+      "title": "The hosts and what each provides",
+      "nav": "The hosts and what each provides",
+      "description": "The hosts of a kit: who runs the engine, who stores the file and its document data, which services each offers a kit, and which guide covers it.",
+      "source": "kition-sdk docs/architecture/hosts.md",
+      "group": "architecture",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "The hosts at a glance",
+          "id": "the-hosts-at-a-glance"
+        },
+        {
+          "depth": 2,
+          "text": "A page with @kition/sdk/embed",
+          "id": "a-page-with-kition-sdk-embed"
+        },
+        {
+          "depth": 2,
+          "text": "The URL embed server",
+          "id": "the-url-embed-server"
+        },
+        {
+          "depth": 2,
+          "text": "kition gateway and its page",
+          "id": "kition-gateway-and-its-page"
+        },
+        {
+          "depth": 2,
+          "text": "kition serve",
+          "id": "kition-serve"
+        },
+        {
+          "depth": 2,
+          "text": "kition mcp",
+          "id": "kition-mcp"
+        },
+        {
+          "depth": 2,
+          "text": "A script with @kition/sdk/script/node",
+          "id": "a-script-with-kition-sdk-script-node"
+        },
+        {
+          "depth": 2,
+          "text": "The development host",
+          "id": "the-development-host"
+        },
+        {
+          "depth": 2,
+          "text": "Kition Desktop",
+          "id": "kition-desktop"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        }
+      ]
+    },
+    {
+      "slug": "architecture/layers",
+      "order": 21,
+      "title": "The layers and where the code is",
+      "nav": "The layers and where the code is",
+      "description": "The six runtime layers one by one: what each owns, what crosses its boundary in which protocol, every crate and package placed in one, and their dependencies.",
+      "source": "kition-sdk docs/architecture/layers.md",
+      "group": "architecture",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Consumers",
+          "id": "1-consumers"
+        },
+        {
+          "depth": 2,
+          "text": "2. Hosts",
+          "id": "2-hosts"
+        },
+        {
+          "depth": 2,
+          "text": "3. Host protocols",
+          "id": "3-host-protocols"
+        },
+        {
+          "depth": 2,
+          "text": "4. The kit",
+          "id": "4-the-kit"
+        },
+        {
+          "depth": 2,
+          "text": "5. The Kit Data Model",
+          "id": "5-the-kit-data-model"
+        },
+        {
+          "depth": 2,
+          "text": "6. The file and the host's store",
+          "id": "6-the-file-and-the-hosts-store"
+        },
+        {
+          "depth": 2,
+          "text": "Which way the dependencies go",
+          "id": "which-way-the-dependencies-go"
+        },
+        {
+          "depth": 2,
+          "text": "A kit repository on the same layers",
+          "id": "a-kit-repository-on-the-same-layers"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        }
+      ]
+    },
+    {
+      "slug": "architecture/kit-anatomy",
+      "order": 22,
+      "title": "What a kit is made of",
+      "nav": "What a kit is made of",
+      "description": "The parts of one kit (engine, KDM bridge and schema, command catalogue, agent settings, editor, manifest, cases) and what builds, binds and checks each.",
+      "source": "kition-sdk docs/architecture/kit-anatomy.md",
+      "group": "architecture",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "The parts at a glance",
+          "id": "the-parts-at-a-glance"
+        },
+        {
+          "depth": 2,
+          "text": "The engine",
+          "id": "the-engine"
+        },
+        {
+          "depth": 2,
+          "text": "The bridge to the Kit Data Model",
+          "id": "the-bridge-to-the-kit-data-model"
+        },
+        {
+          "depth": 2,
+          "text": "The command catalogue",
+          "id": "the-command-catalogue"
+        },
+        {
+          "depth": 2,
+          "text": "The agent settings",
+          "id": "the-agent-settings"
+        },
+        {
+          "depth": 2,
+          "text": "The editor",
+          "id": "the-editor"
+        },
+        {
+          "depth": 2,
+          "text": "The manifest",
+          "id": "the-manifest"
+        },
+        {
+          "depth": 2,
+          "text": "Cases and conformance fixtures",
+          "id": "cases-and-conformance-fixtures"
+        },
+        {
+          "depth": 2,
+          "text": "What gets published",
+          "id": "what-gets-published"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        }
+      ]
+    },
+    {
+      "slug": "architecture/document-lifecycle",
+      "order": 23,
+      "title": "A document from open to save",
+      "nav": "A document from open to save",
+      "description": "One document through the layers: open, a person's edit, save, an agent's draft, close; the message of each step and what a failure tells whom.",
+      "source": "kition-sdk docs/architecture/document-lifecycle.md",
+      "group": "architecture",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Open",
+          "id": "open"
+        },
+        {
+          "depth": 2,
+          "text": "An edit by a person",
+          "id": "an-edit-by-a-person"
+        },
+        {
+          "depth": 2,
+          "text": "Save",
+          "id": "save"
+        },
+        {
+          "depth": 2,
+          "text": "A draft",
+          "id": "a-draft"
+        },
+        {
+          "depth": 2,
+          "text": "Close",
+          "id": "close"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        }
+      ]
+    },
+    {
+      "slug": "architecture/agent-path",
+      "order": 24,
+      "title": "One agent call, end to end",
+      "nav": "One agent call, end to end",
+      "description": "One agent tool call from an MCP client to its receipt: kition mcp, checks before anything runs, premises, headless or live steps, rollback, drafts, save.",
+      "source": "kition-sdk docs/architecture/agent-path.md",
+      "group": "architecture",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "The route of one call",
+          "id": "the-route-of-one-call"
+        },
+        {
+          "depth": 2,
+          "text": "Where the call is served",
+          "id": "where-the-call-is-served"
+        },
+        {
+          "depth": 2,
+          "text": "Tools, and a kit installed on first use",
+          "id": "tools-and-a-kit-installed-on-first-use"
+        },
+        {
+          "depth": 2,
+          "text": "Checks before anything runs",
+          "id": "checks-before-anything-runs"
+        },
+        {
+          "depth": 2,
+          "text": "Premises: basis and revision",
+          "id": "premises-basis-and-revision"
+        },
+        {
+          "depth": 2,
+          "text": "Headless: steps run as commands",
+          "id": "headless-steps-run-as-commands"
+        },
+        {
+          "depth": 2,
+          "text": "Live: the Kit AI bridge",
+          "id": "live-the-kit-ai-bridge"
+        },
+        {
+          "depth": 2,
+          "text": "When a step fails",
+          "id": "when-a-step-fails"
+        },
+        {
+          "depth": 2,
+          "text": "The receipt",
+          "id": "the-receipt"
+        },
+        {
+          "depth": 2,
+          "text": "Drafts",
+          "id": "drafts"
+        },
+        {
+          "depth": 2,
+          "text": "The save",
+          "id": "the-save"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        }
+      ]
+    },
+    {
+      "slug": "standards",
+      "order": 25,
+      "title": "Standards",
+      "nav": "Standards",
+      "description": "The index of Kition's standards: the rules every kit follows, each stated once with the check that enforces it.",
+      "source": "kition-sdk docs/standards/README.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "How a standard changes",
+          "id": "how-a-standard-changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/commands",
+      "order": 26,
+      "title": "Command naming",
+      "nav": "Command naming",
+      "description": "How kits name commands and parameters: namespace.action ids, shared namespaces and verbs, catalogue entries, run steps, and the steps for a new kit.",
+      "source": "kition-sdk docs/standards/commands.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 3,
+          "text": "Ids",
+          "id": "ids"
+        },
+        {
+          "depth": 3,
+          "text": "Namespaces",
+          "id": "namespaces"
+        },
+        {
+          "depth": 3,
+          "text": "Verbs",
+          "id": "verbs"
+        },
+        {
+          "depth": 3,
+          "text": "Shared commands",
+          "id": "shared-commands"
+        },
+        {
+          "depth": 3,
+          "text": "Parameters",
+          "id": "parameters"
+        },
+        {
+          "depth": 3,
+          "text": "The catalogue entry",
+          "id": "the-catalogue-entry"
+        },
+        {
+          "depth": 3,
+          "text": "Steps",
+          "id": "steps"
+        },
+        {
+          "depth": 3,
+          "text": "Values and order",
+          "id": "values-and-order"
+        },
+        {
+          "depth": 2,
+          "text": "A new kit",
+          "id": "a-new-kit"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/agent-interface",
+      "order": 27,
+      "title": "Agent interface: one way per thing",
+      "nav": "Agent interface",
+      "description": "One way to do each thing in what an agent sees of a kit: ids, closed commands, value forms, reads, refusals, the start guide and the tests a kit needs.",
+      "source": "kition-sdk docs/standards/agent-interface.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 3,
+          "text": "Tests each kit has",
+          "id": "tests-each-kit-has"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/vocabulary",
+      "order": 28,
+      "title": "Vocabulary: one name per concept",
+      "nav": "Vocabulary",
+      "description": "One name, shape and unit per concept in the 16 kits, for stored fields, command parameters, read outputs, enum values and units.",
+      "source": "kition-sdk docs/standards/vocabulary.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 2,
+          "text": "Looking a word up",
+          "id": "looking-a-word-up"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/vocabulary-lock",
+      "order": 29,
+      "title": "Vocabulary lock: the check that keeps the kits on one vocabulary",
+      "nav": "Vocabulary lock",
+      "description": "The vocabulary check and its lock file: the rules S1-S7, C1-C4, X1-X2 that tools/vocabulary.mjs applies to every kit, and who may change its lists.",
+      "source": "kition-sdk docs/standards/vocabulary-lock.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "What the check reports",
+          "id": "what-the-check-reports"
+        },
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/document-data",
+      "order": 30,
+      "title": "Document data: where a document's data lives",
+      "nav": "Document data",
+      "description": "Where a document's data lives: its file, its document data kept by the host's fileId, and the workspace's attachment store. Rules D1-D19.",
+      "source": "kition-sdk docs/standards/document-data.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Three places",
+          "id": "three-places"
+        },
+        {
+          "depth": 2,
+          "text": "The workspace layout",
+          "id": "the-workspace-layout"
+        },
+        {
+          "depth": 2,
+          "text": "The parts",
+          "id": "the-parts"
+        },
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/kit-assets",
+      "order": 31,
+      "title": "Kit attachments",
+      "nav": "Kit attachments",
+      "description": "A kit's attachments: documents hold only kition-asset references, the host keeps the bytes, and a copy sent away is one package.",
+      "source": "kition-sdk docs/standards/kit-assets.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 3,
+          "text": "References",
+          "id": "references"
+        },
+        {
+          "depth": 3,
+          "text": "The host's store and services",
+          "id": "the-hosts-store-and-services"
+        },
+        {
+          "depth": 3,
+          "text": "The package",
+          "id": "the-package"
+        },
+        {
+          "depth": 3,
+          "text": "What each kit does",
+          "id": "what-each-kit-does"
+        },
+        {
+          "depth": 3,
+          "text": "A new document from a template",
+          "id": "a-new-document-from-a-template"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/kit-resources",
+      "order": 32,
+      "title": "Kit resources",
+      "nav": "Kit resources",
+      "description": "The files a kit brings for its engine (fonts, recordings): one folder in its package, a folder for each kind, read when a document needs them.",
+      "source": "kition-sdk docs/standards/kit-resources.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 3,
+          "text": "Where it sits",
+          "id": "where-it-sits"
+        },
+        {
+          "depth": 3,
+          "text": "What is one",
+          "id": "what-is-one"
+        },
+        {
+          "depth": 3,
+          "text": "How it is read",
+          "id": "how-it-is-read"
+        },
+        {
+          "depth": 2,
+          "text": "Adding one",
+          "id": "adding-one"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/kit-repository",
+      "order": 33,
+      "title": "Kit repository",
+      "nav": "Kit repository",
+      "description": "What every kit repository has in common: the same top level and docs, shared files from kition-sdk templates, its rules in its docs, tests as the spec.",
+      "source": "kition-sdk docs/standards/kit-repository.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "standards/quality-terms",
+      "order": 34,
+      "title": "Quality terms",
+      "nav": "Quality terms",
+      "description": "The words of Kition's quality system (case, layer, gating test, eval, dimension, expected result, maintainer) and the words not to use.",
+      "source": "kition-sdk docs/standards/quality-terms.md",
+      "group": "standards",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 2,
+          "text": "Terms",
+          "id": "terms"
+        },
+        {
+          "depth": 2,
+          "text": "Why",
+          "id": "why"
+        },
+        {
+          "depth": 2,
+          "text": "Examples",
+          "id": "examples"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        },
+        {
+          "depth": 2,
+          "text": "Changes",
+          "id": "changes"
+        }
+      ]
+    },
+    {
+      "slug": "platform",
+      "order": 35,
+      "title": "Kition kit platform",
+      "nav": "Kition kit platform",
+      "description": "The directory of the Kition kit platform: how it differs from KHP, the roles, the capability sets and their versions, and where each requirement lives.",
+      "source": "kition-sdk docs/platform/index.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Kition and KHP",
+          "id": "1-kition-and-khp"
+        },
+        {
+          "depth": 2,
+          "text": "2. Roles",
+          "id": "2-roles"
+        },
+        {
+          "depth": 2,
+          "text": "3. Capability sets",
+          "id": "3-capability-sets"
+        },
+        {
+          "depth": 3,
+          "text": "3.1 Testing for a set",
+          "id": "3-1-testing-for-a-set"
+        },
+        {
+          "depth": 3,
+          "text": "3.2 Versions and editions",
+          "id": "3-2-versions-and-editions"
+        },
+        {
+          "depth": 2,
+          "text": "4. One example",
+          "id": "4-one-example"
+        },
+        {
+          "depth": 2,
+          "text": "5. Map of this folder",
+          "id": "5-map-of-this-folder"
+        },
+        {
+          "depth": 3,
+          "text": "5.1 Where each requirement lives",
+          "id": "5-1-where-each-requirement-lives"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/platform/layers.svg",
+          "width": 960,
+          "height": 580
+        }
+      ]
+    },
+    {
+      "slug": "platform/data-architecture",
+      "order": 36,
+      "title": "Data architecture",
+      "nav": "Data architecture",
+      "description": "How a Kition document's data is organized: five layers, the container, content encoding, value rules, shared types, each kit's files and where the code is.",
+      "source": "kition-sdk docs/platform/data-architecture.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. The model in one sentence",
+          "id": "1-the-model-in-one-sentence"
+        },
+        {
+          "depth": 2,
+          "text": "2. Five layers",
+          "id": "2-five-layers"
+        },
+        {
+          "depth": 2,
+          "text": "3. The container",
+          "id": "3-the-container"
+        },
+        {
+          "depth": 2,
+          "text": "4. The content encoding",
+          "id": "4-the-content-encoding"
+        },
+        {
+          "depth": 2,
+          "text": "5. The value rules",
+          "id": "5-the-value-rules"
+        },
+        {
+          "depth": 2,
+          "text": "6. Shared types",
+          "id": "6-shared-types"
+        },
+        {
+          "depth": 3,
+          "text": "6.1 General: every kit",
+          "id": "6-1-general-every-kit"
+        },
+        {
+          "depth": 3,
+          "text": "6.2 Office: doc, sheet and slide",
+          "id": "6-2-office-doc-sheet-and-slide"
+        },
+        {
+          "depth": 3,
+          "text": "6.3 One colour for every kit",
+          "id": "6-3-one-colour-for-every-kit"
+        },
+        {
+          "depth": 2,
+          "text": "7. A kit's files",
+          "id": "7-a-kits-files"
+        },
+        {
+          "depth": 2,
+          "text": "8. References between documents",
+          "id": "8-references-between-documents"
+        },
+        {
+          "depth": 2,
+          "text": "9. Where the code is and which way dependencies go",
+          "id": "9-where-the-code-is-and-which-way-dependencies-go"
+        },
+        {
+          "depth": 2,
+          "text": "10. What is stored outside the file",
+          "id": "10-what-is-stored-outside-the-file"
+        },
+        {
+          "depth": 2,
+          "text": "11. How people and agents change a document",
+          "id": "11-how-people-and-agents-change-a-document"
+        },
+        {
+          "depth": 2,
+          "text": "12. How the format evolves",
+          "id": "12-how-the-format-evolves"
+        },
+        {
+          "depth": 2,
+          "text": "13. Where the pages are",
+          "id": "13-where-the-pages-are"
+        }
+      ]
+    },
+    {
+      "slug": "platform/data-model",
+      "order": 37,
+      "title": "The Kit Data Model: an introduction",
+      "nav": "The Kit Data Model",
+      "description": "The Kit Data Model explained: objects and field kinds, schema, transactions and changes, undo per author, drafts, live history, storage, performance rules.",
+      "source": "kition-sdk docs/platform/data-model.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Positional Batches And Replay",
+          "id": "positional-batches-and-replay"
+        },
+        {
+          "depth": 2,
+          "text": "Historical Blob Bytes",
+          "id": "historical-blob-bytes"
+        },
+        {
+          "depth": 2,
+          "text": "Region Content And Model Metadata",
+          "id": "region-content-and-model-metadata"
+        },
+        {
+          "depth": 2,
+          "text": "Summary",
+          "id": "summary"
+        },
+        {
+          "depth": 2,
+          "text": "1. Where the KDM sits",
+          "id": "1-where-the-kdm-sits"
+        },
+        {
+          "depth": 2,
+          "text": "2. Core concepts",
+          "id": "2-core-concepts"
+        },
+        {
+          "depth": 2,
+          "text": "3. Field kinds",
+          "id": "3-field-kinds"
+        },
+        {
+          "depth": 2,
+          "text": "4. Schema",
+          "id": "4-schema"
+        },
+        {
+          "depth": 2,
+          "text": "5. Leases and round trips",
+          "id": "5-leases-and-round-trips"
+        },
+        {
+          "depth": 3,
+          "text": "5.1 Leases",
+          "id": "5-1-leases"
+        },
+        {
+          "depth": 3,
+          "text": "5.2 Lossless round trips",
+          "id": "5-2-lossless-round-trips"
+        },
+        {
+          "depth": 3,
+          "text": "5.3 Checks when a file is read",
+          "id": "5-3-checks-when-a-file-is-read"
+        },
+        {
+          "depth": 2,
+          "text": "6. Transactions and changes",
+          "id": "6-transactions-and-changes"
+        },
+        {
+          "depth": 3,
+          "text": "6.1 Transactions: validate, then apply",
+          "id": "6-1-transactions-validate-then-apply"
+        },
+        {
+          "depth": 3,
+          "text": "6.2 Changes",
+          "id": "6-2-changes"
+        },
+        {
+          "depth": 3,
+          "text": "6.3 Versions",
+          "id": "6-3-versions"
+        },
+        {
+          "depth": 3,
+          "text": "6.4 Export and import",
+          "id": "6-4-export-and-import"
+        },
+        {
+          "depth": 3,
+          "text": "6.5 Undo",
+          "id": "6-5-undo"
+        },
+        {
+          "depth": 3,
+          "text": "6.6 Drafts",
+          "id": "6-6-drafts"
+        },
+        {
+          "depth": 4,
+          "text": "Live editing on an ordered log",
+          "id": "live-editing-on-an-ordered-log"
+        },
+        {
+          "depth": 3,
+          "text": "6.7 The change log",
+          "id": "6-7-the-change-log"
+        },
+        {
+          "depth": 2,
+          "text": "7. Storage",
+          "id": "7-storage"
+        },
+        {
+          "depth": 3,
+          "text": "7.1 The host's store",
+          "id": "7-1-the-hosts-store"
+        },
+        {
+          "depth": 3,
+          "text": "7.2 History",
+          "id": "7-2-history"
+        },
+        {
+          "depth": 3,
+          "text": "7.3 A file holds no history",
+          "id": "7-3-a-file-holds-no-history"
+        },
+        {
+          "depth": 3,
+          "text": "7.4 The content encoding",
+          "id": "7-4-the-content-encoding"
+        },
+        {
+          "depth": 2,
+          "text": "8. Collaboration",
+          "id": "8-collaboration"
+        },
+        {
+          "depth": 2,
+          "text": "9. Undo and AI",
+          "id": "9-undo-and-ai"
+        },
+        {
+          "depth": 3,
+          "text": "9.1 Undo",
+          "id": "9-1-undo"
+        },
+        {
+          "depth": 3,
+          "text": "9.2 AI: the agent edits through the same path",
+          "id": "9-2-ai-the-agent-edits-through-the-same-path"
+        },
+        {
+          "depth": 3,
+          "text": "9.3 A writing format for models",
+          "id": "9-3-a-writing-format-for-models"
+        },
+        {
+          "depth": 2,
+          "text": "10. Performance Rules",
+          "id": "10-performance-rules"
+        },
+        {
+          "depth": 2,
+          "text": "12. Why a plain model",
+          "id": "12-why-a-plain-model"
+        },
+        {
+          "depth": 2,
+          "text": "13. Later: version control for content",
+          "id": "13-later-version-control-for-content"
+        },
+        {
+          "depth": 2,
+          "text": "14. Risks",
+          "id": "14-risks"
+        },
+        {
+          "depth": 2,
+          "text": "15. Contract boundaries",
+          "id": "15-contract-boundaries"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/platform/layers.svg",
+          "width": 960,
+          "height": 580
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/agent",
+      "order": 38,
+      "title": "KitAgent 1.4: AI on real files",
+      "nav": "KitAgent 1.4",
+      "description": "How Kition's kits serve the KHP tools: observe, act, verify, recover, the Kit Process Protocol binding, the embed's agent port, the MCP server and drafts.",
+      "source": "kition-sdk docs/platform/sets/agent.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Tools",
+          "id": "1-tools"
+        },
+        {
+          "depth": 3,
+          "text": "1.1 Arguments",
+          "id": "1-1-arguments"
+        },
+        {
+          "depth": 3,
+          "text": "1.2 Tool definitions",
+          "id": "1-2-tool-definitions"
+        },
+        {
+          "depth": 3,
+          "text": "1.3 Parameter schemas",
+          "id": "1-3-parameter-schemas"
+        },
+        {
+          "depth": 3,
+          "text": "1.4 File parameters",
+          "id": "1-4-file-parameters"
+        },
+        {
+          "depth": 2,
+          "text": "2. Observe",
+          "id": "2-observe"
+        },
+        {
+          "depth": 3,
+          "text": "2.1 Pointing and selection",
+          "id": "2-1-pointing-and-selection"
+        },
+        {
+          "depth": 3,
+          "text": "2.2 Links",
+          "id": "2-2-links"
+        },
+        {
+          "depth": 2,
+          "text": "3. Act",
+          "id": "3-act"
+        },
+        {
+          "depth": 2,
+          "text": "4. Execute",
+          "id": "4-execute"
+        },
+        {
+          "depth": 2,
+          "text": "5. Verify",
+          "id": "5-verify"
+        },
+        {
+          "depth": 2,
+          "text": "6. Recover",
+          "id": "6-recover"
+        },
+        {
+          "depth": 2,
+          "text": "7. Share",
+          "id": "7-share"
+        },
+        {
+          "depth": 2,
+          "text": "8. Bindings",
+          "id": "8-bindings"
+        },
+        {
+          "depth": 3,
+          "text": "8.1 MCP",
+          "id": "8-1-mcp"
+        },
+        {
+          "depth": 3,
+          "text": "8.2 Headless Kit Process Protocol",
+          "id": "8-2-headless-kit-process-protocol"
+        },
+        {
+          "depth": 3,
+          "text": "8.3 Kit AI bridge",
+          "id": "8-3-kit-ai-bridge"
+        },
+        {
+          "depth": 3,
+          "text": "8.4 The embed's agent port",
+          "id": "8-4-the-embeds-agent-port"
+        },
+        {
+          "depth": 3,
+          "text": "8.5 Agent Client Protocol (Kition)",
+          "id": "8-5-agent-client-protocol-kition"
+        },
+        {
+          "depth": 3,
+          "text": "8.6 DeepSeek Harness",
+          "id": "8-6-deepseek-harness"
+        },
+        {
+          "depth": 2,
+          "text": "9. Conformance",
+          "id": "9-conformance"
+        },
+        {
+          "depth": 2,
+          "text": "10. The Agent-ready profile",
+          "id": "10-the-agent-ready-profile"
+        },
+        {
+          "depth": 3,
+          "text": "10.1 Headless and tools",
+          "id": "10-1-headless-and-tools"
+        },
+        {
+          "depth": 3,
+          "text": "10.2 Verify",
+          "id": "10-2-verify"
+        },
+        {
+          "depth": 3,
+          "text": "10.3 A real preview",
+          "id": "10-3-a-real-preview"
+        },
+        {
+          "depth": 3,
+          "text": "10.4 Layout observation",
+          "id": "10-4-layout-observation"
+        },
+        {
+          "depth": 3,
+          "text": "10.5 Create and export",
+          "id": "10-5-create-and-export"
+        },
+        {
+          "depth": 3,
+          "text": "10.6 Security",
+          "id": "10-6-security"
+        },
+        {
+          "depth": 3,
+          "text": "10.7 Edits as changes",
+          "id": "10-7-edits-as-changes"
+        }
+      ]
+    },
+    {
+      "slug": "platform/kits/levels",
+      "order": 39,
+      "title": "Kit conformance levels",
+      "nav": "Kit conformance levels",
+      "description": "Kition's kit conformance levels L1 to L5 and how its tools test them, the levels for the Kit Data Model, and the Agent-ready stages and release tiers.",
+      "source": "kition-sdk docs/platform/kits/levels.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Conformance levels and testing",
+          "id": "conformance-levels-and-testing"
+        },
+        {
+          "depth": 2,
+          "text": "Levels for the Kit Data Model",
+          "id": "levels-for-the-kit-data-model"
+        },
+        {
+          "depth": 2,
+          "text": "Agent-ready stages and Kition's release tiers",
+          "id": "agent-ready-stages-and-kitions-release-tiers"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/model",
+      "order": 40,
+      "title": "KitModel 1.2: the Kit Data Model",
+      "nav": "KitModel 1.2",
+      "description": "The Kit Data Model's M and C rules: three kinds of change, schema, stored values, identity, transactions and undo, exchange, content encoding, files.",
+      "source": "kition-sdk docs/platform/sets/model.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Three kinds of change",
+          "id": "three-kinds-of-change"
+        },
+        {
+          "depth": 2,
+          "text": "Schema",
+          "id": "schema"
+        },
+        {
+          "depth": 2,
+          "text": "Stored values",
+          "id": "stored-values"
+        },
+        {
+          "depth": 2,
+          "text": "Identity",
+          "id": "identity"
+        },
+        {
+          "depth": 2,
+          "text": "Transactions, origins, undo",
+          "id": "transactions-origins-undo"
+        },
+        {
+          "depth": 2,
+          "text": "Exchange",
+          "id": "exchange"
+        },
+        {
+          "depth": 2,
+          "text": "Content encoding",
+          "id": "content-encoding"
+        },
+        {
+          "depth": 2,
+          "text": "Files",
+          "id": "files"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/files",
+      "order": 41,
+      "title": "KitFiles 1.2: files beyond the open document",
+      "nav": "KitFiles 1.2",
+      "description": "KitFiles: how a kit reads, creates and replaces files beyond its open document through host file handles and grants, prints, and opens new documents.",
+      "source": "kition-sdk docs/platform/sets/files.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Principles",
+          "id": "1-principles"
+        },
+        {
+          "depth": 2,
+          "text": "2. File handles",
+          "id": "2-file-handles"
+        },
+        {
+          "depth": 2,
+          "text": "3. Grants",
+          "id": "3-grants"
+        },
+        {
+          "depth": 2,
+          "text": "4. Reading and writing",
+          "id": "4-reading-and-writing"
+        },
+        {
+          "depth": 2,
+          "text": "5. Printing",
+          "id": "5-printing"
+        },
+        {
+          "depth": 2,
+          "text": "5a. Opening a new document",
+          "id": "5a-opening-a-new-document"
+        },
+        {
+          "depth": 2,
+          "text": "6. Engines",
+          "id": "6-engines"
+        },
+        {
+          "depth": 3,
+          "text": "6.1 Running a command with file parameters in an editor",
+          "id": "6-1-running-a-command-with-file-parameters-in-an-editor"
+        },
+        {
+          "depth": 3,
+          "text": "6.2 The development host",
+          "id": "6-2-the-development-host"
+        },
+        {
+          "depth": 2,
+          "text": "7. Policy rules for hosts",
+          "id": "7-policy-rules-for-hosts"
+        },
+        {
+          "depth": 2,
+          "text": "8. Bindings",
+          "id": "8-bindings"
+        },
+        {
+          "depth": 3,
+          "text": "8.1 Kit UI protocol (page)",
+          "id": "8-1-kit-ui-protocol-page"
+        },
+        {
+          "depth": 3,
+          "text": "8.2 Kit Process Protocol (headless)",
+          "id": "8-2-kit-process-protocol-headless"
+        },
+        {
+          "depth": 3,
+          "text": "8.3 @kition/sdk/embed",
+          "id": "8-3-kition-sdk-embed"
+        },
+        {
+          "depth": 3,
+          "text": "8.4 Agents",
+          "id": "8-4-agents"
+        },
+        {
+          "depth": 2,
+          "text": "9. Manifest",
+          "id": "9-manifest"
+        },
+        {
+          "depth": 2,
+          "text": "10. Errors and capability names",
+          "id": "10-errors-and-capability-names"
+        },
+        {
+          "depth": 2,
+          "text": "11. What replaces today's methods",
+          "id": "11-what-replaces-todays-methods"
+        },
+        {
+          "depth": 2,
+          "text": "12. Security considerations",
+          "id": "12-security-considerations"
+        },
+        {
+          "depth": 2,
+          "text": "13. Conformance",
+          "id": "13-conformance"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/host-actions",
+      "order": 42,
+      "title": "KitHostActions 1.0: Kition Desktop's host actions",
+      "nav": "KitHostActions 1.0",
+      "description": "The host actions Kition Desktop serves a kit editor: printing, commands before a document closes, signing, mail, scanning, conversion, policy, fallbacks.",
+      "source": "kition-sdk docs/platform/sets/host-actions.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Rules for every action",
+          "id": "1-rules-for-every-action"
+        },
+        {
+          "depth": 2,
+          "text": "2. Printing",
+          "id": "2-printing"
+        },
+        {
+          "depth": 2,
+          "text": "3. Before a document closes",
+          "id": "3-before-a-document-closes"
+        },
+        {
+          "depth": 2,
+          "text": "4. Signing",
+          "id": "4-signing"
+        },
+        {
+          "depth": 2,
+          "text": "5. Mail, scanning, conversion, policy",
+          "id": "5-mail-scanning-conversion-policy"
+        },
+        {
+          "depth": 2,
+          "text": "6. Fallbacks",
+          "id": "6-fallbacks"
+        },
+        {
+          "depth": 2,
+          "text": "7. The kit side: connectHost().hostActions",
+          "id": "7-the-kit-side-connecthost-hostactions"
+        },
+        {
+          "depth": 2,
+          "text": "8. The development host",
+          "id": "8-the-development-host"
+        },
+        {
+          "depth": 2,
+          "text": "9. Security and privacy",
+          "id": "9-security-and-privacy"
+        },
+        {
+          "depth": 2,
+          "text": "10. Conformance",
+          "id": "10-conformance"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/links",
+      "order": 43,
+      "title": "KitLinks 1.0: links between files, previews, and opening",
+      "nav": "KitLinks 1.0",
+      "description": "KitLinks: links between files, linked reads, previews of other kits' files, opening files and addresses, the host's link index, and degradation.",
+      "source": "kition-sdk docs/platform/sets/links.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Principles",
+          "id": "1-principles"
+        },
+        {
+          "depth": 2,
+          "text": "2. Links",
+          "id": "2-links"
+        },
+        {
+          "depth": 2,
+          "text": "3. Linked reads",
+          "id": "3-linked-reads"
+        },
+        {
+          "depth": 3,
+          "text": "3.1 Hosts that serve each kit from its own origin",
+          "id": "3-1-hosts-that-serve-each-kit-from-its-own-origin"
+        },
+        {
+          "depth": 2,
+          "text": "4. Previews (capability preview-files)",
+          "id": "4-previews-capability-preview-files"
+        },
+        {
+          "depth": 2,
+          "text": "5. Opening",
+          "id": "5-opening"
+        },
+        {
+          "depth": 3,
+          "text": "5.1 Files (capability open-file)",
+          "id": "5-1-files-capability-open-file"
+        },
+        {
+          "depth": 3,
+          "text": "5.2 Web addresses (capability open-url)",
+          "id": "5-2-web-addresses-capability-open-url"
+        },
+        {
+          "depth": 2,
+          "text": "6. The link index",
+          "id": "6-the-link-index"
+        },
+        {
+          "depth": 3,
+          "text": "6.1 Kit side",
+          "id": "6-1-kit-side"
+        },
+        {
+          "depth": 3,
+          "text": "6.2 Host side",
+          "id": "6-2-host-side"
+        },
+        {
+          "depth": 3,
+          "text": "6.3 Values that change together",
+          "id": "6-3-values-that-change-together"
+        },
+        {
+          "depth": 2,
+          "text": "7. Degradation (HC-P3)",
+          "id": "7-degradation-hc-p3"
+        },
+        {
+          "depth": 2,
+          "text": "8. Agents",
+          "id": "8-agents"
+        },
+        {
+          "depth": 2,
+          "text": "9. Bindings",
+          "id": "9-bindings"
+        },
+        {
+          "depth": 2,
+          "text": "10. Manifest",
+          "id": "10-manifest"
+        },
+        {
+          "depth": 2,
+          "text": "11. Errors and capability names",
+          "id": "11-errors-and-capability-names"
+        },
+        {
+          "depth": 2,
+          "text": "12. Security considerations",
+          "id": "12-security-considerations"
+        },
+        {
+          "depth": 2,
+          "text": "13. Conformance",
+          "id": "13-conformance"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/pointer",
+      "order": 44,
+      "title": "KitPointer 1.0: pointer tools and selection",
+      "nav": "KitPointer 1.0",
+      "description": "KitPointer: what each pointer tool role does with the same gesture, what a kit reports as selected, engine and editor tools, hit testing for agents.",
+      "source": "kition-sdk docs/platform/sets/pointer.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Principles",
+          "id": "1-principles"
+        },
+        {
+          "depth": 2,
+          "text": "2. Scope",
+          "id": "2-scope"
+        },
+        {
+          "depth": 3,
+          "text": "2.1 Which kits",
+          "id": "2-1-which-kits"
+        },
+        {
+          "depth": 3,
+          "text": "2.2 Keys",
+          "id": "2-2-keys"
+        },
+        {
+          "depth": 3,
+          "text": "2.3 Pointer types",
+          "id": "2-3-pointer-types"
+        },
+        {
+          "depth": 2,
+          "text": "3. Tool roles",
+          "id": "3-tool-roles"
+        },
+        {
+          "depth": 2,
+          "text": "4. Minimal behaviour per role",
+          "id": "4-minimal-behaviour-per-role"
+        },
+        {
+          "depth": 3,
+          "text": "4.1 Objects: select, transform, place",
+          "id": "4-1-objects-select-transform-place"
+        },
+        {
+          "depth": 3,
+          "text": "4.2 Text: text-select, text-edit, form-fill",
+          "id": "4-2-text-text-select-text-edit-form-fill"
+        },
+        {
+          "depth": 3,
+          "text": "4.3 View and drawing: hand, zoom, draw",
+          "id": "4-3-view-and-drawing-hand-zoom-draw"
+        },
+        {
+          "depth": 3,
+          "text": "4.4 In every role",
+          "id": "4-4-in-every-role"
+        },
+        {
+          "depth": 3,
+          "text": "4.5 Handles, undo, caret, commands, clipboard",
+          "id": "4-5-handles-undo-caret-commands-clipboard"
+        },
+        {
+          "depth": 2,
+          "text": "5. Selection",
+          "id": "5-selection"
+        },
+        {
+          "depth": 2,
+          "text": "6. Engine tools (U8b)",
+          "id": "6-engine-tools-u8b"
+        },
+        {
+          "depth": 2,
+          "text": "7. Editor tools and DOM editors (U10)",
+          "id": "7-editor-tools-and-dom-editors-u10"
+        },
+        {
+          "depth": 2,
+          "text": "8. Hit testing for agents",
+          "id": "8-hit-testing-for-agents"
+        },
+        {
+          "depth": 2,
+          "text": "9. Files and drops",
+          "id": "9-files-and-drops"
+        },
+        {
+          "depth": 2,
+          "text": "10. Accessibility",
+          "id": "10-accessibility"
+        },
+        {
+          "depth": 2,
+          "text": "11. Security considerations",
+          "id": "11-security-considerations"
+        },
+        {
+          "depth": 2,
+          "text": "12. Conformance",
+          "id": "12-conformance"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/embed",
+      "order": 45,
+      "title": "KitEmbed 1.10: a kit editor in any web page",
+      "nav": "KitEmbed 1.10",
+      "description": "KitEmbed rules EM1 to EM34 for a kit editor in another product's page: the page's storage and identity, files, links, shortcuts, and what is implemented.",
+      "source": "kition-sdk docs/platform/sets/embed.md",
+      "group": "platform",
+      "headings": []
+    },
+    {
+      "slug": "platform/sets/object-model",
+      "order": 46,
+      "title": "KitObjectModel 1.0: scripting a document",
+      "nav": "KitObjectModel 1.0",
+      "description": "KitObjectModel rules OM1 to OM10: model describe and model batch, targets, transactions and origins, read-only content, tool ids and agent names.",
+      "source": "kition-sdk docs/platform/sets/object-model.md",
+      "group": "platform",
+      "headings": []
+    },
+    {
+      "slug": "platform/sets/collab",
+      "order": 47,
+      "title": "KitCollab 1.3: co-editing",
+      "nav": "KitCollab 1.3",
+      "description": "KitCollab, not in force until Kition One's co-editing is redesigned: versions, rules, agents in co-edited documents, managed co-editing with open tokens.",
+      "source": "kition-sdk docs/platform/sets/collab.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Versions",
+          "id": "1-versions"
+        },
+        {
+          "depth": 2,
+          "text": "2. Rules",
+          "id": "2-rules"
+        },
+        {
+          "depth": 2,
+          "text": "3. Agents in co-edited documents",
+          "id": "3-agents-in-co-edited-documents"
+        },
+        {
+          "depth": 2,
+          "text": "4. Co-editing in an integrator's product",
+          "id": "4-co-editing-in-an-integrators-product"
+        },
+        {
+          "depth": 2,
+          "text": "4a. Managed co-editing: open tokens (KitCollab 1.4)",
+          "id": "4a-managed-co-editing-open-tokens-kitcollab-1-4"
+        },
+        {
+          "depth": 2,
+          "text": "5. Conformance",
+          "id": "5-conformance"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/extensions",
+      "order": 48,
+      "title": "KitExtensions 1.0: extending kit editors",
+      "nav": "KitExtensions 1.0",
+      "description": "KitExtensions rules EX1 to EX7 for extensions that add commands and panels to kit editors: the manifest, activation, permissions and the host sandbox.",
+      "source": "kition-sdk docs/platform/sets/extensions.md",
+      "group": "platform",
+      "headings": []
+    },
+    {
+      "slug": "platform/sets/text",
+      "order": 49,
+      "title": "KitText 1.0: a document's words for search",
+      "nav": "KitText 1.0",
+      "description": "KitText: how a host reads a document's words for search, from the object model or file.text, and what a kit implements with TextBuilder.",
+      "source": "kition-sdk docs/platform/sets/text.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Why",
+          "id": "1-why"
+        },
+        {
+          "depth": 2,
+          "text": "2. The capability",
+          "id": "2-the-capability"
+        },
+        {
+          "depth": 2,
+          "text": "3. file.text",
+          "id": "3-file-text"
+        },
+        {
+          "depth": 2,
+          "text": "4. Hosts",
+          "id": "4-hosts"
+        },
+        {
+          "depth": 2,
+          "text": "5. For kit authors",
+          "id": "5-for-kit-authors"
+        },
+        {
+          "depth": 2,
+          "text": "6. Conformance",
+          "id": "6-conformance"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/drawing",
+      "order": 50,
+      "title": "KitDrawing 1.0: drawing objects",
+      "nav": "KitDrawing 1.0",
+      "description": "How every kit describes and edits drawing objects (DR rules): description, commands, gestures and undo, charts, ink, text warp, stored values and members.",
+      "source": "kition-sdk docs/platform/sets/drawing.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Principles",
+          "id": "1-principles"
+        },
+        {
+          "depth": 2,
+          "text": "2. Describing an object",
+          "id": "2-describing-an-object"
+        },
+        {
+          "depth": 2,
+          "text": "3. Commands",
+          "id": "3-commands"
+        },
+        {
+          "depth": 2,
+          "text": "4. Gestures and undo",
+          "id": "4-gestures-and-undo"
+        },
+        {
+          "depth": 2,
+          "text": "5. Collaboration and saving",
+          "id": "5-collaboration-and-saving"
+        },
+        {
+          "depth": 2,
+          "text": "6. Charts (1.1, draft)",
+          "id": "6-charts-1-1-draft"
+        },
+        {
+          "depth": 2,
+          "text": "7. Ink (1.2, draft)",
+          "id": "7-ink-1-2-draft"
+        },
+        {
+          "depth": 2,
+          "text": "8. Text warp (1.3, draft)",
+          "id": "8-text-warp-1-3-draft"
+        },
+        {
+          "depth": 2,
+          "text": "9. Stored values (1.5)",
+          "id": "9-stored-values-1-5"
+        },
+        {
+          "depth": 2,
+          "text": "10. Stored members (1.5)",
+          "id": "10-stored-members-1-5"
+        },
+        {
+          "depth": 3,
+          "text": "10.1 Color (kdm.Color)",
+          "id": "10-1-color-kdm-color"
+        },
+        {
+          "depth": 3,
+          "text": "10.2 Fill (office.Fill)",
+          "id": "10-2-fill-office-fill"
+        },
+        {
+          "depth": 4,
+          "text": "10.2.1 Gradient",
+          "id": "10-2-1-gradient"
+        },
+        {
+          "depth": 4,
+          "text": "10.2.2 Picture fill",
+          "id": "10-2-2-picture-fill"
+        },
+        {
+          "depth": 3,
+          "text": "10.3 Line (office.Stroke)",
+          "id": "10-3-line-office-stroke"
+        },
+        {
+          "depth": 3,
+          "text": "10.4 Effects (office.Effects)",
+          "id": "10-4-effects-office-effects"
+        },
+        {
+          "depth": 3,
+          "text": "10.5 Theme, colour map and shape style",
+          "id": "10-5-theme-colour-map-and-shape-style"
+        },
+        {
+          "depth": 4,
+          "text": "10.5.1 Theme (office.Theme)",
+          "id": "10-5-1-theme-office-theme"
+        },
+        {
+          "depth": 4,
+          "text": "10.5.2 Colour map",
+          "id": "10-5-2-colour-map"
+        },
+        {
+          "depth": 4,
+          "text": "10.5.3 Shape style",
+          "id": "10-5-3-shape-style"
+        },
+        {
+          "depth": 3,
+          "text": "10.6 Frame and geometry",
+          "id": "10-6-frame-and-geometry"
+        },
+        {
+          "depth": 4,
+          "text": "10.6.1 Frame (office.Frame)",
+          "id": "10-6-1-frame-office-frame"
+        },
+        {
+          "depth": 4,
+          "text": "10.6.2 Geometry (office.Geometry)",
+          "id": "10-6-2-geometry-office-geometry"
+        },
+        {
+          "depth": 3,
+          "text": "10.7 Pictures (office.Picture)",
+          "id": "10-7-pictures-office-picture"
+        },
+        {
+          "depth": 3,
+          "text": "10.8 Text (office.TextBody)",
+          "id": "10-8-text-office-textbody"
+        },
+        {
+          "depth": 4,
+          "text": "10.8.1 Run marks",
+          "id": "10-8-1-run-marks"
+        },
+        {
+          "depth": 3,
+          "text": "10.9 Chart (office.Chart)",
+          "id": "10-9-chart-office-chart"
+        }
+      ]
+    },
+    {
+      "slug": "platform/sets/common",
+      "order": 51,
+      "title": "KitCommon 1.0: what is the same in every kit",
+      "nav": "KitCommon 1.0",
+      "description": "The CM rules every kit shares: common commands, file output, comments, shell habits, words, icons and keys, document properties.",
+      "source": "kition-sdk docs/platform/sets/common.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Why",
+          "id": "1-why"
+        },
+        {
+          "depth": 2,
+          "text": "2. Declaring the set",
+          "id": "2-declaring-the-set"
+        },
+        {
+          "depth": 2,
+          "text": "3. Common commands",
+          "id": "3-common-commands"
+        },
+        {
+          "depth": 3,
+          "text": "3.1 Results and conventions",
+          "id": "3-1-results-and-conventions"
+        },
+        {
+          "depth": 2,
+          "text": "4. File output (CM-F)",
+          "id": "4-file-output-cm-f"
+        },
+        {
+          "depth": 3,
+          "text": "4.1 The command",
+          "id": "4-1-the-command"
+        },
+        {
+          "depth": 3,
+          "text": "4.2 The editor",
+          "id": "4-2-the-editor"
+        },
+        {
+          "depth": 2,
+          "text": "5. Comments (CM-C)",
+          "id": "5-comments-cm-c"
+        },
+        {
+          "depth": 3,
+          "text": "5.1 Model and commands",
+          "id": "5-1-model-and-commands"
+        },
+        {
+          "depth": 4,
+          "text": "Experimental: an anchor named by its quoted text",
+          "id": "experimental-an-anchor-named-by-its-quoted-text"
+        },
+        {
+          "depth": 3,
+          "text": "5.2 The editor",
+          "id": "5-2-the-editor"
+        },
+        {
+          "depth": 2,
+          "text": "6. Shell habits (CM-S)",
+          "id": "6-shell-habits-cm-s"
+        },
+        {
+          "depth": 2,
+          "text": "7. Words, icons and keys (CM-T)",
+          "id": "7-words-icons-and-keys-cm-t"
+        },
+        {
+          "depth": 2,
+          "text": "8. The host",
+          "id": "8-the-host"
+        },
+        {
+          "depth": 2,
+          "text": "9. Conformance",
+          "id": "9-conformance"
+        },
+        {
+          "depth": 2,
+          "text": "10. Document properties (CM-P)",
+          "id": "10-document-properties-cm-p"
+        }
+      ]
+    },
+    {
+      "slug": "platform/kits/manifest",
+      "order": 52,
+      "title": "Kit package and manifest",
+      "nav": "Kit package and manifest",
+      "description": "The full kit.json of Kition's kits: product names, and rules K1 to K26 for engine, editor, headless, files, links and data model fields.",
+      "source": "kition-sdk docs/platform/kits/manifest.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 3,
+          "text": "Kition product names",
+          "id": "kition-product-names"
+        },
+        {
+          "depth": 2,
+          "text": "Manifest for engine contract 2",
+          "id": "manifest-for-engine-contract-2"
+        }
+      ]
+    },
+    {
+      "slug": "platform/getting-the-sdk",
+      "order": 53,
+      "title": "Getting the SDK",
+      "nav": "Getting the SDK",
+      "description": "What the versioned Kition SDK bundle holds, how to install its npm package and kit packages, how its versions work, and which kits each SDK ships.",
+      "source": "kition-sdk docs/platform/getting-the-sdk.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. What a bundle holds",
+          "id": "1-what-a-bundle-holds"
+        },
+        {
+          "depth": 2,
+          "text": "2. Using it",
+          "id": "2-using-it"
+        },
+        {
+          "depth": 2,
+          "text": "3. Versions",
+          "id": "3-versions"
+        },
+        {
+          "depth": 2,
+          "text": "4. The kits",
+          "id": "4-the-kits"
+        }
+      ]
+    },
+    {
+      "slug": "platform/shared-types",
+      "order": 54,
+      "title": "Shared types",
+      "nav": "Shared types",
+      "description": "Every shared type a Kition document stores, with its members, in the description language of KitModel: generated from kition-sdk schemas/shared-types.json.",
+      "source": "kition-sdk docs/platform/shared-types.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "kdm.AssetRef",
+          "id": "kdm-assetref"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.Beat",
+          "id": "kdm-beat"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.BlendMode",
+          "id": "kdm-blendmode"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.Color",
+          "id": "kdm-color"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.Color.Mod",
+          "id": "kdm-color-mod"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.ColorSpace",
+          "id": "kdm-colorspace"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.CommentAnchor",
+          "id": "kdm-commentanchor"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.CommentMentions",
+          "id": "kdm-commentmentions"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.Easing",
+          "id": "kdm-easing"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.FrameRate",
+          "id": "kdm-framerate"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.Keys",
+          "id": "kdm-keys"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.Link",
+          "id": "kdm-link"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.MusicMap",
+          "id": "kdm-musicmap"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.Tick",
+          "id": "kdm-tick"
+        },
+        {
+          "depth": 2,
+          "text": "kdm.TimeRange",
+          "id": "kdm-timerange"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart",
+          "id": "office-chart"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Area",
+          "id": "office-chart-area"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Axis",
+          "id": "office-chart-axis"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.CellRef",
+          "id": "office-chart-cellref"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.DataLabels",
+          "id": "office-chart-datalabels"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.DataPoint",
+          "id": "office-chart-datapoint"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.DataTable",
+          "id": "office-chart-datatable"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Described",
+          "id": "office-chart-described"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Described.Axis",
+          "id": "office-chart-described-axis"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Described.Labels",
+          "id": "office-chart-described-labels"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Described.Series",
+          "id": "office-chart-described-series"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.ElementFormat",
+          "id": "office-chart-elementformat"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.ErrorBars",
+          "id": "office-chart-errorbars"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Kept",
+          "id": "office-chart-kept"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Kind",
+          "id": "office-chart-kind"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.LabelFormat",
+          "id": "office-chart-labelformat"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Layout",
+          "id": "office-chart-layout"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Numbers",
+          "id": "office-chart-numbers"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.PointLabels",
+          "id": "office-chart-pointlabels"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Series",
+          "id": "office-chart-series"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Text",
+          "id": "office-chart-text"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.TextMarks",
+          "id": "office-chart-textmarks"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.Trendline",
+          "id": "office-chart-trendline"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.UpDownBars",
+          "id": "office-chart-updownbars"
+        },
+        {
+          "depth": 2,
+          "text": "office.Chart.View3D",
+          "id": "office-chart-view3d"
+        },
+        {
+          "depth": 2,
+          "text": "office.ColorMap",
+          "id": "office-colormap"
+        },
+        {
+          "depth": 2,
+          "text": "office.Crop",
+          "id": "office-crop"
+        },
+        {
+          "depth": 2,
+          "text": "office.DocProps",
+          "id": "office-docprops"
+        },
+        {
+          "depth": 2,
+          "text": "office.Effects",
+          "id": "office-effects"
+        },
+        {
+          "depth": 2,
+          "text": "office.Fill",
+          "id": "office-fill"
+        },
+        {
+          "depth": 2,
+          "text": "office.Fill.Other",
+          "id": "office-fill-other"
+        },
+        {
+          "depth": 2,
+          "text": "office.Fill.Pattern",
+          "id": "office-fill-pattern"
+        },
+        {
+          "depth": 2,
+          "text": "office.Frame",
+          "id": "office-frame"
+        },
+        {
+          "depth": 2,
+          "text": "office.Geometry",
+          "id": "office-geometry"
+        },
+        {
+          "depth": 2,
+          "text": "office.Geometry.Path",
+          "id": "office-geometry-path"
+        },
+        {
+          "depth": 2,
+          "text": "office.Glow",
+          "id": "office-glow"
+        },
+        {
+          "depth": 2,
+          "text": "office.Gradient",
+          "id": "office-gradient"
+        },
+        {
+          "depth": 2,
+          "text": "office.Hyperlink",
+          "id": "office-hyperlink"
+        },
+        {
+          "depth": 2,
+          "text": "office.InkStroke",
+          "id": "office-inkstroke"
+        },
+        {
+          "depth": 2,
+          "text": "office.Math",
+          "id": "office-math"
+        },
+        {
+          "depth": 2,
+          "text": "office.Math.Node",
+          "id": "office-math-node"
+        },
+        {
+          "depth": 2,
+          "text": "office.Paragraph",
+          "id": "office-paragraph"
+        },
+        {
+          "depth": 2,
+          "text": "office.Paragraph.Bullet",
+          "id": "office-paragraph-bullet"
+        },
+        {
+          "depth": 2,
+          "text": "office.Paragraph.Props",
+          "id": "office-paragraph-props"
+        },
+        {
+          "depth": 2,
+          "text": "office.Paragraph.Spacing",
+          "id": "office-paragraph-spacing"
+        },
+        {
+          "depth": 2,
+          "text": "office.Paragraph.Tab",
+          "id": "office-paragraph-tab"
+        },
+        {
+          "depth": 2,
+          "text": "office.Picture",
+          "id": "office-picture"
+        },
+        {
+          "depth": 2,
+          "text": "office.Picture.Adjust",
+          "id": "office-picture-adjust"
+        },
+        {
+          "depth": 2,
+          "text": "office.Picture.KeptRel",
+          "id": "office-picture-keptrel"
+        },
+        {
+          "depth": 2,
+          "text": "office.Picture.Mode",
+          "id": "office-picture-mode"
+        },
+        {
+          "depth": 2,
+          "text": "office.Reflection",
+          "id": "office-reflection"
+        },
+        {
+          "depth": 2,
+          "text": "office.Run",
+          "id": "office-run"
+        },
+        {
+          "depth": 2,
+          "text": "office.Run.Marks",
+          "id": "office-run-marks"
+        },
+        {
+          "depth": 2,
+          "text": "office.Shadow",
+          "id": "office-shadow"
+        },
+        {
+          "depth": 2,
+          "text": "office.ShapeStyle",
+          "id": "office-shapestyle"
+        },
+        {
+          "depth": 2,
+          "text": "office.ShapeStyle.FontRef",
+          "id": "office-shapestyle-fontref"
+        },
+        {
+          "depth": 2,
+          "text": "office.ShapeStyle.Ref",
+          "id": "office-shapestyle-ref"
+        },
+        {
+          "depth": 2,
+          "text": "office.Sides",
+          "id": "office-sides"
+        },
+        {
+          "depth": 2,
+          "text": "office.Stroke",
+          "id": "office-stroke"
+        },
+        {
+          "depth": 2,
+          "text": "office.Stroke.Dash",
+          "id": "office-stroke-dash"
+        },
+        {
+          "depth": 2,
+          "text": "office.Stroke.End",
+          "id": "office-stroke-end"
+        },
+        {
+          "depth": 2,
+          "text": "office.Stroke.Fill",
+          "id": "office-stroke-fill"
+        },
+        {
+          "depth": 2,
+          "text": "office.Stroke.Pen",
+          "id": "office-stroke-pen"
+        },
+        {
+          "depth": 2,
+          "text": "office.Table",
+          "id": "office-table"
+        },
+        {
+          "depth": 2,
+          "text": "office.TextBody",
+          "id": "office-textbody"
+        },
+        {
+          "depth": 2,
+          "text": "office.TextBody.Autofit",
+          "id": "office-textbody-autofit"
+        },
+        {
+          "depth": 2,
+          "text": "office.TextBody.Level",
+          "id": "office-textbody-level"
+        },
+        {
+          "depth": 2,
+          "text": "office.TextBody.ListStyle",
+          "id": "office-textbody-liststyle"
+        },
+        {
+          "depth": 2,
+          "text": "office.TextBody.Warp",
+          "id": "office-textbody-warp"
+        },
+        {
+          "depth": 2,
+          "text": "office.Theme",
+          "id": "office-theme"
+        },
+        {
+          "depth": 2,
+          "text": "office.Theme.ColorScheme",
+          "id": "office-theme-colorscheme"
+        },
+        {
+          "depth": 2,
+          "text": "office.Theme.FontScheme",
+          "id": "office-theme-fontscheme"
+        },
+        {
+          "depth": 2,
+          "text": "office.Theme.FontSet",
+          "id": "office-theme-fontset"
+        },
+        {
+          "depth": 2,
+          "text": "office.Theme.FormatScheme",
+          "id": "office-theme-formatscheme"
+        }
+      ]
+    },
+    {
+      "slug": "platform/kit-format-page",
+      "order": 55,
+      "title": "A kit's format page",
+      "nav": "A kit's format page",
+      "description": "The sections every kit's docs/format.md has, which are generated from the kit's model schema and which are written by hand, and when a page is complete.",
+      "source": "kition-sdk docs/platform/kit-format-page.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Sections",
+          "id": "sections"
+        },
+        {
+          "depth": 2,
+          "text": "Generating the page",
+          "id": "generating-the-page"
+        },
+        {
+          "depth": 2,
+          "text": "What makes a page complete",
+          "id": "what-makes-a-page-complete"
+        }
+      ]
+    },
+    {
+      "slug": "platform/office-types",
+      "order": 56,
+      "title": "Office stored types",
+      "nav": "Office stored types",
+      "description": "The stored types Kition Doc, Sheet and Slide share in kition-office-core: their N rules, the grid, descriptions, text marks and what stays a kit's own.",
+      "source": "kition-sdk docs/platform/office-types.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Rules",
+          "id": "1-rules"
+        },
+        {
+          "depth": 3,
+          "text": "1.0 DrawingML words",
+          "id": "1-0-drawingml-words"
+        },
+        {
+          "depth": 3,
+          "text": "1.1 The grid",
+          "id": "1-1-the-grid"
+        },
+        {
+          "depth": 3,
+          "text": "1.2 The description",
+          "id": "1-2-the-description"
+        },
+        {
+          "depth": 3,
+          "text": "1.3 Text marks",
+          "id": "1-3-text-marks"
+        },
+        {
+          "depth": 3,
+          "text": "1.5 Definitions",
+          "id": "1-5-definitions"
+        },
+        {
+          "depth": 3,
+          "text": "1.4 What stays the kit's own",
+          "id": "1-4-what-stays-the-kits-own"
+        }
+      ]
+    },
+    {
+      "slug": "platform/kits/call-context",
+      "order": 57,
+      "title": "Adopting call context in a kit",
+      "nav": "Adopting call context in a kit",
+      "description": "How a kit adopts call context: editor state, premises and receipts, guarded writes, carried consequences, ids in receipts, the editor path, a checklist.",
+      "source": "kition-sdk docs/platform/kits/call-context.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Public Receipt Facts",
+          "id": "public-receipt-facts"
+        },
+        {
+          "depth": 2,
+          "text": "Document Replacement",
+          "id": "document-replacement"
+        },
+        {
+          "depth": 2,
+          "text": "Null Content Regions",
+          "id": "null-content-regions"
+        },
+        {
+          "depth": 2,
+          "text": "Selection And List Holds",
+          "id": "selection-and-list-holds"
+        },
+        {
+          "depth": 2,
+          "text": "Terminal Close",
+          "id": "terminal-close"
+        },
+        {
+          "depth": 2,
+          "text": "Typed Owning Maps",
+          "id": "typed-owning-maps"
+        },
+        {
+          "depth": 2,
+          "text": "Omitted Receipt Values",
+          "id": "omitted-receipt-values"
+        },
+        {
+          "depth": 2,
+          "text": "Literal Paths",
+          "id": "literal-paths"
+        },
+        {
+          "depth": 2,
+          "text": "JSON Resource Identity",
+          "id": "json-resource-identity"
+        },
+        {
+          "depth": 2,
+          "text": "Session Continuity On Reread",
+          "id": "session-continuity-on-reread"
+        },
+        {
+          "depth": 2,
+          "text": "Conditional Recipients",
+          "id": "conditional-recipients"
+        },
+        {
+          "depth": 2,
+          "text": "Isolated Planning And Raw Batches",
+          "id": "isolated-planning-and-raw-batches"
+        },
+        {
+          "depth": 2,
+          "text": "Editor Callbacks And Projected Objects",
+          "id": "editor-callbacks-and-projected-objects"
+        },
+        {
+          "depth": 3,
+          "text": "Projected Objects",
+          "id": "projected-objects"
+        },
+        {
+          "depth": 3,
+          "text": "Missing Covered Objects",
+          "id": "missing-covered-objects"
+        },
+        {
+          "depth": 2,
+          "text": "Content History And Rereads",
+          "id": "content-history-and-rereads"
+        },
+        {
+          "depth": 3,
+          "text": "Schema Readers",
+          "id": "schema-readers"
+        },
+        {
+          "depth": 2,
+          "text": "Order Content And Private Facts",
+          "id": "order-content-and-private-facts"
+        },
+        {
+          "depth": 3,
+          "text": "Retention And Source Changes",
+          "id": "retention-and-source-changes"
+        },
+        {
+          "depth": 2,
+          "text": "Premises Identity And External Inputs",
+          "id": "premises-identity-and-external-inputs"
+        },
+        {
+          "depth": 3,
+          "text": "Compatibility And Limits",
+          "id": "compatibility-and-limits"
+        },
+        {
+          "depth": 2,
+          "text": "Batch Validation And Replay",
+          "id": "batch-validation-and-replay"
+        },
+        {
+          "depth": 2,
+          "text": "Model Declarations And History",
+          "id": "model-declarations-and-history"
+        },
+        {
+          "depth": 2,
+          "text": "Ordered Places And Creation",
+          "id": "ordered-places-and-creation"
+        },
+        {
+          "depth": 2,
+          "text": "Nested Paths And Selector Identity",
+          "id": "nested-paths-and-selector-identity"
+        },
+        {
+          "depth": 2,
+          "text": "Insertion Gaps And Cached State",
+          "id": "insertion-gaps-and-cached-state"
+        },
+        {
+          "depth": 2,
+          "text": "Ownership Names And Values",
+          "id": "ownership-names-and-values"
+        },
+        {
+          "depth": 2,
+          "text": "Checklist",
+          "id": "checklist"
+        },
+        {
+          "depth": 2,
+          "text": "Carried Consequences",
+          "id": "carried-consequences"
+        },
+        {
+          "depth": 2,
+          "text": "Ids in receipts and others",
+          "id": "ids-in-receipts-and-others"
+        },
+        {
+          "depth": 2,
+          "text": "In the open editor",
+          "id": "in-the-open-editor"
+        }
+      ]
+    },
+    {
+      "slug": "platform/licence-format",
+      "order": 58,
+      "title": "Licence format (KITION1)",
+      "nav": "Licence format (KITION1)",
+      "description": "The KITION1 licence token of Kition One: its encoding, claims, verification in the kition-license crate, status values, key rotation and known limits.",
+      "source": "kition-sdk docs/platform/licence-format.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Token",
+          "id": "1-token"
+        },
+        {
+          "depth": 2,
+          "text": "2. Claims",
+          "id": "2-claims"
+        },
+        {
+          "depth": 2,
+          "text": "3. Verification",
+          "id": "3-verification"
+        },
+        {
+          "depth": 2,
+          "text": "4. Status",
+          "id": "4-status"
+        },
+        {
+          "depth": 2,
+          "text": "5. Keys and rotation",
+          "id": "5-keys-and-rotation"
+        },
+        {
+          "depth": 2,
+          "text": "6. Known limits",
+          "id": "6-known-limits"
+        }
+      ]
+    },
+    {
+      "slug": "platform/conformance",
+      "order": 59,
+      "title": "Conformance",
+      "nav": "Conformance",
+      "description": "When a kit, host, server or agent harness conforms to each capability set: the per-set tests, the Agent-ready suite, khp check on a Kition kit, the report.",
+      "source": "kition-sdk docs/platform/conformance.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "KitFiles 1.2",
+          "id": "kitfiles-1-2"
+        },
+        {
+          "depth": 2,
+          "text": "KitLinks 1.0",
+          "id": "kitlinks-1-0"
+        },
+        {
+          "depth": 2,
+          "text": "Stored KDM states",
+          "id": "stored-kdm-states"
+        },
+        {
+          "depth": 2,
+          "text": "KitPointer 1.0",
+          "id": "kitpointer-1-0"
+        },
+        {
+          "depth": 2,
+          "text": "Agent-ready profile",
+          "id": "agent-ready-profile"
+        },
+        {
+          "depth": 3,
+          "text": "The Agent-ready suite",
+          "id": "the-agent-ready-suite"
+        },
+        {
+          "depth": 2,
+          "text": "khp check on a Kition kit",
+          "id": "khp-check-on-a-kition-kit"
+        },
+        {
+          "depth": 2,
+          "text": "Tools",
+          "id": "tools"
+        },
+        {
+          "depth": 2,
+          "text": "Conformance report",
+          "id": "conformance-report"
+        }
+      ]
+    },
+    {
+      "slug": "platform/kits/engine",
+      "order": 60,
+      "title": "Engine contract",
+      "nav": "Engine contract",
+      "description": "The E rules a kit engine guarantees its host: the exported KitDocument, errors instead of panics, engine contract 2, performance rules, command schemas.",
+      "source": "kition-sdk docs/platform/kits/engine.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Engine contract",
+          "id": "engine-contract"
+        },
+        {
+          "depth": 2,
+          "text": "Engine contract 2",
+          "id": "engine-contract-2"
+        },
+        {
+          "depth": 3,
+          "text": "Live KDM state members",
+          "id": "live-kdm-state-members"
+        },
+        {
+          "depth": 4,
+          "text": "Row and column edits",
+          "id": "row-and-column-edits"
+        },
+        {
+          "depth": 3,
+          "text": "Object ids touched by ordered batches",
+          "id": "object-ids-touched-by-ordered-batches"
+        },
+        {
+          "depth": 2,
+          "text": "Performance rules",
+          "id": "performance-rules"
+        },
+        {
+          "depth": 2,
+          "text": "Command schemas from kit command notation",
+          "id": "command-schemas-from-kit-command-notation"
+        }
+      ]
+    },
+    {
+      "slug": "platform/kits/host",
+      "order": 61,
+      "title": "Host contract",
+      "nav": "Host contract",
+      "description": "The H rules a host that runs kit engines follows: a worker per document, file IO in its workspace, saves, Agent-ready hosts, linked documents, read scope.",
+      "source": "kition-sdk docs/platform/kits/host.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Host contract",
+          "id": "host-contract"
+        },
+        {
+          "depth": 2,
+          "text": "Show an exported file or folder",
+          "id": "show-an-exported-file-or-folder"
+        },
+        {
+          "depth": 2,
+          "text": "Agent-ready hosts",
+          "id": "agent-ready-hosts"
+        },
+        {
+          "depth": 2,
+          "text": "Hosts of linked documents",
+          "id": "hosts-of-linked-documents"
+        },
+        {
+          "depth": 2,
+          "text": "Read scope",
+          "id": "read-scope"
+        }
+      ]
+    },
+    {
+      "slug": "platform/kits/ui",
+      "order": 62,
+      "title": "Kit editors",
+      "nav": "Kit editors",
+      "description": "The U rules for a kit's own editor in a host iframe: the UI contract, co-editing on the canvas, engine tools, editor tools and the KitCommon actions.",
+      "source": "kition-sdk docs/platform/kits/ui.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "UI contract",
+          "id": "ui-contract"
+        },
+        {
+          "depth": 2,
+          "text": "Co-editing on the canvas",
+          "id": "co-editing-on-the-canvas"
+        },
+        {
+          "depth": 2,
+          "text": "Engine tools",
+          "id": "engine-tools"
+        },
+        {
+          "depth": 2,
+          "text": "Editor tools",
+          "id": "editor-tools"
+        },
+        {
+          "depth": 2,
+          "text": "Common actions (KitCommon 1.0)",
+          "id": "common-actions-kitcommon-1-0"
+        },
+        {
+          "depth": 2,
+          "text": "Upgrading from 0.5.2-stage.41",
+          "id": "upgrading-from-0-5-2-stage-41"
+        },
+        {
+          "depth": 2,
+          "text": "Unused requirement IDs",
+          "id": "unused-requirement-ids"
+        }
+      ]
+    },
+    {
+      "slug": "platform/reference/ui-protocol",
+      "order": 63,
+      "title": "Kit UI protocol",
+      "nav": "Kit UI protocol",
+      "description": "The Kit UI protocol kition-kit-ui/1 between a host and a kit editor iframe: every message both ways, theme, obligations and each capability's messages.",
+      "source": "kition-sdk docs/platform/reference/ui-protocol.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Connection",
+          "id": "1-connection"
+        },
+        {
+          "depth": 2,
+          "text": "2. Host to kit",
+          "id": "2-host-to-kit"
+        },
+        {
+          "depth": 3,
+          "text": "ui/initialize (request)",
+          "id": "ui-initialize-request"
+        },
+        {
+          "depth": 3,
+          "text": "document/state (request)",
+          "id": "document-state-request"
+        },
+        {
+          "depth": 3,
+          "text": "document/save (request)",
+          "id": "document-save-request"
+        },
+        {
+          "depth": 3,
+          "text": "document/fileChanged (notification)",
+          "id": "document-filechanged-notification"
+        },
+        {
+          "depth": 3,
+          "text": "document/held (notification)",
+          "id": "document-held-notification"
+        },
+        {
+          "depth": 3,
+          "text": "document/check (request)",
+          "id": "document-check-request"
+        },
+        {
+          "depth": 3,
+          "text": "ui/theme, ui/locale (notifications)",
+          "id": "ui-theme-ui-locale-notifications"
+        },
+        {
+          "depth": 3,
+          "text": "ui/focus (notification)",
+          "id": "ui-focus-notification"
+        },
+        {
+          "depth": 3,
+          "text": "ai/* (requests): the Kit AI bridge",
+          "id": "ai-requests-the-kit-ai-bridge"
+        },
+        {
+          "depth": 2,
+          "text": "3. Kit to host",
+          "id": "3-kit-to-host"
+        },
+        {
+          "depth": 3,
+          "text": "host/read (request)",
+          "id": "host-read-request"
+        },
+        {
+          "depth": 3,
+          "text": "host/stamp (request)",
+          "id": "host-stamp-request"
+        },
+        {
+          "depth": 3,
+          "text": "host/write (request)",
+          "id": "host-write-request"
+        },
+        {
+          "depth": 3,
+          "text": "host/openAgent (request, capability agent)",
+          "id": "host-openagent-request-capability-agent"
+        },
+        {
+          "depth": 3,
+          "text": "host/notify (notification)",
+          "id": "host-notify-notification"
+        },
+        {
+          "depth": 3,
+          "text": "document/changed (notification)",
+          "id": "document-changed-notification"
+        },
+        {
+          "depth": 3,
+          "text": "host/shortcut (notification)",
+          "id": "host-shortcut-notification"
+        },
+        {
+          "depth": 2,
+          "text": "4. Theme and locale",
+          "id": "4-theme-and-locale"
+        },
+        {
+          "depth": 2,
+          "text": "5. Kit obligations",
+          "id": "5-kit-obligations"
+        },
+        {
+          "depth": 2,
+          "text": "6. Host obligations",
+          "id": "6-host-obligations"
+        },
+        {
+          "depth": 2,
+          "text": "7. KDM state (capability kdm-state)",
+          "id": "7-kdm-state-capability-kdm-state"
+        },
+        {
+          "depth": 3,
+          "text": "Ordered co-editing (capability live-editing)",
+          "id": "ordered-co-editing-capability-live-editing"
+        },
+        {
+          "depth": 2,
+          "text": "7a. Object model (capability model)",
+          "id": "7a-object-model-capability-model"
+        },
+        {
+          "depth": 2,
+          "text": "7b. Leases (capability lease)",
+          "id": "7b-leases-capability-lease"
+        },
+        {
+          "depth": 2,
+          "text": "7d. Drafts (capability draft)",
+          "id": "7d-drafts-capability-draft"
+        },
+        {
+          "depth": 2,
+          "text": "7e. Presence (capability presence)",
+          "id": "7e-presence-capability-presence"
+        },
+        {
+          "depth": 3,
+          "text": "Read-only history by author (capability history-authors)",
+          "id": "read-only-history-by-author-capability-history-authors"
+        },
+        {
+          "depth": 2,
+          "text": "7f. Schema reports (document/schema)",
+          "id": "7f-schema-reports-document-schema"
+        },
+        {
+          "depth": 2,
+          "text": "7g. Files (capabilities files, files-pick, files-open, files-reveal, print)",
+          "id": "7g-files-capabilities-files-files-pick-files-open-files-reveal-print"
+        },
+        {
+          "depth": 2,
+          "text": "7h. Selection and hit testing (capabilities selection, hit-test)",
+          "id": "7h-selection-and-hit-testing-capabilities-selection-hit-test"
+        },
+        {
+          "depth": 2,
+          "text": "7i. Links, previews, and opening (capabilities links, preview-files, open-file, open-url, describe-file, render, links-pick)",
+          "id": "7i-links-previews-and-opening-capabilities-links-preview-files-open-file-open-url-describe-file-render-links-pick"
+        },
+        {
+          "depth": 2,
+          "text": "7j. Host generation and host actions (capabilities generate, action:<id>)",
+          "id": "7j-host-generation-and-host-actions-capabilities-generate-action-id"
+        },
+        {
+          "depth": 2,
+          "text": "7k. Host services and comment anchors (capabilities service:<id>, comment-anchors)",
+          "id": "7k-host-services-and-comment-anchors-capabilities-service-id-comment-anchors"
+        },
+        {
+          "depth": 2,
+          "text": "7l. Fetching pictures (capability fetch-image)",
+          "id": "7l-fetching-pictures-capability-fetch-image"
+        },
+        {
+          "depth": 2,
+          "text": "7m. Checkpoints (capability checkpoints)",
+          "id": "7m-checkpoints-capability-checkpoints"
+        },
+        {
+          "depth": 2,
+          "text": "7n. View state (capability view-state)",
+          "id": "7n-view-state-capability-view-state"
+        },
+        {
+          "depth": 2,
+          "text": "7o. Lent fonts (capability lend-fonts)",
+          "id": "7o-lent-fonts-capability-lend-fonts"
+        },
+        {
+          "depth": 2,
+          "text": "8. Libraries",
+          "id": "8-libraries"
+        },
+        {
+          "depth": 2,
+          "text": "9. UI configuration and brand colors",
+          "id": "9-ui-configuration-and-brand-colors"
+        },
+        {
+          "depth": 3,
+          "text": "Element ids",
+          "id": "element-ids"
+        },
+        {
+          "depth": 3,
+          "text": "Configuration",
+          "id": "configuration"
+        },
+        {
+          "depth": 3,
+          "text": "Display modes",
+          "id": "display-modes"
+        },
+        {
+          "depth": 3,
+          "text": "Methods",
+          "id": "methods"
+        },
+        {
+          "depth": 3,
+          "text": "Rules",
+          "id": "rules"
+        },
+        {
+          "depth": 3,
+          "text": "Brand colors",
+          "id": "brand-colors"
+        }
+      ]
+    },
+    {
+      "slug": "platform/kits/implementations",
+      "order": 64,
+      "title": "Implementations",
+      "nav": "Implementations",
+      "description": "Non-normative: the file or crate in Kition Desktop, the SDK and Kition Console that implements each platform requirement (E, H, U, K and others).",
+      "source": "kition-sdk docs/platform/kits/implementations.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Kit Data Model",
+          "id": "kit-data-model"
+        },
+        {
+          "depth": 2,
+          "text": "Verify",
+          "id": "verify"
+        },
+        {
+          "depth": 2,
+          "text": "Licence issuing (Kition Console)",
+          "id": "licence-issuing"
+        },
+        {
+          "depth": 2,
+          "text": "Manifests and headless drafts",
+          "id": "manifests-and-headless-drafts"
+        }
+      ]
+    },
+    {
+      "slug": "platform/managed-collab",
+      "order": 65,
+      "title": "Managed co-editing: open tokens, rooms per file, saves, host services",
+      "nav": "Managed co-editing",
+      "description": "A co-editing design for Kition One, not in force today: open tokens, one room per file, the save state machine, host services and comment anchors.",
+      "source": "kition-sdk docs/platform/managed-collab.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "0. The shape in one paragraph",
+          "id": "0-the-shape-in-one-paragraph"
+        },
+        {
+          "depth": 2,
+          "text": "1. Open tokens",
+          "id": "1-open-tokens"
+        },
+        {
+          "depth": 3,
+          "text": "1.1 Format",
+          "id": "1-1-format"
+        },
+        {
+          "depth": 3,
+          "text": "1.2 Libraries",
+          "id": "1-2-libraries"
+        },
+        {
+          "depth": 3,
+          "text": "1.3 doc_key",
+          "id": "1-3-doc-key"
+        },
+        {
+          "depth": 2,
+          "text": "2. Exact per-file rooms",
+          "id": "2-exact-per-file-rooms"
+        },
+        {
+          "depth": 3,
+          "text": "2.1 Tokens never use wildcards",
+          "id": "2-1-tokens-never-use-wildcards"
+        },
+        {
+          "depth": 3,
+          "text": "2.2 One room per file generation; who seeds it",
+          "id": "2-2-one-room-per-file-generation-who-seeds-it"
+        },
+        {
+          "depth": 3,
+          "text": "2.3 Durable checkpoints and recovery",
+          "id": "2-3-durable-checkpoints-and-recovery"
+        },
+        {
+          "depth": 3,
+          "text": "2.4 Mixed-role tabs in one page",
+          "id": "2-4-mixed-role-tabs-in-one-page"
+        },
+        {
+          "depth": 2,
+          "text": "3. The save state machine",
+          "id": "3-the-save-state-machine"
+        },
+        {
+          "depth": 2,
+          "text": "4. Host services and comment anchors",
+          "id": "4-host-services-and-comment-anchors"
+        },
+        {
+          "depth": 3,
+          "text": "4.1 host/service (Kit UI protocol, capability service:<id>)",
+          "id": "4-1-host-service-kit-ui-protocol-capability-service-id"
+        },
+        {
+          "depth": 3,
+          "text": "4.2 Comment anchors",
+          "id": "4-2-comment-anchors"
+        },
+        {
+          "depth": 2,
+          "text": "5. Kit integration",
+          "id": "5-kit-integration"
+        },
+        {
+          "depth": 2,
+          "text": "6. Server integration",
+          "id": "6-server-integration"
+        },
+        {
+          "depth": 2,
+          "text": "7. Host integration",
+          "id": "7-host-integration"
+        },
+        {
+          "depth": 2,
+          "text": "8. SDK status",
+          "id": "8-sdk-status"
+        }
+      ]
+    },
+    {
+      "slug": "platform/reference/contract",
+      "order": 66,
+      "title": "Kition SDK Contract",
+      "nav": "Kition SDK Contract",
+      "description": "The kition-kit engine contract member by member: the KitDocument trait and its exported JavaScript class, lent files, links and engine tools.",
+      "source": "kition-sdk docs/platform/reference/contract.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "The contract",
+          "id": "the-contract"
+        },
+        {
+          "depth": 2,
+          "text": "Lent files",
+          "id": "lent-files"
+        },
+        {
+          "depth": 2,
+          "text": "Links",
+          "id": "links"
+        },
+        {
+          "depth": 2,
+          "text": "Engine tools",
+          "id": "engine-tools"
+        }
+      ]
+    },
+    {
+      "slug": "platform/reference/embed",
+      "order": 67,
+      "title": "Embedding kit editors (@kition/sdk/embed)",
+      "nav": "Embedding kit editors (@kition/sdk/embed)",
+      "description": "The embed package in full: quick start, every option, storage provider member, editor member and event, hosting kit packages, security model, limits.",
+      "source": "kition-sdk docs/platform/reference/embed.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Quick start",
+          "id": "1-quick-start"
+        },
+        {
+          "depth": 2,
+          "text": "2. API reference",
+          "id": "2-api-reference"
+        },
+        {
+          "depth": 3,
+          "text": "KitionEmbed.mount(element, options): Promise<EmbedEditor>",
+          "id": "kitionembed-mountelement-options-promise-embededitor"
+        },
+        {
+          "depth": 3,
+          "text": "EmbedOptions",
+          "id": "embedoptions"
+        },
+        {
+          "depth": 3,
+          "text": "StorageProvider",
+          "id": "storageprovider"
+        },
+        {
+          "depth": 3,
+          "text": "IdentityProvider",
+          "id": "identityprovider"
+        },
+        {
+          "depth": 3,
+          "text": "EmbedEditor",
+          "id": "embededitor"
+        },
+        {
+          "depth": 3,
+          "text": "Events",
+          "id": "events"
+        },
+        {
+          "depth": 3,
+          "text": "KitionViewer.mount(element, options): Promise<EmbedViewer> (1.9)",
+          "id": "kitionviewer-mountelement-options-promise-embedviewer-1-9"
+        },
+        {
+          "depth": 3,
+          "text": "Errors",
+          "id": "errors"
+        },
+        {
+          "depth": 3,
+          "text": "Constants",
+          "id": "constants"
+        },
+        {
+          "depth": 3,
+          "text": "Drafts and agents (KitEmbed 1.3)",
+          "id": "drafts-and-agents-kitembed-1-3"
+        },
+        {
+          "depth": 2,
+          "text": "3. Hosting kit packages",
+          "id": "3-hosting-kit-packages"
+        },
+        {
+          "depth": 2,
+          "text": "4. Security model",
+          "id": "4-security-model"
+        },
+        {
+          "depth": 2,
+          "text": "5. Limits",
+          "id": "5-limits"
+        }
+      ]
+    },
+    {
+      "slug": "platform/reference/extensions",
+      "order": 68,
+      "title": "Extensions: @kition/sdk/extensions",
+      "nav": "Extensions",
+      "description": "The extensions package: the extension.json manifest, panels, permissions, how a host runs an extension in its sandbox, and an example.",
+      "source": "kition-sdk docs/platform/reference/extensions.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Write an extension",
+          "id": "write-an-extension"
+        },
+        {
+          "depth": 2,
+          "text": "Panels",
+          "id": "panels"
+        },
+        {
+          "depth": 2,
+          "text": "Permissions",
+          "id": "permissions"
+        },
+        {
+          "depth": 2,
+          "text": "Host an extension",
+          "id": "host-an-extension"
+        },
+        {
+          "depth": 2,
+          "text": "How the sandbox works",
+          "id": "how-the-sandbox-works"
+        },
+        {
+          "depth": 2,
+          "text": "Example",
+          "id": "example"
+        }
+      ]
+    },
+    {
+      "slug": "platform/reference/kit-process-protocol",
+      "order": 69,
+      "title": "Kit Process Protocol, Version 1",
+      "nav": "Kit Process Protocol, Version 1",
+      "description": "The Kit Process Protocol, JSON-RPC between a host and a kit process: launch, lifecycle, documents and files, commands, view, editor context, errors.",
+      "source": "kition-sdk docs/platform/reference/kit-process-protocol.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Roles",
+          "id": "1-roles"
+        },
+        {
+          "depth": 2,
+          "text": "2. Transport",
+          "id": "2-transport"
+        },
+        {
+          "depth": 2,
+          "text": "3. Launch",
+          "id": "3-launch"
+        },
+        {
+          "depth": 2,
+          "text": "4. Lifecycle",
+          "id": "4-lifecycle"
+        },
+        {
+          "depth": 3,
+          "text": "kit.initialize (request, every client)",
+          "id": "kit-initialize-request-every-client"
+        },
+        {
+          "depth": 4,
+          "text": "Times in seconds (time.seconds)",
+          "id": "times-in-seconds-time-seconds"
+        },
+        {
+          "depth": 3,
+          "text": "kit.initialized (notification, client to kit)",
+          "id": "kit-initialized-notification-client-to-kit"
+        },
+        {
+          "depth": 3,
+          "text": "kit.ping (request)",
+          "id": "kit-ping-request"
+        },
+        {
+          "depth": 3,
+          "text": "kit.setPreferences (request, host)",
+          "id": "kit-setpreferences-request-host"
+        },
+        {
+          "depth": 3,
+          "text": "kit.shutdown (request, host)",
+          "id": "kit-shutdown-request-host"
+        },
+        {
+          "depth": 3,
+          "text": "$/cancelRequest (notification, client to kit)",
+          "id": "cancelrequest-notification-client-to-kit"
+        },
+        {
+          "depth": 2,
+          "text": "5. Documents and files",
+          "id": "5-documents-and-files"
+        },
+        {
+          "depth": 3,
+          "text": "5.1 Host services (requests from the kit to the host)",
+          "id": "5-1-host-services-requests-from-the-kit-to-the-host"
+        },
+        {
+          "depth": 3,
+          "text": "5.1a Lent fonts (host service fonts)",
+          "id": "5-1a-lent-fonts-host-service-fonts"
+        },
+        {
+          "depth": 3,
+          "text": "5.2 What a host does",
+          "id": "5-2-what-a-host-does"
+        },
+        {
+          "depth": 3,
+          "text": "5.3 Files by handle only",
+          "id": "5-3-files-by-handle-only"
+        },
+        {
+          "depth": 3,
+          "text": "5.4 Links",
+          "id": "5-4-links"
+        },
+        {
+          "depth": 3,
+          "text": "5.5 Stored KDM states",
+          "id": "5-5-stored-kdm-states"
+        },
+        {
+          "depth": 3,
+          "text": "5.6 Document identity and forks",
+          "id": "5-6-document-identity-and-forks"
+        },
+        {
+          "depth": 3,
+          "text": "5.7 Taking a command's outputs",
+          "id": "5-7-taking-a-commands-outputs"
+        },
+        {
+          "depth": 2,
+          "text": "5a. Object model and diagnostics",
+          "id": "5a-object-model-and-diagnostics"
+        },
+        {
+          "depth": 3,
+          "text": "Versions and change sets",
+          "id": "versions-and-change-sets"
+        },
+        {
+          "depth": 2,
+          "text": "5b. Document text",
+          "id": "5b-document-text"
+        },
+        {
+          "depth": 2,
+          "text": "6. Commands",
+          "id": "6-commands"
+        },
+        {
+          "depth": 3,
+          "text": "command.list (request)",
+          "id": "command-list-request"
+        },
+        {
+          "depth": 3,
+          "text": "command.execute (request)",
+          "id": "command-execute-request"
+        },
+        {
+          "depth": 3,
+          "text": "command.didChangeEnabled (notification, kit to all clients)",
+          "id": "command-didchangeenabled-notification-kit-to-all-clients"
+        },
+        {
+          "depth": 2,
+          "text": "7. View",
+          "id": "7-view"
+        },
+        {
+          "depth": 2,
+          "text": "7a. Editor context",
+          "id": "7a-editor-context"
+        },
+        {
+          "depth": 2,
+          "text": "8. Surface",
+          "id": "8-surface"
+        },
+        {
+          "depth": 2,
+          "text": "9. Progress And Logs (Kit To All Clients)",
+          "id": "9-progress-and-logs-kit-to-all-clients"
+        },
+        {
+          "depth": 2,
+          "text": "10. Errors",
+          "id": "10-errors"
+        },
+        {
+          "depth": 2,
+          "text": "11. Timeouts",
+          "id": "11-timeouts"
+        },
+        {
+          "depth": 2,
+          "text": "12. Versioning",
+          "id": "12-versioning"
+        },
+        {
+          "depth": 2,
+          "text": "13. Mapping From Upstream Control Channels",
+          "id": "13-mapping-from-upstream-control-channels"
+        },
+        {
+          "depth": 2,
+          "text": "14. Conformance Suite",
+          "id": "14-conformance-suite"
+        },
+        {
+          "depth": 2,
+          "text": "15. Reference Implementation",
+          "id": "15-reference-implementation"
+        }
+      ]
+    },
+    {
+      "slug": "platform/reference/object-model",
+      "order": 70,
+      "title": "The object model: @kition/sdk/script",
+      "nav": "The object model",
+      "description": "The script package: opening a document as typed objects, proxies and sync(), how it works, headless kits, generated typings and the sets it serves.",
+      "source": "kition-sdk docs/platform/reference/object-model.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Open a document",
+          "id": "open-a-document"
+        },
+        {
+          "depth": 2,
+          "text": "Proxies and sync()",
+          "id": "proxies-and-sync"
+        },
+        {
+          "depth": 2,
+          "text": "How it works",
+          "id": "how-it-works"
+        },
+        {
+          "depth": 2,
+          "text": "Headless kits",
+          "id": "headless-kits"
+        },
+        {
+          "depth": 3,
+          "text": "KDM state methods",
+          "id": "kdm-state-methods"
+        },
+        {
+          "depth": 2,
+          "text": "Typings",
+          "id": "typings"
+        },
+        {
+          "depth": 2,
+          "text": "Capability sets",
+          "id": "capability-sets"
+        }
+      ]
+    },
+    {
+      "slug": "platform/reference/sync-protocol",
+      "order": 71,
+      "title": "Open sync protocol",
+      "nav": "Open sync protocol",
+      "description": "The kition-sync/1 protocol, not in force until Kition One's co-editing is redesigned: framing, rooms, members, saves, changes, presence, blobs, leases.",
+      "source": "kition-sdk docs/platform/reference/sync-protocol.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. Transport and framing",
+          "id": "1-transport-and-framing"
+        },
+        {
+          "depth": 2,
+          "text": "2. Connection",
+          "id": "2-connection"
+        },
+        {
+          "depth": 3,
+          "text": "sync/hello",
+          "id": "sync-hello"
+        },
+        {
+          "depth": 2,
+          "text": "3. Rooms",
+          "id": "3-rooms"
+        },
+        {
+          "depth": 3,
+          "text": "room/create",
+          "id": "room-create"
+        },
+        {
+          "depth": 3,
+          "text": "room/open",
+          "id": "room-open"
+        },
+        {
+          "depth": 3,
+          "text": "room/link",
+          "id": "room-link"
+        },
+        {
+          "depth": 3,
+          "text": "room/join",
+          "id": "room-join"
+        },
+        {
+          "depth": 3,
+          "text": "room/leave (notification)",
+          "id": "room-leave-notification"
+        },
+        {
+          "depth": 3,
+          "text": "snapshot/get",
+          "id": "snapshot-get"
+        },
+        {
+          "depth": 3,
+          "text": "Shallow KDM states",
+          "id": "shallow-kdm-states"
+        },
+        {
+          "depth": 2,
+          "text": "3a. Members",
+          "id": "3a-members"
+        },
+        {
+          "depth": 3,
+          "text": "room/members",
+          "id": "room-members"
+        },
+        {
+          "depth": 3,
+          "text": "room/setRole",
+          "id": "room-setrole"
+        },
+        {
+          "depth": 3,
+          "text": "room/removeMember",
+          "id": "room-removemember"
+        },
+        {
+          "depth": 3,
+          "text": "room/revokeLink",
+          "id": "room-revokelink"
+        },
+        {
+          "depth": 3,
+          "text": "room/access (notification, server to client)",
+          "id": "room-access-notification-server-to-client"
+        },
+        {
+          "depth": 2,
+          "text": "3b. A person's documents",
+          "id": "3b-a-persons-documents"
+        },
+        {
+          "depth": 3,
+          "text": "rooms/list",
+          "id": "rooms-list"
+        },
+        {
+          "depth": 3,
+          "text": "rooms/changed (notification, server to client)",
+          "id": "rooms-changed-notification-server-to-client"
+        },
+        {
+          "depth": 3,
+          "text": "account/settings",
+          "id": "account-settings"
+        },
+        {
+          "depth": 3,
+          "text": "account/update",
+          "id": "account-update"
+        },
+        {
+          "depth": 3,
+          "text": "account/changed (notification, server to client)",
+          "id": "account-changed-notification-server-to-client"
+        },
+        {
+          "depth": 2,
+          "text": "3c. Open-token rooms",
+          "id": "3c-open-token-rooms"
+        },
+        {
+          "depth": 3,
+          "text": "room/resolve",
+          "id": "room-resolve"
+        },
+        {
+          "depth": 3,
+          "text": "room/resolved (notification, server to client)",
+          "id": "room-resolved-notification-server-to-client"
+        },
+        {
+          "depth": 3,
+          "text": "room/create on an open-token connection",
+          "id": "room-create-on-an-open-token-connection"
+        },
+        {
+          "depth": 2,
+          "text": "3d. Saves",
+          "id": "3d-saves"
+        },
+        {
+          "depth": 3,
+          "text": "save/begin",
+          "id": "save-begin"
+        },
+        {
+          "depth": 3,
+          "text": "save/end",
+          "id": "save-end"
+        },
+        {
+          "depth": 3,
+          "text": "save/changed (notification, server to client)",
+          "id": "save-changed-notification-server-to-client"
+        },
+        {
+          "depth": 2,
+          "text": "4. Changes",
+          "id": "4-changes"
+        },
+        {
+          "depth": 3,
+          "text": "changes/push",
+          "id": "changes-push"
+        },
+        {
+          "depth": 3,
+          "text": "changes/pull (notification, server to client)",
+          "id": "changes-pull-notification-server-to-client"
+        },
+        {
+          "depth": 2,
+          "text": "5. Presence",
+          "id": "5-presence"
+        },
+        {
+          "depth": 3,
+          "text": "presence/set (notification, client to server)",
+          "id": "presence-set-notification-client-to-server"
+        },
+        {
+          "depth": 3,
+          "text": "presence/update (notification, server to client)",
+          "id": "presence-update-notification-server-to-client"
+        },
+        {
+          "depth": 2,
+          "text": "6. Blobs",
+          "id": "6-blobs"
+        },
+        {
+          "depth": 3,
+          "text": "blob/has",
+          "id": "blob-has"
+        },
+        {
+          "depth": 3,
+          "text": "blob/put",
+          "id": "blob-put"
+        },
+        {
+          "depth": 3,
+          "text": "blob/get",
+          "id": "blob-get"
+        },
+        {
+          "depth": 2,
+          "text": "7. History",
+          "id": "7-history"
+        },
+        {
+          "depth": 3,
+          "text": "history/list",
+          "id": "history-list"
+        },
+        {
+          "depth": 3,
+          "text": "history/get",
+          "id": "history-get"
+        },
+        {
+          "depth": 3,
+          "text": "history/restore",
+          "id": "history-restore"
+        },
+        {
+          "depth": 2,
+          "text": "8. Leases",
+          "id": "8-leases"
+        },
+        {
+          "depth": 3,
+          "text": "lease/acquire",
+          "id": "lease-acquire"
+        },
+        {
+          "depth": 3,
+          "text": "lease/release",
+          "id": "lease-release"
+        },
+        {
+          "depth": 3,
+          "text": "lease/changed (notification, server to client)",
+          "id": "lease-changed-notification-server-to-client"
+        },
+        {
+          "depth": 2,
+          "text": "8a. Server-side kits",
+          "id": "8a-server-side-kits"
+        },
+        {
+          "depth": 3,
+          "text": "preview/get",
+          "id": "preview-get"
+        },
+        {
+          "depth": 3,
+          "text": "export/get",
+          "id": "export-get"
+        },
+        {
+          "depth": 3,
+          "text": "agent/run",
+          "id": "agent-run"
+        },
+        {
+          "depth": 2,
+          "text": "9. Libraries",
+          "id": "9-libraries"
+        },
+        {
+          "depth": 2,
+          "text": "10. Rules",
+          "id": "10-rules"
+        }
+      ]
+    },
+    {
+      "slug": "platform/undo-across-remote-edits",
+      "order": 72,
+      "title": "Undo across later changes",
+      "nav": "Undo across later changes",
+      "description": "How kition-kdm's KdmState undoes and redoes a step after later changes from another undo scope, an imported state, a draft's merge or the system.",
+      "source": "kition-sdk docs/platform/undo-across-remote-edits.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Steps",
+          "id": "steps"
+        },
+        {
+          "depth": 2,
+          "text": "Taking a step back",
+          "id": "taking-a-step-back"
+        },
+        {
+          "depth": 2,
+          "text": "Limits",
+          "id": "limits"
+        }
+      ]
+    },
+    {
+      "slug": "platform/url-embedding",
+      "order": 73,
+      "title": "URL embedding: the embed server",
+      "nav": "URL embedding",
+      "description": "The embed server: it serves a kit editor in an iframe from a URL the integrator's server minted and reads and writes the document through HTTP callbacks.",
+      "source": "kition-sdk docs/platform/url-embedding.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "What it is",
+          "id": "what-it-is"
+        },
+        {
+          "depth": 2,
+          "text": "Contract",
+          "id": "contract"
+        },
+        {
+          "depth": 2,
+          "text": "Scope",
+          "id": "scope"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "seo.title": {
+    "source": "305ee76ec7d9",
+    "text": "下載 Kition Desktop"
+  },
+  "seo.description": {
+    "source": "b10b967b72af",
+    "text": "免費下載 Kition Desktop，支援 macOS（Apple 晶片與 Intel）、Windows 與 Linux：16 個專業 kit 加上一個 Agent，全在一套桌面應用程式裡。Kition Desktop {version}。"
+  },
+  "seo.titleBefore": {
+    "source": "3fd20330a788",
+    "text": "Kition Desktop：2026 年 12 月首次發布"
+  },
+  "seo.descriptionBefore": {
+    "source": "cd8270bdbbd7",
+    "text": "免費的 Kition Desktop 支援 macOS、Windows 與 Linux，將於 {month} 首次公開發布。它是開源軟體：今天就能從原始碼建置。"
+  },
+  "header.title": {
+    "source": "305ee76ec7d9",
+    "text": "下載 Kition Desktop"
+  },
+  "header.subtitle": {
+    "source": "176f38fc9dc8",
+    "text": "為 AI 打造的開放式專業套件：16 個專業 kit 加上一個 Agent，全在一套免費桌面應用程式裡，支援 macOS、Windows 與 Linux。"
+  },
+  "before": {
+    "source": "6458b4d1e804",
+    "text": "首次公開發布將在 {month}。Kition Desktop 以 Apache-2.0 授權開源：在那之前，你可以<a1>從原始碼建置</a1>。"
+  },
+  "languages": {
+    "source": "ae1cdac0adae",
+    "text": "Kition Desktop 的介面提供以下語言：{languages}。"
+  },
+  "notYet": {
+    "source": "84d437c34bd5",
+    "text": "這套應用程式的介面目前是英文：尚未提供{language}版。"
+  },
+  "installers.title": {
+    "source": "ffdf38d9ed6a",
+    "text": "所有安裝檔"
+  },
+  "installers.published": {
+    "source": "14a4c836f234",
+    "text": "Kition Desktop {version}，發布於 <date/>。可在 macOS、Windows 或 Linux 電腦上執行。Kition Desktop 目前為 Beta 版，Linux 支援仍屬實驗性質。沒有行動版。"
+  },
+  "installers.systems.mac": {
+    "source": "ce24679c4e46",
+    "text": "macOS 13.3 或更新版本，Apple 晶片（M1 及更新機型）"
+  },
+  "installers.systems.macIntel": {
+    "source": "90d2ccbf694a",
+    "text": "macOS 13.3 或更新版本，Intel 處理器"
+  },
+  "installers.systems.windows": {
+    "source": "c253d3080600",
+    "text": "Windows，x64"
+  },
+  "installers.systems.linux": {
+    "source": "d5d9b91b3bef",
+    "text": "Linux，x64"
+  },
+  "installers.whichMac": {
+    "source": "0b2507fcb0a7",
+    "text": "不確定你的 Mac 是哪一種？到 Apple 選單 › 關於這台 Mac：晶片名稱為 Apple M1 或更新的是 Apple 晶片；處理器名稱為 Intel 的就是 Intel。這個版本的所有檔案，包括更新程式的檔案和簽章，都在 <a1>GitHub</a1> 上；變更內容請見<a2>更新紀錄</a2>。"
+  },
+  "after.title": {
+    "source": "4a30573b8025",
+    "text": "安裝之後"
+  },
+  "after.steps.0": {
+    "source": "8872e36fc045",
+    "text": "建立新的工作區、開啟你自己的資料夾，或從範例工作區開始。"
+  },
+  "after.steps.1": {
+    "source": "f350e540e443",
+    "text": "使用 Kition Cloud、你自己的供應商金鑰，或電腦上已有的 Agent，也可以不使用 AI。"
+  },
+  "after.steps.2": {
+    "source": "a38ead6ed8a8",
+    "text": "在 macOS 按 ⌘K，在 Windows 與 Linux 按 Ctrl+K，開啟指令面板。"
+  },
+  "after.guide": {
+    "source": "da8640314e40",
+    "text": "需要幫忙嗎？看看<a1>入門指南</a1>。"
+  },
+  "elsewhere.title": {
+    "source": "b3472f84f3eb",
+    "text": "不用桌面版？"
+  },
+  "elsewhere.agent": {
+    "source": "3c35b205f78c",
+    "text": "已經在用 Claude Code、Codex、Cursor 或 DeepSeek Harness 嗎？兩行指令就能讓它用上同樣的 kit：<a1>在你的 Agent 裡使用 Kition</a1>。"
+  },
+  "elsewhere.sdk": {
+    "source": "40969148d2cf",
+    "text": "正在打造產品？用開源的 <a1>Kition SDK</a1> 嵌入編輯器，或以指令碼處理檔案。"
+  }
+}

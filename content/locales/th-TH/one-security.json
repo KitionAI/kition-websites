@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "ความปลอดภัยของ Kition One — เก็บไฟล์ไว้บนเซิร์ฟเวอร์ของคุณ"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Kition One ปกป้องข้อมูลของคุณอย่างไร: โฮสต์เอง ไม่มีเทเลเมทรี สิทธิ์ที่สืบทอดลงมา บันทึกการตรวจสอบ การสำรองข้อมูลตามกำหนดเวลา การลงชื่อเข้าใช้ด้วย OIDC และ SAML ไลเซนส์แบบออฟไลน์ และสิ่งที่เรายังไม่มี"
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Kition One ปกป้องข้อมูลของคุณอย่างไร: โฮสต์เอง ไม่มีเทเลเมทรี สิทธิ์ที่สืบทอดลงมา บันทึกการตรวจสอบ การสำรองข้อมูลตามกำหนดเวลา การลงชื่อเข้าใช้ด้วย OIDC และ SAML และสิ่งที่เรายังไม่มี"
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "ความปลอดภัย"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One · ความปลอดภัย"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "เก็บไฟล์ไว้บนเซิร์ฟเวอร์ของคุณ"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "ดูว่า Kition One เก็บไฟล์ไว้ที่ใดและคุณควบคุมการเข้าถึงอย่างไร ตรวจดูการบันทึก การสำรองข้อมูล และบริการที่คุณเชื่อมต่อ"
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "ความเป็นเจ้าของข้อมูล"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "ข้อมูลอยู่ที่ไหน"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "ไฟล์ บัญชี และบันทึกอยู่ในฐานข้อมูล MySQL และบนดิสก์ของคุณ"
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "อะไรออกจากเซิร์ฟเวอร์บ้าง"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "ไม่มีเลยโดยค่าเริ่มต้น"
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "คำขอ AI อาจมีเนื้อหาไฟล์และถูกส่งไปยังเอนด์พอยต์โมเดลที่คุณกำหนด"
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "ใครอ่านได้บ้าง"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "โมเดลสิทธิ์"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "สิทธิ์เข้าถึงให้ที่ระดับพื้นที่ และไหลลงไปยังทุกโฟลเดอร์และไฟล์ในพื้นที่นั้น จำกัดสิทธิ์โฟลเดอร์เพื่อนำออกจากการไหลนี้ หรือให้สิทธิ์คนใดคนหนึ่งเป็นระยะเวลาจำกัด"
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "แผนภาพสิทธิ์: องค์กรมีพื้นที่ พื้นที่ให้สิทธิ์เข้าถึงแก่ทีม โฟลเดอร์และไฟล์สืบทอดสิทธิ์นั้น เว้นแต่โฟลเดอร์ถูกจำกัดสิทธิ์หรือสิทธิ์หมดอายุ"
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "องค์กร · ผู้ดูแลระบบจัดการคน ไม่ใช่เนื้อหา"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "พื้นที่ Product"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "ทีม Product · แก้ไขได้"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "Planning"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "สืบทอดจากพื้นที่"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "สืบทอด · และ Jonas ดูได้"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "Hiring"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "จำกัดสิทธิ์ · เฉพาะผู้จัดการ"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "Agency brief"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "Agency · ดูได้ถึง 30 พ.ย."
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "ให้สิทธิ์ที่พื้นที่ และสืบทอดลงไป"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "โฟลเดอร์จำกัดสิทธิ์"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "สิทธิ์ที่มีวันหมดอายุ"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "การควบคุม ทีละเรื่อง"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "การยืนยันตัวตน"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "ผู้ใช้ลงชื่อเข้าใช้ด้วยผู้ให้บริการยืนยันตัวตนของคุณผ่าน OIDC หรือ SAML 2.0 หรือด้วยอีเมลและรหัสผ่านที่คุณป้องกันด้วย MFA ได้"
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "การตรวจสอบ"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "ทุกการดำเนินการที่เกี่ยวกับความปลอดภัยถูกเขียนลงบันทึกการตรวจสอบ ซึ่งบทบาทผู้ตรวจสอบที่แยกต่างหากเป็นผู้อ่านและส่งออกได้"
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "สำรองและกู้คืน"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "การสำรองข้อมูลทำงานทุกวันตามเวลาที่ผู้ดูแลระบบตั้ง และกู้คืนจากชุดใดก็ได้ ข้อมูลสำรองอยู่บนเซิร์ฟเวอร์ของคุณจนกว่าคุณจะคัดลอกไปที่อื่น"
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "การเข้ารหัส"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "เบราว์เซอร์เข้าถึง One ผ่าน HTTPS โดยใช้พร็อกซีและใบรับรองของคุณเอง การเชื่อมต่อไปยัง MySQL บนเครื่องอื่นใช้ TLS ที่ตรวจสอบใบรับรอง ส่วนที่จัดเก็บเข้ารหัสแบบเดียวกับที่เซิร์ฟเวอร์ของคุณทำอยู่แล้ว"
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "ไลเซนส์"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "ไลเซนส์เป็นไฟล์ที่มีลายเซ็น One ตรวจสอบแบบออฟไลน์ และไม่จำเป็นต้องติดต่อ Kition เพื่อให้ใช้งานต่อได้"
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "การเชื่อมต่อกับระบบอื่น"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "ผู้ดูแลระบบเปิดใช้ webhook และคีย์ API ใน Admin คีย์ทำงานด้วยสิทธิ์ของเจ้าของคีย์เอง สคริปต์จึงไม่มีวันเห็นมากกว่าที่คนนั้นเห็นได้ และรายละเอียดของ webhook ไม่มีข้อความของเอกสารหรือความคิดเห็นเลย"
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "เทเลเมทรี"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "One ไม่รายงานการใช้งาน ข้อผิดพลาด หรือเนื้อหาให้ใครทั้งสิ้น ชุดข้อมูลสำหรับซัพพอร์ตดาวน์โหลดโดยผู้ดูแลระบบของคุณ และส่งก็ต่อเมื่อผู้ดูแลเลือกจะส่งเท่านั้น"
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members: สร้างบัญชีด้วยรหัสผ่านชั่วคราว และรายชื่อสมาชิกพร้อมบทบาทและการดำเนินการรายบุคคล"
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log: ตัวกรอง การส่งออก JSONL และระเบียนล่าสุดพร้อมผู้กระทำและเป้าหมาย"
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "แจ้งช่องโหว่"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "เขียนถึง <email/> ซึ่งเป็นช่องทางติดต่อใน <a1>security.txt</a1> ของเรา เป็นภาษาอังกฤษหรือภาษาจีน โปรดระบุเวอร์ชัน ขั้นตอนที่ทำให้เกิดปัญหาซ้ำได้ และช่องทางที่เราติดต่อคุณได้"
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "สิ่งที่เรายังไม่มี"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "บอกกันตรง ๆ"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}: ยังไม่มีให้ใช้"
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "เนื่องจาก One ทำงานบนโครงสร้างพื้นฐานของคุณ การควบคุมหลายอย่างที่ผู้ตรวจสอบถามถึง (เครือข่าย ดิสก์ การเข้าถึงทางกายภาพ) จึงเป็นส่วนของคุณ เรายินดีช่วยกรอกแบบสอบถามด้านความปลอดภัยของคุณ"
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "นำ One เข้าสู่การตรวจประเมินของคุณ"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "นัดคุยกับทีมที่สร้าง One หรือขอแบบสอบถามด้านความปลอดภัย"
+  }
+}

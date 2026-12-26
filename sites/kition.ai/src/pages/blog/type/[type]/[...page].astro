@@ -1,0 +1,20 @@
+---
+// A type's feed: /blog/type/<type>, then /blog/type/<type>/2 ... (lib/blog.ts blogTypes: the
+// articles' categories that have a published article).
+import type { GetStaticPaths, Page } from 'astro'
+import type { BlogPost } from '@kition-websites/content/docs/articles'
+import AiLayout from '../../../../layouts/AiLayout.astro'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import BlogFeed from '../../../../components/pages/blog/Feed'
+import { BLOG_PAGE_SIZE, blogTypes, type BlogType } from '../../../../lib/blog'
+
+export const getStaticPaths = (({ paginate }) =>
+  blogTypes().flatMap((type) => paginate(type.posts, { params: { type: type.slug }, props: { type }, pageSize: BLOG_PAGE_SIZE }))) satisfies GetStaticPaths
+const { page, type } = Astro.props as { page: Page<BlogPost>; type: BlogType }
+const route = { pathname: page.url.current }
+const props = { posts: page.data, current: page.currentPage, last: page.lastPage, url: page.url.current, prev: page.url.prev, next: page.url.next, type, types: blogTypes() }
+---
+<AiLayout seo={pageSeo(BlogFeed, route, props)}>
+  <Routed page={BlogFeed} route={route} {...props} />
+</AiLayout>

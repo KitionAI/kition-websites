@@ -1,0 +1,62 @@
+{
+  "cta.deploy": {
+    "source": "c16847051f50",
+    "text": "ติดตั้งใช้ฟรี — สูงสุด 10 การเชื่อมต่อพร้อมกัน"
+  },
+  "cta.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "ขอสิทธิ์ใช้งานก่อนใคร"
+  },
+  "cta.demo": {
+    "source": "f149d8534427",
+    "text": "นัดชมเดโม"
+  },
+  "prices.small.label": {
+    "source": "292353b5a6e5",
+    "text": "ทีมขนาดเล็ก"
+  },
+  "prices.small.title": {
+    "source": "690018dfd7a0",
+    "text": "สูงสุด 10 การเชื่อมต่อพร้อมกัน"
+  },
+  "prices.small.price": {
+    "source": "f411a1fb6275",
+    "text": "ฟรี"
+  },
+  "prices.small.unit": {
+    "source": "ed3af0b8c28f",
+    "text": "แท็บแก้ไข 10 แท็บ และแท็บอ่านอย่างเดียวแบบสด 10 แท็บ พร้อมบัญชีไม่จำกัด"
+  },
+  "prices.growing.label": {
+    "source": "34b33447751f",
+    "text": "ทีมที่กำลังเติบโต"
+  },
+  "prices.growing.title": {
+    "source": "70cf5d27e7c3",
+    "text": "มากกว่า 10 การเชื่อมต่อพร้อมกัน"
+  },
+  "prices.growing.unit": {
+    "source": "4ddb51ce9b1d",
+    "text": "ต่อปี สำหรับแท็บแก้ไขที่เพิ่มแต่ละแท็บ และแท็บอ่านอย่างเดียวแบบสดอีก 10 แท็บ"
+  },
+  "prices.large.label": {
+    "source": "99caeeda7d26",
+    "text": "องค์กรขนาดใหญ่"
+  },
+  "prices.large.title": {
+    "source": "3fbe5ed156f1",
+    "text": "Enterprise"
+  },
+  "prices.large.price": {
+    "source": "d3ff4e33d665",
+    "text": "พูดคุยกับเรา"
+  },
+  "compare.plansCompared": {
+    "source": "0b62982ccbe0",
+    "text": "เปรียบเทียบแผน"
+  },
+  "compare.oneCell": {
+    "source": "052280924d4e",
+    "text": "{price} ({connections} การเชื่อมต่อ)"
+  }
+}

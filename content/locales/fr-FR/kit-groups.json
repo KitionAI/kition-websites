@@ -1,0 +1,18 @@
+{
+  "office": {
+    "source": "9e380d9991e6",
+    "text": "Bureautique"
+  },
+  "design": {
+    "source": "0072e6b93494",
+    "text": "Design"
+  },
+  "media": {
+    "source": "d357175cfe89",
+    "text": "Médias"
+  },
+  "engineering": {
+    "source": "729bb48d0f86",
+    "text": "Ingénierie"
+  }
+}

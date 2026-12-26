@@ -1,0 +1,294 @@
+{
+  "meta.siteName": {
+    "source": "884085c6c214",
+    "text": "Kition"
+  },
+  "meta.description": {
+    "source": "51ce78b8df6a",
+    "text": "Kition 是為 AI 打造的開放式專業套件：16 個專業 kit 加上一個 Agent，全在一套免費桌面應用程式裡，支援 macOS、Windows 與 Linux。"
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "價格"
+  },
+  "nav.download": {
+    "source": "1f5dc651678a",
+    "text": "免費下載"
+  },
+  "nav.login": {
+    "source": "bfd402b2f6f3",
+    "text": "登入"
+  },
+  "nav.console": {
+    "source": "29a40861bafe",
+    "text": "主控台"
+  },
+  "common.learnMore": {
+    "source": "1445799c033a",
+    "text": "了解更多"
+  },
+  "common.readMore": {
+    "source": "83b794145c0c",
+    "text": "繼續閱讀"
+  },
+  "common.backToFeatures": {
+    "source": "a402a7770e6e",
+    "text": "回到所有功能"
+  },
+  "common.perMonth": {
+    "source": "eec5d08bc9b2",
+    "text": "/月"
+  },
+  "common.perYear": {
+    "source": "a2d5f1bcdaab",
+    "text": "/年"
+  },
+  "common.yes": {
+    "source": "85a39ab345d6",
+    "text": "有"
+  },
+  "common.no": {
+    "source": "1ea442a134b2",
+    "text": "無"
+  },
+  "common.partial": {
+    "source": "a4d50fb85403",
+    "text": "部分"
+  },
+  "hero.ctaPrimary": {
+    "source": "8bcac586edb6",
+    "text": "下載 Kition"
+  },
+  "footer.tagline": {
+    "source": "e65afc8d5040",
+    "text": "為 AI 打造的開放式專業套件。"
+  },
+  "footer.kits": {
+    "source": "1cd93608deb9",
+    "text": "kit"
+  },
+  "footer.product": {
+    "source": "fb9ef894175c",
+    "text": "產品"
+  },
+  "footer.resources": {
+    "source": "e89b30aa1dc3",
+    "text": "資源"
+  },
+  "footer.company": {
+    "source": "de4743c87973",
+    "text": "公司"
+  },
+  "footer.legal": {
+    "source": "4787eaf7c938",
+    "text": "法律資訊"
+  },
+  "footer.rights": {
+    "source": "a87a59e2b90c",
+    "text": "© 2026 Kition。保留所有權利。"
+  },
+  "footer.cookieSettings": {
+    "source": "df9b9219f0e5",
+    "text": "Cookie 設定"
+  },
+  "footer.links.khp": {
+    "source": "042b9cf7e029",
+    "text": "KHP"
+  },
+  "footer.links.features": {
+    "source": "5697d03daef4",
+    "text": "功能"
+  },
+  "footer.links.pricing": {
+    "source": "dfe95783edfe",
+    "text": "價格"
+  },
+  "footer.links.download": {
+    "source": "d6eafe823591",
+    "text": "下載"
+  },
+  "footer.links.changelog": {
+    "source": "ead07c84baac",
+    "text": "更新紀錄"
+  },
+  "footer.links.docs": {
+    "source": "7af023c43013",
+    "text": "說明文件"
+  },
+  "footer.links.templates": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "footer.links.compare": {
+    "source": "e888155d8c7d",
+    "text": "比較"
+  },
+  "footer.links.useCases": {
+    "source": "ff27a991e855",
+    "text": "使用案例"
+  },
+  "footer.links.about": {
+    "source": "4efca0d10c5f",
+    "text": "關於我們"
+  },
+  "footer.links.contact": {
+    "source": "2b5c3d26721a",
+    "text": "聯絡我們"
+  },
+  "footer.links.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "安全性"
+  },
+  "footer.links.privacy": {
+    "source": "54a57c3147c4",
+    "text": "隱私權"
+  },
+  "footer.links.terms": {
+    "source": "ede548996483",
+    "text": "服務條款"
+  },
+  "notFound.code": {
+    "source": "6b3c238ebcf1",
+    "text": "404"
+  },
+  "notFound.title": {
+    "source": "a469ab4ca4e5",
+    "text": "找不到這個頁面"
+  },
+  "notFound.desc": {
+    "source": "168574d5fdc5",
+    "text": "這個連結可能已經移動或移除。"
+  },
+  "notFound.cta": {
+    "source": "76c5505ff2e2",
+    "text": "回到首頁"
+  },
+  "pageLabels.features": {
+    "source": "5697d03daef4",
+    "text": "功能"
+  },
+  "pageLabels.pricing": {
+    "source": "dfe95783edfe",
+    "text": "價格"
+  },
+  "pageLabels.download": {
+    "source": "d6eafe823591",
+    "text": "下載"
+  },
+  "pageLabels.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "為什麼選 Kition"
+  },
+  "pageLabels.about": {
+    "source": "5c2a889b814a",
+    "text": "關於 Kition"
+  },
+  "pageLabels.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "安全性"
+  },
+  "pageLabels.privacy": {
+    "source": "ba445cff3898",
+    "text": "隱私權政策"
+  },
+  "pageLabels.terms": {
+    "source": "e69e06144877",
+    "text": "服務條款"
+  },
+  "pageLabels.contact": {
+    "source": "47aaf31b83d6",
+    "text": "聯絡我們"
+  },
+  "pageLabels.changelog": {
+    "source": "ead07c84baac",
+    "text": "更新紀錄"
+  },
+  "pageLabels.blog": {
+    "source": "8c6bc099534a",
+    "text": "部落格"
+  },
+  "pageLabels.docs": {
+    "source": "7af023c43013",
+    "text": "說明文件"
+  },
+  "pageLabels.templates": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "pageLabels.examples": {
+    "source": "e68ee04dff59",
+    "text": "範例"
+  },
+  "pageLabels.useCases": {
+    "source": "ff27a991e855",
+    "text": "使用案例"
+  },
+  "pageLabels.compare": {
+    "source": "e888155d8c7d",
+    "text": "比較"
+  },
+  "pageLabels.login": {
+    "source": "bfd402b2f6f3",
+    "text": "登入"
+  },
+  "oneShots.home": {
+    "source": "a2cb9853e3bd",
+    "text": "Kition One 的 Home：一個搜尋框、用來新增筆記、文件、試算表、簡報、表格與白板的 New 按鈕、最近開啟的檔案、列出四則提及的 Waiting for you 清單，下方是 Team handbook 知識庫。"
+  },
+  "oneShots.docs-list": {
+    "source": "99e437760282",
+    "text": "Kition One 的 Docs：一個團隊的 Product 空間，內有 Design、Research 與 Roadmap 資料夾、依檔案類型篩選的選項，以及並排的各類檔案：一份 Word 文件、一個表格、一個白板、一份簡報、一則筆記、一個 HTML 網頁、一份 PDF 和一份試算表。"
+  },
+  "oneShots.doc-following": {
+    "source": "f31d549423a7",
+    "text": "Q3 launch plan.docx 在 Kition One 的文件編輯器中以跟隨者身分開啟：頂端列顯示 Following Priya Raman，旁邊有 Edit、Comments 與 Share 按鈕；頁面為唯讀，內含摘要、目標、時程與風險，其中一段文字標有留言。"
+  },
+  "oneShots.sheet": {
+    "source": "461a090600e5",
+    "text": "Launch budget.xlsx 在 Kition One 的試算表編輯器中以獨立分頁開啟：有 Home、Insert、Formulas 與 Data 的功能區、公式列，以及一張依負責人列出 7 月到 9 月行銷費用並附合計的表格。"
+  },
+  "oneShots.slide": {
+    "source": "6023d9a39a96",
+    "text": "Customer kickoff.kslide 在 Kition One 的簡報編輯器中開啟：有 Home、Insert、Design、Transitions 與 Animations 的功能區，側欄列出四張投影片，畫布上是標題投影片 Customer kickoff，下方是備忘稿窗格。"
+  },
+  "oneShots.board": {
+    "source": "7b7e9e70ccb0",
+    "text": "Sprint planning.kboard 在 Kition One 的白板編輯器中開啟：一列繪圖工具列、To do、In progress 與 Done 三欄彩色卡片、一個樣式面板和一張小地圖。"
+  },
+  "oneShots.wiki-page": {
+    "source": "f4849805453f",
+    "text": "一個 Kition One 知識庫 Team handbook：目錄樹以 Welcome.md 為入口頁，另有 Onboarding 與 Policies 兩個章節；Welcome 頁在筆記編輯器中開啟，裡面有一張「該問誰」的表格。"
+  },
+  "oneShots.inbox": {
+    "source": "388dfcbd5866",
+    "text": "Kition One 的收件匣：四則留言中的提及，依檔案分組，每則都顯示誰提及你、時間與內容，並有 Unread only、Mark all as read 和 Also e-mail me 開關。"
+  },
+  "oneShots.ai-draft": {
+    "source": "4258e21e872c",
+    "text": "Kition One 中 Release notes 2.4.md 上的 AI 助理：橫幅說明它已在草稿中修改文件，並有 Merge 與 Discard 按鈕；側邊面板顯示請求輸入框、助理的回覆、連接你自己 Agent 的方式，以及執行紀錄。"
+  },
+  "oneShots.sharing": {
+    "source": "27d1f5a3dfa6",
+    "text": "Kition One 中這個檔案的存取權：對 Board update draft.docx 有直接授權的人員及其角色（can view、can edit、can manage）、將檔案設為受限的開關，以及從上層繼承的存取權。"
+  },
+  "oneShots.table": {
+    "source": "5f0bff363b75",
+    "text": "Feature requests.ktable 在 Kition One 的表格編輯器中開啟：All 格狀檢視旁是 By status 檢視，列出十二筆功能需求，各有彩色的狀態、負責人、優先順序與版本標籤、到期日、需求次數和備註，底部是需求總數。"
+  },
+  "oneShots.admin-members": {
+    "source": "0fa18f180238",
+    "text": "Kition One 的 Admin › Members：一份 Create account 表單，含姓名、電子郵件、臨時密碼與角色；下方是六位成員的清單，列出角色、啟用狀態、加入時間，以及停用帳號、重設密碼、設定單一登入或指派管理員職責的操作。"
+  },
+  "oneShots.admin-audit": {
+    "source": "f86ef46dfdaf",
+    "text": "Kition One 的 Admin › Audit log：可將稽核紀錄匯出為 JSONL，依動作、執行者、對象與時間篩選，並列出最新的紀錄：Maya Lindqvist 在 Release notes 2.4.md 上的 AI 呼叫與 AI 工具執行，每筆都有時間、動作、執行者和對象 ID。"
+  },
+  "oneShots.admin-backups": {
+    "source": "a0ebc68a6572",
+    "text": "Kition One Admin 中的排程備份：每天 02:00 UTC 備份一次，保留 14 份備份，顯示下次備份的日期、Save schedule 與 Back up now 按鈕，下方是已記錄的備份歷程開頭。"
+  },
+  "oneShots.admin-licence": {
+    "source": "7917cf78cba8",
+    "text": "Kition One 的 Admin › Licence：目前使用中的同時連線數與上限，無授權時最多 10 個連線免費，以及一份新增授權以取得更多連線的表單。"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "groups.app": {
+    "source": "89dd748442c1",
+    "text": "应用"
+  },
+  "groups.kind": {
+    "source": "49038244dfcf",
+    "text": "文件类型"
+  },
+  "kinds.note": {
+    "source": "d8da2c49df39",
+    "text": "Note"
+  },
+  "kinds.doc": {
+    "source": "49f4e57c2625",
+    "text": "Doc"
+  },
+  "kinds.sheet": {
+    "source": "54bf0ebbfb3e",
+    "text": "Sheet"
+  },
+  "kinds.slide": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "kinds.pdf": {
+    "source": "1d393b0081b6",
+    "text": "PDF"
+  },
+  "kinds.table": {
+    "source": "16d1c9050a0b",
+    "text": "Table"
+  },
+  "kinds.board": {
+    "source": "4816cbfd74aa",
+    "text": "Board"
+  },
+  "kinds.photo": {
+    "source": "d84eebada93e",
+    "text": "Photo"
+  },
+  "kinds.vector": {
+    "source": "a56ad3f24408",
+    "text": "Vector"
+  },
+  "kinds.layout": {
+    "source": "a511909161e1",
+    "text": "Layout"
+  },
+  "kinds.film": {
+    "source": "113af97940c3",
+    "text": "Film"
+  },
+  "kinds.motion": {
+    "source": "8ca344247c18",
+    "text": "Motion"
+  },
+  "kinds.cad": {
+    "source": "b2c48022f83b",
+    "text": "CAD"
+  },
+  "kinds.html": {
+    "source": "07239dbd2a1a",
+    "text": "HTML"
+  },
+  "kinds.design": {
+    "source": "0072e6b93494",
+    "text": "Design"
+  },
+  "kinds.scene": {
+    "source": "477e5af2fd7e",
+    "text": "Scene"
+  },
+  "modules.docs.name": {
+    "source": "7af023c43013",
+    "text": "Docs"
+  },
+  "modules.docs.line": {
+    "source": "1fc3c6f75ccc",
+    "text": "所有文件，放在团队共享的文件夹中"
+  },
+  "modules.docs.lede": {
+    "source": "ec98042fd7e1",
+    "text": "Docs 是团队文件的家：个人空间和团队空间、文件夹、权限和分享链接。Word、Excel 和 PowerPoint 文件、PDF、笔记、设计、视频和 CAD 文件并排存放，每个都在专属编辑器中、在新的浏览器标签页里打开。"
+  },
+  "modules.docs.caption": {
+    "source": "3bdfcc2bb1b0",
+    "text": "Docs 中的 Product 空间：带权限和上传链接的文件夹、每种文件类型的筛选器，以及文件。"
+  },
+  "modules.wiki.name": {
+    "source": "63ec69fde300",
+    "text": "Wiki"
+  },
+  "modules.wiki.line": {
+    "source": "e50f91f39c11",
+    "text": "树状组织的团队知识"
+  },
+  "modules.wiki.lede": {
+    "source": "46fff65e96be",
+    "text": "用于手册、运维手册和决策记录的知识库：由封面组成的首页、章节和页面构成的树、为反复撰写的页面准备的模板，以及基于你的页面并注明每个来源的回答。"
+  },
+  "modules.wiki.caption": {
+    "source": "c1e8a861bf26",
+    "text": "Team handbook 知识库：页面树以 Welcome.md 为入口页，在笔记编辑器中打开。"
+  },
+  "modules.inbox.name": {
+    "source": "94835ea2fcf7",
+    "text": "Inbox"
+  },
+  "modules.inbox.line": {
+    "source": "816aae5cd0e2",
+    "text": "围绕工作的评论，以及收集需要你处理的事项的收件箱"
+  },
+  "modules.inbox.lede": {
+    "source": "47e65f0f1a8d",
+    "text": "在笔记、文档、电子表格或幻灯片中对选中内容评论，或对整个文件评论。用 @ 提及队友，消息会进入对方的收件箱，并通过你自己的邮件服务器发到对方的邮箱。"
+  },
+  "modules.inbox.caption": {
+    "source": "38295bed562e",
+    "text": "收件箱：评论中的提及，按所在文件分组，并可选择同时通过邮件接收。"
+  },
+  "modules.ai.name": {
+    "source": "11fb682be0a0",
+    "text": "AI"
+  },
+  "modules.ai.line": {
+    "source": "f7540ab42043",
+    "text": "在你的文件中工作的 Agent"
+  },
+  "modules.ai.lede": {
+    "source": "fcf26f19bb80",
+    "text": "使用你自己的模型：配合你的密钥使用托管服务商，或使用你内网中的端点。Agent 处理用户打开的文件，使用该用户的访问权限，并写入由人对比和合并的草稿。"
+  },
+  "modules.ai.caption": {
+    "source": "e1200863197b",
+    "text": "AI 助手已在草稿中编辑了 Release notes 2.4.md；由人合并或丢弃。"
+  },
+  "modules.sheets.name": {
+    "source": "10e78b267d72",
+    "text": "Sheets"
+  },
+  "modules.sheets.line": {
+    "source": "dc1c7dfa2886",
+    "text": "始终保持 .xlsx 的电子表格"
+  },
+  "modules.sheets.lede": {
+    "source": "19f1538e0cb9",
+    "text": "预算、跟踪表和模型以 Excel 文件的本来面目打开：公式、格式和图表完好无损。在 Docs 中用 New 新建，或上传工作簿；它会在独立的浏览器标签页中打开，团队在其中一起工作。"
+  },
+  "modules.sheets.caption": {
+    "source": "cc07269829f0",
+    "text": "Launch budget.xlsx 在电子表格编辑器中打开：按负责人列出的 7 月至 9 月营销费用，带合计。"
+  },
+  "modules.slides.name": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "modules.slides.line": {
+    "source": "9e8227c750c3",
+    "text": "浏览器中的 PowerPoint 演示文稿"
+  },
+  "modules.slides.lede": {
+    "source": "418ce2833088",
+    "text": "在浏览器中打开 PowerPoint 演示文稿，和团队一起编辑，多人可以同时改同一份。在 Docs 中用 New 新建，或上传 .pptx；它会在单独的浏览器标签页中打开。"
+  },
+  "modules.slides.caption": {
+    "source": "005f7d6eb29b",
+    "text": "Customer kickoff.kslide 在幻灯片编辑器中打开：侧栏中的四张幻灯片、画布上的标题页，以及下方的备注窗格。"
+  },
+  "modules.bases.name": {
+    "source": "363bc61a6dd3",
+    "text": "Bases"
+  },
+  "modules.bases.line": {
+    "source": "64ad81bd0219",
+    "text": "带类型和视图的表格"
+  },
+  "modules.bases.lede": {
+    "source": "46b822193516",
+    "text": "在懂得什么是日期、人员或阶段的表格文件中跟踪商机、内容和请求，并以网格、看板、画廊或日历查看同一批记录。在 Docs 中用 New 新建；它会在独立的浏览器标签页中打开。"
+  },
+  "modules.bases.caption": {
+    "source": "c73ef3b1c777",
+    "text": "Feature requests.ktable 在表格编辑器中打开：网格中的十二条请求，带状态、负责人、优先级、版本、截止日期和备注，点击一下即可切换到 By status 看板视图。"
+  },
+  "modules.whiteboards.name": {
+    "source": "a3835ac2814f",
+    "text": "Whiteboards"
+  },
+  "modules.whiteboards.line": {
+    "source": "8d44f8deba77",
+    "text": "与你的文件相连的无限画布"
+  },
+  "modules.whiteboards.lede": {
+    "source": "d47b3f503c71",
+    "text": "在白板上做规划、开复盘会、画系统图，白板与它所涉及的文档放在同一个文件夹中，上面的卡片可以直接打开这些文档。在 Docs 中用 New 新建；它会在独立的浏览器标签页中打开。"
+  },
+  "modules.whiteboards.caption": {
+    "source": "59597721b270",
+    "text": "Sprint planning.kboard 在白板编辑器中打开：一列列卡片、绘图工具和小地图。"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "seo.title": {
+    "source": "dae44f920632",
+    "text": "ฟีเจอร์ — kit ระดับมืออาชีพ 16 ตัวและเอเจนต์ AI ในแอปฟรีแอปเดียว"
+  },
+  "seo.description": {
+    "source": "4e997e106611",
+    "text": "kit สิบหกตัวสำหรับเอกสาร สเปรดชีต สไลด์ PDF ภาพ เวกเตอร์ เลย์เอาต์ งานออกแบบอินเทอร์เฟซ วิดีโอ โมชัน CAD และ 3D พร้อมเอเจนต์ที่แก้ไขด้วยคำสั่งจริง ใช้ฟรีบน macOS, Windows และ Linux Kition Desktop {version}"
+  },
+  "eyebrow": {
+    "source": "9859710b0de9",
+    "text": "ฟีเจอร์ · Kition Desktop {version}"
+  },
+  "title": {
+    "source": "816ce48739c4",
+    "text": "kit สิบหกตัว เอเจนต์เดียว"
+  },
+  "lede": {
+    "source": "8543d981e3fb",
+    "text": "แต่ละ kit คือตัวแก้ไขระดับมืออาชีพสำหรับไฟล์ประเภทหนึ่ง คุณและเอเจนต์ทำงานกับไฟล์เดียวกันด้วยคำสั่งชุดเดียวกัน"
+  },
+  "kitsTitle": {
+    "source": "de2f8ef67b84",
+    "text": "kit ทั้งหมด"
+  },
+  "showcase": {
+    "source": "b7545a065f87",
+    "text": "ดูผลงานจากแต่ละ kit ใน Showcase"
+  },
+  "agentTitle": {
+    "source": "750a4ad2a8e3",
+    "text": "เอเจนต์"
+  },
+  "agentPoints.0.title": {
+    "source": "dcb2de7368ca",
+    "text": "แก้ไขตรงจุด"
+  },
+  "agentPoints.0.body": {
+    "source": "d4648b42223b",
+    "text": "สั่งให้เอเจนต์แก้สูตร ปรับชื่อสไลด์ หรือย้ายเลเยอร์ เอเจนต์จะหาออบเจกต์ที่ถูกต้องแล้วแก้ไขผ่านเอนจินของ kit เอง"
+  },
+  "agentPoints.1.title": {
+    "source": "77bb8510bc11",
+    "text": "ตรวจงานของตัวเอง"
+  },
+  "agentPoints.1.body": {
+    "source": "d46cb90a8b1c",
+    "text": "เอเจนต์สั่งให้ kit ตรวจไฟล์ที่แก้ไขแล้ว และนำผลไปแก้ปัญหาได้"
+  },
+  "agentPoints.2.title": {
+    "source": "f3153b440c85",
+    "text": "แก้ไขโดยตรง หรือร่างก่อน"
+  },
+  "agentPoints.2.body": {
+    "source": "1e6886a2ccdd",
+    "text": "ตามค่าเริ่มต้น เอเจนต์แก้เอกสารที่เปิดอยู่ และคุณเลิกทำการแก้ไขนั้นได้ เลือก “Draft first” (ร่างก่อน) เพื่อเปรียบเทียบ แล้วผสานหรือทิ้งไป"
+  },
+  "agentPoints.3.title": {
+    "source": "288d36fe6e99",
+    "text": "รายการสิ่งที่เปลี่ยน"
+  },
+  "agentPoints.3.body": {
+    "source": "176fc280bf9a",
+    "text": "แต่ละรอบจบด้วยรายการเอกสารที่ถูกแก้ ไปยังจุดที่เปลี่ยน เปรียบเทียบก่อนและหลัง หรือเลิกทำทั้งรอบได้"
+  },
+  "agentPoints.4.title": {
+    "source": "65dbdc6a480a",
+    "text": "โมเดลของคุณหรือของเรา"
+  },
+  "agentPoints.4.body": {
+    "source": "714dbab2c52b",
+    "text": "ใช้เครดิต Kition Cloud หรือเชื่อมต่อผู้ให้บริการของคุณเอง ผู้ให้บริการอาจคิดค่าใช้งาน"
+  },
+  "agentPoints.5.title": {
+    "source": "3e14b1a10bb3",
+    "text": "เอเจนต์ในคอมพิวเตอร์ของคุณ"
+  },
+  "agentPoints.5.body": {
+    "source": "2200e3e6eeef",
+    "text": "ใช้ Codex, Claude Code, Gemini หรือ Grok ในแอปแทนเอเจนต์ของ Kition โดยแต่ละตัวใช้การลงชื่อเข้าใช้และโมเดลของตัวเอง"
+  },
+  "filesTitle": {
+    "source": "a2b8baaa846d",
+    "text": "ไฟล์ของคุณ"
+  },
+  "filesPoints.0.title": {
+    "source": "a9e66c967abf",
+    "text": "อยู่ในโฟลเดอร์ของคุณ"
+  },
+  "filesPoints.0.body": {
+    "source": "6059ef422467",
+    "text": "ไฟล์อยู่ในโฟลเดอร์ที่คุณเลือก ในรูปแบบเดิมของไฟล์ แก้ไขได้โดยไม่ต้องมีบัญชี"
+  },
+  "filesPoints.1.title": {
+    "source": "a6df11e706c5",
+    "text": "ประวัติเวอร์ชัน"
+  },
+  "filesPoints.1.body": {
+    "source": "9eea196989cf",
+    "text": "Kition เก็บเวอร์ชันไว้เมื่อคุณบันทึกและหลังจากเอเจนต์แก้ไข เปรียบเทียบกับเอกสารปัจจุบันหรือกู้คืนได้"
+  },
+  "filesPoints.2.title": {
+    "source": "355f79f29d7d",
+    "text": "ความคิดเห็น"
+  },
+  "filesPoints.2.body": {
+    "source": "1dda15f53747",
+    "text": "แสดงความคิดเห็นในเอกสาร ตอบกลับ และทำเครื่องหมายว่าแก้ไขแล้ว ใน kit ส่วนใหญ่ เอเจนต์ของคุณอ่านและตอบความคิดเห็นได้"
+  },
+  "elsewhereTitle": {
+    "source": "e37f34cb5a72",
+    "text": "ใช้ในเอเจนต์ของคุณได้ด้วย"
+  },
+  "elsewhereAgent": {
+    "source": "90c851bfa54c",
+    "text": "kit ชุดเดียวกันใช้ได้ใน Claude Code, Codex, Cursor และ DeepSeek Harness: ติดตั้งคำสั่ง <code>kition</code> ครั้งเดียวแล้วเพิ่มเข้าไปในเอเจนต์ ไม่ต้องเปิดแอป Kition ใด ๆ"
+  },
+  "elsewhereAgentCta": {
+    "source": "d9b036b2566e",
+    "text": "ตั้งค่าเอเจนต์ของคุณ"
+  },
+  "elsewhereSdk": {
+    "source": "2d97e33a79bf",
+    "text": "กำลังสร้างผลิตภัณฑ์ใช่ไหม ฝังตัวแก้ไข เขียนสคริปต์จัดการไฟล์เดียวกันบนเซิร์ฟเวอร์ หรือสร้างเอเจนต์บนเครื่องมือของ kit ด้วย Kition SDK แบบโอเพนซอร์ส"
+  },
+  "moreTitle": {
+    "source": "dac837e8a1c5",
+    "text": "ในแอป"
+  },
+  "guides": {
+    "source": "7183ba736668",
+    "text": "คู่มือสำหรับทุก kit และทุกการตั้งค่า"
+  }
+}

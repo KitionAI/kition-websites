@@ -1,0 +1,86 @@
+/* The kit command reference (/docs/kits/…): components/dev/Reference.tsx. */
+.dref-code {
+  position: relative;
+  margin-top: 1.25rem;
+  border-radius: 1rem;
+  border: 1px solid var(--color-hairline, rgba(255, 255, 255, 0.1));
+  background: rgba(255, 255, 255, 0.03);
+}
+.dref-code pre {
+  overflow-x: auto;
+  padding: 1.25rem;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #fff;
+}
+.dref-code code {
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+}
+.dref-code-lang {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.4);
+}
+.dref-inline {
+  border-radius: 0.25rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.1rem 0.4rem;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.9em;
+  color: rgba(255, 255, 255, 0.9);
+  overflow-wrap: anywhere;
+}
+.dref-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.75rem;
+  padding: 0.7rem 1rem;
+  transition: background-color 0.15s;
+}
+.dref-row:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+.dref-badge {
+  margin-left: auto;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 0.05rem 0.5rem;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.5);
+}
+.dref-filter {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-hairline, rgba(255, 255, 255, 0.1));
+  background: rgba(255, 255, 255, 0.03);
+  padding: 0.65rem 0.9rem;
+  font-size: 14px;
+  color: #fff;
+}
+.dref-filter:focus {
+  outline: 2px solid var(--color-primary, #7c5cff);
+  outline-offset: 1px;
+}
+.dref-facts {
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.4rem 1.25rem;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+.dref-facts dt {
+  color: rgba(255, 255, 255, 0.45);
+}
+.dref-details summary {
+  cursor: pointer;
+  margin-top: 1rem;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}

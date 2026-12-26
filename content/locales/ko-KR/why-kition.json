@@ -1,0 +1,82 @@
+{
+  "eyebrow": {
+    "source": "9e00a2379d28",
+    "text": "왜 Kition인가"
+  },
+  "title": {
+    "source": "bebb0aca05b7",
+    "text": "나와 내 에이전트가 같은 파일에서"
+  },
+  "subtitle": {
+    "source": "422856efa1c8",
+    "text": "Kition은 파일 종류마다 하나씩, 16개의 전문가용 편집기입니다. 나와 내 AI 에이전트, 내 코드가 같은 엔진과 같은 명령으로 같은 파일에서 작업합니다."
+  },
+  "sections.0.title": {
+    "source": "070da123ef87",
+    "text": "사본이 아니라 같은 파일"
+  },
+  "sections.0.body": {
+    "source": "7a2ba0eea726",
+    "text": "`.docx`, `.xlsx`, `.pptx`, `.psd`, `.dxf` 파일을 열면 에이전트가 그 파일에서 작업합니다. 채팅에 붙여 넣었다가 나중에 다시 짜 맞출 필요가 없습니다. 나는 계속 편집하고, 파일은 원래 형식으로 저장됩니다."
+  },
+  "sections.1.title": {
+    "source": "60215132b237",
+    "text": "에이전트는 진짜 명령을 씁니다"
+  },
+  "sections.1.body": {
+    "source": "a213cc19a73b",
+    "text": "에이전트는 스크린샷이 아니라 문서 자체를 읽습니다. 이 단락, 저 셀, 이 레이어처럼요. 그런 다음 편집기 메뉴와 같은 명령을 실행합니다. 모든 호출은 실행 전에 검사됩니다. 실행 중 한 단계가 실패하면 실행 전체가 되돌려집니다."
+  },
+  "sections.2.title": {
+    "source": "42a7dc3f4554",
+    "text": "kit이 작업을 확인합니다"
+  },
+  "sections.2.body": {
+    "source": "8158da8760e2",
+    "text": "각 kit은 자체 엔진을 갖춘 완전한 편집기입니다. 수식을 다시 계산하고, 페이지를 배치하고, 그림을 렌더링합니다. 에이전트는 상자를 넘친 텍스트처럼 잘못된 점을 물어보고 고칠 수 있습니다."
+  },
+  "sections.3.title": {
+    "source": "6a93d45962ec",
+    "text": "결정은 내가"
+  },
+  "sections.3.body": {
+    "source": "f22d48e2d21a",
+    "text": "에이전트가 직접 편집하게 하고 변경이 적용되는 모습을 지켜보세요. 또는 **Draft first**(초안 먼저)를 선택해 초안과 내 파일을 비교한 뒤 병합하거나 버리세요. 병합은 나만 할 수 있습니다. 에이전트의 실행 취소와 내 실행 취소는 따로입니다."
+  },
+  "sections.4.title": {
+    "source": "f9fb52d74e05",
+    "text": "모델도 에이전트도 내가 선택"
+  },
+  "sections.4.body": {
+    "source": "449e7c7df11a",
+    "text": "Kition Cloud, 자신의 제공업체 키, 또는 Codex나 Claude Code처럼 컴퓨터에 이미 있는 에이전트를 쓰세요. 같은 kit이 앱 없이도 Claude Code, Codex, Cursor와 다른 에이전트에서 작동합니다."
+  },
+  "sections.4.links.0": {
+    "source": "4118982cf0b2",
+    "text": "내 에이전트에서 Kition 쓰기"
+  },
+  "sections.5.title": {
+    "source": "858b6bfc17ef",
+    "text": "파일은 내 것"
+  },
+  "sections.5.body": {
+    "source": "afab4dd5156c",
+    "text": "파일은 선택한 폴더에 원래 형식 그대로 있습니다. 계정 없이도 편집할 수 있습니다. 원격 모델을 쓰면 그 제공업체가 프롬프트를 받고, 파일 내용도 받을 수 있습니다."
+  },
+  "sections.5.links.0": {
+    "source": "8f6fb4eb7f42",
+    "text": "보안"
+  },
+  "sections.6.title": {
+    "source": "859714b405c3",
+    "text": "오픈 소스, 그리고 오픈 프로토콜"
+  },
+  "sections.6.body": {
+    "source": "b074185ea121",
+    "text": "앱, 16개 kit, Kition SDK는 Apache-2.0 오픈 소스입니다. 에이전트는 KHP(Kit Harness Protocol)를 통해 kit을 사용하며, 누구나 다른 에이전트나 다른 종류의 파일을 위해 이 프로토콜을 구현할 수 있습니다."
+  },
+  "sections.6.links.0": {
+    "source": "8120c736ab14",
+    "text": "구조 살펴보기"
+  }
+}

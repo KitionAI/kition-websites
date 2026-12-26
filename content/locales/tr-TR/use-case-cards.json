@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "Başlıkları ve şekilleri anahtar karelerle canlandırın"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "Katmanlar, metin, maskeler ve efektlerle bir kompozisyon oluşturun, Ajanın onu anahtar karelerle canlandırmasına izin verin ve sonucu video, GIF ya da Lottie olarak dışa aktarın."
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "Hareketli grafik · Başlık kartları · Kısa animasyonlar"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "Animasyon"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "Anahtar kareli bir katman zaman çizelgesinin üzerinde hareketli grafik kompozisyonu çizimi"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "Kliplerinizden bir video kurgulayın"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "Bir MP4, MOV veya WebM klibiyle proje başlatın, zaman çizelgesinde kırpın ve bölün, başlık ve geçişler ekleyin, videoyu dışa aktarın."
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "Video düzenleme · Fragmanlar · Sosyal medya klipleri"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "Video düzenleme"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "Bölünmüş bir klip ve ses dalga formu içeren zaman çizelgesinin üzerinde video görüntüleyici çizimi"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "Katmanlı bir PSD'ye rötuş yapın"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "Bir PSD veya PSB açın; katmanlar, ayarlamalar, filtreler ve seçimlerle çalışın, PSD olarak kaydedin ve PNG, JPEG, TIFF veya WebP olarak dışa aktarın."
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "Fotoğraf rötuşu · Ürün görselleri · Kompozitler"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "Fotoğraf düzenleme"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "Katmanlar panelinin yanında üst üste görsel katmanlarından oluşan bir tuval çizimi"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "Çizim yüzeylerinde vektör çizimleri düzenleyin"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "SVG, AI veya EPS çizimlerini içe aktarın; çizim yüzeylerinde şekilleri, yolları, boyayı ve yazıyı düzenleyin, Ajan da sizin için çizim yüzeyleri eklesin."
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "İllüstrasyon · İkonlar · Marka grafikleri"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "Vektör illüstrasyon"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "Eğri bir yol, bağlantı noktaları ve tutamaçları içeren bir vektör çizim yüzeyi çizimi"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "Sayfaları çerçeveler ve stillerle düzenleyin"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "Bir IDML dosyası ya da .klayout sayfa düzeni açın; Ajanla birlikte sayfalar, çerçeveler, metin akışları, paragraf stilleri, renk örnekleri ve tablolarla çalışın."
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "El ilanları · Broşürler · Sayfa düzenleri"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "Sayfa düzeni"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "Metin çerçeveleri, bir resim çerçevesi ve renk örnekleri içeren iki sayfalık düzen çizimi"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "Bir PPTX dosyasından slaytlar oluşturun"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": "Bir .pptx veya .kslide dosyası açın; Ajan dosyanın kendi düzenleri ve yer tutucularıyla slaytlar eklesin, ardından bunları önizleme olarak kontrol edin."
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "Sunumlar · Raporlar · Yatırımcı sunumları"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "Sunumlar"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "Başlık, yer tutucular ve bir grafik içeren geçerli slaydın yanında slayt listesi çizimi"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "İncelenebilir bir rakip özeti hazırlayın"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "Eksiksiz bir kanıt paketiyle başlayın, Ajanı gerçek dosyalar üzerinde çalıştırın; rapor çalışma alanından çıkmadan önce araç günlüğünü ve raporu inceleyin."
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "Pazar araştırması · Rekabet analizi · Brifingler"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "Araştırma ve raporlama"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "Note kitinde açık bir Markdown raporu"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "Yapay zekânın belge değişikliklerini kalıcı olmadan önce inceleyin"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "Ajan gerçek dosyanın bir taslağını düzenlesin; taslağı belgeyle karşılaştırın, ardından birleştirin ya da atın."
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "Politikalar · Teklifler · Uzun içerikler"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "Belge inceleme"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "Note kitinde açık bir Markdown notu"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "Fişleri yapılandırılmış kayıtlara dönüştürün"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "Fiş görsellerini ekleyin; satıcı, adres, kategori, yapılandırılmış JSON ve tam OCR metnini düzenlenebilir satırlara çıkarın."
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "Finans operasyonları · Harcamalar · Belge arşivleri"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "Veri çıkarma"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "Fiş görsellerinden satıcı, adres, kategori, yapılandırılmış veri ve düz metin çıkaran Kition fiş OCR tablosu"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "Eksiksiz bir ürün içerik hattı kurun"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "Tek bir ürün brifini tasarım adaylarına, ortografik görünümlere, özellik görsellerine, yaşam tarzı çekimlerine, stil panolarına ve lansman metnine genişletin."
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "Ürün tasarımı · E-ticaret · Lansman kampanyaları"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "Yaratıcı üretim"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "Konseptleri tasarımlara, ortografik görünümlere, özellik görsellerine, yaşam tarzı çekimlerine, stil panolarına ve lansman metnine bağlayan Kition ürün içerik tablosu"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "Kampanya içeriklerini toplu olarak üretin"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "Bir ana mesajı ve portreyi birbirine bağlı 16:9 ve 9:16 yaratıcı varyantlara dönüştürün; kimlik, biçim ve onay durumu görünür kalsın."
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "İçerik üreticileri · Sosyal medya ekipleri · Medya operasyonları"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "Kampanya üretimi"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "Mesajlardan, portrelerden, içerik türlerinden ve duygulardan birbirine bağlı yatay ve dikey video küçük resmi varyantları üreten Kition tablosu"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "İş verilerini analiz edin ve raporun taslağını hazırlayın"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "Operasyon metriklerini türü belirli bir tabloda tutun, Ajan eğilimi hesaplayıp açıklasın, ardından analizi düzenlenebilir bir yönetim belgesi olarak kaydedin."
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "Operasyonlar · Finans · Yönetim raporlaması"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "İş zekâsı"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "Kition Table ve Doc kitleri"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "Fiş görsellerini yapılandırılmış bir inceleme tablosuna dönüştürün"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "Her kaynak görseli; çıkarılan satıcı, adres, kategori, JSON ve OCR metninin yanında tutun, böylece eksik değerler düzeltilebilir kalsın."
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "Fiş arşivleri · Finans operasyonları · OCR incelemesi"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "Tablo iş akışı"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "Çıkarılan satıcı, kategori, yapılandırılmış veri ve OCR metninin yanında Kition fiş görselleri"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "Tek bir tablo satırından ürün metni ve görselleri üretin"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "Yapılandırılmış bir konsepti tasarım adayları, ürün görselleri, stil yönü ve kanala özel lansman metni için kaynak olarak kullanın."
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "Ürün konseptleri · Yaratıcı üretim · Lansman içerikleri"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "Yapay zekâ alanı iş akışı"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "Üretilen tasarım, yaşam tarzı, stil panosu ve lansman metni çıktılarına bağlı Kition ürün konsepti satırı"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "YouTube ve TikTok küçük resimlerini incelenebilir bir toplu işte üretin"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "Kaynak portreleri, video mesajlarını, duyguyu, yerleşimi, başlıkları ve yatay ile dikey görsel varyantlarını bir arada tutun."
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "Video üreticileri · Sosyal medya · Yaratıcı inceleme"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "Toplu yaratıcı üretim"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "Yatay ve dikey yaratıcı varyantlarla Kition toplu küçük resim iş akışı"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "Ayrı teklif takibiyle basit bir müşteri CRM'i kurun"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "İlişki aşamasını, hizmetleri, değeri, durumu, sorumluyu, takibi ve teklif durumunu her şeyi tek tabloya sıkıştırmadan izleyin."
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "Danışmanlar · Serbest çalışanlar · Küçük hizmet ekipleri"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "CRM operasyonları"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "Kition Table kiti"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "Olguları fikirlerden ayıran bir araştırma zihin haritası oluşturun"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "Brifi yazmadan önce kaynağa dayalı bulgular, olası yönler ve çözülmemiş sorular için ayrı dallar kullanın."
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "Araştırma planlama · Ürün keşfi · Yazım"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "Beyaz tahta planlama"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "Bir Kition panosunda zihin haritası"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "Görünür bir revizyon döngüsüyle onay sürecinin haritasını çıkarın"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "Belirsiz bir inceleme politikasını; etiketli evet ve hayır yollarıyla düzenlenebilir başlangıç, eylem, karar, revizyon ve bitiş durumlarına dönüştürün."
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "Operasyonlar · Editoryal inceleme · Süreç tasarımı"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "Beyaz tahta iş akışı"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "Bir Kition panosunda akış şeması"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "Yapay zekâ tablo oluşturucu: metni ya da bir hesap tablosunu türü belirli bir tabloya dönüştürün"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "İhtiyacınız olan tabloyu tarif edin, bir liste yapıştırın ya da bir CSV veya Excel sayfası içe aktarın; Ajan düzenlemeye devam edebileceğiniz türü belirli alanlar, kayıtlar ve görünümler oluştursun."
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "Operasyonlar · Araştırma · Küçük ekipler"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "Yapılandırılmış veri"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "Kition Table kitinde türü belirli bir tablo"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "글쓰기."
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "노트와 글쓰기"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "쓴 그대로 저장하고 편집한 부분만 바꾸는 Markdown 노트. 댓글은 파일 옆에 보관하고, HTML 또는 PDF로 내보냅니다."
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "정리."
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "데이터베이스와 보기"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "타입이 있는 필드, AI 필드, 여러 보기를 갖춘 테이블 문서. CSV, TSV, Excel 파일을 타입 추론과 함께 가져오고 CSV 또는 Markdown으로 내보냅니다."
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "스케치."
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "무한 화이트보드"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "도형, 텍스트, 연결선, 자유 곡선, 그림, 프레임, 그리고 워크스페이스의 다른 파일을 가리키는 카드로 채우는 무한 화이트보드. PNG, SVG, PDF로 내보냅니다."
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "초안 쓰기."
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "문서"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": ".docx 파일을 열고 저장하며, .html 페이지를 읽기용으로 열고, PDF와 페이지별 PNG로 내보내는 워드 프로세서."
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "계산."
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "스프레드시트 편집"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": ".xlsx와 .xlsm 파일을 열고 저장하며, .xls, .xlsb, .ods, .csv 등의 통합 문서를 읽기용으로 열고, 시트를 PDF, CSV, 웹 페이지, PNG로 내보내는 스프레드시트."
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "발표."
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "슬라이드 편집"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "PowerPoint .pptx와 .kslide 파일을 열어 같은 형식으로 다시 저장하고, PDF, PNG, JPEG, MP4 영상, 텍스트 개요로 내보내는 슬라이드 편집기."
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "주석."
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "PDF 읽기, 주석, 양식 작성"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "PDF 파일을 읽고 주석을 달고 편집해 .pdf로 저장하며, Word 문서, 웹 페이지, 텍스트 또는 PNG·JPEG 페이지 이미지로 내보냅니다."
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "게시."
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "웹 페이지"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": ".html과 .htm 파일을 열고 저장하며 MP4 영상으로 내보내는, 실시간 미리보기가 있는 웹 페이지 편집기."
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "보정."
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "사진 편집과 보정"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "PSD, PSB, .kphoto 파일을 열고 저장하는 레이어 기반 이미지 편집. 병합된 PNG, JPEG, TIFF, WebP 사본과 MP4 영상으로 내보냅니다."
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "일러스트."
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "벡터 일러스트레이션"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": ".svg와 .kvector 파일을 열고 저장하며, AI와 EPS를 읽고, SVG, PDF, AI, EPS, DXF, PNG 등 여러 이미지 형식으로 내보내는 벡터 일러스트레이션."
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "레이아웃."
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "레이아웃과 소셜 그래픽"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": ".klayout과 IDML 파일을 열고, .klayout으로 저장하며, PDF, PNG, JPEG, HTML, IDML, EPUB으로 내보내는 페이지 레이아웃."
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "프로토타입."
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "인터페이스 디자인"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": ".kdesign 파일을 열고 저장하며, .fig와 Sketch 파일을 읽고, SVG, PNG, JPEG, WebP, PDF, .fig, MP4 영상으로 내보내는 인터페이스 디자인과 프로토타이핑."
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "컷 편집."
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "영상 편집"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "MP4, MOV, WebM 클립으로 시작하는 .kfilm 프로젝트의 영상 편집. MP4, MOV, MXF, GIF, 오디오, 스틸 이미지, 다른 편집기용 타임라인으로 내보냅니다."
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "애니메이션."
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "모션 그래픽과 이펙트"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": ".kmotion 프로젝트에서 만드는 모션 그래픽과 시각 효과. MP4, WebM, GIF, Lottie 또는 프레임과 오디오로 내보냅니다."
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "설계."
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "2D CAD 도면"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "DXF 파일을 열고 저장하며 PDF, SVG, PNG로 내보내는 2D 도면 작성."
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "모델링."
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "3D 모델링, 애니메이션, 렌더링"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": ".kscene 장면에서 하는 3D 모델링, 애니메이션, 렌더링. glTF, FBX, USD, OBJ, STL 모델, PNG 렌더, MP4 애니메이션으로 내보냅니다."
+  }
+}

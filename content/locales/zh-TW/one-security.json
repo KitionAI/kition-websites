@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "Kition One 安全性 — 把檔案存放在你的伺服器上"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Kition One 如何保護你的資料：自行架設、沒有遙測、繼承的權限、稽核紀錄、排程備份、OIDC 與 SAML 登入、離線授權，以及我們目前還沒有的項目。"
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Kition One 如何保護你的資料：自行架設、沒有遙測、繼承的權限、稽核紀錄、排程備份、OIDC 與 SAML 登入，以及我們目前還沒有的項目。"
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "安全性"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One · 安全性"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "把檔案存放在你的伺服器上"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "了解 Kition One 把檔案存放在哪裡，以及你如何控管存取。檢視紀錄、備份與你連接的服務。"
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "資料所有權"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "資料存放在哪裡"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "檔案、帳號與紀錄都存放在你的 MySQL 資料庫與你的磁碟中。"
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "哪些資料會離開伺服器"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "預設情況下，什麼都不會。"
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "AI 請求可能包含檔案內容，並會送往你設定的模型端點。"
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "誰能讀取"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "權限模型"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "存取權授予在空間上，並向下套用到其中每個資料夾與檔案。將資料夾設為受限，就能讓它脫離這個繼承；也可以讓某個人在限定期間內存取。"
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "權限示意圖：組織擁有多個空間；空間將存取權授予它的團隊；資料夾與檔案會繼承這些權限，除非資料夾設為受限，或存取權已到期。"
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "組織 · 管理員管理人員，不管理內容"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "Product 空間"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "Product 團隊 · 可編輯"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "Planning"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "繼承自空間"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "繼承 · 另加 Jonas 可檢視"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "Hiring"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "受限 · 僅限主管"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "Agency brief"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "Agency · 可檢視至 11 月 30 日"
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "授予在空間上，下層繼承"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "受限資料夾"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "會到期的存取權"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "逐項檢視控管機制"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "身分識別"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "使用者可透過 OIDC 或 SAML 2.0 以你的身分識別提供者登入，或使用可加上 MFA 保護的電子郵件與密碼登入。"
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "稽核"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "每一項與安全相關的動作都會寫入稽核紀錄，由獨立的稽核角色讀取與匯出。"
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "備份與還原"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "備份每天在管理員設定的時間執行，任何一份都能還原。在你把備份複製到別處之前，它們都留在你的伺服器上。"
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "加密"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "瀏覽器經由你自己的代理伺服器與憑證，以 HTTPS 連到 One。連到另一台機器上的 MySQL 時使用經過驗證的 TLS。儲存則沿用你伺服器原本的加密方式。"
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "授權"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "授權是一個簽章檔案。One 以離線方式驗證，完全不需要連到 Kition 就能持續運作。"
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "整合"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "管理員在 Admin 中啟用 Webhooks 與 API 金鑰。金鑰以其擁有者本身的存取權運作，因此指令碼看到的永遠不會超過這個人能看到的；Webhook 的內容絕不包含文件或留言的文字。"
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "遙測"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "One 不會向任何人回報用量、錯誤或內容。支援套件由你的管理員下載，只有在管理員決定時才會寄出。"
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members：以臨時密碼建立帳號，以及列出角色與個別操作的成員清單。"
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log：篩選條件、JSONL 匯出，以及列出執行者與對象的最新紀錄。"
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "回報漏洞"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "請寫信到 <email/>，也就是我們 <a1>security.txt</a1> 中的聯絡方式，英文或中文皆可。請附上版本、重現步驟，以及我們聯絡你的方式。"
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "我們目前還沒有的"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "直接說清楚"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}：目前尚未提供。"
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "由於 One 在你的基礎架構上執行，稽核人員會問到的許多控管項目（網路、磁碟、實體存取）都由你負責。我們很樂意協助填寫你的資安問卷。"
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "讓 One 接受你的審查"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "預約與開發團隊通話，或索取資安問卷。"
+  }
+}

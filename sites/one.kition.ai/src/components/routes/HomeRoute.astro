@@ -1,0 +1,25 @@
+---
+/** The home page in a language (pages/index.astro, pages/[locale]/index.astro; docs/i18n.md). */
+import OneLayout from '../../layouts/OneLayout.astro'
+import Home, { homeNewsletter, seo } from '../pages/Home'
+import ModuleStrip, { moduleStripCopy } from '../islands/ModuleStrip'
+import ModuleShowcase, { moduleShowcaseCopy } from '../islands/ModuleShowcase'
+import { NewsletterForm } from '@kition-websites/ui/islands/NewsletterForm'
+import { copyFor, copyOrEnglish } from '@kition-websites/ui/i18n/server'
+import { localizeHref } from '@kition-websites/ui/i18n/locale-context'
+
+interface Props {
+  locale: string
+}
+const { locale } = Astro.props
+const home = copyFor('one-home', locale)
+const modules = copyFor('one-modules', locale)
+const showcase = moduleShowcaseCopy(home, modules, copyFor('claims-one', locale), copyOrEnglish('site', locale).oneShots, (path) => localizeHref(locale, path))
+---
+<OneLayout seo={seo(locale)}>
+  <Home locale={locale}>
+    <ModuleStrip slot="strip" client:idle copy={moduleStripCopy(home, modules)} />
+    <ModuleShowcase slot="showcase" client:visible copy={showcase} />
+    <NewsletterForm slot="newsletter" client:visible {...homeNewsletter(locale)} />
+  </Home>
+</OneLayout>

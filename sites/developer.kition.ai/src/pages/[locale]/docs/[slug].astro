@@ -1,0 +1,22 @@
+---
+// A docs guide in another language,
+// /zh-CN/docs/<slug> (the latest version) and /zh-CN/docs/<version> (another version's overview),
+// for each page with a Chinese translation (content/kits/dev-docs-zh.ts). The same page component
+// as /docs/<slug>; it reads the locale from the address.
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { DEV_DOCS_ZH_LOCALE, devDocsZh, DEV_DOCS_ZH_VERSIONS } from '@kition-websites/content/kits/dev-docs-zh'
+import { isOtherDocsVersion } from '@kition-websites/content/kits/dev-docs-versions'
+import DevLayout from '../../../layouts/DevLayout.astro'
+import Docs from '../../../components/pages/Docs'
+
+export function getStaticPaths() {
+  const locale = DEV_DOCS_ZH_LOCALE
+  return [
+    ...devDocsZh().filter((p) => p.slug !== 'overview').map((p) => ({ params: { locale, slug: p.slug } })),
+    ...DEV_DOCS_ZH_VERSIONS.filter(([v, pages]) => isOtherDocsVersion(v) && pages.some((p) => p.slug === 'overview')).map(([v]) => ({ params: { locale, slug: v } })),
+  ]
+}
+
+const { locale, slug } = Astro.params
+---
+<RoutePage layout={DevLayout} page={Docs} route={{ pathname: `/${locale}/docs/${slug}`, params: { slug } }} />

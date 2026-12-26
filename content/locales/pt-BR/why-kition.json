@@ -1,0 +1,82 @@
+{
+  "eyebrow": {
+    "source": "9e00a2379d28",
+    "text": "Por que o Kition"
+  },
+  "title": {
+    "source": "bebb0aca05b7",
+    "text": "Você e seu agente, no mesmo arquivo"
+  },
+  "subtitle": {
+    "source": "422856efa1c8",
+    "text": "O Kition são dezesseis editores profissionais, um para cada tipo de arquivo. Você, seu agente de IA e seu código trabalham no mesmo arquivo, com o mesmo motor e os mesmos comandos."
+  },
+  "sections.0.title": {
+    "source": "070da123ef87",
+    "text": "O mesmo arquivo, não uma cópia"
+  },
+  "sections.0.body": {
+    "source": "7a2ba0eea726",
+    "text": "Abra um arquivo `.docx`, `.xlsx`, `.pptx`, `.psd` ou `.dxf` e seu agente trabalha nesse arquivo. Não há nada para colar em um chat e remontar depois. Você continua editando, e o arquivo é salvo no próprio formato."
+  },
+  "sections.1.title": {
+    "source": "60215132b237",
+    "text": "O agente usa comandos de verdade"
+  },
+  "sections.1.body": {
+    "source": "a213cc19a73b",
+    "text": "Seu agente lê o próprio documento, não uma captura de tela: este parágrafo, aquela célula, esta camada. Depois executa os mesmos comandos dos menus do editor. Cada chamada é conferida antes de rodar. Se um passo de uma execução falha, a execução inteira é revertida."
+  },
+  "sections.2.title": {
+    "source": "42a7dc3f4554",
+    "text": "O kit confere o trabalho"
+  },
+  "sections.2.body": {
+    "source": "8158da8760e2",
+    "text": "Cada kit é um editor completo com seu próprio motor. Ele recalcula as fórmulas, diagrama as páginas e renderiza a imagem. Seu agente pode então perguntar o que está errado, como um texto que passa da caixa, e corrigir."
+  },
+  "sections.3.title": {
+    "source": "6a93d45962ec",
+    "text": "Você decide"
+  },
+  "sections.3.body": {
+    "source": "f22d48e2d21a",
+    "text": "Deixe o agente editar diretamente e veja cada alteração chegar. Ou escolha **Rascunho primeiro**, compare o rascunho com seu arquivo e mescle ou descarte. Só você pode mesclar. O desfazer dele e o seu ficam separados."
+  },
+  "sections.4.title": {
+    "source": "f9fb52d74e05",
+    "text": "O modelo e o agente são escolha sua"
+  },
+  "sections.4.body": {
+    "source": "449e7c7df11a",
+    "text": "Use o Kition Cloud, a chave do seu próprio provedor ou um agente que já está no seu computador, como Codex ou Claude Code. Os mesmos kits também funcionam no Claude Code, no Codex, no Cursor e em outros agentes, sem o app."
+  },
+  "sections.4.links.0": {
+    "source": "4118982cf0b2",
+    "text": "O Kition no seu agente"
+  },
+  "sections.5.title": {
+    "source": "858b6bfc17ef",
+    "text": "Os arquivos são seus"
+  },
+  "sections.5.body": {
+    "source": "afab4dd5156c",
+    "text": "Eles ficam em uma pasta que você escolhe, no próprio formato. Você pode editar sem conta. Se usar um modelo remoto, o provedor dele recebe seus prompts e pode receber conteúdo dos seus arquivos."
+  },
+  "sections.5.links.0": {
+    "source": "8f6fb4eb7f42",
+    "text": "Segurança"
+  },
+  "sections.6.title": {
+    "source": "859714b405c3",
+    "text": "Código aberto, sobre um protocolo aberto"
+  },
+  "sections.6.body": {
+    "source": "b074185ea121",
+    "text": "O app, os dezesseis kits e o Kition SDK são de código aberto sob Apache-2.0. Os agentes chegam aos kits pelo KHP, o Kit Harness Protocol, que qualquer pessoa pode implementar para outro agente ou outro tipo de arquivo."
+  },
+  "sections.6.links.0": {
+    "source": "8120c736ab14",
+    "text": "Como é construído"
+  }
+}

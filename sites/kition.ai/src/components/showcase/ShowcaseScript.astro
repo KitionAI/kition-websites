@@ -1,0 +1,12 @@
+---
+/**
+ * The showcase's one browser script (lib/showcase/showcase-page.ts), placed by ShowcaseLayout and by
+ * the embed pages. One component, so the build makes one entry file that holds the page script
+ * itself: an embed (one of six frames on kition.ai's home page) fetches it, the module preloader and
+ * the replay player, all three at once (lib/showcase/integration.mjs adds the preload links).
+ */
+---
+<script>
+  import { initShowcasePage } from '../../lib/showcase/showcase-page'
+  initShowcasePage()
+</script>

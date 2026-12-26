@@ -1,0 +1,39 @@
+{
+  "name": "kition.ai",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "kition.ai: the open pro suite for AI, its kits, docs, the free desktop app and the showcase of sample documents (read from a kition-showcase checkout).",
+  "scripts": {
+    "dev": "astro dev --port 4330",
+    "build": "astro build && KITION_SITE=ai KITION_DIST=dist kition-audit",
+    "preview": "astro preview --port 4330",
+    "typecheck": "astro check",
+    "parity": "kition-parity"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.9",
+    "@astrojs/rss": "^4.0.20",
+    "@kition-websites/content": "workspace:*",
+    "@kition-websites/seo": "workspace:*",
+    "@kition-websites/ui": "workspace:*",
+    "@kition/tessera": "0.1.0",
+    "astro": "^7.4.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "sharp": "0.35.6",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@kition-websites/checks": "workspace:*",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}

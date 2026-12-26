@@ -1,0 +1,134 @@
+{
+  "seo.title": {
+    "source": "dae44f920632",
+    "text": "Özellikler — Tek ücretsiz uygulamada 16 profesyonel kit ve bir yapay zekâ ajanı"
+  },
+  "seo.description": {
+    "source": "4e997e106611",
+    "text": "Belgeler, hesap tabloları, slaytlar, PDF, görseller, vektörler, sayfa düzenleri, arayüz tasarımları, video, hareketli grafik, CAD ve 3D için on altı kit; ve bunları gerçek komutlarla düzenleyen bir ajan. macOS, Windows ve Linux için ücretsiz. Kition Desktop {version}."
+  },
+  "eyebrow": {
+    "source": "9859710b0de9",
+    "text": "Özellikler · Kition Desktop {version}"
+  },
+  "title": {
+    "source": "816ce48739c4",
+    "text": "On altı kit. Tek ajan."
+  },
+  "lede": {
+    "source": "8543d981e3fb",
+    "text": "Her kit, tek bir dosya türü için profesyonel bir düzenleyicidir. Siz ve ajanınız aynı dosyada aynı komutlarla çalışırsınız."
+  },
+  "kitsTitle": {
+    "source": "de2f8ef67b84",
+    "text": "Kitler"
+  },
+  "showcase": {
+    "source": "b7545a065f87",
+    "text": "Her kitin neler ürettiğini vitrinde görün"
+  },
+  "agentTitle": {
+    "source": "750a4ad2a8e3",
+    "text": "Ajan"
+  },
+  "agentPoints.0.title": {
+    "source": "dcb2de7368ca",
+    "text": "Hedefli düzenlemeler"
+  },
+  "agentPoints.0.body": {
+    "source": "d4648b42223b",
+    "text": "Ajanınızdan bir formülü düzeltmesini, bir slayt başlığını ayarlamasını ya da bir katmanı taşımasını isteyin. Doğru nesneyi bulur ve kitin kendi motoruyla düzenler."
+  },
+  "agentPoints.1.title": {
+    "source": "77bb8510bc11",
+    "text": "Kendi işini kontrol eder"
+  },
+  "agentPoints.1.body": {
+    "source": "d46cb90a8b1c",
+    "text": "Ajan, düzenlenen dosyayı kite kontrol ettirebilir ve sonuçları sorunları düzeltmek için kullanabilir."
+  },
+  "agentPoints.2.title": {
+    "source": "f3153b440c85",
+    "text": "Doğrudan düzenle ya da önce taslak"
+  },
+  "agentPoints.2.body": {
+    "source": "1e6886a2ccdd",
+    "text": "Varsayılan olarak ajan açık belgeyi düzenler ve siz düzenlemelerini geri alabilirsiniz. Karşılaştırıp birleştirmek ya da atmak için “Draft first” (önce taslak) seçeneğini seçin."
+  },
+  "agentPoints.3.title": {
+    "source": "288d36fe6e99",
+    "text": "Nelerin değiştiğinin listesi"
+  },
+  "agentPoints.3.body": {
+    "source": "176fc280bf9a",
+    "text": "Her tur, değiştirdiği belgelerle biter. Bir değişikliğe gidin, öncesini ve sonrasını karşılaştırın ya da turu geri alın."
+  },
+  "agentPoints.4.title": {
+    "source": "65dbdc6a480a",
+    "text": "Sizin modeliniz ya da bizimki"
+  },
+  "agentPoints.4.body": {
+    "source": "714dbab2c52b",
+    "text": "Kition Cloud kredilerini kullanın ya da kendi sağlayıcınızı bağlayın. Sağlayıcınız kullanım için ücret alabilir."
+  },
+  "agentPoints.5.title": {
+    "source": "3e14b1a10bb3",
+    "text": "Bilgisayarınızdaki ajanlar"
+  },
+  "agentPoints.5.body": {
+    "source": "2200e3e6eeef",
+    "text": "Uygulamada Kition'ın kendi ajanı yerine Codex, Claude Code, Gemini ya da Grok kullanın. Her biri kendi oturumunu ve modelini korur."
+  },
+  "filesTitle": {
+    "source": "a2b8baaa846d",
+    "text": "Dosyalarınız"
+  },
+  "filesPoints.0.title": {
+    "source": "a9e66c967abf",
+    "text": "Kendi klasörünüzde"
+  },
+  "filesPoints.0.body": {
+    "source": "6059ef422467",
+    "text": "Dosyalar seçtiğiniz klasörde, kendi biçiminde kalır. Hesap olmadan düzenleyebilirsiniz."
+  },
+  "filesPoints.1.title": {
+    "source": "a6df11e706c5",
+    "text": "Sürüm geçmişi"
+  },
+  "filesPoints.1.body": {
+    "source": "9eea196989cf",
+    "text": "Kition, siz kaydettiğinizde ve bir ajan düzenleme yaptıktan sonra bir sürüm saklar. Güncel belgeyle karşılaştırın ya da geri yükleyin."
+  },
+  "filesPoints.2.title": {
+    "source": "355f79f29d7d",
+    "text": "Yorumlar"
+  },
+  "filesPoints.2.body": {
+    "source": "1dda15f53747",
+    "text": "Bir belgeye yorum yazın, yanıtlayın ve çözüldü olarak işaretleyin. Kitlerin çoğunda ajanınız yorumları okuyup yanıtlayabilir."
+  },
+  "elsewhereTitle": {
+    "source": "e37f34cb5a72",
+    "text": "Ajanınızda da"
+  },
+  "elsewhereAgent": {
+    "source": "90c851bfa54c",
+    "text": "Aynı kitler Claude Code, Codex, Cursor ve DeepSeek Harness'ta çalışır: <code>kition</code> komutunu bir kez kurun ve ajanınıza ekleyin. Hiçbir Kition uygulamasının çalışması gerekmez."
+  },
+  "elsewhereAgentCta": {
+    "source": "d9b036b2566e",
+    "text": "Ajanınızı kurun"
+  },
+  "elsewhereSdk": {
+    "source": "2d97e33a79bf",
+    "text": "Bir ürün mü geliştiriyorsunuz? Açık kaynaklı Kition SDK ile düzenleyicileri gömün, aynı dosyaları bir sunucuda betiklerle işleyin ya da kit araçları üzerine bir ajan kurun."
+  },
+  "moreTitle": {
+    "source": "dac837e8a1c5",
+    "text": "Uygulamada"
+  },
+  "guides": {
+    "source": "7183ba736668",
+    "text": "Her kit ve ayar için kılavuzlar"
+  }
+}

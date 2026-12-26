@@ -1,0 +1,55 @@
+---
+// The home page in a language (pages/index.astro, pages/[locale]/index.astro; docs/i18n.md): its static sections (components/pages/Home.tsx) and, in their slots, the parts that
+// run in the browser. Above the fold or needed at once: the hero (its rolling verb), the download
+// finale (it waits below the fold for its entrance) and the sticky download bar. The other
+// animated sections hydrate when the browser is idle, so each is ready before it scrolls into
+// view; the newsletter form when it is visible. The kit windows carry their pictures (the first
+// sample each kit's embed plays), read from the showcase; `astro dev` without a kition-showcase
+// checkout shows their placeholders instead.
+import AiLayout from '../../layouts/AiLayout.astro'
+import RevealScript from '../RevealScript.astro'
+import CopyCommandScript from '@kition-websites/ui/chrome/CopyCommandScript.astro'
+import { NewsletterForm } from '@kition-websites/ui/islands/NewsletterForm'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import Home, { homeIslandProps } from '../pages/Home'
+import { Hero } from '../landing/Hero'
+import { KIT_WINDOW_IDS, KitWindows } from '../landing/KitWindows'
+import { kitWindowPosters } from '../../lib/showcase/kit-windows'
+import { KitFan } from '../landing/KitFan'
+import { AgentDemo } from '../landing/AgentDemo'
+import { Counter } from '../landing/Counter'
+import { KhpSection } from '../landing/KhpSection'
+import { DownloadFinale } from '../landing/DownloadFinale'
+import { UniverseSection } from '../landing/UniverseSection'
+import { StickyDownloadBar } from '../landing/StickyDownloadBar'
+
+import { localePath } from '@kition-websites/content/locales/locales'
+import { copyFor } from '@kition-websites/ui/i18n/server'
+
+interface Props {
+  locale: string
+}
+const { locale } = Astro.props
+const route = { pathname: localePath(locale, '/') }
+const p = homeIslandProps(locale)
+const posters = import.meta.env.DEV ? await kitWindowPosters(KIT_WINDOW_IDS).catch(() => ({})) : await kitWindowPosters(KIT_WINDOW_IDS)
+---
+<AiLayout seo={pageSeo(Home, route)}>
+  <Routed page={Home} route={route}>
+    <Hero slot="hero" client:load {...p.hero} />
+    <KitWindows slot="windows" client:idle posters={posters} {...p.windows} />
+    <KitFan slot="fan" client:idle {...p.fan} />
+    <AgentDemo slot="agentDemo" client:idle {...p.agentDemo} />
+    <Counter slot="counter" client:idle {...p.counter} />
+    <KhpSection slot="khp" client:idle {...p.khp} />
+    <DownloadFinale slot="finale" client:load {...p.finale} />
+    <NewsletterForm slot="newsletter" client:visible placement="home-close" anchor copy={copyFor('newsletter', locale)} />
+    <UniverseSection slot="universe" client:idle {...p.universe} />
+    <StickyDownloadBar slot="stickyBar" client:load {...p.sticky} />
+  </Routed>
+  <Fragment slot="scripts">
+    <RevealScript />
+    <CopyCommandScript />
+  </Fragment>
+</AiLayout>

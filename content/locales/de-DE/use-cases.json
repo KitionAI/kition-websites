@@ -1,0 +1,178 @@
+{
+  "seo.title": {
+    "source": "d1f96264a1b3",
+    "text": "Anwendungsfälle: echte Arbeit, die Ihr KI-Agent erledigen kann, nach Kit — Kition"
+  },
+  "seo.description": {
+    "source": "f32829f0aad4",
+    "text": "Vollständige Kition-Abläufe für Motion Graphics, Videoschnitt, Fotoretusche, Vektorgrafik, Seitenlayout und Präsentationen, dazu Recherche, Dokumentenprüfung, Datenextraktion und Berichte."
+  },
+  "eyebrow": {
+    "source": "ff27a991e855",
+    "text": "Anwendungsfälle"
+  },
+  "title": {
+    "source": "88066711220b",
+    "text": "Echte Arbeit, die Ihr Agent von Anfang bis Ende erledigen kann."
+  },
+  "lede": {
+    "source": "2405e392e8a3",
+    "text": "Vollständige Abläufe über die sechzehn Kits: Motion Graphics, Video, Foto, Vektorgrafik, Layout und Präsentationen, dazu Recherche, Dokumentenprüfung, Datenextraktion und Berichte. Jeder beginnt mit echten Dateien und endet mit einem Ergebnis, das Sie prüfen."
+  },
+  "download": {
+    "source": "8bcac586edb6",
+    "text": "Kition herunterladen"
+  },
+  "inAgent": {
+    "source": "6e77ff221fb2",
+    "text": "In Ihrem Agenten nutzen"
+  },
+  "scenarios": {
+    "source": "899db2a5d559",
+    "text": "Vollständige Szenarien lesen"
+  },
+  "realPill": {
+    "source": "50da7683b196",
+    "text": "Echte Abläufe"
+  },
+  "realTitle": {
+    "source": "df0b042a0e00",
+    "text": "Beginnen Sie mit dem <span>Ergebnis</span>, nicht mit einem leeren Prompt."
+  },
+  "realLede": {
+    "source": "7f5baad5b0e8",
+    "text": "Das sind keine Versprechen nach Berufsrolle. Jeder Anwendungsfall beginnt mit echten Eingaben, erzeugt ein konkretes Ergebnis und hinterlässt die Arbeit in einer Form, die ein Mensch prüfen, korrigieren und erneut ausführen kann."
+  },
+  "byKit": {
+    "source": "1f341ed459b8",
+    "text": "Anwendungsfälle nach Kit"
+  },
+  "kitTitle": {
+    "source": "44276e207ce2",
+    "text": "Anwendungsfälle für {kit}"
+  },
+  "kitAll": {
+    "source": "e498e6f2383a",
+    "text": "Alle Anwendungsfälle für {kit}"
+  },
+  "patternPill": {
+    "source": "1b0b8cd719ea",
+    "text": "Das wiederverwendbare Muster"
+  },
+  "patternTitle": {
+    "source": "6de4048ad5db",
+    "text": "Eine Arbeitsweise für ganz verschiedene Aufgaben."
+  },
+  "patternLede": {
+    "source": "094a82fa4014",
+    "text": "Kition ist die Arbeitsschicht zwischen einem Agenten und den alltäglichen Objekten, in denen Menschen Entscheidungen, Daten, Freigaben und wiederholbare Abläufe festhalten."
+  },
+  "pattern.0.title": {
+    "source": "24bd0c9d430f",
+    "text": "Mit vertrauten Arbeitsobjekten beginnen"
+  },
+  "pattern.0.body": {
+    "source": "677ef3602abb",
+    "text": "Die Quelle ist ein Dokument, eine Tabelle, ein Anhang oder ein sichtbarer Ablauf — kein Kontext, der in einem Prompt versteckt ist."
+  },
+  "pattern.1.title": {
+    "source": "5e70927892a1",
+    "text": "Den Agenten im Kontext handeln lassen"
+  },
+  "pattern.1.body": {
+    "source": "1d58d6537e3b",
+    "text": "Der Agent kann dieselben Projektobjekte lesen und aktualisieren, die Sie schon nutzen, einschließlich Webrecherche und strukturierter Datensätze."
+  },
+  "pattern.2.title": {
+    "source": "a61333610647",
+    "text": "Das tatsächliche Ergebnis prüfen"
+  },
+  "pattern.2.body": {
+    "source": "869fcc5a048a",
+    "text": "Prüfen Sie Entwürfe des Agenten, erzeugte Felder, Quellanhänge, Tool-Aufrufe und Workflow-Durchläufe, bevor die Arbeit weitergeht."
+  },
+  "pattern.3.title": {
+    "source": "1b7f151923a5",
+    "text": "Geprüfte Arbeit zu einem Ablauf machen"
+  },
+  "pattern.3.body": {
+    "source": "d95659af3c72",
+    "text": "Behalten Sie Schema, Prompts, Referenzen und Freigabestatus, damit der nächste Lauf mit einem funktionierenden System beginnt statt mit einem leeren Chat."
+  },
+  "guideTitle": {
+    "source": "687665d8f1bc",
+    "text": "Wählen Sie eine praktische Einstiegsanleitung"
+  },
+  "guideLede": {
+    "source": "106463e22c08",
+    "text": "Ein Kition-Anwendungsfall verbindet eine echte Eingabe mit einem überprüfbaren Ergebnis. Beginnen Sie mit einem typischen Element und erweitern Sie den Ablauf, wenn Sie seine Prüfpunkte kennen. Aktualisiert am <date/>."
+  },
+  "caption": {
+    "source": "4305bfd14f44",
+    "text": "Eingaben und prüfbare Ergebnisse"
+  },
+  "headers.0": {
+    "source": "4bc74b21357c",
+    "text": "Aufgabe"
+  },
+  "headers.1": {
+    "source": "36ecb4f86691",
+    "text": "Eingabe"
+  },
+  "headers.2": {
+    "source": "b2439bcb8dee",
+    "text": "Ergebnis"
+  },
+  "rows.0.0": {
+    "source": "c18296ad4fc0",
+    "text": "Recherchebericht"
+  },
+  "rows.0.1": {
+    "source": "0360bbd64918",
+    "text": "Eine Frage und Quellmaterial"
+  },
+  "rows.0.2": {
+    "source": "e0960e97d64c",
+    "text": "Ein Bericht mit Quellenangaben und eine Belegtabelle"
+  },
+  "rows.1.0": {
+    "source": "6d01bc65dfaf",
+    "text": "Kampagnenprüfung"
+  },
+  "rows.1.1": {
+    "source": "9cb1ba171ead",
+    "text": "Briefings und Bildvorschläge"
+  },
+  "rows.1.2": {
+    "source": "f5e198e8be46",
+    "text": "Eine Warteschlange freigegebener Assets"
+  },
+  "rows.2.0": {
+    "source": "5360d6b301ec",
+    "text": "Projektübergabe"
+  },
+  "rows.2.1": {
+    "source": "3cf552fc4055",
+    "text": "Bearbeitbare Quellen und Assets"
+  },
+  "rows.2.2": {
+    "source": "0c1f05009aa5",
+    "text": "Ein geprüftes Lieferpaket"
+  },
+  "links.0": {
+    "source": "5a4e9a26304c",
+    "text": "Eine Belegtabelle für Recherche anlegen"
+  },
+  "links.1": {
+    "source": "c8c7511418a6",
+    "text": "Eine Prüfwarteschlange für Kampagnen erstellen"
+  },
+  "links.2": {
+    "source": "288d307ed3ee",
+    "text": "Eine Projektübergabe vorbereiten"
+  },
+  "see": {
+    "source": "0a0abbea53f2",
+    "text": "Anwendungsfall ansehen"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "feature": {
+    "source": "3d377ae910dc",
+    "text": "Tính năng"
+  },
+  "yes": {
+    "source": "85a39ab345d6",
+    "text": "Có"
+  },
+  "no": {
+    "source": "1ea442a134b2",
+    "text": "Không"
+  },
+  "partial": {
+    "source": "a4d50fb85403",
+    "text": "Một phần"
+  },
+  "asOf": {
+    "source": "cf9190d4b140",
+    "text": "Tính đến {asOf}, theo các trang công khai:"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "asOf": {
+    "source": "5061e77e507d",
+    "text": "2026년 11월"
+  },
+  "connections.note": {
+    "source": "0f7c956b1408",
+    "text": "Kition One은 동시 연결 기준으로, 다른 제품은 사용자 1인 기준으로 가격이 매겨집니다. 비교를 위해 팀원 4명당 동시 연결 1개로 추정했습니다. {examples}. 처음 {free}개의 동시 연결은 무료이며, 그 뒤로는 하나에 연 {price}입니다. 이 예시는 실시간 읽기가 포함된 허용량 안에 머문다고 가정합니다."
+  },
+  "connections.example": {
+    "source": "2d125af55513",
+    "text": "{people}명이면 연결 {connections}개"
+  },
+  "connections.separator": {
+    "source": "0a07f6594619",
+    "text": ", "
+  },
+  "stacks": {
+    "source": "e56594f1ab0e",
+    "text": "Google Workspace와 Lark에는 One에 없는 이메일, 채팅, 화상 회의도 포함됩니다. One의 가격은 소프트웨어 가격이며, One이 실행되는 서버는 직접 운영합니다."
+  },
+  "sources.notion": {
+    "source": "870c1dfe33d3",
+    "text": "Notion 요금"
+  },
+  "sources.lark": {
+    "source": "807c435dbfef",
+    "text": "Lark 플랜"
+  },
+  "sources.larkPrivate": {
+    "source": "d5cca25f28da",
+    "text": "Lark 셀프 호스팅 안내"
+  },
+  "sources.confluence": {
+    "source": "fb7164441801",
+    "text": "Confluence 요금"
+  },
+  "sources.confluenceDc": {
+    "source": "fafd38a7dc36",
+    "text": "Atlassian Data Center 지원 종료"
+  },
+  "sources.google": {
+    "source": "f60035782938",
+    "text": "Google Workspace 요금"
+  }
+}

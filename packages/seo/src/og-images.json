@@ -1,0 +1,2484 @@
+{
+  "packages/seo/assets/public/og/default.png": {
+    "site": "ai",
+    "url": "/og/default.png",
+    "pages": [
+      "/",
+      "every kition.ai page without a card of its own"
+    ],
+    "h1": {
+      "/": "The open pro suite for AI."
+    },
+    "sub": "16 professional editors, one for each kind of file.",
+    "alt": "Kition: the open pro suite for AI. 16 professional editors, with a picture each kit made",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "The open pro suite for **AI.**",
+        "size": "xl",
+        "sub": "16 professional editors, one for each kind of file.",
+        "facts": [
+          "**MCP** tools to inspect, edit and check files",
+          "With a window or headless",
+          "**Free** for macOS, Windows and Linux  ·  kition.ai"
+        ],
+        "visual": {
+          "type": "grid",
+          "tiles": [
+            {
+              "name": "Note",
+              "color": "#8b7cf0",
+              "sample": "note/lakeside-camping-checklist"
+            },
+            {
+              "name": "Table",
+              "color": "#3fd1bf",
+              "sample": "table/b2b-sales-pipeline"
+            },
+            {
+              "name": "Board",
+              "color": "#ffd04d",
+              "sample": "board/cafe-launch-mind-map"
+            },
+            {
+              "name": "Doc",
+              "color": "#6b9bff",
+              "sample": "doc/project-proposal"
+            },
+            {
+              "name": "Sheet",
+              "color": "#4fd17b",
+              "sample": "sheet/cafe-chain-quarterly-rollup"
+            },
+            {
+              "name": "Slide",
+              "color": "#ff9a55",
+              "sample": "slide/seed-pitch-slides"
+            },
+            {
+              "name": "PDF",
+              "color": "#ff7a6b",
+              "sample": "pdf/swim-club-registration-form"
+            },
+            {
+              "name": "HTML",
+              "color": "#ff986b",
+              "sample": "html/help-centre-tabs-accordion"
+            },
+            {
+              "name": "Photo",
+              "color": "#4ccbf0",
+              "sample": "photo/material-texture-swatches"
+            },
+            {
+              "name": "Vector",
+              "color": "#a6d64a",
+              "sample": "vector/weather-icon-set"
+            },
+            {
+              "name": "Layout",
+              "color": "#f57bbd",
+              "sample": "layout/community-garden-trifold"
+            },
+            {
+              "name": "Design",
+              "color": "#02da96",
+              "sample": "design/sales-analytics-dashboard"
+            },
+            {
+              "name": "Film",
+              "color": "#a3a7b8",
+              "sample": "film/music-ducking-under-dialogue"
+            },
+            {
+              "name": "Motion",
+              "color": "#d27cf0",
+              "sample": "motion/solar-output-bar-chart"
+            },
+            {
+              "name": "CAD",
+              "color": "#8eabc8",
+              "sample": "cad/house-lighting-circuit-schematic"
+            },
+            {
+              "name": "Scene",
+              "color": "#e3a46b",
+              "sample": "scene/isometric-study-room"
+            }
+          ]
+        }
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/public/og/download.png": {
+    "site": "ai",
+    "url": "/og/download.png",
+    "pages": [
+      "/download"
+    ],
+    "h1": {
+      "/download": "Download Kition Desktop"
+    },
+    "sub": "The open pro suite for AI: 16 professional kits and an agent in one free desktop app, for macOS, Windows and Linux.",
+    "alt": "Download Kition Desktop: macOS, Apple silicon (M1 and later); macOS, Intel processor; Windows, x64; Linux, x64",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "eyebrow": "kition.ai/download",
+        "headline": "Download Kition **Desktop**",
+        "size": "xl",
+        "sub": "The open pro suite for AI: 16 professional kits and an agent in one free desktop app, for macOS, Windows and Linux.",
+        "facts": [
+          "The latest release  ·  **free**"
+        ],
+        "visual": {
+          "type": "platforms",
+          "version": "KITION DESKTOP",
+          "items": [
+            "macOS, Apple silicon (M1 and later)",
+            "macOS, Intel processor",
+            "Windows, x64",
+            "Linux, x64"
+          ]
+        }
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/public/og/blog.png": {
+    "site": "ai",
+    "url": "/og/blog.png",
+    "pages": [
+      "/blog",
+      "/blog/<n>",
+      "/blog/type/<type>"
+    ],
+    "h1": {
+      "/blog": "Kition Blog"
+    },
+    "sub": "Field guides, troubleshooting checklists and tours of Kition Desktop, newest first.",
+    "alt": "Kition Blog: field guides, troubleshooting checklists and tours of Kition Desktop",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "eyebrow": "kition.ai/blog",
+        "headline": "Kition **Blog**",
+        "size": "xl",
+        "sub": "Field guides, troubleshooting checklists and tours of Kition Desktop, newest first.",
+        "strip": [
+          "#8b7cf0",
+          "#3fd1bf",
+          "#ffd04d",
+          "#6b9bff",
+          "#4fd17b",
+          "#ff9a55",
+          "#ff7a6b",
+          "#ff986b",
+          "#4ccbf0",
+          "#a6d64a",
+          "#f57bbd",
+          "#02da96",
+          "#a3a7b8",
+          "#d27cf0",
+          "#8eabc8",
+          "#e3a46b"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/public/og/khp.png": {
+    "site": "ai",
+    "url": "/og/khp.png",
+    "pages": [
+      "/khp"
+    ],
+    "h1": {
+      "/khp": "Kit Harness Protocol"
+    },
+    "sub": "The open protocol for AI to use professional software.",
+    "alt": "KHP, the Kit Harness Protocol: observe, act, execute, verify, recover",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "eyebrow": "KHP",
+        "headline": "Kit Harness **Protocol**",
+        "size": "xl",
+        "sub": "The open protocol for AI to use professional software.",
+        "facts": [
+          "Every kit is an **MCP server** that follows KHP"
+        ],
+        "visual": {
+          "type": "list",
+          "items": [
+            {
+              "label": "01",
+              "text": "observe"
+            },
+            {
+              "label": "02",
+              "text": "act"
+            },
+            {
+              "label": "03",
+              "text": "execute"
+            },
+            {
+              "label": "04",
+              "text": "verify"
+            },
+            {
+              "label": "05",
+              "text": "recover"
+            }
+          ]
+        }
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/public/og/pricing.png": {
+    "site": "ai",
+    "url": "/og/pricing.png",
+    "pages": [
+      "/pricing"
+    ],
+    "h1": {
+      "/pricing": "The desktop app is free. Rent compute when you need it."
+    },
+    "sub": "Every kit runs in Kition Desktop, which is free. For hosted AI, you rent compute by the month.",
+    "alt": "Kition pricing: the desktop app is free; rent compute when you need it",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "eyebrow": "kition.ai/pricing",
+        "headline": "The desktop app is **free.** Rent compute when you need it.",
+        "size": "l",
+        "sub": "Every kit runs in Kition Desktop, which is free. For hosted AI, you rent compute by the month.",
+        "strip": [
+          "#8b7cf0",
+          "#3fd1bf",
+          "#ffd04d",
+          "#6b9bff",
+          "#4fd17b",
+          "#ff9a55",
+          "#ff7a6b",
+          "#ff986b",
+          "#4ccbf0",
+          "#a6d64a",
+          "#f57bbd",
+          "#02da96",
+          "#a3a7b8",
+          "#d27cf0",
+          "#8eabc8",
+          "#e3a46b"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/public/og/blueprint.png": {
+    "site": "ai",
+    "url": "/og/blueprint.png",
+    "pages": [
+      "/blueprint",
+      "/blueprint/<page>",
+      "/zh-CN/blueprint and its pages"
+    ],
+    "h1": {
+      "/blueprint": "A new paradigm"
+    },
+    "sub": "Seven principles for professional software in the AI era, and how Kition is built on them.",
+    "alt": "The Kition blueprint: Seven principles for professional software in the AI era, and how Kition is built on them.",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "eyebrow": "Kition blueprint",
+        "headline": "A new **paradigm**",
+        "size": "xl",
+        "sub": "Seven principles for professional software in the AI era, and how Kition is built on them.",
+        "visual": {
+          "type": "list",
+          "items": [
+            {
+              "label": "01",
+              "text": "Files need a workspace"
+            },
+            {
+              "label": "02",
+              "text": "AI does, people decide"
+            },
+            {
+              "label": "03",
+              "text": "One engine, shared by people and AI"
+            },
+            {
+              "label": "04",
+              "text": "Your files are yours"
+            },
+            {
+              "label": "05",
+              "text": "One architecture for every tool"
+            },
+            {
+              "label": "06",
+              "text": "Free software; pay for compute and collaboration"
+            },
+            {
+              "label": "07",
+              "text": "Open"
+            }
+          ]
+        }
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/og.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/og.<hash>.jpg",
+    "pages": [
+      "/showcase",
+      "kit pages without a card of their own"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Kition Showcase: 366 sample documents built by the kits' own commands, with one of each kit",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "Showcase",
+        "eyebrow": "kition.ai/showcase",
+        "headline": "366 sample documents built by the kits' own **commands.**",
+        "size": "l",
+        "sub": "Explore the build steps, download the files and watch selected samples play back.",
+        "visual": {
+          "type": "grid",
+          "tiles": [
+            {
+              "name": "Note",
+              "color": "#8b7cf0",
+              "sample": "note/lakeside-camping-checklist"
+            },
+            {
+              "name": "Table",
+              "color": "#3fd1bf",
+              "sample": "table/b2b-sales-pipeline"
+            },
+            {
+              "name": "Board",
+              "color": "#ffd04d",
+              "sample": "board/cafe-launch-mind-map"
+            },
+            {
+              "name": "Doc",
+              "color": "#6b9bff",
+              "sample": "doc/project-proposal"
+            },
+            {
+              "name": "Sheet",
+              "color": "#4fd17b",
+              "sample": "sheet/cafe-chain-quarterly-rollup"
+            },
+            {
+              "name": "Slide",
+              "color": "#ff9a55",
+              "sample": "slide/seed-pitch-slides"
+            },
+            {
+              "name": "PDF",
+              "color": "#ff7a6b",
+              "sample": "pdf/swim-club-registration-form"
+            },
+            {
+              "name": "HTML",
+              "color": "#ff986b",
+              "sample": "html/help-centre-tabs-accordion"
+            },
+            {
+              "name": "Photo",
+              "color": "#4ccbf0",
+              "sample": "photo/material-texture-swatches"
+            },
+            {
+              "name": "Vector",
+              "color": "#a6d64a",
+              "sample": "vector/weather-icon-set"
+            },
+            {
+              "name": "Layout",
+              "color": "#f57bbd",
+              "sample": "layout/community-garden-trifold"
+            },
+            {
+              "name": "Design",
+              "color": "#02da96",
+              "sample": "design/sales-analytics-dashboard"
+            },
+            {
+              "name": "Film",
+              "color": "#a3a7b8",
+              "sample": "film/music-ducking-under-dialogue"
+            },
+            {
+              "name": "Motion",
+              "color": "#d27cf0",
+              "sample": "motion/solar-output-bar-chart"
+            },
+            {
+              "name": "CAD",
+              "color": "#8eabc8",
+              "sample": "cad/house-lighting-circuit-schematic"
+            },
+            {
+              "name": "Scene",
+              "color": "#e3a46b",
+              "sample": "scene/isometric-study-room"
+            }
+          ]
+        }
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/developer.kition.ai/public/og/dev-home.png": {
+    "site": "dev",
+    "url": "/og/dev-home.png",
+    "pages": [
+      "/",
+      "/embed",
+      "/viewer",
+      "/url",
+      "/headless",
+      "/agents",
+      "/kiv",
+      "/collaboration"
+    ],
+    "h1": {
+      "/": "Real editors in your app. The same files for your AI agents."
+    },
+    "sub": "Embed a kit’s editor in your page with one npm package or by a signed iframe link, script the same files in Node or headless, and let agents edit them over MCP: one engine per kit, free, no key.",
+    "alt": "Kition SDK: real editors in your app, the same files for your AI agents",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "for Developers",
+        "eyebrow": "Kition SDK",
+        "headline": "Real editors in your app. The same files for your **AI agents.**",
+        "size": "m",
+        "sub": "Embed a kit’s editor in your page with one npm package or by a signed iframe link, script the same files in Node or headless, and let agents edit them over MCP: one engine per kit, free, no key.",
+        "facts": [
+          "npm i **@kition/sdk**"
+        ],
+        "visual": {
+          "type": "grid",
+          "tiles": [
+            {
+              "name": "Note",
+              "color": "#8b7cf0",
+              "sample": "note/lakeside-camping-checklist"
+            },
+            {
+              "name": "Table",
+              "color": "#3fd1bf",
+              "sample": "table/b2b-sales-pipeline"
+            },
+            {
+              "name": "Board",
+              "color": "#ffd04d",
+              "sample": "board/cafe-launch-mind-map"
+            },
+            {
+              "name": "Doc",
+              "color": "#6b9bff",
+              "sample": "doc/project-proposal"
+            },
+            {
+              "name": "Sheet",
+              "color": "#4fd17b",
+              "sample": "sheet/cafe-chain-quarterly-rollup"
+            },
+            {
+              "name": "Slide",
+              "color": "#ff9a55",
+              "sample": "slide/seed-pitch-slides"
+            },
+            {
+              "name": "PDF",
+              "color": "#ff7a6b",
+              "sample": "pdf/swim-club-registration-form"
+            },
+            {
+              "name": "HTML",
+              "color": "#ff986b",
+              "sample": "html/help-centre-tabs-accordion"
+            },
+            {
+              "name": "Photo",
+              "color": "#4ccbf0",
+              "sample": "photo/material-texture-swatches"
+            },
+            {
+              "name": "Vector",
+              "color": "#a6d64a",
+              "sample": "vector/weather-icon-set"
+            },
+            {
+              "name": "Layout",
+              "color": "#f57bbd",
+              "sample": "layout/community-garden-trifold"
+            },
+            {
+              "name": "Design",
+              "color": "#02da96",
+              "sample": "design/sales-analytics-dashboard"
+            },
+            {
+              "name": "Film",
+              "color": "#a3a7b8",
+              "sample": "film/music-ducking-under-dialogue"
+            },
+            {
+              "name": "Motion",
+              "color": "#d27cf0",
+              "sample": "motion/solar-output-bar-chart"
+            },
+            {
+              "name": "CAD",
+              "color": "#8eabc8",
+              "sample": "cad/house-lighting-circuit-schematic"
+            },
+            {
+              "name": "Scene",
+              "color": "#e3a46b",
+              "sample": "scene/isometric-study-room"
+            }
+          ]
+        }
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/developer.kition.ai/public/og/dev-docs.png": {
+    "site": "dev",
+    "url": "/og/dev-docs.png",
+    "pages": [
+      "/docs and every guide",
+      "/docs/kits and the command reference",
+      "/skills and every skill"
+    ],
+    "h1": {
+      "/docs": "Kition SDK developer docs"
+    },
+    "sub": "The Kition SDK puts real editors for docx, xlsx, pptx, PDF, PSD and more in your product: embed them, script them, run them headless, or hand them to an AI agent.",
+    "alt": "Kition SDK developer docs: embed, script, headless, agents and co-editing",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "for Developers",
+        "eyebrow": "developer.kition.ai/docs",
+        "headline": "Kition SDK developer **docs**",
+        "size": "xl",
+        "sub": "The Kition SDK puts real editors for docx, xlsx, pptx, PDF, PSD and more in your product: embed them, script them, run them headless, or hand them to an AI agent.",
+        "strip": [
+          "#8b7cf0",
+          "#3fd1bf",
+          "#ffd04d",
+          "#6b9bff",
+          "#4fd17b",
+          "#ff9a55",
+          "#ff7a6b",
+          "#ff986b",
+          "#4ccbf0",
+          "#a6d64a",
+          "#f57bbd",
+          "#02da96",
+          "#a3a7b8",
+          "#d27cf0",
+          "#8eabc8",
+          "#e3a46b"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/developer.kition.ai/public/og/dev-playground.png": {
+    "site": "dev",
+    "url": "/og/dev-playground.png",
+    "pages": [
+      "/playground"
+    ],
+    "h1": {
+      "/playground": "The real editors, live"
+    },
+    "sub": "Pick a kit, open a sample or your own file, edit it and download the result.",
+    "alt": "Kition SDK playground: the real editors, live: Sheet, Slide, Doc, Photo, Note",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "for Developers",
+        "eyebrow": "developer.kition.ai/playground",
+        "headline": "The real editors, **live**",
+        "size": "xl",
+        "sub": "Pick a kit, open a sample or your own file, edit it and download the result.",
+        "visual": {
+          "type": "grid",
+          "columns": 2,
+          "tiles": [
+            {
+              "name": "Sheet",
+              "color": "#4fd17b",
+              "sample": "sheet/household-budget"
+            },
+            {
+              "name": "Slide",
+              "color": "#ff9a55",
+              "sample": "slide/quarterly-review"
+            },
+            {
+              "name": "Doc",
+              "color": "#6b9bff",
+              "sample": "doc/project-proposal"
+            },
+            {
+              "name": "Photo",
+              "color": "#4ccbf0",
+              "sample": "photo/autumn-sale-poster"
+            },
+            {
+              "name": "Note",
+              "color": "#8b7cf0",
+              "sample": "note/weekly-team-sync"
+            },
+            {
+              "name": "Open your own file",
+              "color": "#8a76ff",
+              "text": "Up to 20 MB · stays in your browser"
+            }
+          ]
+        }
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/developer.kition.ai/public/og/dev-pricing.png": {
+    "site": "dev",
+    "url": "/og/dev-pricing.png",
+    "pages": [
+      "/pricing"
+    ],
+    "h1": {
+      "/pricing": "Kits are free."
+    },
+    "sub": "Every use of the Kition SDK is free, in development and in production, and needs no key.",
+    "alt": "Kition SDK pricing: kits are free, with no key",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "for Developers",
+        "eyebrow": "developer.kition.ai/pricing",
+        "headline": "Kits are **free.**",
+        "size": "xl",
+        "sub": "Every use of the Kition SDK is free, in development and in production, and needs no key.",
+        "facts": [
+          "Real-time co-editing is part of **Kition One**"
+        ],
+        "strip": [
+          "#8b7cf0",
+          "#3fd1bf",
+          "#ffd04d",
+          "#6b9bff",
+          "#4fd17b",
+          "#ff9a55",
+          "#ff7a6b",
+          "#ff986b",
+          "#4ccbf0",
+          "#a6d64a",
+          "#f57bbd",
+          "#02da96",
+          "#a3a7b8",
+          "#d27cf0",
+          "#8eabc8",
+          "#e3a46b"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-home.png": {
+    "site": "one",
+    "url": "/og/one-home.png",
+    "pages": [
+      "/",
+      "/demo",
+      "/partners"
+    ],
+    "h1": {
+      "/": "The team workspace you own"
+    },
+    "sub": "Docs, Wiki, Inbox and AI in one workspace on your own servers.",
+    "alt": "Kition One: the team workspace you own, free for up to 10 concurrent connections",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "one.kition.ai",
+        "headline": "The team workspace **you own**",
+        "size": "xl",
+        "sub": "Docs, Wiki, Inbox and AI in one workspace on your own servers.",
+        "facts": [
+          "**Free** for up to 10 concurrent connections"
+        ],
+        "strip": [
+          "#8b7cf0",
+          "#3fd1bf",
+          "#ffd04d",
+          "#6b9bff",
+          "#4fd17b",
+          "#ff9a55",
+          "#ff7a6b",
+          "#ff986b",
+          "#4ccbf0",
+          "#a6d64a",
+          "#f57bbd",
+          "#02da96",
+          "#a3a7b8",
+          "#d27cf0",
+          "#8eabc8",
+          "#e3a46b"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-product-docs.png": {
+    "site": "one",
+    "url": "/og/one-product-docs.png",
+    "pages": [
+      "/product/docs"
+    ],
+    "h1": {
+      "/product/docs": "Every file, in folders your team shares"
+    },
+    "sub": "Docs is where the team’s files live: personal and team spaces, folders, permissions and share links. Word, Excel and PowerPoint files, PDFs, notes, design, video and CAD files sit side by side, and each one opens in its own editor, in a new browser tab.",
+    "alt": "Kition One Docs: Every file, in folders your team shares",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "Kition One · Docs",
+        "eyebrowColor": "#6b9bff",
+        "headline": "Every file, in folders your team shares",
+        "size": "xl",
+        "sub": "Docs is where the team’s files live: personal and team spaces, folders, permissions and share links. Word, Excel and PowerPoint files, PDFs, notes, design, video and CAD files sit side by side, and each one opens in its own editor, in a new browser tab.",
+        "strip": [
+          "#6b9bff"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-product-wiki.png": {
+    "site": "one",
+    "url": "/og/one-product-wiki.png",
+    "pages": [
+      "/product/wiki"
+    ],
+    "h1": {
+      "/product/wiki": "Team knowledge in a tree"
+    },
+    "sub": "Knowledge bases for handbooks, runbooks and decisions: a home of covers, a tree of sections and pages, templates for the pages you write again and again, and answers from your pages with each source cited.",
+    "alt": "Kition One Wiki: Team knowledge in a tree",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "Kition One · Wiki",
+        "eyebrowColor": "#8b7cf0",
+        "headline": "Team knowledge in a tree",
+        "size": "xl",
+        "sub": "Knowledge bases for handbooks, runbooks and decisions: a home of covers, a tree of sections and pages, templates for the pages you write again and again, and answers from your pages with each source cited.",
+        "strip": [
+          "#8b7cf0"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-product-inbox.png": {
+    "site": "one",
+    "url": "/og/one-product-inbox.png",
+    "pages": [
+      "/product/inbox"
+    ],
+    "h1": {
+      "/product/inbox": "Comments on the work, and an inbox for what needs you"
+    },
+    "sub": "Comment on a selection in a note, document, sheet or slide, or on the whole file. Mention a teammate with @ and it lands in their inbox, and in their e-mail through your own mail server.",
+    "alt": "Kition One Inbox: Comments on the work, and an inbox for what needs you",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "Kition One · Inbox",
+        "eyebrowColor": "#a6d64a",
+        "headline": "Comments on the work, and an inbox for what needs you",
+        "size": "xl",
+        "sub": "Comment on a selection in a note, document, sheet or slide, or on the whole file. Mention a teammate with @ and it lands in their inbox, and in their e-mail through your own mail server.",
+        "strip": [
+          "#a6d64a"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-product-ai.png": {
+    "site": "one",
+    "url": "/og/one-product-ai.png",
+    "pages": [
+      "/product/ai"
+    ],
+    "h1": {
+      "/product/ai": "Agents that work in your files"
+    },
+    "sub": "Use your own model: a hosted provider with your key, or an endpoint inside your network. An agent works on the file a person has open, with that person’s access, and writes into a draft that a person compares and merges.",
+    "alt": "Kition One AI: Agents that work in your files",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "Kition One · AI",
+        "eyebrowColor": "#d27cf0",
+        "headline": "Agents that work in your files",
+        "size": "xl",
+        "sub": "Use your own model: a hosted provider with your key, or an endpoint inside your network. An agent works on the file a person has open, with that person’s access, and writes into a draft that a person compares and merges.",
+        "strip": [
+          "#d27cf0"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-product-sheets.png": {
+    "site": "one",
+    "url": "/og/one-product-sheets.png",
+    "pages": [
+      "/product/sheets"
+    ],
+    "h1": {
+      "/product/sheets": "Spreadsheets that stay .xlsx"
+    },
+    "sub": "Budgets, trackers and models open as the Excel files they are: formulas, formatting and charts intact. Make one with New in Docs or upload a workbook; it opens in its own browser tab, where your team works on it together.",
+    "alt": "Kition One Sheets: Spreadsheets that stay .xlsx",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "Kition One · Sheets",
+        "eyebrowColor": "#4fd17b",
+        "headline": "Spreadsheets that stay .xlsx",
+        "size": "xl",
+        "sub": "Budgets, trackers and models open as the Excel files they are: formulas, formatting and charts intact. Make one with New in Docs or upload a workbook; it opens in its own browser tab, where your team works on it together.",
+        "strip": [
+          "#4fd17b"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-product-slides.png": {
+    "site": "one",
+    "url": "/og/one-product-slides.png",
+    "pages": [
+      "/product/slides"
+    ],
+    "h1": {
+      "/product/slides": "PowerPoint decks in the browser"
+    },
+    "sub": "Open PowerPoint decks in the browser and work on them with your team, several people in the same deck at once. Make one with New in Docs or upload a .pptx; it opens in its own browser tab.",
+    "alt": "Kition One Slides: PowerPoint decks in the browser",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "Kition One · Slides",
+        "eyebrowColor": "#ff9a55",
+        "headline": "PowerPoint decks in the browser",
+        "size": "xl",
+        "sub": "Open PowerPoint decks in the browser and work on them with your team, several people in the same deck at once. Make one with New in Docs or upload a .pptx; it opens in its own browser tab.",
+        "strip": [
+          "#ff9a55"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-product-bases.png": {
+    "site": "one",
+    "url": "/og/one-product-bases.png",
+    "pages": [
+      "/product/bases"
+    ],
+    "h1": {
+      "/product/bases": "Tables with types and views"
+    },
+    "sub": "Track deals, content and requests in table files that know what a date, a person or a stage is, and see the same records as a grid, a kanban board, a gallery or a calendar. Make one with New in Docs; it opens in its own browser tab.",
+    "alt": "Kition One Bases: Tables with types and views",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "Kition One · Bases",
+        "eyebrowColor": "#3fd1bf",
+        "headline": "Tables with types and views",
+        "size": "xl",
+        "sub": "Track deals, content and requests in table files that know what a date, a person or a stage is, and see the same records as a grid, a kanban board, a gallery or a calendar. Make one with New in Docs; it opens in its own browser tab.",
+        "strip": [
+          "#3fd1bf"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-product-whiteboards.png": {
+    "site": "one",
+    "url": "/og/one-product-whiteboards.png",
+    "pages": [
+      "/product/whiteboards"
+    ],
+    "h1": {
+      "/product/whiteboards": "An infinite canvas linked to your files"
+    },
+    "sub": "Plan, run retros and draw systems on a board that sits in the same folder as the documents it is about, with cards that open them. Make one with New in Docs; it opens in its own browser tab.",
+    "alt": "Kition One Whiteboards: An infinite canvas linked to your files",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "Kition One · Whiteboards",
+        "eyebrowColor": "#ffd04d",
+        "headline": "An infinite canvas linked to your files",
+        "size": "xl",
+        "sub": "Plan, run retros and draw systems on a board that sits in the same folder as the documents it is about, with cards that open them. Make one with New in Docs; it opens in its own browser tab.",
+        "strip": [
+          "#ffd04d"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-security.png": {
+    "site": "one",
+    "url": "/og/one-security.png",
+    "pages": [
+      "/security",
+      "/self-hosting"
+    ],
+    "h1": {
+      "/security": "Store your files on your servers"
+    },
+    "sub": "See where Kition One stores files and how you control access.",
+    "alt": "Kition One security: store your files on your servers",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "one.kition.ai/security",
+        "headline": "Store your files on **your servers**",
+        "size": "xl",
+        "sub": "See where Kition One stores files and how you control access.",
+        "strip": [
+          "#8b7cf0",
+          "#3fd1bf",
+          "#ffd04d",
+          "#6b9bff",
+          "#4fd17b",
+          "#ff9a55",
+          "#ff7a6b",
+          "#ff986b",
+          "#4ccbf0",
+          "#a6d64a",
+          "#f57bbd",
+          "#02da96",
+          "#a3a7b8",
+          "#d27cf0",
+          "#8eabc8",
+          "#e3a46b"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/one.kition.ai/public/og/one-pricing.png": {
+    "site": "one",
+    "url": "/og/one-pricing.png",
+    "pages": [
+      "/pricing"
+    ],
+    "h1": {
+      "/pricing": "Free for up to 10 concurrent connections"
+    },
+    "sub": "Each additional connection costs $240 per year. All plans include every feature and unlimited accounts.",
+    "alt": "Kition One pricing: free for up to 10 concurrent connections",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "site": "One",
+        "eyebrow": "one.kition.ai/pricing",
+        "headline": "Free for up to **10 concurrent connections**",
+        "size": "xl",
+        "sub": "Each additional connection costs $240 per year. All plans include every feature and unlimited accounts.",
+        "strip": [
+          "#8b7cf0",
+          "#3fd1bf",
+          "#ffd04d",
+          "#6b9bff",
+          "#4fd17b",
+          "#ff9a55",
+          "#ff7a6b",
+          "#ff986b",
+          "#4ccbf0",
+          "#a6d64a",
+          "#f57bbd",
+          "#02da96",
+          "#a3a7b8",
+          "#d27cf0",
+          "#8eabc8",
+          "#e3a46b"
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Vector",
+          "#a6d64a"
+        ],
+        [
+          "Layout",
+          "#f57bbd"
+        ],
+        [
+          "Design",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  }
+}

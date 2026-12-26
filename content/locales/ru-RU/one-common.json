@@ -1,0 +1,62 @@
+{
+  "cta.deploy": {
+    "source": "c16847051f50",
+    "text": "Развернуть бесплатно — до 10 одновременных подключений"
+  },
+  "cta.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "Запросить ранний доступ"
+  },
+  "cta.demo": {
+    "source": "f149d8534427",
+    "text": "Заказать демо"
+  },
+  "prices.small.label": {
+    "source": "292353b5a6e5",
+    "text": "Небольшие команды"
+  },
+  "prices.small.title": {
+    "source": "690018dfd7a0",
+    "text": "До 10 одновременных подключений"
+  },
+  "prices.small.price": {
+    "source": "f411a1fb6275",
+    "text": "Бесплатно"
+  },
+  "prices.small.unit": {
+    "source": "ed3af0b8c28f",
+    "text": "10 вкладок редактирования и 10 вкладок просмотра в реальном времени, неограниченное число учётных записей"
+  },
+  "prices.growing.label": {
+    "source": "34b33447751f",
+    "text": "Растущие команды"
+  },
+  "prices.growing.title": {
+    "source": "70cf5d27e7c3",
+    "text": "Более 10 одновременных подключений"
+  },
+  "prices.growing.unit": {
+    "source": "4ddb51ce9b1d",
+    "text": "в год за каждую дополнительную вкладку редактирования и ещё 10 вкладок просмотра в реальном времени"
+  },
+  "prices.large.label": {
+    "source": "99caeeda7d26",
+    "text": "Крупные организации"
+  },
+  "prices.large.title": {
+    "source": "3fbe5ed156f1",
+    "text": "Enterprise"
+  },
+  "prices.large.price": {
+    "source": "d3ff4e33d665",
+    "text": "Обсудим"
+  },
+  "compare.plansCompared": {
+    "source": "0b62982ccbe0",
+    "text": "Сравнение тарифов"
+  },
+  "compare.oneCell": {
+    "source": "052280924d4e",
+    "text": "{price} (подключений: {connections})"
+  }
+}

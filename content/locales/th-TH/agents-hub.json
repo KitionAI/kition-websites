@@ -1,0 +1,162 @@
+{
+  "ui.setup": {
+    "source": "a044b6731216",
+    "text": "ตั้งค่า"
+  },
+  "ui.other": {
+    "source": "507b1b211009",
+    "text": "วิธีอื่น"
+  },
+  "ui.pick": {
+    "source": "7cafea620a42",
+    "text": "เลือกเอเจนต์ของคุณ"
+  },
+  "ui.agents": {
+    "source": "279b44d2ab4b",
+    "text": "เอเจนต์"
+  },
+  "ui.more": {
+    "source": "a044b6731216",
+    "text": "ตั้งค่า"
+  },
+  "ui.inDesktop": {
+    "source": "ea8cd3aa158e",
+    "text": "อยากดูตอนที่มันทำงานไหม"
+  },
+  "ui.inDesktopText": {
+    "source": "7c3a82dd2b04",
+    "text": "Kition Desktop ใช้ฟรี และเรียกใช้ Codex, Claude Code, Gemini หรือ Grok ใน AI Chat ได้ด้วยแพ็กเกจที่คุณมีอยู่แล้ว เอกสารจะเปลี่ยนต่อหน้าคุณ และคุณแก้ไขเองได้ด้วย"
+  },
+  "ui.inDesktopLink": {
+    "source": "b0b7f470a74b",
+    "text": "รับ Kition Desktop"
+  },
+  "ui.forDevelopers": {
+    "source": "1b3515a8ff5b",
+    "text": "กำลังสร้างผลิตภัณฑ์ใช่ไหม"
+  },
+  "ui.forDevelopersText": {
+    "source": "22c4cb6adb56",
+    "text": "การฝังตัวแก้ไข สคริปต์บนเซิร์ฟเวอร์ และข้อมูลอ้างอิงคำสั่งฉบับเต็มอยู่ในเว็บไซต์สำหรับนักพัฒนา"
+  },
+  "ui.kition": {
+    "source": "5461f20d5ab6",
+    "text": "คำสั่ง kition"
+  },
+  "title": {
+    "source": "770d5f748160",
+    "text": "Kition สำหรับเอเจนต์ AI ของคุณ: Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "description": {
+    "source": "8c290c1fc136",
+    "text": "ให้เอเจนต์ที่คุณใช้อยู่เปิด แก้ไข และตรวจไฟล์ระดับมืออาชีพ {kits} ประเภท (docx, xlsx, pptx, PDF, PSD, SVG, DXF และอื่น ๆ) ด้วยคำสั่งและการตรวจของแต่ละ kit เอง แล้วเก็บเป็นฉบับร่างให้คุณผสาน ฟรี ไม่ต้องใช้คีย์"
+  },
+  "eyebrow": {
+    "source": "279b44d2ab4b",
+    "text": "เอเจนต์"
+  },
+  "h1": {
+    "source": "afe140878512",
+    "text": "ให้เอเจนต์ของคุณทำงานกับไฟล์จริง"
+  },
+  "lede": {
+    "source": "fc3befdfd245",
+    "text": "ติดตั้ง kition ครั้งเดียวแล้วเพิ่มเข้าไปในเอเจนต์ที่คุณใช้ จากนั้นไฟล์ Word, Excel, PowerPoint, PDF และ Photoshop จะผ่านเอนจินของแต่ละ kit เอง: เอเจนต์แก้ไขด้วยคำสั่งจริง ให้ kit ตรวจงาน และเก็บฉบับร่างไว้ให้คุณตรวจได้"
+  },
+  "sections.0.heading": {
+    "source": "662a7d1be7fb",
+    "text": "เอเจนต์ของคุณทำอะไรได้บ้าง"
+  },
+  "sections.0.list.0": {
+    "source": "9d96809ac7c7",
+    "text": "เปิดไฟล์ได้ {kits} ประเภท: เอกสาร สเปรดชีต สไลด์ PDF ภาพ เวกเตอร์ เลย์เอาต์ งานออกแบบอินเทอร์เฟซ วิดีโอ โมชัน CAD ฉาก 3D ไวท์บอร์ด โน้ต ตาราง และหน้าเว็บ"
+  },
+  "sections.0.list.1": {
+    "source": "156cea1eaa99",
+    "text": "แก้ไขด้วยคำสั่งจริงของ kit ไม่ใช่เขียนไฟล์ที่แค่หน้าตาเหมือน: id คำสั่งและพารามิเตอร์มาจาก kit"
+  },
+  "sections.0.list.2": {
+    "source": "2376b71f69b9",
+    "text": "ให้ kit ตรวจงาน (_check) แล้วแก้สิ่งที่รายงานตามรหัสข้อผิดพลาด จนกว่าจะไม่มีปัญหา"
+  },
+  "sections.0.list.3": {
+    "source": "15f7ce7cb14b",
+    "text": "ทำงานในฉบับร่าง: ไฟล์คงเดิมจนกว่าคุณจะเปรียบเทียบแล้วผสาน หรือทิ้งไป"
+  },
+  "sections.0.list.4": {
+    "source": "fec6fb9a7c90",
+    "text": "คลัง kit เดียวสำหรับทุกเอเจนต์: kit ที่ติดตั้งครั้งเดียวใช้ได้ทั้งกับ Claude Code, Codex, Cursor และ DeepSeek Harness"
+  },
+  "sections.1.heading": {
+    "source": "b5346eabec7e",
+    "text": "ภายใน Kition Desktop"
+  },
+  "sections.1.paras.0": {
+    "source": "05a53a47ea27",
+    "text": "Kition Desktop ทำงานกับเอเจนต์ที่มีอยู่แล้วในคอมพิวเตอร์ของคุณ ใน AI Chat เลือก Codex, Claude Code, Gemini หรือ Grok แทนเอเจนต์ของ Kition แต่ละตัวใช้การลงชื่อเข้าใช้และโมเดลของตัวเอง และมีเครื่องมือของ kit โดยไม่ต้องติดตั้ง kition"
+  },
+  "sections.1.paras.1": {
+    "source": "2e3bc1e02b90",
+    "text": "“Settings › Local agents” แสดงว่าติดตั้งตัวใดไว้ กำหนดตัวเริ่มต้น และกำหนดวิธีที่เอเจนต์ของ Kition เองแก้เอกสาร: “Edit directly” (แก้ไขโดยตรง) หรือ “Draft first” (ร่างก่อน) ส่วนเอเจนต์บนคอมพิวเตอร์ของคุณจะแก้ไขโดยตรงเสมอ"
+  },
+  "sections.2.heading": {
+    "source": "9c870aa6e5e9",
+    "text": "ทำงานอย่างไร"
+  },
+  "sections.2.paras.0": {
+    "source": "1d50f4be1e72",
+    "text": "เอเจนต์ของคุณเริ่ม kition mcp ซึ่งเป็นเซิร์ฟเวอร์ MCP บนโฟลเดอร์พื้นที่ทำงานหนึ่งโฟลเดอร์ kition mcp จะเปิดเอนจินแบบ headless ของแต่ละ kit แล้วส่งเครื่องมือของ kit ให้เอเจนต์ พาธที่อยู่นอกโฟลเดอร์จะถูกปฏิเสธ และไม่ต้องเปิดแอป Kition ใด ๆ"
+  },
+  "sections.2.paras.1": {
+    "source": "19fabbbcc6fb",
+    "text": "อยากดูไปด้วยไหม kition gateway เปิดไฟล์ในพื้นที่ทำงานด้วยตัวแก้ไขของ kit นั้นในเบราว์เซอร์ของคุณ kition mcp บนโฟลเดอร์เดียวกันจะส่งต่อไปยังตัวแก้ไขนั้น การแก้ไขแต่ละครั้งของเอเจนต์จึงปรากฏในตัวแก้ไขทันทีที่เกิดขึ้น"
+  },
+  "cards.claude-code.name": {
+    "source": "246ef8c1130d",
+    "text": "Claude Code"
+  },
+  "cards.claude-code.card": {
+    "source": "0c41dc5cf330",
+    "text": "รันในโฟลเดอร์โปรเจกต์ของคุณ มีปลั๊กอิน Claude Code ให้ด้วย"
+  },
+  "cards.codex.name": {
+    "source": "616efbe96852",
+    "text": "Codex"
+  },
+  "cards.codex.card": {
+    "source": "115424369f33",
+    "text": "Codex เก็บเซิร์ฟเวอร์ไว้ระดับผู้ใช้ใน ~/.codex/config.toml"
+  },
+  "cards.cursor.name": {
+    "source": "2c014f8f8986",
+    "text": "Cursor"
+  },
+  "cards.cursor.card": {
+    "source": "d06f3d793aca",
+    "text": "รันในโฟลเดอร์โปรเจกต์ของคุณ: คำสั่งจะเพิ่มเซิร์ฟเวอร์ลงใน .cursor/mcp.json"
+  },
+  "cards.deepseek-harness.name": {
+    "source": "e562a9c52c7a",
+    "text": "DeepSeek Harness"
+  },
+  "cards.deepseek-harness.card": {
+    "source": "826fc742dd6c",
+    "text": "ปลั๊กอิน @kition/dsh-kits: ตัวแก้ไขของ kit ในแถบด้านข้าง การแก้ไขของเอเจนต์แบบสด และการ์ดตรวจทานหลังจบแต่ละรอบ"
+  },
+  "cards.mcp.name": {
+    "source": "cc9699bebf74",
+    "text": "ไคลเอนต์ MCP ใดก็ได้"
+  },
+  "cards.mcp.card": {
+    "source": "3e4aaa49fcfb",
+    "text": "เซิร์ฟเวอร์ stdio บนโฟลเดอร์พื้นที่ทำงานหนึ่งโฟลเดอร์: ลงทะเบียนคำสั่งนี้กับไคลเอนต์ของคุณ"
+  },
+  "cards.kition.name": {
+    "source": "5461f20d5ab6",
+    "text": "คำสั่ง kition"
+  },
+  "cards.kition.card": {
+    "source": "a3736526d273",
+    "text": "ดึง kit มาใช้แบบที่ Docker ดึงอิมเมจ: ติดตั้งครั้งเดียว ทุกเอเจนต์ใช้ได้"
+  }
+}

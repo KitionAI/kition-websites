@@ -1,0 +1,162 @@
+{
+  "ui.setup": {
+    "source": "a044b6731216",
+    "text": "設定する"
+  },
+  "ui.other": {
+    "source": "507b1b211009",
+    "text": "その他の方法"
+  },
+  "ui.pick": {
+    "source": "7cafea620a42",
+    "text": "エージェントを選ぶ"
+  },
+  "ui.agents": {
+    "source": "279b44d2ab4b",
+    "text": "エージェント"
+  },
+  "ui.more": {
+    "source": "a044b6731216",
+    "text": "設定する"
+  },
+  "ui.inDesktop": {
+    "source": "ea8cd3aa158e",
+    "text": "作業の様子を見たいですか？"
+  },
+  "ui.inDesktopText": {
+    "source": "7c3a82dd2b04",
+    "text": "Kition Desktop は無料です。AI Chat の中で Codex、Claude Code、Gemini、Grok を、すでに契約しているプランのまま動かせます。文書は目の前で書き換わり、自分でも編集できます。"
+  },
+  "ui.inDesktopLink": {
+    "source": "b0b7f470a74b",
+    "text": "Kition Desktop を入手"
+  },
+  "ui.forDevelopers": {
+    "source": "1b3515a8ff5b",
+    "text": "プロダクトを作っていますか？"
+  },
+  "ui.forDevelopersText": {
+    "source": "22c4cb6adb56",
+    "text": "エディターの埋め込み、サーバーでのスクリプト処理、コマンドリファレンスの全体は開発者サイトにあります。"
+  },
+  "ui.kition": {
+    "source": "5461f20d5ab6",
+    "text": "kition コマンド"
+  },
+  "title": {
+    "source": "770d5f748160",
+    "text": "AI エージェントのための Kition：Claude Code、Codex、Cursor、DeepSeek Harness"
+  },
+  "description": {
+    "source": "8c290c1fc136",
+    "text": "いま使っているエージェントが、{kits} 種類のプロ向けファイル（docx、xlsx、pptx、PDF、PSD、SVG、DXF など）を、各 kit 自身のコマンドとチェックで開き、編集し、確認し、あなたがマージする下書きを残します。無料、キー不要。"
+  },
+  "eyebrow": {
+    "source": "279b44d2ab4b",
+    "text": "エージェント"
+  },
+  "h1": {
+    "source": "afe140878512",
+    "text": "エージェントに本物のファイルを"
+  },
+  "lede": {
+    "source": "fc3befdfd245",
+    "text": "kition を一度インストールし、使っているエージェントに追加します。すると Word、Excel、PowerPoint、PDF、Photoshop のファイルは各 kit 自身のエンジンを通るようになります。エージェントは実際のコマンドで編集し、作業を kit にチェックさせ、あなたがレビューする下書きを残せます。"
+  },
+  "sections.0.heading": {
+    "source": "662a7d1be7fb",
+    "text": "エージェントにできること"
+  },
+  "sections.0.list.0": {
+    "source": "9d96809ac7c7",
+    "text": "{kits} 種類のファイルを開く：文書、表計算、スライド、PDF、画像、ベクター、レイアウト、インターフェースデザイン、動画、モーション、CAD、3D シーン、ホワイトボード、ノート、表、Web ページ。"
+  },
+  "sections.0.list.1": {
+    "source": "156cea1eaa99",
+    "text": "見た目だけ似たファイルを書くのではなく、kit の実際のコマンドで編集する。コマンド ID とパラメーターは kit が定めたものです。"
+  },
+  "sections.0.list.2": {
+    "source": "2376b71f69b9",
+    "text": "作業を kit にチェックさせ（_check）、報告された問題をエラーコードごとに、問題がなくなるまで直す。"
+  },
+  "sections.0.list.3": {
+    "source": "15f7ce7cb14b",
+    "text": "下書きで作業する。比較してマージするか破棄するまで、ファイルはそのままです。"
+  },
+  "sections.0.list.4": {
+    "source": "fec6fb9a7c90",
+    "text": "すべてのエージェントに 1 つの kit ストア。一度インストールした kit を Claude Code、Codex、Cursor、DeepSeek Harness がどれも同じように使えます。"
+  },
+  "sections.1.heading": {
+    "source": "b5346eabec7e",
+    "text": "Kition Desktop の中で"
+  },
+  "sections.1.paras.0": {
+    "source": "05a53a47ea27",
+    "text": "Kition Desktop は、コンピューターにすでにあるエージェントと連携します。AI Chat で、Kition のエージェントの代わりに Codex、Claude Code、Gemini、Grok を選びます。サインインとモデルはそれぞれ自身のもので、kition をインストールしなくても kit のツールを使えます。"
+  },
+  "sections.1.paras.1": {
+    "source": "2e3bc1e02b90",
+    "text": "「Settings › Local agents」では、インストール済みのエージェントを確認し、既定のエージェントと、Kition 自身のエージェントによるドキュメントの編集方法（Edit directly または Draft first）を設定できます。お使いのコンピューターのエージェントは、常に直接編集します。"
+  },
+  "sections.2.heading": {
+    "source": "9c870aa6e5e9",
+    "text": "仕組み"
+  },
+  "sections.2.paras.0": {
+    "source": "1d50f4be1e72",
+    "text": "エージェントは、1 つのワークスペースフォルダー上の MCP サーバーである kition mcp を起動します。kition mcp は各 kit のヘッドレスエンジンを立ち上げ、kit のツールをエージェントに渡します。フォルダーの外のパスは拒否され、Kition のアプリを起動しておく必要はありません。"
+  },
+  "sections.2.paras.1": {
+    "source": "19fabbbcc6fb",
+    "text": "様子を見たいですか？ kition gateway はワークスペースのファイルを、その kit 自身のエディターでブラウザーに開きます。同じフォルダー上の kition mcp がそこに中継するので、エージェントの編集が一つひとつその場でエディターに表示されます。"
+  },
+  "cards.claude-code.name": {
+    "source": "246ef8c1130d",
+    "text": "Claude Code"
+  },
+  "cards.claude-code.card": {
+    "source": "0c41dc5cf330",
+    "text": "プロジェクトのフォルダーで実行します。Claude Code のプラグインもあります。"
+  },
+  "cards.codex.name": {
+    "source": "616efbe96852",
+    "text": "Codex"
+  },
+  "cards.codex.card": {
+    "source": "115424369f33",
+    "text": "Codex はサーバーをユーザー単位で ~/.codex/config.toml に保存します。"
+  },
+  "cards.cursor.name": {
+    "source": "2c014f8f8986",
+    "text": "Cursor"
+  },
+  "cards.cursor.card": {
+    "source": "d06f3d793aca",
+    "text": "プロジェクトのフォルダーで実行すると、サーバーが .cursor/mcp.json に追加されます。"
+  },
+  "cards.deepseek-harness.name": {
+    "source": "e562a9c52c7a",
+    "text": "DeepSeek Harness"
+  },
+  "cards.deepseek-harness.card": {
+    "source": "826fc742dd6c",
+    "text": "プラグインは @kition/dsh-kits：サイドバーに kit のエディター、エージェントの編集をライブ表示、ターンごとにレビューカード。"
+  },
+  "cards.mcp.name": {
+    "source": "cc9699bebf74",
+    "text": "任意の MCP クライアント"
+  },
+  "cards.mcp.card": {
+    "source": "3e4aaa49fcfb",
+    "text": "1 つのワークスペースフォルダーで動く stdio サーバー。このコマンドをクライアントに登録してください。"
+  },
+  "cards.kition.name": {
+    "source": "5461f20d5ab6",
+    "text": "kition コマンド"
+  },
+  "cards.kition.card": {
+    "source": "a3736526d273",
+    "text": "Docker がイメージを取得するように kit を取得。一度インストールすれば、どのエージェントも使えます。"
+  }
+}

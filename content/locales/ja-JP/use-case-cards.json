@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "キーフレームでタイトルと図形を動かす"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "レイヤー、テキスト、マスク、エフェクトでコンポジションを組み、エージェントにキーフレームでアニメーションを付けてもらい、結果を動画、GIF、Lottie に書き出します。"
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "モーショングラフィックス・タイトルカード・短いアニメーション"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "アニメーション"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "キーフレーム付きのレイヤータイムラインの上にあるモーショングラフィックスのコンポジションのイラスト"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "手持ちのクリップから動画を編集する"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "MP4、MOV、WebM のクリップからプロジェクトを始め、タイムラインでトリミングと分割をし、タイトルとトランジションを加えて、動画を書き出します。"
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "動画編集・予告編・SNS 用クリップ"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "動画編集"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "分割したクリップと音声波形のあるタイムラインの上にある動画ビューアーのイラスト"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "レイヤー付きの PSD をレタッチする"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "PSD や PSB を開き、レイヤー、調整、フィルター、選択範囲を使って作業し、PSD で保存して、PNG、JPEG、TIFF、WebP に書き出します。"
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "写真のレタッチ・商品画像・合成"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "写真編集"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "重なった画像レイヤーのキャンバスとレイヤーパネルのイラスト"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "アートボード上でベクターアートワークを編集する"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "SVG、AI、EPS のアートワークを取り込み、アートボード上で図形、パス、塗り、文字を編集します。アートボードの追加はエージェントが行います。"
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "イラスト・アイコン・ブランドグラフィック"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "ベクターイラスト"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "曲線のパスとそのアンカーポイント、ハンドルのあるベクターアートボードのイラスト"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "フレームとスタイルでページを組む"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "IDML ファイルや .klayout のレイアウトを開き、エージェントと一緒にページ、フレーム、ストーリー、段落スタイル、スウォッチ、表を扱います。"
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "チラシ・パンフレット・ページレイアウト"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "ページレイアウト"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "テキストフレーム、画像フレーム、カラースウォッチのある見開きレイアウトのイラスト"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "PPTX ファイルからスライドを作る"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": ".pptx や .kslide ファイルを開き、ファイル自身のレイアウトとプレースホルダーを使ってエージェントにスライドを追加してもらい、プレビューで確認します。"
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "プレゼンテーション・報告・ピッチ"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "プレゼンテーション"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "スライド一覧と、タイトル、プレースホルダー、グラフのある現在のスライドのイラスト"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "レビューできる競合ブリーフを作る"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "そろった根拠資料一式から始め、実際のファイルに対してエージェントを動かし、ワークスペースから出す前にツールのログとレポートを確認します。"
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "市場調査・競合分析・ブリーフィング"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "リサーチとレポート"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "Note kit で開いた Markdown のレポート"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "AI による文書の変更を、確定する前にレビューする"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "エージェントに実際のファイルの下書きを編集させ、元の文書と比較してから、下書きをマージするか破棄します。"
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "規程・提案書・長文コンテンツ"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "文書レビュー"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "Note kit で開いた Markdown のノート"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "レシートを構造化されたレコードにする"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "レシート画像を添付し、店名、住所、カテゴリー、構造化された JSON、OCR の全文を編集可能な行に抽出します。"
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "経理業務・経費・文書アーカイブ"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "データ抽出"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "レシート画像から店名、住所、カテゴリー、構造化データ、プレーンテキストを抽出する Kition のレシート OCR の表"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "商品素材のパイプラインを一通り作る"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "1 つの商品ブリーフを、デザイン案、三面図、機能紹介の画像、ライフスタイル写真、スタイルボード、ローンチ用コピーへと広げます。"
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "プロダクトデザイン・EC・ローンチキャンペーン"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "クリエイティブ制作"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "コンセプトをデザイン、三面図、機能紹介の画像、ライフスタイル写真、スタイルボード、ローンチ用コピーに結びつける Kition の商品素材の表"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "キャンペーン素材をまとめて生成する"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "キーメッセージとポートレートから、互いに結びついた 16:9 と 9:16 のクリエイティブのバリエーションを作ります。人物、フォーマット、承認の状態は見えたままです。"
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "クリエイター・SNS チーム・メディア運用"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "キャンペーン制作"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "メッセージ、ポートレート、コンテンツの種類、感情から、結びついた横長と縦長の動画サムネイルのバリエーションを生成する Kition の表"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "業務データを分析してレポートを下書きする"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "業務指標を型付きの表に保ち、エージェントに傾向を計算して説明してもらい、分析を編集可能な経営向け文書として保存します。"
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "業務・財務・経営向けレポート"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "ビジネスインテリジェンス"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "Kition の table kit と doc kit"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "レシート画像を構造化されたレビュー用の表に変換する"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "抽出した店名、住所、カテゴリー、JSON、OCR テキストの横に元の画像を置いておくので、不完全な値も修正できます。"
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "レシートのアーカイブ・経理業務・OCR のレビュー"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "表のワークフロー"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "抽出した店名、カテゴリー、構造化データ、OCR テキストと並べた Kition のレシート画像"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "表の 1 行から商品コピーと画像を生成する"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "構造化されたコンセプトを元に、デザイン案、商品画像、スタイルの方向性、チャネルごとのローンチ用コピーを作ります。"
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "商品コンセプト・クリエイティブ制作・ローンチ素材"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "AI フィールドのワークフロー"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "生成されたデザイン、ライフスタイル、スタイルボード、ローンチ用コピーの出力につながる Kition の商品コンセプトの行"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "YouTube と TikTok のサムネイルを、レビューできる形でまとめて生成する"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "元のポートレート、動画のメッセージ、感情、レイアウト、タイトル、横長と縦長の画像バリエーションをひとまとめにしておけます。"
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "動画クリエイター・ソーシャルメディア・クリエイティブのレビュー"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "一括クリエイティブ"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "横長と縦長のクリエイティブのバリエーションを扱う Kition のサムネイル一括作成ワークフロー"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "見積もりを別に管理するシンプルな顧客 CRM を作る"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "関係の段階、サービス、金額、健全度、担当者、フォローアップ、見積もりの状況を、すべてを 1 つの表に詰め込まずに管理します。"
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "コンサルタント・フリーランス・小規模なサービスチーム"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "CRM 運用"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "Kition の table kit"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "事実とアイデアを分けたリサーチ用マインドマップを作る"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "ブリーフを書く前に、出典のある知見、考えられる方向性、未解決の問いをそれぞれ別の枝に分けます。"
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "リサーチの計画・プロダクトの探索・執筆"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "ホワイトボードでの計画"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "Kition の board 上のマインドマップ"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "差し戻しのループが見える承認プロセスを図にする"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "あいまいなレビュー方針を、開始、アクション、判断、修正、終了の編集可能な状態と、ラベル付きの「はい」「いいえ」の経路に落とし込みます。"
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "業務・編集レビュー・プロセス設計"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "ホワイトボードのワークフロー"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "Kition の board 上のフローチャート"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "AI 表ジェネレーター：テキストや表計算シートを型付きの表に"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "必要な表を説明する、リストを貼り付ける、CSV や Excel のシートを取り込む。するとエージェントが、そのまま編集を続けられる型付きのフィールド、レコード、ビューを作ります。"
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "業務・リサーチ・小規模チーム"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "構造化データ"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "Kition の Table kit の型付きの表"
+  }
+}

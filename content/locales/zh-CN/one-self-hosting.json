@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "自托管 Kition One — 系统要求、安装与运维"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "在你自己的 Linux 服务器上运行 Kition One：系统要求、Docker Compose 或安装脚本安装、架构、备份，以及 20、50 和 200 人的规模规划。"
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "在你自己的 Linux 服务器上运行 Kition One：系统要求、Docker Compose 安装、架构、备份，以及 20、50 和 200 人的规模规划。"
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "自托管"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One · 自托管"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "运行在你自己的服务器上"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "对大多数团队来说，一台装有 Docker 的 Linux 服务器就够了；MySQL 与 One 定义在同一个 Compose 文件中，一起运行。"
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "系统要求"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "最多 20 人团队的最低配置。One 在容器中运行；服务器上不需要 Node、Rust 或任何 SDK。"
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "服务器配置要求"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 或 ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "服务器"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "装有 Docker 和 Docker Compose 2.29 或更新版本的 Linux；无需安装其他任何东西"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "4 核或以上，{arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "内存"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "8 GB 或以上"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "磁盘"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "系统需 50 GB，另加存放文件和备份的空间"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "数据库"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0：由 Compose 文件运行，或通过校验证书的 TLS 连接使用你自己的数据库"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "文件存储"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "服务器磁盘，或兼容 S3 的存储桶（AWS S3、MinIO、Ceph、Cloudflare R2）"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "网络"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "两个主机名（应用及其 kit 编辑器），位于你的 HTTPS 代理之后，使用你管理的证书"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "安装"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "把两个主机名指向服务器"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "一个给应用，一个给 kit 编辑器，后者在独立的源上运行。"
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "运行安装"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "使用 Docker Compose，或使用安装脚本，它会替你写好设置和密钥。"
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "使用 Docker Compose。"
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "打开 <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "创建组织和第一个所有者，然后邀请你的团队。"
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "容器镜像和安装脚本尚未公开，将在正式上线时推出。"
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "容器镜像尚未公开，将在正式上线时推出。"
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "安装脚本"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "架构"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "一切都在你的网络内运行。kit 编辑器从自己的主机名加载，因此文件的编辑器与应用的其余部分相互隔离。"
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "架构：浏览器通过 HTTPS 访问 One 应用和 kit 包源。在你的服务器上，One 应用负责账号、空间、权限和实时编辑。数据存放在 MySQL 以及磁盘或对象存储中。AI 调用只发往你选择的模型端点。"
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "用户"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "你的服务器"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "你的数据"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "浏览器"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "任意现代浏览器"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "你的身份提供方"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC 或 SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "One 应用"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "账号 · 空间 · 审计 · 实时编辑"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "kit 包源"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "编辑器，独立的源"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "元数据 · 审计"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "磁盘或对象存储"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "文件内容 · 版本"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "模型端点"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "可选 · 由你选择"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "运维"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "备份"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "在 Admin 中设置每日备份时间和保留数量。One 自动备份并记录每次运行的历史；用你自己的工具把备份复制到服务器之外。"
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "升级与回滚"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "安装脚本先备份，再切换到新镜像。如果新版本在十分钟内未能正常运行，就恢复到之前的版本和升级前的备份。"
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "健康检查"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "让你的监控系统指向状态端点，或在 Operations 页面上查看。"
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "支持包"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "一键下载诊断文件，包含版本和健康状况观测，不含任何文件内容。是否发送由你的管理员决定。"
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "Admin 中的定时备份：以 UTC 表示的每日时间、保留的备份数量，以及 Back up now；下方是已记录的历史。"
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "规模规划"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "按团队规模给出的起步配置"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "团队"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "内存"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "磁盘"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "数据库"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} 人"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "MySQL 与 One 在同一主机"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "同一主机，或独立的 MySQL"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "独立的 MySQL，带自己的备份"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "磁盘用量主要取决于你的文件：设计、视频和 CAD 文件体积大，版本和备份还会进一步增加占用。留意管理控制台上的空间配额，在存储用满之前扩容。"
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "和我们一起规划安装"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "告诉我们你的环境，我们会帮你规划安装。"
+  }
+}

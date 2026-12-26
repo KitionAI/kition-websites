@@ -1,0 +1,25 @@
+---
+// Unknown addresses: the server answers them with this page and status 404 (the build ships it as
+// __spa-fallback.html, the name the server looks for). The old blog and help addresses, and the
+// pages that moved, go on to where they are now (lib/legacy-redirect.ts). The site's Cloudflare
+// Worker answers all of them with a 301 before this page (pages/edge/not-found-redirects.json.ts,
+// docs/deploy.md); the script stays while the origin may still serve kition.ai (the rollback).
+import { en } from '@kition-websites/content/i18n/en'
+import NotFound from '@kition-websites/ui/pages/NotFound.astro'
+import AiLayout from '../layouts/AiLayout.astro'
+import { legacyRedirectTable } from '../lib/legacy-redirect-table'
+
+const table = JSON.stringify(legacyRedirectTable())
+---
+<AiLayout seo={{ title: en.notFound.title, description: en.notFound.desc, noindex: true, canonical: null }}>
+  <NotFound />
+  <Fragment slot="scripts">
+    <script type="application/json" id="legacy-redirects" set:html={table} />
+    <script>
+      import { legacyRedirect } from '../lib/legacy-redirect'
+      const table = JSON.parse(document.getElementById('legacy-redirects')?.textContent ?? '{}')
+      const to = legacyRedirect(window.location.pathname, table)
+      if (to) window.location.replace(to)
+    </script>
+  </Fragment>
+</AiLayout>

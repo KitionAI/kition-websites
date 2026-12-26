@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="loop-title loop-desc">
+  <title id="loop-title">agent 在每个 kit 上跑的循环</title>
+  <desc id="loop-desc">agent 以带 id 的 JSON 查看文档，找到一条命令及其 schema，在 kit 自己的引擎里运行命令步骤（全部或一步都不），再用带稳定代码的诊断检查结果。它修正检查报告的问题，再走一圈。每次写入都返回它改了什么、别人改了什么。有风险的工作放进草稿，agent 把它标为就绪，只有人能合并或丢弃。</desc>
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", Helvetica, Arial, sans-serif; }
+    .bg { fill: #ffffff; }
+    .box { fill: #f6f5f4; stroke: #dfdcd9; stroke-width: 1.25; }
+    .box-accent { fill: #ecebfb; stroke: #5645d4; stroke-width: 1.5; }
+    .title { fill: #1f1f1f; font-size: 15px; font-weight: 600; }
+    .sub { fill: #4a4a4a; font-size: 12.5px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
+    .label { fill: #6b6b6b; font-size: 12px; }
+    .line { fill: none; stroke: #6b6b6b; stroke-width: 1.5; }
+    .head { fill: #6b6b6b; }
+    .heading { fill: #1f1f1f; font-size: 17px; font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #17181c; }
+      .box { fill: #23252b; stroke: #3a3d45; }
+      .box-accent { fill: #2a2550; stroke: #8b7ff0; }
+      .title, .heading { fill: #f2f2f2; }
+      .sub { fill: #c4c4c4; }
+      .label { fill: #9a9a9a; }
+      .line { stroke: #9a9a9a; }
+      .head { fill: #9a9a9a; }
+    }
+  </style>
+  <defs>
+    <marker id="loop-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="head" d="M0,0 L10,5 L0,10 z"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="960" height="360"/>
+  <text class="heading" x="20" y="30">每个 kit 上都是同一个循环</text>
+
+  <!-- The loop -->
+  <rect class="box-accent" x="20" y="60" width="205" height="96" rx="8"/>
+  <text class="title" x="122" y="86" text-anchor="middle">查看</text>
+  <text class="sub mono" x="122" y="108" text-anchor="middle">&lt;prefix&gt;_inspect · _query</text>
+  <text class="sub" x="122" y="130" text-anchor="middle">模型的 JSON，带 id</text>
+
+  <rect class="box-accent" x="255" y="60" width="205" height="96" rx="8"/>
+  <text class="title" x="357" y="86" text-anchor="middle">查找命令</text>
+  <text class="sub mono" x="357" y="108" text-anchor="middle">&lt;prefix&gt;_commands</text>
+  <text class="sub" x="357" y="130" text-anchor="middle">它的 id 和 schema</text>
+
+  <rect class="box-accent" x="490" y="60" width="205" height="96" rx="8"/>
+  <text class="title" x="592" y="86" text-anchor="middle">运行</text>
+  <text class="sub mono" x="592" y="108" text-anchor="middle">&lt;prefix&gt;_run · _batch</text>
+  <text class="sub" x="592" y="130" text-anchor="middle">在 kit 的引擎里，全部或一步都不</text>
+
+  <rect class="box-accent" x="725" y="60" width="215" height="96" rx="8"/>
+  <text class="title" x="832" y="86" text-anchor="middle">检查</text>
+  <text class="sub mono" x="832" y="108" text-anchor="middle">&lt;prefix&gt;_check</text>
+  <text class="sub" x="832" y="130" text-anchor="middle">带稳定代码的诊断</text>
+
+  <line class="line" x1="227" y1="108" x2="253" y2="108" marker-end="url(#loop-arrow)"/>
+  <line class="line" x1="462" y1="108" x2="488" y2="108" marker-end="url(#loop-arrow)"/>
+  <line class="line" x1="697" y1="108" x2="723" y2="108" marker-end="url(#loop-arrow)"/>
+
+  <!-- Back to inspect -->
+  <path class="line" d="M832,158 L832,190 L122,190 L122,160" marker-end="url(#loop-arrow)"/>
+  <text class="label" x="477" y="182" text-anchor="middle">修正检查报告的问题，再走一圈</text>
+  <text class="label" x="592" y="210" text-anchor="middle">每次写入都返回它改了什么、别人改了什么</text>
+
+  <!-- Drafts -->
+  <rect class="box" x="255" y="246" width="320" height="86" rx="8"/>
+  <text class="title" x="415" y="272" text-anchor="middle">草稿</text>
+  <text class="sub" x="415" y="294" text-anchor="middle">有风险的工作，和文件分开</text>
+  <text class="sub mono" x="415" y="316" text-anchor="middle">&lt;prefix&gt;_draft_ready</text>
+
+  <rect class="box" x="620" y="246" width="320" height="86" rx="8"/>
+  <text class="title" x="780" y="272" text-anchor="middle">人来审阅</text>
+  <text class="sub" x="780" y="294" text-anchor="middle">比较，然后合并或丢弃</text>
+  <text class="sub" x="780" y="316" text-anchor="middle">从来不是模型能调用的工具</text>
+
+  <line class="line" x1="577" y1="289" x2="618" y2="289" marker-end="url(#loop-arrow)"/>
+  <line class="line" x1="415" y1="220" x2="415" y2="244" marker-end="url(#loop-arrow)"/>
+  <text class="label" x="40" y="294">加上 draft: true，</text>
+  <text class="label" x="40" y="312">同一个循环编辑草稿</text>
+</svg>

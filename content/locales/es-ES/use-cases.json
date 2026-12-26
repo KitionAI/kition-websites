@@ -1,0 +1,178 @@
+{
+  "seo.title": {
+    "source": "d1f96264a1b3",
+    "text": "Casos de uso: trabajo real que tu agente de IA puede hacer, por kit — Kition"
+  },
+  "seo.description": {
+    "source": "f32829f0aad4",
+    "text": "Descubre flujos de trabajo completos de Kition para motion graphics, edición de vídeo, retoque fotográfico, ilustración vectorial, maquetación y diapositivas, además de investigación, revisión de documentos, extracción de datos e informes."
+  },
+  "eyebrow": {
+    "source": "ff27a991e855",
+    "text": "Casos de uso"
+  },
+  "title": {
+    "source": "88066711220b",
+    "text": "Trabajo real que tu agente puede hacer, de principio a fin."
+  },
+  "lede": {
+    "source": "2405e392e8a3",
+    "text": "Flujos de trabajo completos con los dieciséis kits: motion graphics, vídeo, fotografía, vectores, maquetación y diapositivas, además de investigación, revisión de documentos, extracción de datos e informes. Cada uno parte de archivos reales y termina con un resultado que tú revisas."
+  },
+  "download": {
+    "source": "8bcac586edb6",
+    "text": "Descargar Kition"
+  },
+  "inAgent": {
+    "source": "6e77ff221fb2",
+    "text": "Úsalo en tu agente"
+  },
+  "scenarios": {
+    "source": "899db2a5d559",
+    "text": "Leer los escenarios completos"
+  },
+  "realPill": {
+    "source": "50da7683b196",
+    "text": "Flujos reales"
+  },
+  "realTitle": {
+    "source": "df0b042a0e00",
+    "text": "Empieza por el <span>resultado</span>, no por un prompt en blanco."
+  },
+  "realLede": {
+    "source": "7f5baad5b0e8",
+    "text": "No son promesas genéricas por perfil profesional. Cada caso de uso parte de datos de entrada reales, produce un entregable concreto y deja el trabajo de forma que una persona pueda revisarlo, corregirlo y volver a ejecutarlo."
+  },
+  "byKit": {
+    "source": "1f341ed459b8",
+    "text": "Casos de uso por kit"
+  },
+  "kitTitle": {
+    "source": "44276e207ce2",
+    "text": "Casos de uso de {kit}"
+  },
+  "kitAll": {
+    "source": "e498e6f2383a",
+    "text": "Todos los casos de uso de {kit}"
+  },
+  "patternPill": {
+    "source": "1b0b8cd719ea",
+    "text": "El patrón reutilizable"
+  },
+  "patternTitle": {
+    "source": "6de4048ad5db",
+    "text": "Una forma de trabajar para problemas muy distintos."
+  },
+  "patternLede": {
+    "source": "094a82fa4014",
+    "text": "Kition es la capa de trabajo entre un agente y los objetos cotidianos donde las personas guardan decisiones, datos, aprobaciones y procesos repetibles."
+  },
+  "pattern.0.title": {
+    "source": "24bd0c9d430f",
+    "text": "Empieza por objetos de trabajo conocidos"
+  },
+  "pattern.0.body": {
+    "source": "677ef3602abb",
+    "text": "La fuente es un documento, una tabla, un adjunto o un flujo de trabajo visible, no un contexto escondido dentro de un prompt."
+  },
+  "pattern.1.title": {
+    "source": "5e70927892a1",
+    "text": "Deja que el agente actúe en contexto"
+  },
+  "pattern.1.body": {
+    "source": "1d58d6537e3b",
+    "text": "El agente puede leer y actualizar los mismos objetos del proyecto que ya usas, incluidas búsquedas web y registros estructurados."
+  },
+  "pattern.2.title": {
+    "source": "a61333610647",
+    "text": "Revisa el resultado real"
+  },
+  "pattern.2.body": {
+    "source": "869fcc5a048a",
+    "text": "Revisa los borradores del agente, los campos generados, los adjuntos de origen, las llamadas a herramientas y las ejecuciones del flujo antes de que el trabajo avance."
+  },
+  "pattern.3.title": {
+    "source": "1b7f151923a5",
+    "text": "Convierte el trabajo verificado en un proceso"
+  },
+  "pattern.3.body": {
+    "source": "d95659af3c72",
+    "text": "Conserva el esquema, los prompts, las referencias y el estado de aprobación para que la siguiente ejecución parta de un sistema que funciona y no de un chat en blanco."
+  },
+  "guideTitle": {
+    "source": "687665d8f1bc",
+    "text": "Elige una guía práctica para empezar"
+  },
+  "guideLede": {
+    "source": "106463e22c08",
+    "text": "Un caso de uso de Kition conecta una entrada real con un resultado que se puede comprobar. Empieza con un elemento representativo y amplía el proceso cuando entiendas sus puntos de revisión. Actualizado el <date/>."
+  },
+  "caption": {
+    "source": "4305bfd14f44",
+    "text": "Entradas y resultados revisables"
+  },
+  "headers.0": {
+    "source": "4bc74b21357c",
+    "text": "Tarea"
+  },
+  "headers.1": {
+    "source": "36ecb4f86691",
+    "text": "Entrada"
+  },
+  "headers.2": {
+    "source": "b2439bcb8dee",
+    "text": "Resultado"
+  },
+  "rows.0.0": {
+    "source": "c18296ad4fc0",
+    "text": "Informe de investigación"
+  },
+  "rows.0.1": {
+    "source": "0360bbd64918",
+    "text": "Una pregunta y el material de partida"
+  },
+  "rows.0.2": {
+    "source": "e0960e97d64c",
+    "text": "Un informe con citas y una tabla de evidencias"
+  },
+  "rows.1.0": {
+    "source": "6d01bc65dfaf",
+    "text": "Revisión de campaña"
+  },
+  "rows.1.1": {
+    "source": "9cb1ba171ead",
+    "text": "Briefs e imágenes candidatas"
+  },
+  "rows.1.2": {
+    "source": "f5e198e8be46",
+    "text": "Una cola de recursos aprobados"
+  },
+  "rows.2.0": {
+    "source": "5360d6b301ec",
+    "text": "Entrega de proyecto"
+  },
+  "rows.2.1": {
+    "source": "3cf552fc4055",
+    "text": "Fuentes y recursos editables"
+  },
+  "rows.2.2": {
+    "source": "0c1f05009aa5",
+    "text": "Un paquete de entrega comprobado"
+  },
+  "links.0": {
+    "source": "5a4e9a26304c",
+    "text": "Crea una tabla de evidencias de investigación"
+  },
+  "links.1": {
+    "source": "c8c7511418a6",
+    "text": "Crea una cola de revisión de campaña"
+  },
+  "links.2": {
+    "source": "288d307ed3ee",
+    "text": "Prepara la entrega de un proyecto"
+  },
+  "see": {
+    "source": "0a0abbea53f2",
+    "text": "Ver el caso de uso"
+  }
+}

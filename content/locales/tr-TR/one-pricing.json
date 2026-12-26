@@ -1,0 +1,182 @@
+{
+  "seo.title": {
+    "source": "4e79237f28e4",
+    "text": "Kition One fiyatlandırması — 10 eşzamanlı bağlantıya kadar ücretsiz"
+  },
+  "seo.description": {
+    "source": "edec9d76a853",
+    "text": "10 düzenleme sekmesi ve 10 canlı salt okunur sekme ücretsizdir. Her ek bağlantı yılda 240 $. Tüm planlar her özelliği ve sınırsız hesabı içerir."
+  },
+  "seo.breadcrumb": {
+    "source": "dfe95783edfe",
+    "text": "Fiyatlandırma"
+  },
+  "hero.label": {
+    "source": "1d3a19f11005",
+    "text": "Kition One · Fiyatlandırma"
+  },
+  "hero.title": {
+    "source": "40b931e82f5c",
+    "text": "10 eşzamanlı bağlantıya kadar ücretsiz"
+  },
+  "hero.lede": {
+    "source": "449799ad956d",
+    "text": "Hesap sayısı sınırsız."
+  },
+  "plans": {
+    "source": "dfe8b2f0de26",
+    "text": "Planlar"
+  },
+  "calcTitle": {
+    "source": "00a673bc4491",
+    "text": "Ne kadar ödersiniz"
+  },
+  "included": {
+    "source": "6e0c3ff9be94",
+    "text": "Her planda"
+  },
+  "compare.title": {
+    "source": "43760c13b4fd",
+    "text": "Yıllık maliyet, yan yana"
+  },
+  "compare.body": {
+    "source": "f84a3ba9dc86",
+    "text": "One; dosya sürücüsü, ofis dosyaları, wiki, yorumlar ve yapay zekâyı tek üründe sunar. Bu yüzden burada, bir ekibin aynısını elde etmek için satın aldığı araç yığınıyla karşılaştırılıyor: bir wiki veya çalışma alanı artı bir ofis paketi."
+  },
+  "compare.caption": {
+    "source": "70f5f1f65b3c",
+    "text": "Tüm yığın için yıllık liste fiyatı, yıllık faturalandırma"
+  },
+  "compare.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} kişi"
+  },
+  "compare.asOf": {
+    "source": "f3285e24fa7e",
+    "text": "{asOf}, vergiler hariç USD; Confluence Standard kullanıcı kademeleriyle satılır"
+  },
+  "faq.title": {
+    "source": "5af83621f419",
+    "text": "Fiyatlandırma soruları"
+  },
+  "faq.items.0.q": {
+    "source": "5e7c6c3cf205",
+    "text": "Bağlantı olarak ne sayılır?"
+  },
+  "faq.items.0.a": {
+    "source": "63d1eff9bd01",
+    "text": "Bir dosyayı düzenleyen her tarayıcı sekmesi, aynı kişi birkaç sekme açsa bile, bir bağlantı kullanır. Canlı salt okunur sekmelerin ayrı bir sınırı vardır. Bir sekmeyi kapatmak yerini boşaltır."
+  },
+  "faq.items.1.q": {
+    "source": "2914f300a7e6",
+    "text": "Yapay zekâ ajanları, okuyucular veya boştaki hesaplar sayılır mı?"
+  },
+  "faq.items.1.a": {
+    "source": "e0211334715c",
+    "text": "Ücretsiz kota 10 canlı okuyucuyu kapsar. Her ücretli bağlantı 10 tane daha ekler. Örneğin düzenleme yapan bir kişi ve 100 canlı okuyucu için yılda 2.160 $ tutarında dokuz ücretli bağlantı gerekir. Kaydedilmiş önizlemeler, boştaki hesaplar, yapay zekâ ajanları ve sıradan API çağrıları iki kotadan hiçbirini kullanmaz."
+  },
+  "faq.items.2.q": {
+    "source": "f96c0eaf3a57",
+    "text": "Bağlantı sayımızı aşınca ne olur?"
+  },
+  "faq.items.2.a": {
+    "source": "5b1b8137b7e2",
+    "text": "Tüm düzenleme yerleri doluyken bir sekme değişiklikleri canlı izleyebilir ve otomatik olarak yeniden dener. Canlı okuyucu yerleri de doluysa son kaydedilen sürümü gösterir. Hâlihazırda düzenleme yapanlar çalışmaya devam edebilir. Kullanım verileri sunucunuzda kalır."
+  },
+  "faq.items.3.q": {
+    "source": "8d6dcf7c1757",
+    "text": "Yenilemeler nasıl işler?"
+  },
+  "faq.items.3.a": {
+    "source": "66d3f0fc73ab",
+    "text": "Lisans, bir yıl için belirli sayıda eşzamanlı bağlantıdır. Bitiş tarihinden önce, o zaman ihtiyaç duyduğunuz sayı için bir yenileme teklifi göndeririz. Yıl içinde daha fazla bağlantıya ihtiyacınız olursa daha büyük sayı için bir lisans ekleyin."
+  },
+  "faq.items.4.q": {
+    "source": "9141e22c1666",
+    "text": "Faturayla ödeyebilir miyiz?"
+  },
+  "faq.items.4.a": {
+    "source": "996657166a5a",
+    "text": "Evet. Ücretli lisanslar yıllık olarak faturayla ücretlendirilir. Kurumsal sözleşmeler satın alma sürecinize, satın alma siparişlerinize ve ödeme koşullarınıza uyabilir."
+  },
+  "faq.credits": {
+    "source": "d92529e7b145",
+    "text": "Kition Desktop'taki barındırılan yapay zekâ kredi ile faturalandırılır; bkz. <a1>bireysel fiyatlandırma</a1>."
+  },
+  "close.title": {
+    "source": "b711136d1954",
+    "text": "Ücretsiz başlayın, ihtiyaç duydukça büyüyün"
+  },
+  "close.text": {
+    "source": "118d62b57799",
+    "text": "10 düzenleme sekmesi ve 10 canlı salt okunur sekmeyle, sınırsız hesapla başlayın."
+  },
+  "buy.licenceFor": {
+    "source": "1ce42411e8a2",
+    "text": "{connections} bağlantılık lisans satın alın"
+  },
+  "buy.licence": {
+    "source": "5c5d2a0d3af8",
+    "text": "Lisans satın alın"
+  },
+  "buy.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "Erken erişim isteyin"
+  },
+  "calculator.editing": {
+    "source": "fd6ba304fb40",
+    "text": "En yoğun anınızda aynı anda açık düzenleme sekmeleri"
+  },
+  "calculator.connections": {
+    "source": "1e5fac867454",
+    "text": "bağlantı"
+  },
+  "calculator.range": {
+    "source": "5e2a24920295",
+    "text": "En yüksek eşzamanlı bağlantı sayısı"
+  },
+  "calculator.presets": {
+    "source": "20129bab9c22",
+    "text": "Sık kullanılan bağlantı sayıları"
+  },
+  "calculator.preset": {
+    "source": "b63db49d745e",
+    "text": "{connections} bağlantı"
+  },
+  "calculator.reading": {
+    "source": "a4b542ddfddf",
+    "text": "En yoğun anınızda canlı salt okunur sekmeler"
+  },
+  "calculator.readers": {
+    "source": "d53dbffa8c04",
+    "text": "canlı okuyucu"
+  },
+  "calculator.note": {
+    "source": "1b67e3aa3cb5",
+    "text": "İki zirve değerini de girin. Her ücretli bağlantı bir düzenleme sekmesi ve 10 canlı salt okunur sekme ekler. İkisini de karşılayacak kapasite için tek bir ödeme yaparsınız."
+  },
+  "calculator.yearly": {
+    "source": "cf8af01cb1f9",
+    "text": "Yıllık fiyatınız"
+  },
+  "calculator.invalid": {
+    "source": "c3c8a79c0401",
+    "text": "0 ile {maxEditing} arasında düzenleme sekmesi ve 0 ile {maxReaders} arasında canlı okuyucu için tam sayı girin. Daha fazlası için satış ekibiyle iletişime geçin."
+  },
+  "calculator.free": {
+    "source": "3d59ef8eaf5b",
+    "text": "Her özellikle, {free} eşzamanlı bağlantıya kadar ücretsiz."
+  },
+  "calculator.breakdown": {
+    "source": "139613a996f3",
+    "text": "{connections} bağlantı − {free} ücretsiz = {paid} ücretli × yılda {price}."
+  },
+  "calculator.includes": {
+    "source": "512f36ffed2e",
+    "text": "Aynı anda {connections} düzenleme sekmesi ve {readers} canlı salt okunur sekme içerir."
+  },
+  "calculator.monthly": {
+    "source": "b6536356e9c9",
+    "text": "Ayda yaklaşık {price}, yıllık faturalandırılır."
+  }
+}

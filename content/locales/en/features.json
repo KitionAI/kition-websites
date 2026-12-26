@@ -1,0 +1,32 @@
+{
+  "seo": {
+    "title": "Features — 16 professional kits and an AI agent, in one free app",
+    "description": "Sixteen kits for documents, spreadsheets, slides, PDF, images, vectors, layouts, interface designs, video, motion, CAD and 3D, and an agent that edits them with real commands. Free for macOS, Windows and Linux. Kition Desktop {version}."
+  },
+  "eyebrow": "Features · Kition Desktop {version}",
+  "title": "Sixteen kits. One agent.",
+  "lede": "Each kit is a professional editor for one kind of file. You and your agent work on the same file, with the same commands.",
+  "kitsTitle": "The kits",
+  "showcase": "See what each kit makes in the showcase",
+  "agentTitle": "The agent",
+  "agentPoints": [
+    { "title": "Targeted edits", "body": "Ask your agent to fix a formula, adjust a slide title or move a layer. It finds the right object and edits it through the kit’s own engine." },
+    { "title": "It checks its own work", "body": "The agent can ask the kit to check the edited file and use the results to fix problems." },
+    { "title": "Edit directly, or draft first", "body": "By default the agent edits the open document, and you can undo its edits. Choose Draft first to compare them, then merge or discard." },
+    { "title": "A list of what changed", "body": "Each turn ends with the documents it changed. Go to a change, compare before and after, or undo the turn." },
+    { "title": "Your model or ours", "body": "Use Kition Cloud credits or connect your own provider. Your provider may charge for usage." },
+    { "title": "Agents on your computer", "body": "Use Codex, Claude Code, Gemini or Grok inside the app instead of Kition’s own agent. Each keeps its own sign-in and model." }
+  ],
+  "filesTitle": "Your files",
+  "filesPoints": [
+    { "title": "In your folder", "body": "Files stay in a folder you choose, in their own format. You can edit without an account." },
+    { "title": "Version history", "body": "Kition keeps a version when you save and after an agent edits. Compare it with the current document, or restore it." },
+    { "title": "Comments", "body": "Comment on a document, reply and resolve. In most kits your agent can read the comments and answer them." }
+  ],
+  "elsewhereTitle": "Also in your agent",
+  "elsewhereAgent": "The same kits work in Claude Code, Codex, Cursor and DeepSeek Harness: install the <code>kition</code> command once and add it to your agent. No Kition app has to run.",
+  "elsewhereAgentCta": "Set up your agent",
+  "elsewhereSdk": "Building a product? Embed the editors, script the same files on a server, or build an agent on the kit tools with the open-source Kition SDK.",
+  "moreTitle": "In the app",
+  "guides": "Guides for every kit and setting"
+}

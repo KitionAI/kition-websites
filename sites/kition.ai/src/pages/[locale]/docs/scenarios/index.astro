@@ -1,0 +1,13 @@
+---
+// The scenario docs in each translated locale (/zh-CN/docs/scenarios, ...).
+import { SCENARIO_DOC_LOCALES } from '@kition-websites/content/docs/scenario-docs'
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../../../layouts/AiLayout.astro'
+import ScenariosRoute from '../../../../components/pages/docs/Scenarios'
+
+export function getStaticPaths() {
+  return SCENARIO_DOC_LOCALES.filter((l) => l !== 'en').map((locale) => ({ params: { locale } }))
+}
+const locale = Astro.params.locale as string
+---
+<RoutePage layout={AiLayout} page={ScenariosRoute} route={{ pathname: `/${locale}/docs/scenarios`, params: { locale } }} />

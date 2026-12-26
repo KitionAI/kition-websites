@@ -1,0 +1,18 @@
+{
+  "office": {
+    "source": "9e380d9991e6",
+    "text": "Офис"
+  },
+  "design": {
+    "source": "0072e6b93494",
+    "text": "Дизайн"
+  },
+  "media": {
+    "source": "d357175cfe89",
+    "text": "Медиа"
+  },
+  "engineering": {
+    "source": "729bb48d0f86",
+    "text": "Инженерия"
+  }
+}

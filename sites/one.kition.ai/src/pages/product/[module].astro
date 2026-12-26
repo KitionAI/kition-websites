@@ -1,0 +1,13 @@
+---
+import OneLayout from '../../layouts/OneLayout.astro'
+import Module, { modulePaths, seo } from '../../components/pages/Module'
+
+export function getStaticPaths() {
+  return modulePaths().map((slug) => ({ params: { module: slug } }))
+}
+
+const { module } = Astro.params
+---
+<OneLayout seo={seo(module)}>
+  <Module slug={module} />
+</OneLayout>

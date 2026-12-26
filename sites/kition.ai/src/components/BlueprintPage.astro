@@ -1,0 +1,20 @@
+---
+/**
+ * A blueprint chapter, English or Simplified Chinese. Its figures (the command counts the Commands
+ * chapter states) are computed from the command data when the page is built (Blueprint's loader).
+ */
+import AiLayout from '../layouts/AiLayout.astro'
+import DocsScript from '@kition-websites/ui/chrome/DocsScript.astro'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import Blueprint, { loader } from './pages/Blueprint'
+
+interface Props {
+  pathname: string
+}
+const route = { pathname: Astro.props.pathname, data: loader() }
+---
+<AiLayout seo={pageSeo(Blueprint, route)}>
+  <Routed page={Blueprint} route={route} />
+  <DocsScript slot="scripts" />
+</AiLayout>

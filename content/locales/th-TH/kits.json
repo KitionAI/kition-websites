@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "เขียน"
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "โน้ตและงานเขียน"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "โน้ต Markdown ที่บันทึกตรงตามที่คุณเขียน เปลี่ยนเฉพาะส่วนที่คุณแก้ไข เก็บความคิดเห็นไว้ข้างไฟล์ และส่งออกเป็น HTML หรือ PDF"
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "จัดระเบียบ"
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "ฐานข้อมูลและมุมมอง"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "เอกสารตารางที่มีฟิลด์แบบกำหนดชนิด ฟิลด์ AI และหลายมุมมอง นำเข้าไฟล์ CSV, TSV และ Excel พร้อมอนุมานชนิดข้อมูล และส่งออกเป็น CSV หรือ Markdown"
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "ร่างไอเดีย"
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "ไวท์บอร์ดไร้ขอบเขต"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "ไวท์บอร์ดไร้ขอบเขตที่มีรูปทรง ข้อความ เส้นเชื่อม ลายเส้นวาดมือ รูปภาพ เฟรม และการ์ดที่ชี้ไปยังไฟล์อื่นในพื้นที่ทำงาน ส่งออกเป็น PNG, SVG หรือ PDF"
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "ร่าง"
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "เอกสาร"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": "โปรแกรมประมวลผลคำที่เปิดและบันทึกไฟล์ .docx เปิดหน้า .html เพื่ออ่าน และส่งออกเป็น PDF และ PNG ทีละหน้า"
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "คำนวณ"
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "การแก้ไขสเปรดชีต"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": "สเปรดชีตที่เปิดและบันทึกไฟล์ .xlsx และ .xlsm เปิด .xls, .xlsb, .ods, .csv และเวิร์กบุ๊กอื่น ๆ เพื่ออ่าน และส่งออกชีตเป็น PDF, CSV, หน้าเว็บ หรือ PNG"
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "นำเสนอ"
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "การแก้ไขสไลด์"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "ตัวแก้ไขสไลด์ที่เปิดไฟล์ PowerPoint .pptx และ .kslide บันทึกกลับในรูปแบบเดิม และส่งออกเป็น PDF, PNG, JPEG, วิดีโอ MP4 และโครงร่างข้อความ"
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "มาร์กอัป"
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "อ่าน มาร์กอัป และกรอก PDF"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "อ่าน ทำเครื่องหมาย และแก้ไขไฟล์ PDF บันทึกเป็น .pdf และส่งออกเป็นเอกสาร Word หน้าเว็บ ข้อความ หรือภาพ PNG และ JPEG ของแต่ละหน้า"
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "เผยแพร่"
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "หน้าเว็บ"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": "ตัวแก้ไขหน้าเว็บพร้อมพรีวิวสดที่เปิดและบันทึกไฟล์ .html และ .htm และส่งออกเป็นวิดีโอ MP4"
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "รีทัช"
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "การแก้ไขและรีทัชภาพถ่าย"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "การแก้ไขภาพแบบเลเยอร์ที่เปิดและบันทึกไฟล์ PSD, PSB และ .kphoto และส่งออกสำเนาแบบรวมเลเยอร์เป็น PNG, JPEG, TIFF และ WebP รวมถึงวิดีโอ MP4"
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "วาดภาพประกอบ"
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "ภาพประกอบเวกเตอร์"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": "ภาพประกอบเวกเตอร์ที่เปิดและบันทึกไฟล์ .svg และ .kvector อ่าน AI และ EPS และส่งออกเป็น SVG, PDF, AI, EPS, DXF, PNG และรูปแบบภาพอื่น ๆ"
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "จัดหน้า"
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "เลย์เอาต์และกราฟิกโซเชียล"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": "การจัดหน้าที่เปิดไฟล์ .klayout และ IDML บันทึกเป็น .klayout และส่งออกเป็น PDF, PNG, JPEG, HTML, IDML และ EPUB"
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "ทำต้นแบบ"
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "การออกแบบอินเทอร์เฟซ"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": "การออกแบบอินเทอร์เฟซและต้นแบบที่เปิดและบันทึกไฟล์ .kdesign อ่านไฟล์ .fig และ Sketch และส่งออกเป็น SVG, PNG, JPEG, WebP, PDF, .fig และวิดีโอ MP4"
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "ตัดต่อ"
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "การตัดต่อวิดีโอ"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "การตัดต่อวิดีโอในโปรเจกต์ .kfilm ที่เริ่มจากคลิป MP4, MOV หรือ WebM ส่งออกเป็น MP4, MOV, MXF และ GIF เสียง ภาพนิ่ง และไทม์ไลน์สำหรับโปรแกรมตัดต่ออื่น"
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "ทำแอนิเมชัน"
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "โมชันกราฟิกและเอฟเฟกต์"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": "โมชันกราฟิกและวิชวลเอฟเฟกต์ในโปรเจกต์ .kmotion ส่งออกเป็น MP4, WebM, GIF หรือ Lottie หรือเป็นเฟรมและเสียง"
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "ออกแบบวิศวกรรม"
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "งานเขียนแบบ CAD 2D"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "งานเขียนแบบ 2D ที่เปิดและบันทึกไฟล์ DXF และส่งออกเป็น PDF, SVG และ PNG"
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "ปั้นโมเดล"
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "การสร้างโมเดล แอนิเมชัน และเรนเดอร์ 3D"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": "การสร้างโมเดล แอนิเมชัน และเรนเดอร์ 3D ในซีน .kscene ส่งออกโมเดล glTF, FBX, USD, OBJ และ STL ภาพเรนเดอร์ PNG และแอนิเมชัน MP4"
+  }
+}

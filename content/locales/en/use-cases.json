@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Use cases: real work your AI agent can do, by kit — Kition",
+    "description": "See complete Kition workflows for motion graphics, video editing, photo retouching, vector artwork, page layout, and slides, plus research, document review, data extraction, and reporting."
+  },
+  "eyebrow": "Use cases",
+  "title": "Real work your agent can do, start to finish.",
+  "lede": "Complete workflows across the sixteen kits: motion, video, photo, vector, layout and slides, plus research, document review, data extraction and reporting. Each one starts from real files and ends with a result you review.",
+  "download": "Download Kition",
+  "inAgent": "Use it in your agent",
+  "scenarios": "Read complete scenarios",
+  "realPill": "Real workflows",
+  "realTitle": "Start with the <span>outcome</span>, not a blank prompt.",
+  "realLede": "These are not role-based promises. Each use case begins with real inputs, produces a concrete artifact, and leaves the work in a form that a person can inspect, correct, and run again.",
+  "byKit": "Use cases by kit",
+  "kitTitle": "{kit} use cases",
+  "kitAll": "All {kit} use cases",
+  "patternPill": "The reusable pattern",
+  "patternTitle": "One way of working, across very different problems.",
+  "patternLede": "Kition is the worklayer between an Agent and the everyday objects where people keep decisions, data, approvals, and repeatable processes.",
+  "pattern": [
+    { "title": "Start with familiar work objects", "body": "The source is a document, a table, an attachment, or a visible workflow—not context hidden inside a prompt." },
+    { "title": "Let the Agent act in context", "body": "The Agent can read and update the same project objects you are already using, including web research and structured records." },
+    { "title": "Review the actual result", "body": "Inspect Agent drafts, generated fields, source attachments, tool calls, and workflow runs before the work moves forward." },
+    { "title": "Turn the verified work into a process", "body": "Keep the schema, prompts, references, and approval state so the next run starts from a working system instead of a blank chat." }
+  ],
+  "guideTitle": "Choose a practical starting guide",
+  "guideLede": "A Kition use case connects a real input to an output that can be checked. Start with one representative item, then expand the process after you understand its review points. Updated <date/>.",
+  "caption": "Inputs and reviewable outputs",
+  "headers": ["Task", "Input", "Output"],
+  "rows": [
+    ["Research report", "A question and source material", "A cited report and evidence table"],
+    ["Campaign review", "Briefs and image candidates", "An approved asset queue"],
+    ["Project handoff", "Editable sources and assets", "A checked delivery package"]
+  ],
+  "links": ["Build a research evidence table", "Create a campaign review queue", "Prepare a project handoff"],
+  "see": "See use case"
+}

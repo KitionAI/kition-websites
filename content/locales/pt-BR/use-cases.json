@@ -1,0 +1,178 @@
+{
+  "seo.title": {
+    "source": "d1f96264a1b3",
+    "text": "Casos de uso: trabalho real que seu agente de IA pode fazer, por kit — Kition"
+  },
+  "seo.description": {
+    "source": "f32829f0aad4",
+    "text": "Veja fluxos de trabalho completos do Kition para motion graphics, edição de vídeo, retoque de fotos, arte vetorial, diagramação e slides, além de pesquisa, revisão de documentos, extração de dados e relatórios."
+  },
+  "eyebrow": {
+    "source": "ff27a991e855",
+    "text": "Casos de uso"
+  },
+  "title": {
+    "source": "88066711220b",
+    "text": "Trabalho real que seu agente pode fazer, do início ao fim."
+  },
+  "lede": {
+    "source": "2405e392e8a3",
+    "text": "Fluxos de trabalho completos nos dezesseis kits: motion, vídeo, foto, vetor, diagramação e slides, além de pesquisa, revisão de documentos, extração de dados e relatórios. Cada um começa com arquivos reais e termina com um resultado que você revisa."
+  },
+  "download": {
+    "source": "8bcac586edb6",
+    "text": "Baixar o Kition"
+  },
+  "inAgent": {
+    "source": "6e77ff221fb2",
+    "text": "Use no seu agente"
+  },
+  "scenarios": {
+    "source": "899db2a5d559",
+    "text": "Leia os cenários completos"
+  },
+  "realPill": {
+    "source": "50da7683b196",
+    "text": "Fluxos de trabalho reais"
+  },
+  "realTitle": {
+    "source": "df0b042a0e00",
+    "text": "Comece pelo <span>resultado</span>, não por um prompt em branco."
+  },
+  "realLede": {
+    "source": "7f5baad5b0e8",
+    "text": "Não são promessas genéricas para cada cargo. Cada caso de uso começa com dados reais, produz um artefato concreto e deixa o trabalho em uma forma que uma pessoa pode inspecionar, corrigir e executar de novo."
+  },
+  "byKit": {
+    "source": "1f341ed459b8",
+    "text": "Casos de uso por kit"
+  },
+  "kitTitle": {
+    "source": "44276e207ce2",
+    "text": "Casos de uso do {kit}"
+  },
+  "kitAll": {
+    "source": "e498e6f2383a",
+    "text": "Todos os casos de uso do {kit}"
+  },
+  "patternPill": {
+    "source": "1b0b8cd719ea",
+    "text": "O padrão reutilizável"
+  },
+  "patternTitle": {
+    "source": "6de4048ad5db",
+    "text": "Uma forma de trabalhar, para problemas muito diferentes."
+  },
+  "patternLede": {
+    "source": "094a82fa4014",
+    "text": "O Kition é a camada de trabalho entre um agente e os objetos do dia a dia onde as pessoas guardam decisões, dados, aprovações e processos repetíveis."
+  },
+  "pattern.0.title": {
+    "source": "24bd0c9d430f",
+    "text": "Comece com objetos de trabalho conhecidos"
+  },
+  "pattern.0.body": {
+    "source": "677ef3602abb",
+    "text": "A fonte é um documento, uma tabela, um anexo ou um fluxo de trabalho visível, não um contexto escondido dentro de um prompt."
+  },
+  "pattern.1.title": {
+    "source": "5e70927892a1",
+    "text": "Deixe o agente agir no contexto"
+  },
+  "pattern.1.body": {
+    "source": "1d58d6537e3b",
+    "text": "O agente pode ler e atualizar os mesmos objetos de projeto que você já usa, incluindo pesquisas na web e registros estruturados."
+  },
+  "pattern.2.title": {
+    "source": "a61333610647",
+    "text": "Revise o resultado real"
+  },
+  "pattern.2.body": {
+    "source": "869fcc5a048a",
+    "text": "Inspecione os rascunhos do agente, os campos gerados, os anexos de origem, as chamadas de ferramentas e as execuções do fluxo antes de o trabalho seguir adiante."
+  },
+  "pattern.3.title": {
+    "source": "1b7f151923a5",
+    "text": "Transforme o trabalho verificado em processo"
+  },
+  "pattern.3.body": {
+    "source": "d95659af3c72",
+    "text": "Guarde o esquema, os prompts, as referências e o status de aprovação para que a próxima execução comece de um sistema que funciona, e não de um chat em branco."
+  },
+  "guideTitle": {
+    "source": "687665d8f1bc",
+    "text": "Escolha um guia prático para começar"
+  },
+  "guideLede": {
+    "source": "106463e22c08",
+    "text": "Um caso de uso do Kition liga uma entrada real a um resultado que pode ser conferido. Comece com um item representativo e depois amplie o processo, quando entender os pontos de revisão. Atualizado em <date/>."
+  },
+  "caption": {
+    "source": "4305bfd14f44",
+    "text": "Entradas e resultados revisáveis"
+  },
+  "headers.0": {
+    "source": "4bc74b21357c",
+    "text": "Tarefa"
+  },
+  "headers.1": {
+    "source": "36ecb4f86691",
+    "text": "Entrada"
+  },
+  "headers.2": {
+    "source": "b2439bcb8dee",
+    "text": "Resultado"
+  },
+  "rows.0.0": {
+    "source": "c18296ad4fc0",
+    "text": "Relatório de pesquisa"
+  },
+  "rows.0.1": {
+    "source": "0360bbd64918",
+    "text": "Uma pergunta e o material de origem"
+  },
+  "rows.0.2": {
+    "source": "e0960e97d64c",
+    "text": "Um relatório com citações e uma tabela de evidências"
+  },
+  "rows.1.0": {
+    "source": "6d01bc65dfaf",
+    "text": "Revisão de campanha"
+  },
+  "rows.1.1": {
+    "source": "9cb1ba171ead",
+    "text": "Briefings e imagens candidatas"
+  },
+  "rows.1.2": {
+    "source": "f5e198e8be46",
+    "text": "Uma fila de peças aprovadas"
+  },
+  "rows.2.0": {
+    "source": "5360d6b301ec",
+    "text": "Entrega de projeto"
+  },
+  "rows.2.1": {
+    "source": "3cf552fc4055",
+    "text": "Fontes e recursos editáveis"
+  },
+  "rows.2.2": {
+    "source": "0c1f05009aa5",
+    "text": "Um pacote de entrega conferido"
+  },
+  "links.0": {
+    "source": "5a4e9a26304c",
+    "text": "Monte uma tabela de evidências de pesquisa"
+  },
+  "links.1": {
+    "source": "c8c7511418a6",
+    "text": "Crie uma fila de revisão de campanha"
+  },
+  "links.2": {
+    "source": "288d307ed3ee",
+    "text": "Prepare a entrega de um projeto"
+  },
+  "see": {
+    "source": "0a0abbea53f2",
+    "text": "Ver caso de uso"
+  }
+}

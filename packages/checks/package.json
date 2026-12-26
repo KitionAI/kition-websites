@@ -1,0 +1,27 @@
+{
+  "name": "@kition-websites/checks",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Checks of a built site: the static SEO audit, the page-by-page parity check against another build, and the browser checks (landing pages, horizontal overflow, the header's row), and the checks of a live host (check-live.mjs, with a stand-in origin for local runs).",
+  "bin": {
+    "kition-audit": "./src/audit-static-seo.mjs",
+    "kition-parity": "./src/parity.mjs",
+    "kition-check-landing": "./src/check-landing.mjs",
+    "kition-check-overflow": "./src/check-overflow.mjs",
+    "kition-check-header": "./src/check-header.mjs",
+    "kition-check-showcase": "./src/check-showcase.mjs",
+    "kition-check-live": "./src/check-live.mjs"
+  },
+  "exports": {
+    "./*": "./src/*"
+  },
+  "dependencies": {
+    "@kition-websites/seo": "workspace:*",
+    "jsdom": "26.1.0"
+  },
+  "devDependencies": {
+    "playwright": "1.64.1"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "seo.title": {
+    "source": "d1f96264a1b3",
+    "text": "활용 사례: AI 에이전트가 할 수 있는 실제 작업, kit별 정리 — Kition"
+  },
+  "seo.description": {
+    "source": "f32829f0aad4",
+    "text": "모션 그래픽, 영상 편집, 사진 보정, 벡터 아트워크, 페이지 레이아웃, 슬라이드, 그리고 리서치, 문서 검토, 데이터 추출, 보고까지 Kition의 완전한 워크플로를 확인하세요."
+  },
+  "eyebrow": {
+    "source": "ff27a991e855",
+    "text": "활용 사례"
+  },
+  "title": {
+    "source": "88066711220b",
+    "text": "에이전트가 처음부터 끝까지 해내는 실제 작업."
+  },
+  "lede": {
+    "source": "2405e392e8a3",
+    "text": "16개 kit에 걸친 완전한 워크플로: 모션, 영상, 사진, 벡터, 레이아웃, 슬라이드, 그리고 리서치, 문서 검토, 데이터 추출, 보고. 모두 실제 파일에서 시작해 직접 검토할 수 있는 결과로 끝납니다."
+  },
+  "download": {
+    "source": "8bcac586edb6",
+    "text": "Kition 다운로드"
+  },
+  "inAgent": {
+    "source": "6e77ff221fb2",
+    "text": "내 에이전트에서 쓰기"
+  },
+  "scenarios": {
+    "source": "899db2a5d559",
+    "text": "전체 시나리오 읽기"
+  },
+  "realPill": {
+    "source": "50da7683b196",
+    "text": "실제 워크플로"
+  },
+  "realTitle": {
+    "source": "df0b042a0e00",
+    "text": "빈 프롬프트가 아니라 <span>결과</span>에서 시작하세요."
+  },
+  "realLede": {
+    "source": "7f5baad5b0e8",
+    "text": "직군별로 늘어놓은 약속이 아닙니다. 각 활용 사례는 실제 입력에서 시작해 구체적인 결과물을 만들고, 사람이 확인하고 고치고 다시 실행할 수 있는 형태로 작업을 남깁니다."
+  },
+  "byKit": {
+    "source": "1f341ed459b8",
+    "text": "kit별 활용 사례"
+  },
+  "kitTitle": {
+    "source": "44276e207ce2",
+    "text": "{kit} 활용 사례"
+  },
+  "kitAll": {
+    "source": "e498e6f2383a",
+    "text": "{kit} 활용 사례 전체"
+  },
+  "patternPill": {
+    "source": "1b0b8cd719ea",
+    "text": "재사용 가능한 패턴"
+  },
+  "patternTitle": {
+    "source": "6de4048ad5db",
+    "text": "전혀 다른 문제에도, 같은 작업 방식."
+  },
+  "patternLede": {
+    "source": "094a82fa4014",
+    "text": "Kition은 에이전트와, 사람들이 결정·데이터·승인·반복 프로세스를 보관하는 일상의 객체 사이에 놓인 작업 레이어입니다."
+  },
+  "pattern.0.title": {
+    "source": "24bd0c9d430f",
+    "text": "익숙한 작업 객체에서 시작"
+  },
+  "pattern.0.body": {
+    "source": "677ef3602abb",
+    "text": "출발점은 프롬프트 안에 숨은 맥락이 아니라 문서, 테이블, 첨부 파일, 또는 눈에 보이는 워크플로입니다."
+  },
+  "pattern.1.title": {
+    "source": "5e70927892a1",
+    "text": "에이전트가 맥락 안에서 작업"
+  },
+  "pattern.1.body": {
+    "source": "1d58d6537e3b",
+    "text": "에이전트는 웹 리서치와 구조화된 기록을 포함해, 이미 쓰고 있는 프로젝트 객체를 그대로 읽고 업데이트할 수 있습니다."
+  },
+  "pattern.2.title": {
+    "source": "a61333610647",
+    "text": "실제 결과를 검토"
+  },
+  "pattern.2.body": {
+    "source": "869fcc5a048a",
+    "text": "작업을 다음 단계로 넘기기 전에 에이전트 초안, 생성된 필드, 원본 첨부 파일, 도구 호출, 워크플로 실행을 확인하세요."
+  },
+  "pattern.3.title": {
+    "source": "1b7f151923a5",
+    "text": "검증된 작업을 프로세스로"
+  },
+  "pattern.3.body": {
+    "source": "d95659af3c72",
+    "text": "스키마, 프롬프트, 참고 자료, 승인 상태를 보관해 두면 다음 실행은 빈 채팅이 아니라 작동하는 시스템에서 시작합니다."
+  },
+  "guideTitle": {
+    "source": "687665d8f1bc",
+    "text": "실용적인 시작 가이드 고르기"
+  },
+  "guideLede": {
+    "source": "106463e22c08",
+    "text": "Kition 활용 사례는 실제 입력을 검증할 수 있는 결과로 연결합니다. 대표 항목 하나로 시작하고, 검토 지점을 파악한 뒤 프로세스를 넓히세요. <date/> 업데이트."
+  },
+  "caption": {
+    "source": "4305bfd14f44",
+    "text": "입력과 검토 가능한 출력"
+  },
+  "headers.0": {
+    "source": "4bc74b21357c",
+    "text": "작업"
+  },
+  "headers.1": {
+    "source": "36ecb4f86691",
+    "text": "입력"
+  },
+  "headers.2": {
+    "source": "b2439bcb8dee",
+    "text": "출력"
+  },
+  "rows.0.0": {
+    "source": "c18296ad4fc0",
+    "text": "리서치 보고서"
+  },
+  "rows.0.1": {
+    "source": "0360bbd64918",
+    "text": "질문과 원본 자료"
+  },
+  "rows.0.2": {
+    "source": "e0960e97d64c",
+    "text": "출처가 달린 보고서와 근거 표"
+  },
+  "rows.1.0": {
+    "source": "6d01bc65dfaf",
+    "text": "캠페인 검토"
+  },
+  "rows.1.1": {
+    "source": "9cb1ba171ead",
+    "text": "브리프와 이미지 후보"
+  },
+  "rows.1.2": {
+    "source": "f5e198e8be46",
+    "text": "승인된 에셋 대기열"
+  },
+  "rows.2.0": {
+    "source": "5360d6b301ec",
+    "text": "프로젝트 인계"
+  },
+  "rows.2.1": {
+    "source": "3cf552fc4055",
+    "text": "편집 가능한 원본과 에셋"
+  },
+  "rows.2.2": {
+    "source": "0c1f05009aa5",
+    "text": "검사를 마친 납품 패키지"
+  },
+  "links.0": {
+    "source": "5a4e9a26304c",
+    "text": "리서치 근거 표 만들기"
+  },
+  "links.1": {
+    "source": "c8c7511418a6",
+    "text": "캠페인 검토 대기열 만들기"
+  },
+  "links.2": {
+    "source": "288d307ed3ee",
+    "text": "프로젝트 인계 준비하기"
+  },
+  "see": {
+    "source": "0a0abbea53f2",
+    "text": "활용 사례 보기"
+  }
+}

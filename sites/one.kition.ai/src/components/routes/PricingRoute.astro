@@ -1,0 +1,17 @@
+---
+/** /pricing in a language (pages/pricing.astro, pages/[locale]/pricing.astro; docs/i18n.md). */
+import OneLayout from '../../layouts/OneLayout.astro'
+import Pricing, { pricingCalculatorCopy, seo } from '../pages/Pricing'
+import PricingCalculator from '../islands/PricingCalculator'
+import { localizeHref } from '@kition-websites/ui/i18n/locale-context'
+
+interface Props {
+  locale: string
+}
+const { locale } = Astro.props
+---
+<OneLayout seo={seo(locale)}>
+  <Pricing locale={locale}>
+    <PricingCalculator slot="calculator" client:visible copy={pricingCalculatorCopy(locale, (path) => localizeHref(locale, path))} />
+  </Pricing>
+</OneLayout>

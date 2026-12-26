@@ -1,0 +1,22 @@
+---
+/**
+ * What the Showcase is, between a showcase page and kition.ai's footer: the sentence and the links
+ * the showcase's own footer had before it joined kition.ai's (the samples' repository, its
+ * contributing guide and licence) and the fonts' licence line. Outside <main>: it is not part of a
+ * page's text or its Markdown copy.
+ */
+import { SAMPLES_REPO } from '../../lib/showcase/text.mjs'
+
+const links = [
+  { label: 'Samples on GitHub', href: SAMPLES_REPO },
+  { label: 'Contributing', href: `${SAMPLES_REPO}/blob/main/CONTRIBUTING.md` },
+  { label: 'Apache-2.0 licence', href: `${SAMPLES_REPO}/blob/main/LICENSE` },
+]
+---
+<aside class="sc-about" aria-label="About the Kition Showcase">
+<div class="wrap sc-about-in">
+<p class="sc-about-what">The Kition Showcase: sample documents for every kit, built from the kit's own engine commands and rendered by its own engine. Every sample doubles as a regression test.</p>
+<ul class="sc-about-links">{links.map((l) => <li><a href={l.href} rel="noopener">{l.label}</a></li>)}</ul>
+<p class="sc-about-fine label">Samples and code under the Apache License 2.0. Fonts: Archivo, Inter Tight and JetBrains Mono, SIL Open Font License 1.1. <span class="sc-about-sign">Built by the kits</span></p>
+</div>
+</aside>

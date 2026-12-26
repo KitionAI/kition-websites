@@ -1,0 +1,410 @@
+{
+  "seo.title": {
+    "source": "5816ecd5ee5f",
+    "text": "Kition One — o espaço de trabalho da equipe que é todo seu"
+  },
+  "seo.description": {
+    "source": "0ddb3c2c6d38",
+    "text": "{apps} em um só espaço de trabalho nos seus próprios servidores. Documentos, planilhas, apresentações, tabelas, quadros brancos e mais onze tipos de arquivo, cada um no seu próprio editor. Gratuito para até 10 conexões simultâneas."
+  },
+  "apps.withAi": {
+    "source": "9c1282a6079f",
+    "text": "Docs, Wiki, Inbox e IA"
+  },
+  "apps.withoutAi": {
+    "source": "e1eab0b680bc",
+    "text": "Docs, Wiki e Inbox"
+  },
+  "shots.hero": {
+    "source": "3ff6752f5fc0",
+    "text": "Home no Kition One: New para cada tipo de arquivo, os últimos arquivos que você abriu e as menções esperando por você."
+  },
+  "shots.files": {
+    "source": "91ee9c7f8845",
+    "text": "Q3 launch plan.docx aberto no editor de documentos, acompanhando Priya Raman: somente visualização, com um botão Edit e um comentário em uma frase."
+  },
+  "shots.control": {
+    "source": "f5079d69ee75",
+    "text": "Quem pode abrir um arquivo: acessos diretos com suas funções, uma chave para deixar de herdar o acesso e o acesso herdado de cima."
+  },
+  "shots.ai": {
+    "source": "e1200863197b",
+    "text": "O assistente de IA editou Release notes 2.4.md em um rascunho; uma pessoa mescla ou descarta."
+  },
+  "hero.title": {
+    "source": "387024102972",
+    "text": "O espaço de trabalho da equipe<br/> que é todo seu"
+  },
+  "hero.lede": {
+    "source": "c7cc479a1f59",
+    "text": "{apps} em um só espaço de trabalho nos seus próprios servidores. O Docs guarda todos os arquivos: documentos, planilhas, apresentações, tabelas, quadros brancos e mais onze tipos. Cada um abre no seu próprio editor, onde sua equipe trabalha nele em conjunto."
+  },
+  "hero.glance": {
+    "source": "46b396c85919",
+    "text": "Em resumo"
+  },
+  "hero.trust.O1": {
+    "source": "beafec79ffdd",
+    "text": "Auto-hospedado"
+  },
+  "hero.trust.O2": {
+    "source": "40b931e82f5c",
+    "text": "Gratuito para até 10 conexões simultâneas"
+  },
+  "hero.trust.O3": {
+    "source": "ee4832c56c8d",
+    "text": "Sem telemetria"
+  },
+  "strip.label": {
+    "source": "b17981d5b26a",
+    "text": "Apps e tipos de arquivo"
+  },
+  "files.title": {
+    "source": "d7ed5ff83c69",
+    "text": "Todo arquivo profissional, um só espaço de trabalho"
+  },
+  "files.label": {
+    "source": "abc7e9892806",
+    "text": "Arquivos"
+  },
+  "files.body": {
+    "source": "10edaa610d63",
+    "text": "Um arquivo do Photoshop não é um anexo e uma planilha não é uma prévia. Todo arquivo fica no Docs, e cada tipo abre no editor feito para ele, na sua própria aba do navegador, e é salvo de volta no seu próprio formato; alguns formatos importados, como Figma, Sketch, InDesign e arquivos antigos do Excel, abrem somente para leitura."
+  },
+  "files.kinds": {
+    "source": "122d143f8ea8",
+    "text": "Os 16 tipos de arquivo"
+  },
+  "files.more": {
+    "source": "8d28af20d34a",
+    "text": "Conheça o Docs"
+  },
+  "modules.title": {
+    "source": "654fccd6c7c0",
+    "text": "Tudo em que uma equipe trabalha"
+  },
+  "modules.label": {
+    "source": "fd2bfafc6e57",
+    "text": "Apps e arquivos"
+  },
+  "showcase.label": {
+    "source": "ec24eb1c0a5d",
+    "text": "Apps e tipos de arquivo do Kition One"
+  },
+  "showcase.kind": {
+    "source": "a0cb60b0316c",
+    "text": "{name} · um tipo de arquivo no Docs"
+  },
+  "showcase.app": {
+    "source": "68a4aced8fbe",
+    "text": "{name} · um app"
+  },
+  "showcase.more": {
+    "source": "30d0ff474f8b",
+    "text": "Saiba mais sobre {name}"
+  },
+  "control.title": {
+    "source": "ade05b0f255c",
+    "text": "Seus servidores, suas regras"
+  },
+  "control.label": {
+    "source": "32d7e8208247",
+    "text": "Controle"
+  },
+  "control.body": {
+    "source": "7ff406d1536c",
+    "text": "O One roda em máquinas que você controla. Sua equipe de TI decide quem vê o quê, guarda os logs e mantém os backups."
+  },
+  "control.more": {
+    "source": "57f48ad28334",
+    "text": "Como o One protege os dados"
+  },
+  "ai.title": {
+    "source": "5270719e1574",
+    "text": "A IA rascunha, as pessoas decidem"
+  },
+  "ai.label": {
+    "source": "11fb682be0a0",
+    "text": "IA"
+  },
+  "ai.steps.ask.title": {
+    "source": "b8c209cdead6",
+    "text": "Peça"
+  },
+  "ai.steps.ask.text": {
+    "source": "c68e6b505201",
+    "text": "Descreva a alteração em palavras simples, em qualquer arquivo."
+  },
+  "ai.steps.draft.title": {
+    "source": "8ef320e5fa4f",
+    "text": "O agente rascunha"
+  },
+  "ai.steps.draft.text": {
+    "source": "10c0d3b80722",
+    "text": "Ele edita uma cópia, nunca o arquivo que sua equipe está usando."
+  },
+  "ai.steps.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "Compare"
+  },
+  "ai.steps.compare.text": {
+    "source": "afc7035df9c8",
+    "text": "Leia o rascunho ao lado do arquivo atual, alteração por alteração."
+  },
+  "ai.steps.merge.title": {
+    "source": "8851aaa7d08c",
+    "text": "Mescle"
+  },
+  "ai.steps.merge.text": {
+    "source": "24afb6bdfdfc",
+    "text": "Fique com o que você aprova. Uma pessoa sempre dá a palavra final."
+  },
+  "ai.more": {
+    "source": "97e82b16e432",
+    "text": "Veja a IA no One"
+  },
+  "install.title": {
+    "source": "9acd998e6626",
+    "text": "No ar em 10 minutos"
+  },
+  "install.titleWithoutClaim": {
+    "source": "48ee99cc1d13",
+    "text": "Instale no seu próprio servidor"
+  },
+  "install.label": {
+    "source": "569ca49f4aaf",
+    "text": "Instalação"
+  },
+  "install.body": {
+    "source": "6193a6bc8202",
+    "text": "Um servidor, um banco de dados, o seu próprio domínio."
+  },
+  "install.steps.run.title": {
+    "source": "958ca26c6a61",
+    "text": "Execute"
+  },
+  "install.steps.run.text": {
+    "source": "873c6323966c",
+    "text": "Preencha quatro configurações e inicie o arquivo Compose em um servidor Linux com Docker."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "Abra <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "43167a01dd1f",
+    "text": "Crie a organização e a primeira conta de administrador."
+  },
+  "install.steps.invite.title": {
+    "source": "8caa939a8117",
+    "text": "Convide sua equipe"
+  },
+  "install.steps.invite.text": {
+    "source": "8371c5c31ba4",
+    "text": "Um a um, a partir de um CSV ou pelo seu provedor de identidade."
+  },
+  "install.more": {
+    "source": "c6f11526cd8e",
+    "text": "Requisitos e dimensionamento"
+  },
+  "install.imageAtLaunch": {
+    "source": "62630cba2343",
+    "text": "imagem disponível no lançamento"
+  },
+  "compare.title": {
+    "source": "5051fd48fded",
+    "text": "Como o One se compara"
+  },
+  "compare.label": {
+    "source": "e888155d8c7d",
+    "text": "Comparação"
+  },
+  "compare.caption": {
+    "source": "02991ff241e1",
+    "text": "O Kition One ao lado das combinações de ferramentas que ele substitui"
+  },
+  "compare.ownServers": {
+    "source": "57116495875f",
+    "text": "Roda nos seus próprios servidores"
+  },
+  "compare.ownServersConfluenceGoogle": {
+    "source": "e21a06dec6d0",
+    "text": "Confluence Data Center: sem novos clientes desde 30 de março de 2026; Google Workspace: não"
+  },
+  "compare.ownServersLark": {
+    "source": "eb502befdaf1",
+    "text": "Implantação privada mediante contato com vendas"
+  },
+  "compare.yearlyFor": {
+    "source": "1d2f1e148e7d",
+    "text": "Custo anual para {people} pessoas"
+  },
+  "compare.asOf": {
+    "source": "f000833228c9",
+    "text": "{asOf}, cobrança anual, USD sem impostos"
+  },
+  "compare.onlyInOne": {
+    "source": "4e3227a6c594",
+    "text": "Só no One"
+  },
+  "kits.title": {
+    "source": "aec89e543b4a",
+    "text": "Feito com o Kition SDK"
+  },
+  "kits.label": {
+    "source": "1cd93608deb9",
+    "text": "Kits"
+  },
+  "kits.body": {
+    "source": "7a2762004f5d",
+    "text": "Cada editor do One é um kit do Kition SDK, o mesmo SDK que qualquer desenvolvedor pode colocar no seu próprio produto. O One adiciona a camada de equipe por cima: contas, espaços, permissões e backups. Se o One pode ser feito assim, o seu produto também pode."
+  },
+  "kits.oss": {
+    "source": "a1e68721c862",
+    "text": "Open source no GitHub"
+  },
+  "kits.sdkOnGithub": {
+    "source": "e47c85cfee64",
+    "text": "Kition SDK no GitHub"
+  },
+  "kits.kitsOnDev": {
+    "source": "8bed10ce447a",
+    "text": "Os 16 kits, em developer.kition.ai"
+  },
+  "kits.desktopOnGithub": {
+    "source": "45d1b94c80af",
+    "text": "Kition Desktop no GitHub"
+  },
+  "kits.stack": {
+    "source": "74d03f9ac6a8",
+    "text": "O Kition One reúne os 16 kits, a edição ao vivo e contas, espaços e permissões, tudo no próprio servidor do One."
+  },
+  "kits.stackTop": {
+    "source": "649c8975bd40",
+    "text": "seu espaço de trabalho, nos seus servidores"
+  },
+  "kits.kitsCell": {
+    "source": "cbbf341dad12",
+    "text": "Os 16 kits"
+  },
+  "kits.kitsCellText": {
+    "source": "54b16fefd63f",
+    "text": "{kits} editores e motores de arquivo"
+  },
+  "kits.liveCell": {
+    "source": "3239900ccc9d",
+    "text": "Edição ao vivo"
+  },
+  "kits.liveCellText": {
+    "source": "88ec79a3607e",
+    "text": "integrada ao servidor do One: alterações ordenadas, bloqueios, presença"
+  },
+  "kits.serverCell": {
+    "source": "bfb26d09e174",
+    "text": "Servidor do One"
+  },
+  "kits.serverCellText": {
+    "source": "dc0d078f72f8",
+    "text": "contas, espaços, permissões, auditoria, backups"
+  },
+  "pricing.title": {
+    "source": "a8be00a9eae2",
+    "text": "Preços simples"
+  },
+  "pricing.more": {
+    "source": "30cb3432b13e",
+    "text": "Todos os preços"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "Perguntas"
+  },
+  "faq.items.data.q": {
+    "source": "4af1bcfba878",
+    "text": "Onde ficam os nossos dados?"
+  },
+  "faq.items.data.a": {
+    "source": "e40fdd67e8cb",
+    "text": "Nos seus servidores. Arquivos, contas e o log de auditoria ficam no seu banco de dados MySQL e nos seus discos. Se você ativar a IA, as solicitações podem incluir conteúdo de arquivos e vão para o provedor que você configurar."
+  },
+  "faq.items.offline.q": {
+    "source": "7b32554b45b9",
+    "text": "Funciona sem acesso à internet?"
+  },
+  "faq.items.offline.a": {
+    "source": "5137c8364778",
+    "text": "Sim. O One roda dentro da sua rede, e a licença é um arquivo assinado verificado offline, então não há servidor de ativação para acessar. Os recursos de IA precisam de um endpoint de modelo escolhido por você, que também pode ficar dentro da sua rede."
+  },
+  "faq.items.connections.q": {
+    "source": "e98dce8d3f0d",
+    "text": "O que acontece quando passamos de 10 conexões simultâneas?"
+  },
+  "faq.items.connections.a": {
+    "source": "d3261eb056b3",
+    "text": "Comece com 10 abas de edição e 10 abas de leitura ao vivo. Cada US$ 240 por ano adiciona uma aba de edição e 10 abas de leitura ao vivo. Quando a edição está lotada, uma nova aba pode acompanhar as alterações ao vivo e tentar de novo. Se a leitura ao vivo também estiver lotada, ela mostra a última versão salva."
+  },
+  "faq.items.upgrades.q": {
+    "source": "8e64e24a2375",
+    "text": "Como funcionam as atualizações?"
+  },
+  "faq.items.upgrades.a": {
+    "source": "79b312af0d34",
+    "text": "Um comando no script de instalação. Ele faz backup primeiro e depois passa para a nova imagem; se a nova versão não estiver saudável em dez minutos, ele volta para a versão que você tinha e para o backup anterior à atualização."
+  },
+  "faq.items.backups.q": {
+    "source": "b2777101ac0e",
+    "text": "Como os backups são feitos?"
+  },
+  "faq.items.backups.a": {
+    "source": "17137d1d1a24",
+    "text": "O One faz o próprio backup todos os dias, no horário que um administrador define no Admin, mantém quantos backups você escolher e mostra um histórico de cada execução. Cada backup contém os bancos de dados e os arquivos. Os backups ficam no servidor; copie-os para outra máquina com suas próprias ferramentas."
+  },
+  "faq.items.sso.q": {
+    "source": "1263b3a582d9",
+    "text": "Podemos usar o nosso login único?"
+  },
+  "faq.items.sso.a": {
+    "source": "6085b73ddaad",
+    "text": "Sim, com qualquer provedor OIDC ou SAML 2.0, como Keycloak, Okta ou Microsoft Entra ID. O login começa pelo One; login iniciado pelo IdP, asserções criptografadas e logout único ainda não são suportados. E-mail e senha com MFA opcional também funcionam."
+  },
+  "faq.items.models.q": {
+    "source": "6f420d9ddfd1",
+    "text": "Quais modelos de IA podemos usar?"
+  },
+  "faq.items.models.a": {
+    "source": "1f98cc7b40da",
+    "text": "Use sua própria chave para um modelo hospedado ou aponte o One para um endpoint privado dentro da sua rede. Os agentes trabalham apenas nos arquivos que a pessoa que pede pode abrir e escrevem rascunhos que uma pessoa mescla."
+  },
+  "faq.items.openSource.q": {
+    "source": "43ce85e2292b",
+    "text": "O Kition One é open source?"
+  },
+  "faq.items.openSource.a": {
+    "source": "48b57db6d60b",
+    "text": "Não. {claim} A base dele é open source: os 16 kits da Kition e o Kition SDK são Apache-2.0 e estão no GitHub, assim como o Kition Desktop."
+  },
+  "faq.items.moveIn.q": {
+    "source": "178a39cadd86",
+    "text": "Dá para migrar de outra ferramenta?"
+  },
+  "faq.items.moveIn.a": {
+    "source": "65289551d9af",
+    "text": "Word, Excel, PowerPoint, PDF, Photoshop e os outros arquivos suportados entram como estão: envie as pastas e eles abrem de forma nativa. Páginas do Notion ou do Confluence chegam como arquivos Markdown ou Word exportados."
+  },
+  "newsletter.label": {
+    "source": "f84ca2e7716b",
+    "text": "Newsletter"
+  },
+  "newsletter.text": {
+    "source": "f8f77e72378e",
+    "text": "Um e-mail quando o Kition One estiver pronto para baixar e, depois, um ou outro lançamento importante. Sem spam."
+  },
+  "close.title": {
+    "source": "849df91db382",
+    "text": "Seja dono do espaço de trabalho da sua equipe"
+  },
+  "close.text": {
+    "source": "d7b5ee4b4cbb",
+    "text": "Instale em um servidor que você já tem, convide sua equipe e mantenha cada arquivo onde você consegue vê-lo. Equipes de 20 a 200 pessoas também podem <a1>participar do programa de parceiros de design</a1>."
+  }
+}

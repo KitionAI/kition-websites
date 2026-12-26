@@ -1,0 +1,294 @@
+{
+  "meta.siteName": {
+    "source": "884085c6c214",
+    "text": "Kition"
+  },
+  "meta.description": {
+    "source": "51ce78b8df6a",
+    "text": "Kition là bộ công cụ chuyên nghiệp mở cho AI: 16 kit chuyên nghiệp và một agent trong một ứng dụng desktop miễn phí, cho macOS, Windows và Linux."
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Bảng giá"
+  },
+  "nav.download": {
+    "source": "1f5dc651678a",
+    "text": "Tải miễn phí"
+  },
+  "nav.login": {
+    "source": "bfd402b2f6f3",
+    "text": "Đăng nhập"
+  },
+  "nav.console": {
+    "source": "29a40861bafe",
+    "text": "Bảng điều khiển"
+  },
+  "common.learnMore": {
+    "source": "1445799c033a",
+    "text": "Tìm hiểu thêm"
+  },
+  "common.readMore": {
+    "source": "83b794145c0c",
+    "text": "Đọc thêm"
+  },
+  "common.backToFeatures": {
+    "source": "a402a7770e6e",
+    "text": "Quay lại tất cả tính năng"
+  },
+  "common.perMonth": {
+    "source": "eec5d08bc9b2",
+    "text": "/tháng"
+  },
+  "common.perYear": {
+    "source": "a2d5f1bcdaab",
+    "text": "/năm"
+  },
+  "common.yes": {
+    "source": "85a39ab345d6",
+    "text": "Có"
+  },
+  "common.no": {
+    "source": "1ea442a134b2",
+    "text": "Không"
+  },
+  "common.partial": {
+    "source": "a4d50fb85403",
+    "text": "Một phần"
+  },
+  "hero.ctaPrimary": {
+    "source": "8bcac586edb6",
+    "text": "Tải Kition"
+  },
+  "footer.tagline": {
+    "source": "e65afc8d5040",
+    "text": "Bộ công cụ chuyên nghiệp mở cho AI."
+  },
+  "footer.kits": {
+    "source": "1cd93608deb9",
+    "text": "Kit"
+  },
+  "footer.product": {
+    "source": "fb9ef894175c",
+    "text": "Sản phẩm"
+  },
+  "footer.resources": {
+    "source": "e89b30aa1dc3",
+    "text": "Tài nguyên"
+  },
+  "footer.company": {
+    "source": "de4743c87973",
+    "text": "Công ty"
+  },
+  "footer.legal": {
+    "source": "4787eaf7c938",
+    "text": "Pháp lý"
+  },
+  "footer.rights": {
+    "source": "a87a59e2b90c",
+    "text": "© 2026 Kition. Bảo lưu mọi quyền."
+  },
+  "footer.cookieSettings": {
+    "source": "df9b9219f0e5",
+    "text": "Cài đặt cookie"
+  },
+  "footer.links.khp": {
+    "source": "042b9cf7e029",
+    "text": "KHP"
+  },
+  "footer.links.features": {
+    "source": "5697d03daef4",
+    "text": "Tính năng"
+  },
+  "footer.links.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Bảng giá"
+  },
+  "footer.links.download": {
+    "source": "d6eafe823591",
+    "text": "Tải về"
+  },
+  "footer.links.changelog": {
+    "source": "ead07c84baac",
+    "text": "Nhật ký thay đổi"
+  },
+  "footer.links.docs": {
+    "source": "7af023c43013",
+    "text": "Tài liệu"
+  },
+  "footer.links.templates": {
+    "source": "66d0f523a379",
+    "text": "Kỹ năng"
+  },
+  "footer.links.compare": {
+    "source": "e888155d8c7d",
+    "text": "So sánh"
+  },
+  "footer.links.useCases": {
+    "source": "ff27a991e855",
+    "text": "Trường hợp sử dụng"
+  },
+  "footer.links.about": {
+    "source": "4efca0d10c5f",
+    "text": "Giới thiệu"
+  },
+  "footer.links.contact": {
+    "source": "2b5c3d26721a",
+    "text": "Liên hệ"
+  },
+  "footer.links.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Bảo mật"
+  },
+  "footer.links.privacy": {
+    "source": "54a57c3147c4",
+    "text": "Quyền riêng tư"
+  },
+  "footer.links.terms": {
+    "source": "ede548996483",
+    "text": "Điều khoản"
+  },
+  "notFound.code": {
+    "source": "6b3c238ebcf1",
+    "text": "404"
+  },
+  "notFound.title": {
+    "source": "a469ab4ca4e5",
+    "text": "Không tìm thấy trang"
+  },
+  "notFound.desc": {
+    "source": "168574d5fdc5",
+    "text": "Liên kết có thể đã được chuyển đi hoặc bị xóa."
+  },
+  "notFound.cta": {
+    "source": "76c5505ff2e2",
+    "text": "Về trang chủ"
+  },
+  "pageLabels.features": {
+    "source": "5697d03daef4",
+    "text": "Tính năng"
+  },
+  "pageLabels.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Bảng giá"
+  },
+  "pageLabels.download": {
+    "source": "d6eafe823591",
+    "text": "Tải về"
+  },
+  "pageLabels.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "Vì sao chọn Kition"
+  },
+  "pageLabels.about": {
+    "source": "5c2a889b814a",
+    "text": "Giới thiệu Kition"
+  },
+  "pageLabels.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Bảo mật"
+  },
+  "pageLabels.privacy": {
+    "source": "ba445cff3898",
+    "text": "Chính sách quyền riêng tư"
+  },
+  "pageLabels.terms": {
+    "source": "e69e06144877",
+    "text": "Điều khoản dịch vụ"
+  },
+  "pageLabels.contact": {
+    "source": "47aaf31b83d6",
+    "text": "Liên hệ với chúng tôi"
+  },
+  "pageLabels.changelog": {
+    "source": "ead07c84baac",
+    "text": "Nhật ký thay đổi"
+  },
+  "pageLabels.blog": {
+    "source": "8c6bc099534a",
+    "text": "Blog"
+  },
+  "pageLabels.docs": {
+    "source": "7af023c43013",
+    "text": "Tài liệu"
+  },
+  "pageLabels.templates": {
+    "source": "66d0f523a379",
+    "text": "Kỹ năng"
+  },
+  "pageLabels.examples": {
+    "source": "e68ee04dff59",
+    "text": "Ví dụ"
+  },
+  "pageLabels.useCases": {
+    "source": "ff27a991e855",
+    "text": "Trường hợp sử dụng"
+  },
+  "pageLabels.compare": {
+    "source": "e888155d8c7d",
+    "text": "So sánh"
+  },
+  "pageLabels.login": {
+    "source": "bfd402b2f6f3",
+    "text": "Đăng nhập"
+  },
+  "oneShots.home": {
+    "source": "a2cb9853e3bd",
+    "text": "Trang chủ Kition One: ô tìm kiếm, các nút Tạo mới cho ghi chú, tài liệu, bảng tính, trang chiếu, bảng dữ liệu và bảng trắng, các tệp mở gần đây, danh sách Đang chờ bạn gồm bốn lượt nhắc đến, và wiki Sổ tay nhóm bên dưới."
+  },
+  "oneShots.docs-list": {
+    "source": "99e437760282",
+    "text": "Kition One Docs: không gian Product của một nhóm, với các thư mục Design, Research và Roadmap, bộ lọc cho từng loại tệp, và các tệp khác loại nằm cạnh nhau: một tài liệu Word, một bảng dữ liệu, một bảng trắng, một bộ trang chiếu, một ghi chú, một trang HTML, một tệp PDF và một bảng tính."
+  },
+  "oneShots.doc-following": {
+    "source": "f31d549423a7",
+    "text": "Q3 launch plan.docx mở trong trình soạn tài liệu của Kition One cho người theo dõi: thanh trên cùng ghi Đang theo dõi Priya Raman, với các nút Chỉnh sửa, Bình luận và Chia sẻ; trang chỉ để xem, gồm phần tóm tắt, mục tiêu, tiến độ và rủi ro, cùng một cụm từ được đánh dấu bình luận."
+  },
+  "oneShots.sheet": {
+    "source": "461a090600e5",
+    "text": "Launch budget.xlsx mở trong trình soạn bảng tính của Kition One ở tab riêng: thanh ribbon với Trang đầu, Chèn, Công thức và Dữ liệu, thanh công thức, và bảng chi phí marketing theo người phụ trách từ tháng Bảy đến tháng Chín kèm tổng cộng."
+  },
+  "oneShots.slide": {
+    "source": "6023d9a39a96",
+    "text": "Customer kickoff.kslide mở trong trình soạn trang chiếu của Kition One: thanh ribbon với Trang đầu, Chèn, Thiết kế, Chuyển tiếp và Hoạt ảnh, bốn trang chiếu ở thanh bên, trang tiêu đề Customer kickoff trên khung vẽ, và ngăn ghi chú bên dưới."
+  },
+  "oneShots.board": {
+    "source": "7b7e9e70ccb0",
+    "text": "Sprint planning.kboard mở trong trình soạn bảng trắng của Kition One: thanh công cụ vẽ, các cột Cần làm, Đang làm và Xong chứa thẻ nhiều màu, bảng kiểu dáng và bản đồ thu nhỏ."
+  },
+  "oneShots.wiki-page": {
+    "source": "f4849805453f",
+    "text": "Một cơ sở tri thức Kition One, Sổ tay nhóm: cây mục lục với Welcome.md là trang vào, các phần Làm quen và Chính sách, và trang Welcome mở trong trình soạn ghi chú với bảng cần hỏi ai về việc gì."
+  },
+  "oneShots.inbox": {
+    "source": "388dfcbd5866",
+    "text": "Hộp thư Kition One: bốn lượt nhắc đến trong bình luận, nhóm theo tệp, mỗi lượt cho biết ai nhắc đến bạn, khi nào và đã viết gì, với Chỉ chưa đọc, Đánh dấu tất cả là đã đọc và công tắc Gửi cả e-mail cho tôi."
+  },
+  "oneShots.ai-draft": {
+    "source": "4258e21e872c",
+    "text": "Trợ lý AI trên Release notes 2.4.md trong Kition One: một biểu ngữ cho biết trợ lý đã thay đổi tài liệu trong một bản nháp, với các nút Hợp nhất và Hủy bỏ; bảng bên hiển thị ô yêu cầu, câu trả lời của trợ lý, cách kết nối agent của riêng bạn, và nhật ký chạy."
+  },
+  "oneShots.sharing": {
+    "source": "27d1f5a3dfa6",
+    "text": "Quyền truy cập tệp này trong Kition One: những người được cấp quyền trực tiếp trên Board update draft.docx và vai trò của họ (có thể xem, có thể sửa, có thể quản lý), công tắc để giới hạn tệp, và quyền truy cập kế thừa từ cấp trên."
+  },
+  "oneShots.table": {
+    "source": "5f0bff363b75",
+    "text": "Feature requests.ktable mở trong trình soạn bảng dữ liệu của Kition One: chế độ xem lưới Tất cả bên cạnh chế độ xem Theo trạng thái, mười hai yêu cầu tính năng với thẻ trạng thái, người phụ trách, mức ưu tiên và bản phát hành có màu, hạn chót, số lượt yêu cầu và ghi chú, cùng tổng số yêu cầu ở cuối."
+  },
+  "oneShots.admin-members": {
+    "source": "0fa18f180238",
+    "text": "Quản trị › Thành viên trong Kition One: biểu mẫu Tạo tài khoản với tên, email, mật khẩu tạm thời và vai trò, cùng danh sách sáu thành viên với vai trò, trạng thái hoạt động, ngày tham gia và các thao tác vô hiệu hóa tài khoản, đặt lại mật khẩu, thiết lập đăng nhập một lần hoặc giao quyền quản trị."
+  },
+  "oneShots.admin-audit": {
+    "source": "f86ef46dfdaf",
+    "text": "Quản trị › Nhật ký kiểm tra trong Kition One: xuất nhật ký kiểm tra ra JSONL, bộ lọc theo hành động, người thực hiện, đối tượng và thời gian, cùng các bản ghi mới nhất, các lệnh gọi AI và lượt chạy công cụ AI của Maya Lindqvist trên Release notes 2.4.md, mỗi bản ghi có thời gian, hành động, người thực hiện và ID đối tượng."
+  },
+  "oneShots.admin-backups": {
+    "source": "a0ebc68a6572",
+    "text": "Sao lưu theo lịch trong phần Quản trị của Kition One: sao lưu hằng ngày lúc 02:00 UTC, giữ 14 bản sao lưu, với ngày của lần sao lưu tiếp theo, các nút Lưu lịch và Sao lưu ngay, và phần đầu lịch sử sao lưu đã ghi bên dưới."
+  },
+  "oneShots.admin-licence": {
+    "source": "7917cf78cba8",
+    "text": "Quản trị › Giấy phép trong Kition One: số kết nối đồng thời đang dùng so với giới hạn, miễn phí tới 10 kết nối mà không cần giấy phép, và biểu mẫu thêm giấy phép để có thêm."
+  }
+}

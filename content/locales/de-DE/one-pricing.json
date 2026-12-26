@@ -1,0 +1,182 @@
+{
+  "seo.title": {
+    "source": "4e79237f28e4",
+    "text": "Preise von Kition One – kostenlos für bis zu 10 gleichzeitige Verbindungen"
+  },
+  "seo.description": {
+    "source": "edec9d76a853",
+    "text": "10 Bearbeitungs-Tabs und 10 schreibgeschützte Live-Tabs sind kostenlos. Jede weitere Verbindung kostet 240 $ pro Jahr. Alle Tarife enthalten alle Funktionen und unbegrenzt viele Konten."
+  },
+  "seo.breadcrumb": {
+    "source": "dfe95783edfe",
+    "text": "Preise"
+  },
+  "hero.label": {
+    "source": "1d3a19f11005",
+    "text": "Kition One · Preise"
+  },
+  "hero.title": {
+    "source": "40b931e82f5c",
+    "text": "Kostenlos für bis zu 10 gleichzeitige Verbindungen"
+  },
+  "hero.lede": {
+    "source": "449799ad956d",
+    "text": "Unbegrenzt viele Konten."
+  },
+  "plans": {
+    "source": "dfe8b2f0de26",
+    "text": "Tarife"
+  },
+  "calcTitle": {
+    "source": "00a673bc4491",
+    "text": "Was Sie zahlen würden"
+  },
+  "included": {
+    "source": "6e0c3ff9be94",
+    "text": "In jedem Tarif"
+  },
+  "compare.title": {
+    "source": "43760c13b4fd",
+    "text": "Jahreskosten im direkten Vergleich"
+  },
+  "compare.body": {
+    "source": "f84a3ba9dc86",
+    "text": "One vereint Ablage, Office-Dateien, Wiki, Kommentare und KI in einem Produkt; darum vergleichen wir es hier mit der Kombination, die ein Team für dasselbe kauft: ein Wiki oder Arbeitsbereich plus eine Office-Suite."
+  },
+  "compare.caption": {
+    "source": "70f5f1f65b3c",
+    "text": "Listenpreis pro Jahr für die ganze Kombination, jährliche Abrechnung"
+  },
+  "compare.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} Personen"
+  },
+  "compare.asOf": {
+    "source": "f3285e24fa7e",
+    "text": "{asOf}, USD vor Steuern; Confluence Standard wird in Nutzerstaffeln verkauft"
+  },
+  "faq.title": {
+    "source": "5af83621f419",
+    "text": "Fragen zu den Preisen"
+  },
+  "faq.items.0.q": {
+    "source": "5e7c6c3cf205",
+    "text": "Was zählt als Verbindung?"
+  },
+  "faq.items.0.a": {
+    "source": "63d1eff9bd01",
+    "text": "Jeder Browser-Tab, in dem eine Datei bearbeitet wird, belegt eine Verbindung, auch wenn dieselbe Person mehrere Tabs öffnet. Schreibgeschützte Live-Tabs haben ein eigenes Limit. Wer einen Tab schließt, gibt seinen Platz frei."
+  },
+  "faq.items.1.q": {
+    "source": "2914f300a7e6",
+    "text": "Zählen KI-Agenten, Lesende oder inaktive Konten?"
+  },
+  "faq.items.1.a": {
+    "source": "e0211334715c",
+    "text": "Das kostenlose Kontingent deckt 10 Live-Lesende ab. Jede bezahlte Verbindung fügt 10 weitere hinzu. Eine bearbeitende Person und 100 Live-Lesende brauchen zum Beispiel neun bezahlte Verbindungen für 2.160 $ pro Jahr. Gespeicherte Vorschauen, inaktive Konten, KI-Agenten und gewöhnliche API-Aufrufe verbrauchen keines der beiden Kontingente."
+  },
+  "faq.items.2.q": {
+    "source": "f96c0eaf3a57",
+    "text": "Was passiert, wenn unsere Verbindungen nicht reichen?"
+  },
+  "faq.items.2.a": {
+    "source": "5b1b8137b7e2",
+    "text": "Wenn alle Bearbeitungsplätze belegt sind, kann ein Tab Änderungen live verfolgen und es automatisch erneut versuchen. Sind auch die Live-Leseplätze voll, zeigt er die zuletzt gespeicherte Version. Wer bereits bearbeitet, kann weiterarbeiten. Die Nutzungsdaten bleiben auf Ihrem Server."
+  },
+  "faq.items.3.q": {
+    "source": "8d6dcf7c1757",
+    "text": "Wie funktionieren Verlängerungen?"
+  },
+  "faq.items.3.a": {
+    "source": "66d3f0fc73ab",
+    "text": "Eine Lizenz ist eine Anzahl gleichzeitiger Verbindungen für ein Jahr. Vor dem Enddatum senden wir ein Verlängerungsangebot für die Anzahl, die Sie dann brauchen. Brauchen Sie im Laufe des Jahres mehr Verbindungen, fügen Sie eine Lizenz für die größere Anzahl hinzu."
+  },
+  "faq.items.4.q": {
+    "source": "9141e22c1666",
+    "text": "Können wir auf Rechnung zahlen?"
+  },
+  "faq.items.4.a": {
+    "source": "996657166a5a",
+    "text": "Ja. Bezahlte Lizenzen werden jährlich per Rechnung abgerechnet. Enterprise-Verträge können Ihrem Beschaffungsprozess, Ihren Bestellungen und Zahlungsbedingungen folgen."
+  },
+  "faq.credits": {
+    "source": "d92529e7b145",
+    "text": "Gehostete KI in Kition Desktop wird in Credits abgerechnet; siehe <a1>Preise für Privatnutzer</a1>."
+  },
+  "close.title": {
+    "source": "b711136d1954",
+    "text": "Kostenlos starten, bei Bedarf wachsen"
+  },
+  "close.text": {
+    "source": "118d62b57799",
+    "text": "Beginnen Sie mit 10 Bearbeitungs-Tabs und 10 schreibgeschützten Live-Tabs, mit unbegrenzt vielen Konten."
+  },
+  "buy.licenceFor": {
+    "source": "1ce42411e8a2",
+    "text": "Lizenz für {connections} Verbindungen kaufen"
+  },
+  "buy.licence": {
+    "source": "5c5d2a0d3af8",
+    "text": "Lizenz kaufen"
+  },
+  "buy.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "Early Access anfragen"
+  },
+  "calculator.editing": {
+    "source": "fd6ba304fb40",
+    "text": "Gleichzeitig geöffnete Bearbeitungs-Tabs zur Spitzenzeit"
+  },
+  "calculator.connections": {
+    "source": "1e5fac867454",
+    "text": "Verbindungen"
+  },
+  "calculator.range": {
+    "source": "5e2a24920295",
+    "text": "Spitzenwert gleichzeitiger Verbindungen"
+  },
+  "calculator.presets": {
+    "source": "20129bab9c22",
+    "text": "Übliche Anzahl an Verbindungen"
+  },
+  "calculator.preset": {
+    "source": "b63db49d745e",
+    "text": "{connections} Verbindungen"
+  },
+  "calculator.reading": {
+    "source": "a4b542ddfddf",
+    "text": "Schreibgeschützte Live-Tabs zur Spitzenzeit"
+  },
+  "calculator.readers": {
+    "source": "d53dbffa8c04",
+    "text": "Live-Lesende"
+  },
+  "calculator.note": {
+    "source": "1b67e3aa3cb5",
+    "text": "Geben Sie beide Spitzenwerte ein. Jede bezahlte Verbindung fügt einen Bearbeitungs-Tab und 10 schreibgeschützte Live-Tabs hinzu. Sie zahlen einmal für genug Kapazität, um beides abzudecken."
+  },
+  "calculator.yearly": {
+    "source": "cf8af01cb1f9",
+    "text": "Ihr Jahrespreis"
+  },
+  "calculator.invalid": {
+    "source": "c3c8a79c0401",
+    "text": "Verwenden Sie ganze Zahlen von 0 bis {maxEditing} Bearbeitungs-Tabs und 0 bis {maxReaders} Live-Lesende. Für mehr wenden Sie sich an den Vertrieb."
+  },
+  "calculator.free": {
+    "source": "3d59ef8eaf5b",
+    "text": "Kostenlos für bis zu {free} gleichzeitige Verbindungen, mit allen Funktionen."
+  },
+  "calculator.breakdown": {
+    "source": "139613a996f3",
+    "text": "{connections} Verbindungen − {free} kostenlos = {paid} bezahlt × {price} pro Jahr."
+  },
+  "calculator.includes": {
+    "source": "512f36ffed2e",
+    "text": "Enthält {connections} Bearbeitungs-Tabs und {readers} schreibgeschützte Live-Tabs gleichzeitig."
+  },
+  "calculator.monthly": {
+    "source": "b6536356e9c9",
+    "text": "Etwa {price} pro Monat, jährlich abgerechnet."
+  }
+}

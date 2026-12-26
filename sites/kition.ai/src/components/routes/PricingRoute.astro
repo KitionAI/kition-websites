@@ -1,0 +1,27 @@
+---
+/** /pricing in a language (pages/pricing.astro, pages/[locale]/pricing.astro; docs/i18n.md). */
+import AiLayout from '../../layouts/AiLayout.astro'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import { copyFor } from '@kition-websites/ui/i18n/server'
+import { localePath } from '@kition-websites/content/locales/locales'
+import Pricing from '../pages/Pricing'
+import { RentCompute, rentComputeCopy } from '../islands/RentCompute'
+
+interface Props {
+  locale: string
+}
+const { locale } = Astro.props
+const route = { pathname: localePath(locale, '/pricing') }
+---
+<AiLayout seo={pageSeo(Pricing, route)}>
+  <Routed page={Pricing} route={route}>
+    <RentCompute slot="rentCompute" client:visible copy={rentComputeCopy(copyFor('pricing', locale), copyFor('site', locale), locale)} />
+  </Routed>
+  <Fragment slot="scripts">
+    <script>
+      import { initPricingPage } from '../pages/pricing-page'
+      initPricingPage()
+    </script>
+  </Fragment>
+</AiLayout>

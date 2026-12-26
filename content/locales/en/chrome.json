@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "product": "Product",
+    "desktopText": "The free app, with or without AI",
+    "inAgent": "In your agent",
+    "inAgentText": "For Claude Code, Codex, Cursor and others. Free",
+    "oneText": "A team workspace on your own server. Free for up to {free} concurrent connections",
+    "sdkText": "For developers: the editors in your own product. Free, no key",
+    "showcase": "Showcase",
+    "showcaseText": "Real files from each of the {kits} kits",
+    "useCases": "Use cases",
+    "useCasesText": "How a task is done, start to finish, by kit",
+    "skills": "Skills",
+    "skillsText": "Templates your AI runs with the kits",
+    "compare": "Compare",
+    "compareText": "Kition next to Notion, Obsidian and more",
+    "pricing": "Pricing",
+    "universe": "Universe",
+    "docs": "Docs",
+    "guides": "User guides",
+    "guidesText": "How to use Kition Desktop and its kits",
+    "devDocs": "Developer docs",
+    "devDocsText": "The Kition SDK, KHP and every command",
+    "changelog": "Changelog",
+    "changelogText": "What changed in each release",
+    "primary": "Primary",
+    "mobile": "Mobile",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "backToMain": "Kition, back to kition.ai",
+    "githubStars": "Kition on GitHub, {stars} stars"
+  },
+  "one": {
+    "product": "Product",
+    "security": "Security",
+    "selfHosting": "Self-hosting",
+    "pricing": "Pricing",
+    "deployFree": "Deploy free",
+    "earlyAccess": "Early access"
+  },
+  "doors": {
+    "desktop": "Kition Desktop",
+    "one": "Kition One for teams",
+    "developers": "Kition for Developers"
+  },
+  "footer": {
+    "whyKition": "Why Kition",
+    "blueprint": "Blueprint"
+  },
+  "language": {
+    "label": "Language",
+    "current": "Language: {language}",
+    "offer": "This page is also available in English.",
+    "offerLink": "View in English",
+    "dismiss": "Close"
+  },
+  "cookies": {
+    "title": "Cookies and analytics",
+    "text": "We would like to use Google Analytics and a Kition visitor cookie to understand how the site is used. They load only if you accept. Declining keeps only the storage the site needs to work.",
+    "textCompact": "May we use Google Analytics and a Kition visitor cookie to see how the site is used? They load only if you accept.",
+    "privacy": "Privacy policy",
+    "accept": "Accept analytics",
+    "decline": "Decline"
+  },
+  "download": {
+    "free": "Download free",
+    "headerButton": "Download free",
+    "getDesktop": "Get Kition Desktop",
+    "forOs": "Download for {os}",
+    "yourPlatform": "your platform",
+    "allDownloads": "See all downloads",
+    "buildFromSource": "Build from source",
+    "firstRelease": "First release: {month}",
+    "noAccount": "no account",
+    "meta": "Free · macOS, Windows and Linux · {note}",
+    "platforms": "Free · macOS, Windows and Linux",
+    "alsoFor": "Also for <os/> →",
+    "orOther": "or <os/>",
+    "downloadForOther": "Download for {os}",
+    "viewOnGithub": "View on GitHub"
+  },
+  "closing": {
+    "title": "Ready when <em>you are.</em>",
+    "yourselfEyebrow": "Use it yourself",
+    "yourselfText": "Sixteen kits and an AI agent in one free app for macOS, Windows and Linux.",
+    "agentEyebrow": "In your agent",
+    "agentTitle": "Claude Code, Codex, Cursor, DeepSeek Harness",
+    "agentText": "Two commands give the agent you already use the kits: it opens, edits and checks docx, xlsx, pptx, PDF and PSD files, and leaves drafts you merge.",
+    "agentCta": "Set up your agent",
+    "productEyebrow": "In your product",
+    "productTitle": "The Kition SDK",
+    "productText": "Embed the editors in your app, script the same files on a server, or build an agent on the kit tools. Open source, free, no key.",
+    "seeFirst": "See what the kits make first: <a1>the showcase</a1>"
+  },
+  "pricingFor": {
+    "label": "Pricing for",
+    "personal": "Personal",
+    "teams": "Teams · Kition One",
+    "developers": "Developers"
+  }
+}

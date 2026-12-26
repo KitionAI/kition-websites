@@ -1,0 +1,196 @@
+/* Tailwind v4 bridge for Kition design tokens.
+ *
+ * Split out of tokens.css so the value layer (tokens.css) stays framework-
+ * neutral and can be imported by both Tailwind v4 (web/app) and Tailwind v3
+ * (web/landing). This file contains the v4-only `@theme` block and must ONLY
+ * be imported into a Tailwind v4 pipeline. Import AFTER tokens.css.
+ *
+ * Values here mirror tokens.css — keep the two in sync.
+ */
+
+/* Tailwind v4 bridge: register tokens as @theme so utilities like
+   bg-background, text-foreground, bg-brand, etc. are generated. */
+@theme {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-brand: hsl(var(--brand));
+  --color-brand-foreground: hsl(var(--brand-foreground));
+  --color-brand-active: hsl(var(--brand-active));
+  --color-success: hsl(var(--success));
+  --color-warning: hsl(var(--warning));
+  --color-destructive: hsl(var(--destructive));
+  --color-tint-peach: hsl(var(--tint-peach));
+  --color-tint-rose: hsl(var(--tint-rose));
+  --color-tint-mint: hsl(var(--tint-mint));
+  --color-tint-lavender: hsl(var(--tint-lavender));
+  --color-tint-sky: hsl(var(--tint-sky));
+  --color-tint-yellow: hsl(var(--tint-yellow));
+  --color-tint-gray: hsl(var(--tint-gray));
+
+  /* Editorial palette utilities — bg-canvas, text-ink, border-hairline,
+     bg-surface-card, bg-surface-soft, text-status-success, etc. Light
+     values declared here become defaults; the .dark block at the top of
+     this file overrides them via the cascade for dark mode. */
+  --color-canvas: hsl(0 0% 100%);
+  --color-canvas-soft: hsl(40 14% 97%);
+  --color-surface-card: hsl(0 0% 100%);
+  --color-surface-strong: hsl(40 8% 96%);
+  --color-surface-soft: hsl(40 14% 97%);
+  --color-ink: hsl(0 0% 10%);
+  --color-ink-primary: hsl(247 63% 55%);
+  --color-ink-primary-active: hsl(247 54% 45%);
+  --color-on-primary: hsl(0 0% 100%);
+  --color-accent: hsl(247 63% 55%);
+  --color-accent-active: hsl(247 54% 45%);
+  --color-hairline: hsl(34 11% 89%);
+  --color-hairline-strong: hsl(34 11% 78%);
+  --color-hairline-soft: hsl(34 11% 93%);
+  --color-status-success: hsl(145 63% 36%);
+  --color-status-error: hsl(2 72% 47%);
+
+  /* Body/typography text colors (consumed by typography.css + inline styles).
+     Light defaults here; dark counterparts live in tokens.css dark block. */
+  --color-body: hsl(40 8% 20%);
+  --color-body-strong: hsl(0 0% 10%);
+  --color-muted-soft: hsl(43 3% 55%);
+  /* Always-dark card surface (.kt-card-dark) — intentionally NOT flipped in dark. */
+  --color-surface-dark: hsl(222 40% 11%);
+  --color-on-dark: hsl(0 0% 96%);
+
+  --color-hairline-faint: hsl(34 11% 93%);
+  --color-mint-soft-bg: hsl(145 30% 94%);
+  --color-mint-soft-text: hsl(145 63% 28%);
+  --color-amber-soft-bg: hsl(45 90% 94%);
+  --color-amber-soft-text: hsl(28 80% 32%);
+  --color-rose-soft-bg: hsl(2 70% 96%);
+  --color-rose-soft-text: hsl(2 72% 38%);
+  --color-sky-soft-bg: hsl(207 60% 95%);
+  --color-sky-soft-text: hsl(212 70% 38%);
+
+  --radius-card: 10px;
+  --radius-input: 6px;
+  --radius-button: 6px;
+  --radius-pill: 9999px;
+  --radius-orb: 24px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-2xl: 20px;
+  --radius-3xl: 28px;
+  --shadow-soft: 0 1px 2px hsl(220 40% 8% / 0.05), 0 10px 30px hsl(220 40% 8% / 0.04);
+  --shadow-elevated: 0 18px 46px hsl(220 40% 8% / 0.12);
+  --shadow-floating: 0 10px 30px hsl(220 40% 8% / 0.12), 0 2px 8px hsl(220 40% 8% / 0.06);
+
+  /* =========================================================================
+   * Landing palette — ported from web/landing/tailwind.config.ts theme.extend
+   *
+   * Tailwind v4 requires every custom token to live in @theme; v3 used
+   * tailwind.config.ts which is not present in the v4 pipeline. Without
+   * these declarations, utilities like text-charcoal, bg-navy, bg-aurora,
+   * text-h1…h5, etc. silently emit no CSS.
+   * ========================================================================*/
+
+  /* --- Colors: primary shades ------------------------------------------- */
+  --color-primary-deep: #3a2a99;
+  --color-primary-soft: #ede9fb;
+  --color-primary-pressed: hsl(247 54% 45%);
+
+  /* --- Colors: navy palette ---------------------------------------------- */
+  --color-navy: #0a1530;
+  --color-navy-deep: #070f24;
+  --color-navy-mid: #1a2a52;
+  --color-navy-ink: #050a1a;
+
+  /* --- Colors: neutral editorial grays (landing names) ------------------- */
+  --color-charcoal: #37352f;
+  --color-slate: #5d5b54;
+  --color-steel: #787671;
+  --color-stone: #a4a097;
+  --color-muted-landing: #bbb8b1;
+
+  /* --- Colors: tint extras not already in the @theme block --------------- */
+  --color-tint-yellow-bold: #f9e79f;
+  --color-tint-cream: #faf7ec;
+
+  /* --- Colors: semantic extras ------------------------------------------- */
+  --color-canvas-white: #ffffff;
+  --color-surface-default: #f6f5f4;
+  --color-surface-soft-landing: #faf9f7;
+  --color-ink-landing: #1a1a1a;
+  --color-success-landing: #1aae39;
+  --color-warning-landing: #dd5b00;
+  --color-error-landing: #e03131;
+
+  /* --- Colors: brand palette --------------------------------------------- */
+  --color-brand-purple: #7b3ff2;
+  --color-brand-purple-300: #d6b6f6;
+  --color-brand-purple-800: #391c57;
+  --color-brand-pink: #ff64c8;
+  --color-brand-pink-deep: #a02e6d;
+  --color-brand-orange: #dd5b00;
+  --color-brand-orange-deep: #793400;
+  --color-brand-teal: #2a9d99;
+  --color-brand-green: #1aae39;
+  --color-brand-yellow: #f5d75e;
+  --color-brand-brown: #523410;
+
+  /* --- Colors: link ------------------------------------------------------ */
+  --color-link: #0075de;
+  --color-link-pressed: #005bab;
+
+  /* --- Background images ------------------------------------------------- */
+  --background-image-grid-fade: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(10,21,48,0.85) 70%, rgba(10,21,48,1) 100%), radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+  --background-image-spotlight: radial-gradient(circle at 50% 0%, rgba(123, 63, 242, 0.35), transparent 55%);
+  --background-image-aurora: radial-gradient(circle at 20% 30%, rgba(123, 63, 242, 0.22), transparent 40%), radial-gradient(circle at 80% 20%, rgba(255, 100, 200, 0.18), transparent 40%), radial-gradient(circle at 60% 80%, rgba(42, 157, 153, 0.22), transparent 45%);
+
+  /* --- Font sizes (display scale) ---------------------------------------- */
+  --text-hero-display: 84px;
+  --text-hero-display--line-height: 1.02;
+  --text-hero-display--letter-spacing: -3px;
+  --text-hero-display--font-weight: 600;
+  --text-display-lg: 64px;
+  --text-display-lg--line-height: 1.05;
+  --text-display-lg--letter-spacing: -2px;
+  --text-display-lg--font-weight: 600;
+  --text-h1: 52px;
+  --text-h1--line-height: 1.10;
+  --text-h1--letter-spacing: -1.2px;
+  --text-h1--font-weight: 600;
+  --text-h2: 38px;
+  --text-h2--line-height: 1.18;
+  --text-h2--letter-spacing: -0.8px;
+  --text-h2--font-weight: 600;
+  --text-h3: 28px;
+  --text-h3--line-height: 1.25;
+  --text-h3--letter-spacing: -0.4px;
+  --text-h3--font-weight: 600;
+  --text-h4: 22px;
+  --text-h4--line-height: 1.30;
+  --text-h4--letter-spacing: -0.2px;
+  --text-h4--font-weight: 600;
+  --text-h5: 18px;
+  --text-h5--line-height: 1.40;
+  --text-h5--font-weight: 600;
+
+  /* --- Container / max-width --------------------------------------------- */
+  --container-prose: 720px;
+  --container-content: 1200px;
+
+  /* --- Box shadows -------------------------------------------------------- */
+  --shadow-card: 0 1px 2px rgba(15, 17, 33, 0.04), 0 4px 12px rgba(15, 17, 33, 0.04);
+  --shadow-card-hover: 0 2px 4px rgba(15, 17, 33, 0.06), 0 12px 32px rgba(15, 17, 33, 0.08);
+  --shadow-cta: 0 1px 2px rgba(70, 50, 200, 0.18), 0 8px 24px rgba(70, 50, 200, 0.28);
+  --shadow-cta-hover: 0 2px 6px rgba(70, 50, 200, 0.22), 0 14px 36px rgba(70, 50, 200, 0.36);
+  --shadow-inner-hairline: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}

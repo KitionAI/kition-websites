@@ -1,0 +1,882 @@
+{
+  "seo.title": {
+    "source": "dd3db468bbb0",
+    "text": "Kition — La suite pro ouverte pour l’IA : {kits} kits, application de bureau gratuite"
+  },
+  "seo.description": {
+    "source": "b3e439ed4a57",
+    "text": "{kits} éditeurs professionnels, un pour chaque type de fichier. Vous, votre agent IA et votre code travaillez sur le même fichier, avec les mêmes commandes. Gratuit pour macOS, Windows et Linux."
+  },
+  "seo.kitList": {
+    "source": "914d2bb77c5e",
+    "text": "Les kits Kition"
+  },
+  "hero.withLead": {
+    "source": "9faea861308f",
+    "text": "avec l’"
+  },
+  "hero.withAi": {
+    "source": "da8e5b3c13f6",
+    "text": "IA."
+  },
+  "hero.kit": {
+    "source": "1e456dd58da7",
+    "text": "Kit {kit}"
+  },
+  "hero.tag": {
+    "source": "e65afc8d5040",
+    "text": "La suite pro ouverte pour l’IA."
+  },
+  "hero.lede": {
+    "source": "d90abd886363",
+    "text": "{kits} éditeurs professionnels, un pour chaque type de fichier. Vous, votre agent IA et votre code travaillez sur le même fichier, avec le même moteur et les mêmes commandes. <claim/>"
+  },
+  "hero.seeKits": {
+    "source": "707e78c32192",
+    "text": "Voir les {kits} kits"
+  },
+  "hero.agentLabel": {
+    "source": "91e046b2c32a",
+    "text": "Pour Claude Code, Codex et Cursor"
+  },
+  "hero.agentNote": {
+    "source": "d617271f9f57",
+    "text": "Pour Codex ou Cursor, remplacez claude par codex ou cursor."
+  },
+  "hero.kitsList": {
+    "source": "3d5f2d0343aa",
+    "text": "Les {kits} kits Kition"
+  },
+  "hero.beat": {
+    "source": "3fd70317c31d",
+    "text": "{kits} kits · un seul rythme"
+  },
+  "doors.title": {
+    "source": "6d435da0cf60",
+    "text": "Trois façons d’entrer"
+  },
+  "doors.desktopWho": {
+    "source": "143134f93925",
+    "text": "Pour vous"
+  },
+  "doors.desktopLine": {
+    "source": "c0133a620988",
+    "text": "L’application de bureau gratuite : 16 kits pro que votre IA peut piloter."
+  },
+  "doors.oneWho": {
+    "source": "7b11bd08f4db",
+    "text": "Pour les équipes"
+  },
+  "doors.oneLine": {
+    "source": "6a5f50319bc7",
+    "text": "Un espace de travail d’équipe que vous hébergez vous-même. Gratuit jusqu’à 10 connexions simultanées."
+  },
+  "doors.oneCta": {
+    "source": "a12eb9554510",
+    "text": "Découvrir Kition One"
+  },
+  "doors.devWho": {
+    "source": "6f79cf5c144a",
+    "text": "Pour les développeurs"
+  },
+  "doors.devLine": {
+    "source": "a29b0674a959",
+    "text": "Open source, pour 16 types de fichiers pro. Intégrez un éditeur ou une visionneuse en lecture seule, écrivez des scripts ou exécutez sans interface."
+  },
+  "doors.devCta": {
+    "source": "6d9c8bbdddce",
+    "text": "npm i · voir la doc"
+  },
+  "tape.stats.0": {
+    "source": "34689cfc63e7",
+    "text": "{kits} kits"
+  },
+  "tape.stats.1": {
+    "source": "3606e76531be",
+    "text": "1 protocole"
+  },
+  "tape.stats.2": {
+    "source": "9b45bcbedaa0",
+    "text": "0 compte"
+  },
+  "tape.stats.3": {
+    "source": "cbe376b194ba",
+    "text": "Bureau gratuit"
+  },
+  "tape.stats.4": {
+    "source": "37929ef7f78d",
+    "text": "SDK ouvert"
+  },
+  "tape.agent.0": {
+    "source": "936008c7fe92",
+    "text": "Retouche photo"
+  },
+  "tape.agent.1": {
+    "source": "0b6fb9482afe",
+    "text": "Logo animé"
+  },
+  "tape.agent.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "Montage et titres"
+  },
+  "tape.agent.3": {
+    "source": "eea2745e2867",
+    "text": "Vérification"
+  },
+  "tape.agent.4": {
+    "source": "1509f561f241",
+    "text": "Enregistrement"
+  },
+  "users.label": {
+    "source": "ab7ba08d7b0d",
+    "text": "(01) Un kit, trois utilisateurs"
+  },
+  "users.title": {
+    "source": "bc3c445cf457",
+    "text": "Un kit. <em>Trois utilisateurs.</em>"
+  },
+  "users.lede": {
+    "source": "05ddbb0f75c9",
+    "text": "Une personne dans l’éditeur, un agent IA et un programme modifient un fichier avec le même moteur et les mêmes commandes. Peu importe qui fait la modification, c’est le même fichier."
+  },
+  "users.cards.you.who": {
+    "source": "08b041935798",
+    "text": "Vous"
+  },
+  "users.cards.you.title": {
+    "source": "cdb2a7b1781a",
+    "text": "Dans l’éditeur"
+  },
+  "users.cards.you.body": {
+    "source": "063adc827488",
+    "text": "Des menus, des barres d’outils et des raccourcis, comme dans tout éditeur professionnel."
+  },
+  "users.cards.agent.who": {
+    "source": "a6a5e762d1a1",
+    "text": "Votre agent IA"
+  },
+  "users.cards.agent.title": {
+    "source": "0929fe37398b",
+    "text": "Avec les outils du kit"
+  },
+  "users.cards.agent.body": {
+    "source": "8e3b2b2a4d8a",
+    "text": "Il lit le document, exécute des commandes et vérifie le résultat, dans Kition Desktop ou dans l’agent que vous utilisez déjà."
+  },
+  "users.cards.code.who": {
+    "source": "77ed10a2d34b",
+    "text": "Votre code"
+  },
+  "users.cards.code.title": {
+    "source": "8796a8afc250",
+    "text": "Avec le Kition SDK"
+  },
+  "users.cards.code.body": {
+    "source": "8a0c4490a42c",
+    "text": "Un script ou votre propre produit exécute une commande par son identifiant, dans une page ou sans aucune fenêtre."
+  },
+  "users.example": {
+    "source": "e83ced5fda07",
+    "text": "Une commande, trois façons : insérer trois lignes dans une feuille de calcul."
+  },
+  "windows.label": {
+    "source": "cf41e19d841f",
+    "text": "Showcase · en direct"
+  },
+  "windows.title": {
+    "source": "23303a00ffff",
+    "text": "Regardez les kits <em>travailler.</em>"
+  },
+  "windows.lede": {
+    "source": "3c4cab5409f2",
+    "text": "Chaque fenêtre rejoue réellement les commandes du kit, ce n’est pas une vidéo : les curseurs travaillent sur le document pendant que les commandes défilent."
+  },
+  "windows.all": {
+    "source": "9f96764a213f",
+    "text": "Ouvrir tout le Showcase →"
+  },
+  "windows.frame": {
+    "source": "7fd680dc0d60",
+    "text": "Rejeu en direct : le kit {kit} construit un document"
+  },
+  "windows.more": {
+    "source": "b8156648dff9",
+    "text": "Voir tous les exemples {kit} →"
+  },
+  "fan.label": {
+    "source": "5cccafe0c08d",
+    "text": "(02) Les kits"
+  },
+  "fan.title": {
+    "source": "ce85cb4ec080",
+    "text": "{kits} outils pro.<br/><span>Une</span> suite."
+  },
+  "fan.lede": {
+    "source": "61675f7ca370",
+    "text": "Chaque kit est un véritable éditeur professionnel, avec son propre moteur. Ouvrez-en un, ou laissez votre IA en ouvrir cinq. Doc, Sheet, Slide et PDF s’ouvrent avec un ruban classique ; Photo, Film et les autres kits créatifs avec des menus."
+  },
+  "fan.dealt": {
+    "source": "5833fc66885b",
+    "text": "/ {kits} kits<br/>distribués"
+  },
+  "fan.soon": {
+    "source": "cf0ee3547a4e",
+    "text": "Bientôt"
+  },
+  "compact.compact-kits": {
+    "source": "680a5714f46a",
+    "text": "Tous les kits, sur votre ordinateur. Gratuits."
+  },
+  "compact.compact-agent": {
+    "source": "61b5d7a58310",
+    "text": "Confiez du vrai travail à votre IA. En local."
+  },
+  "compact.compact-numbers": {
+    "source": "02d13922767c",
+    "text": "Sans compte. Gratuit."
+  },
+  "compact.compact-sdk": {
+    "source": "11f7a72a3f88",
+    "text": "Essayez les kits avant de les intégrer."
+  },
+  "compact.compact-khp": {
+    "source": "151a82e21e61",
+    "text": "Chaque kit parle KHP. Prenez-les tous."
+  },
+  "compact.compact-pricing": {
+    "source": "1346dd0e4b2f",
+    "text": "L’application de bureau est gratuite."
+  },
+  "compact.fallback": {
+    "source": "a8ff06e364a2",
+    "text": "Application de bureau gratuite pour macOS, Windows et Linux."
+  },
+  "compact.labels.compact-kits": {
+    "source": "9ea848b63520",
+    "text": "kits"
+  },
+  "compact.labels.compact-agent": {
+    "source": "d4f0bc5a29de",
+    "text": "agent"
+  },
+  "compact.labels.compact-numbers": {
+    "source": "f3c7807d4750",
+    "text": "chiffres"
+  },
+  "compact.labels.compact-sdk": {
+    "source": "a9d0df1873a0",
+    "text": "sdk"
+  },
+  "compact.labels.compact-khp": {
+    "source": "2f44164ffb0f",
+    "text": "khp"
+  },
+  "compact.labels.compact-pricing": {
+    "source": "1e2ea6d9b72e",
+    "text": "tarifs"
+  },
+  "compact.otherLabel": {
+    "source": "1f24f33ab2cb",
+    "text": "Télécharger pour {os}"
+  },
+  "compact.or": {
+    "source": "ccfbb4eba190",
+    "text": "ou <os/>"
+  },
+  "agent.label": {
+    "source": "07e2b52c1883",
+    "text": "(03) L’IA parle à Kition"
+  },
+  "agent.title": {
+    "source": "9a9e8936f81c",
+    "text": "Vous demandez.<br/>Elle <em>fait</em> le travail."
+  },
+  "agent.lede": {
+    "source": "c13b6d8fa5e4",
+    "text": "Suivez un exemple de demande, de la retouche d’une photo produit à l’export d’une courte vidéo de lancement."
+  },
+  "agent.chat": {
+    "source": "a52aa30511fd",
+    "text": "Exemple de conversation avec l’agent"
+  },
+  "agent.bar": {
+    "source": "b01ad83d93c3",
+    "text": "démo scénarisée · kition"
+  },
+  "agent.you": {
+    "source": "08b041935798",
+    "text": "Vous"
+  },
+  "agent.agent": {
+    "source": "11b39c93777e",
+    "text": "Agent"
+  },
+  "agent.prompt": {
+    "source": "2325b6f34842",
+    "text": "Retouche la photo du produit et transforme-la en animation de lancement de 6 secondes avec le logo."
+  },
+  "agent.steps": {
+    "source": "da5b0ae1eed1",
+    "text": "Étapes de l’agent"
+  },
+  "agent.stepNames.0": {
+    "source": "936008c7fe92",
+    "text": "Retouche photo"
+  },
+  "agent.stepNames.1": {
+    "source": "0b6fb9482afe",
+    "text": "Logo animé"
+  },
+  "agent.stepNames.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "Montage et titres"
+  },
+  "agent.stepNames.3": {
+    "source": "eea2745e2867",
+    "text": "Vérification"
+  },
+  "agent.stepNames.4": {
+    "source": "a2207635cbc9",
+    "text": "Export MP4"
+  },
+  "agent.done": {
+    "source": "ed251864987c",
+    "text": "Terminé."
+  },
+  "agent.output": {
+    "source": "d4a028c1e752",
+    "text": "Exemple de résultat"
+  },
+  "agent.worksWith": {
+    "source": "f8496b6b2622",
+    "text": "Fonctionne avec → Claude Code · Codex · Cursor · clients MCP locaux"
+  },
+  "modes.label": {
+    "source": "6a93d45962ec",
+    "text": "Vous décidez"
+  },
+  "modes.title": {
+    "source": "8c887d182c94",
+    "text": "Votre fichier. <em>Votre décision.</em>"
+  },
+  "modes.lede": {
+    "source": "61bd88d081aa",
+    "text": "Laissez votre agent modifier directement, ou dans un brouillon que vous seul pouvez fusionner."
+  },
+  "modes.cards.0.title": {
+    "source": "e8c85c78718b",
+    "text": "Modifier directement"
+  },
+  "modes.cards.0.body": {
+    "source": "8052c201ea88",
+    "text": "L’agent modifie le document que vous avez ouvert, et vous voyez chaque modification arriver."
+  },
+  "modes.cards.1.title": {
+    "source": "63b7757cf3a9",
+    "text": "Brouillon d’abord"
+  },
+  "modes.cards.1.body": {
+    "source": "be3f73744c56",
+    "text": "L’agent travaille dans un brouillon et le document reste tel quel. Comparez les deux, puis fusionnez ou abandonnez le brouillon."
+  },
+  "modes.cards.2.title": {
+    "source": "787c03400ee6",
+    "text": "Annulation séparée"
+  },
+  "modes.cards.2.body": {
+    "source": "744ae8360c02",
+    "text": "Votre annulation revient sur vos modifications ; celle de l’agent, sur les siennes. Après chaque tour, vous pouvez comparer ce qui a changé ou annuler le tour."
+  },
+  "headless.label": {
+    "source": "75d51b241f11",
+    "text": "(04) Sans interface"
+  },
+  "headless.title": {
+    "source": "985c1cf1b448",
+    "text": "Le même éditeur, <em>sans fenêtre.</em>"
+  },
+  "headless.cli": {
+    "source": "cd88e1f147cb",
+    "text": "La ligne de commande <code>kition</code> récupère les kits et les exécute, comme Docker récupère et exécute des images : <code>kition kit install</code> télécharge un kit depuis l’index des kits, et <code>kition serve</code>, <code>mcp</code> ou <code>gateway</code> l’exécute sur un dossier, pour un programme dans n’importe quel langage, un agent ou un navigateur."
+  },
+  "headless.more": {
+    "source": "5fbc94a64bcd",
+    "text": "Le mode sans interface sur le site développeurs"
+  },
+  "headless.cliMore": {
+    "source": "9c22a4e1a97d",
+    "text": "La ligne de commande kition"
+  },
+  "headless.scriptExample": {
+    "source": "248b48141918",
+    "text": "Exemple de script sans interface"
+  },
+  "headless.cliExample": {
+    "source": "6b1bb81c8a43",
+    "text": "Exemple de ligne de commande kition"
+  },
+  "inAgent.label": {
+    "source": "fd31e0d41871",
+    "text": "(05) Dans votre agent"
+  },
+  "inAgent.title": {
+    "source": "53042a45cf11",
+    "text": "Ajoutez-le à l’agent <em>que vous utilisez déjà.</em>"
+  },
+  "inAgent.lede": {
+    "source": "2543a8b5e636",
+    "text": "Installez une fois la commande kition avec npm install -g @kition/cli, puis ajoutez-la à votre agent. DeepSeek Harness utilise un plugin qui fournit sa propre commande."
+  },
+  "inAgent.lines.claude": {
+    "source": "83be915bfa03",
+    "text": "Lancez-la dans le dossier de votre projet."
+  },
+  "inAgent.lines.codex": {
+    "source": "115424369f33",
+    "text": "Codex enregistre le serveur pour votre utilisateur, dans ~/.codex/config.toml."
+  },
+  "inAgent.lines.cursor": {
+    "source": "d06f3d793aca",
+    "text": "Lancez-la dans le dossier de votre projet : elle ajoute le serveur à .cursor/mcp.json."
+  },
+  "inAgent.lines.dsh": {
+    "source": "d2ff2aa5bbf1",
+    "text": "Son plugin, @kition/dsh-kits, ouvre les éditeurs des kits dans sa barre latérale, montre en direct les modifications de ses agents et relit leurs brouillons après chaque tour."
+  },
+  "inAgent.lines.any": {
+    "source": "3e4aaa49fcfb",
+    "text": "Un serveur stdio sur un dossier d’espace de travail : enregistrez cette commande dans votre client."
+  },
+  "inAgent.anyName": {
+    "source": "cc9699bebf74",
+    "text": "Tout client MCP"
+  },
+  "inAgent.foot": {
+    "source": "68137f16b9d0",
+    "text": "Un serveur, <span>tous les kits.</span>"
+  },
+  "inAgent.setup": {
+    "source": "56aa1cf4e24f",
+    "text": "Configuration de l’agent"
+  },
+  "inAgent.command": {
+    "source": "5461f20d5ab6",
+    "text": "La commande kition"
+  },
+  "numbers.label": {
+    "source": "ce3e140e1124",
+    "text": "(06) L’essentiel"
+  },
+  "numbers.title": {
+    "source": "7600771b6e1e",
+    "text": "Deux chiffres."
+  },
+  "numbers.kits": {
+    "source": "9ea848b63520",
+    "text": "kits"
+  },
+  "numbers.kitsNote": {
+    "source": "acc20f4112bd",
+    "text": "Animation, film, photo, présentations, vectoriel, 3D, tableurs, documents et plus encore"
+  },
+  "numbers.tools": {
+    "source": "5598149567a4",
+    "text": "jeu d’outils"
+  },
+  "why.label": {
+    "source": "913e56b2733e",
+    "text": "Pourquoi ça marche"
+  },
+  "why.title": {
+    "source": "42ad87d18125",
+    "text": "Pourquoi les agents travaillent bien <em>avec Kition.</em>"
+  },
+  "why.points.D87": {
+    "source": "de6c11957f43",
+    "text": "Il lit le document"
+  },
+  "why.points.D88": {
+    "source": "dd9f07783f0b",
+    "text": "Chaque appel est vérifié d’abord"
+  },
+  "why.points.D89": {
+    "source": "148404f4d088",
+    "text": "Une exécution qui échoue est annulée"
+  },
+  "why.points.D90": {
+    "source": "c249726a278b",
+    "text": "Le kit vérifie le résultat"
+  },
+  "why.more": {
+    "source": "efd6d147a694",
+    "text": "Lire les principes"
+  },
+  "learned.label": {
+    "source": "ef562529be8d",
+    "text": "(07) Fait pour être appris"
+  },
+  "learned.title": {
+    "source": "b271f5b6c027",
+    "text": "Fait pour que les modèles <em>l’apprennent.</em>"
+  },
+  "learned.lede": {
+    "source": "53ddbfd64003",
+    "text": "Un modèle utilise bien un outil quand il le connaît déjà. C’est pourquoi les kits sont ouverts et leurs commandes suivent une seule norme."
+  },
+  "learned.naming": {
+    "source": "34bab7647374",
+    "text": "Les actions communes portent le même nom. edit.undo et edit.redo existent dans les {kits} kits, edit.copy et edit.paste dans {copies}."
+  },
+  "learned.points.D68.title": {
+    "source": "ea6272635ee8",
+    "text": "Une seule norme de nommage"
+  },
+  "learned.points.D68.more": {
+    "source": "e3a7834d1d4a",
+    "text": "Comment les commandes sont nommées"
+  },
+  "learned.points.D69.title": {
+    "source": "17f99b1834f1",
+    "text": "Tout le catalogue est public"
+  },
+  "learned.points.D69.more": {
+    "source": "64a0c611be35",
+    "text": "Référence des commandes"
+  },
+  "learned.points.D70.title": {
+    "source": "0597e1de3a65",
+    "text": "Les exemples sont des listes de commandes"
+  },
+  "learned.points.D70.more": {
+    "source": "218b64e84b9d",
+    "text": "Voir les exemples"
+  },
+  "learned.points.D83.title": {
+    "source": "bab9c0758975",
+    "text": "Skills incluses"
+  },
+  "learned.points.D83.more": {
+    "source": "d3bea48abd24",
+    "text": "Skills pour agents"
+  },
+  "learned.points.D40.title": {
+    "source": "67a0d2e0dab4",
+    "text": "Open source"
+  },
+  "learned.points.D40.more": {
+    "source": "a4c428d9d091",
+    "text": "KitionAI sur GitHub"
+  },
+  "learned.blueprint": {
+    "source": "f7bb1f73f927",
+    "text": "Lire le blueprint"
+  },
+  "sdk.label": {
+    "source": "85d228617d86",
+    "text": "(08) Kition SDK"
+  },
+  "sdk.title": {
+    "source": "8df943dd2fcb",
+    "text": "Tout produit peut utiliser <em>les kits Kition.</em>"
+  },
+  "sdk.big": {
+    "source": "e6b79b014ec3",
+    "text": "Intégrez un éditeur pro à votre application en un seul appel."
+  },
+  "sdk.points.0": {
+    "source": "9af6004dea88",
+    "text": "Chaque kit est un paquet autonome : éditeur + moteur WebAssembly."
+  },
+  "sdk.points.1": {
+    "source": "e21a1b60096f",
+    "text": "KitionEmbed.mount remplit votre élément avec l’éditeur dans un cadre isolé, pour qu’il n’entre jamais en conflit avec votre application."
+  },
+  "sdk.points.2": {
+    "source": "1b797a0f937f",
+    "text": "Votre page garde le fichier dans son propre stockage. L’éditeur le lit et le réécrit à l’enregistrement."
+  },
+  "sdk.example": {
+    "source": "3c22db9689dc",
+    "text": "Exemple de code"
+  },
+  "khp.label": {
+    "source": "670547006aaf",
+    "text": "(09) Comment Kition est construit"
+  },
+  "khp.title": {
+    "source": "2de9f530da64",
+    "text": "Trois couches. <em>Un protocole ouvert.</em>"
+  },
+  "khp.lede": {
+    "source": "6b443f85a128",
+    "text": "KHP, le Kit Harness Protocol, est le protocole ouvert qui permet à l’IA d’utiliser des logiciels professionnels. Les deux couches en dessous disent ce qu’un agent peut modifier et comment le document est enregistré."
+  },
+  "khp.layers.KHP": {
+    "source": "5413484d4e95",
+    "text": "Comment un agent parle à un kit : les mêmes outils, vérifications et brouillons dans chaque kit."
+  },
+  "khp.layers.KCA": {
+    "source": "06b8763a134c",
+    "text": "Ce qu’il peut lire et modifier : les objets et les commandes de chaque kit, avec un seul nom pour chaque chose."
+  },
+  "khp.layers.KDM": {
+    "source": "120aa472b0fb",
+    "text": "Comment le document est enregistré : objets, modifications, annulation et brouillons."
+  },
+  "khp.foot": {
+    "source": "a6aba6c94eb1",
+    "text": "Chaque kit est un <span>serveur MCP</span> qui suit KHP."
+  },
+  "khp.more": {
+    "source": "b6beeeee9edc",
+    "text": "Voir les trois couches"
+  },
+  "finale.label": {
+    "source": "e6b6154bdfb8",
+    "text": "(10) Bureau"
+  },
+  "finale.pre": {
+    "source": "e4c13d58170f",
+    "text": "Kition Desktop : gratuit pour macOS, Windows et Linux."
+  },
+  "finale.lead": {
+    "source": "d6eafe823591",
+    "text": "Téléchargez"
+  },
+  "finale.word": {
+    "source": "052240923633",
+    "text": "gratuitement."
+  },
+  "finale.leadBefore": {
+    "source": "d40305874b18",
+    "text": "Sortie en"
+  },
+  "finale.wordBefore": {
+    "source": "dcd02440197f",
+    "text": "décembre."
+  },
+  "finale.points.0": {
+    "source": "3fe3b9adfcae",
+    "text": "Modifiez des fichiers locaux."
+  },
+  "finale.points.1": {
+    "source": "14c0beac3bff",
+    "text": "Aucun compte pour commencer."
+  },
+  "finale.points.2": {
+    "source": "1981d6f6e5a3",
+    "text": "macOS, Windows et Linux."
+  },
+  "finale.other": {
+    "source": "6fcd5e006fec",
+    "text": "Télécharger pour <os/>"
+  },
+  "newsletter": {
+    "source": "f84ca2e7716b",
+    "text": "Newsletter"
+  },
+  "pricing.label": {
+    "source": "d980a503dc95",
+    "text": "(11) Tarifs"
+  },
+  "pricing.title": {
+    "source": "438b9a16191c",
+    "text": "Gratuit là où <em>ça compte.</em>"
+  },
+  "pricing.cards.0.label": {
+    "source": "9bd88f2485ac",
+    "text": "Bureau"
+  },
+  "pricing.cards.0.big": {
+    "source": "f411a1fb6275",
+    "text": "Gratuit"
+  },
+  "pricing.cards.0.title": {
+    "source": "76454bd4e49a",
+    "text": "Kition Desktop."
+  },
+  "pricing.cards.0.body": {
+    "source": "a8ff06e364a2",
+    "text": "Application de bureau gratuite pour macOS, Windows et Linux."
+  },
+  "pricing.cards.1.label": {
+    "source": "f6a98fef3820",
+    "text": "IA hébergée"
+  },
+  "pricing.cards.1.big": {
+    "source": "df3da632cd4b",
+    "text": "Dès ${rent}"
+  },
+  "pricing.cards.1.title": {
+    "source": "6d97f15decda",
+    "text": "Du calcul au mois."
+  },
+  "pricing.cards.1.body": {
+    "source": "3a7882642c83",
+    "text": "Nous faisons tourner les modèles et vous louez le calcul. Ou apportez votre propre clé de modèle et ne nous payez rien."
+  },
+  "pricing.cards.2.label": {
+    "source": "1e1a1c078af2",
+    "text": "Équipes"
+  },
+  "pricing.cards.2.big": {
+    "source": "85c1312a5f05",
+    "text": "{free} gratuites"
+  },
+  "pricing.cards.2.title": {
+    "source": "d5f2353589ef",
+    "text": "Kition One."
+  },
+  "pricing.cards.2.body": {
+    "source": "5225fe79ba67",
+    "text": "Modifiez à plusieurs sur votre propre serveur, gratuit pour commencer. Voir tous les prix →"
+  },
+  "universe.label": {
+    "source": "6f140a999ce3",
+    "text": "(12) Famille · Kition Universe"
+  },
+  "universe.title": {
+    "source": "b4593f63351c",
+    "text": "Explorez le <em>Kition Universe.</em>"
+  },
+  "universe.lede": {
+    "source": "2a8b6f425529",
+    "text": "Kition Universe est la carte de tout l’univers Kition : une carte stellaire en 3D des kits Kition, autour d’un seul protocole."
+  },
+  "universe.enter": {
+    "source": "ab4dd5525a3b",
+    "text": "Entrer dans l’Universe"
+  },
+  "universe.stage": {
+    "source": "f8cb3ac0d344",
+    "text": "Explorer le Kition Universe"
+  },
+  "explore.label": {
+    "source": "0ac194fec24c",
+    "text": "(13) Explorer"
+  },
+  "explore.title": {
+    "source": "1dfc32393f10",
+    "text": "Explorez <em>Kition.</em>"
+  },
+  "explore.lede": {
+    "source": "f453f3c6141c",
+    "text": "Animation, images et design, plus les documents et tables qui les accompagnent : Skills, exemples, guides et comparatifs."
+  },
+  "explore.hubs.use-cases.title": {
+    "source": "ff27a991e855",
+    "text": "Cas d’usage"
+  },
+  "explore.hubs.use-cases.body": {
+    "source": "7e76c1118a49",
+    "text": "Animation, vidéo, photo, vectoriel, mise en page et présentations, puis recherche, relecture de documents et rapports."
+  },
+  "explore.hubs.skills.title": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "explore.hubs.skills.body": {
+    "source": "0d0b2d77b5b1",
+    "text": "Des modèles que votre IA exécute avec les kits : tables de départ et tableaux blancs gratuits."
+  },
+  "explore.hubs.features.title": {
+    "source": "5697d03daef4",
+    "text": "Fonctionnalités"
+  },
+  "explore.hubs.features.body": {
+    "source": "f145e8a879bf",
+    "text": "La liste complète : les kits, l’Agent, les agents de votre ordinateur, votre propre modèle et MCP."
+  },
+  "explore.hubs.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "Comparer"
+  },
+  "explore.hubs.compare.body": {
+    "source": "3d3f9635269c",
+    "text": "Kition face à Notion, Obsidian, Cursor, ChatGPT et d’autres outils."
+  },
+  "explore.hubs.blueprint.title": {
+    "source": "696f52e5d179",
+    "text": "Blueprint"
+  },
+  "explore.hubs.blueprint.body": {
+    "source": "5544e4c0b666",
+    "text": "Comment Kition est conçu : les principes, l’architecture, le modèle de données, les commandes et la collaboration."
+  },
+  "explore.hubs.docs.title": {
+    "source": "7af023c43013",
+    "text": "Documentation"
+  },
+  "explore.hubs.docs.body": {
+    "source": "ce5ec24a72e9",
+    "text": "Des guides sur l’édition de documents avec l’IA, les tables IA, les mises en page et les exports de design."
+  },
+  "faq.label": {
+    "source": "a4bee3a98d59",
+    "text": "(14) FAQ"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "Questions"
+  },
+  "faq.items.0.q": {
+    "source": "1f48799b1cd3",
+    "text": "Kition est-il gratuit ?"
+  },
+  "faq.items.0.a": {
+    "source": "96c2b2b2f0a3",
+    "text": "Oui. L’application de bureau, les seize kits et le Kition SDK sont gratuits. Vous ne payez que l’IA hébergée, si vous l’utilisez, et Kition One au-delà de {free} connexions simultanées."
+  },
+  "faq.items.1.q": {
+    "source": "5ca032931229",
+    "text": "Sur quelles plateformes Kition fonctionne-t-il ?"
+  },
+  "faq.items.1.a": {
+    "source": "96c7819b6652",
+    "text": "macOS, Windows et Linux (une AppImage ; les versions Linux sont expérimentales). Vous pouvez modifier des fichiers en local sans compte. Quand vous utilisez une IA distante, les requêtes peuvent contenir le contenu de vos fichiers."
+  },
+  "faq.items.2.q": {
+    "source": "b3edc18245ad",
+    "text": "Mon produit peut-il utiliser les kits Kition ?"
+  },
+  "faq.items.2.a": {
+    "source": "55903c961f85",
+    "text": "Oui. Chaque kit est un paquet autonome que n’importe quel produit web peut intégrer avec le Kition SDK — gratuit, sans clé. La co-édition en temps réel fait partie de Kition One, gratuit jusqu’à {free} connexions simultanées."
+  },
+  "faq.items.3.q": {
+    "source": "f8e9a71f2c70",
+    "text": "Puis-je relire ce que l’agent modifie ?"
+  },
+  "faq.items.3.a": {
+    "source": "73f4515155d0",
+    "text": "Oui. Choisissez « Brouillon d’abord » : l’agent travaille dans un brouillon et votre fichier reste tel quel. Comparez les deux, puis fusionnez ou abandonnez le brouillon. Vous seul pouvez le fusionner."
+  },
+  "faq.items.4.q": {
+    "source": "39a0e09045ac",
+    "text": "Puis-je utiliser les kits depuis Claude Code, Codex ou Cursor ?"
+  },
+  "faq.items.4.a": {
+    "source": "979cc956390c",
+    "text": "Oui. Installez la commande kition (npm install -g @kition/cli) et exécutez kition agent add avec claude, codex ou cursor : votre agent reçoit les mêmes seize kits, sans l’application. Kition Desktop fonctionne aussi avec les agents déjà présents sur votre ordinateur : Codex, Claude Code, Gemini et Grok."
+  },
+  "faq.items.5.q": {
+    "source": "a26e1ed9ce27",
+    "text": "Kition collecte-t-il des données d’utilisation ?"
+  },
+  "faq.items.5.a": {
+    "source": "85dbd4696bf6",
+    "text": "Non. Kition Desktop ne collecte ni n’envoie aucune statistique d’utilisation, et aucun réglage ne permet de les activer."
+  },
+  "faq.items.6.q": {
+    "source": "627b0997202a",
+    "text": "Qu’est-ce que le Kit Harness Protocol ?"
+  },
+  "faq.items.6.a": {
+    "source": "50675d342a7f",
+    "text": "KHP est le protocole ouvert qui permet à l’IA d’utiliser des logiciels professionnels : observe, act, execute, verify et recover. Chaque kit Kition est un serveur MCP qui le suit."
+  },
+  "sticky.title": {
+    "source": "6f662dbcf321",
+    "text": "Kition · la suite pro ouverte pour l’IA"
+  }
+}

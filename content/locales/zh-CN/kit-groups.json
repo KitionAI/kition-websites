@@ -1,0 +1,18 @@
+{
+  "office": {
+    "source": "9e380d9991e6",
+    "text": "办公"
+  },
+  "design": {
+    "source": "0072e6b93494",
+    "text": "设计"
+  },
+  "media": {
+    "source": "d357175cfe89",
+    "text": "媒体"
+  },
+  "engineering": {
+    "source": "729bb48d0f86",
+    "text": "工程"
+  }
+}

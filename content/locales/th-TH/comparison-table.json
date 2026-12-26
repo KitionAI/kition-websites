@@ -1,0 +1,22 @@
+{
+  "feature": {
+    "source": "3d377ae910dc",
+    "text": "ฟีเจอร์"
+  },
+  "yes": {
+    "source": "85a39ab345d6",
+    "text": "มี"
+  },
+  "no": {
+    "source": "1ea442a134b2",
+    "text": "ไม่มี"
+  },
+  "partial": {
+    "source": "a4d50fb85403",
+    "text": "บางส่วน"
+  },
+  "asOf": {
+    "source": "cf9190d4b140",
+    "text": "ณ {asOf} จากหน้าสาธารณะ:"
+  }
+}

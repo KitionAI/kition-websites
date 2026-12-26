@@ -1,0 +1,134 @@
+{
+  "seo.title": {
+    "source": "dae44f920632",
+    "text": "기능 — 16개의 전문가용 kit과 AI 에이전트를 무료 앱 하나에"
+  },
+  "seo.description": {
+    "source": "4e997e106611",
+    "text": "문서, 스프레드시트, 슬라이드, PDF, 이미지, 벡터, 레이아웃, 인터페이스 디자인, 영상, 모션, CAD, 3D를 위한 16개 kit, 그리고 실제 명령으로 이를 편집하는 에이전트. macOS, Windows, Linux용 무료. Kition Desktop {version}."
+  },
+  "eyebrow": {
+    "source": "9859710b0de9",
+    "text": "기능 · Kition Desktop {version}"
+  },
+  "title": {
+    "source": "816ce48739c4",
+    "text": "16개 kit. 하나의 에이전트."
+  },
+  "lede": {
+    "source": "8543d981e3fb",
+    "text": "각 kit은 한 종류의 파일을 위한 전문가용 편집기입니다. 나와 에이전트가 같은 명령으로 같은 파일에서 작업합니다."
+  },
+  "kitsTitle": {
+    "source": "de2f8ef67b84",
+    "text": "kit"
+  },
+  "showcase": {
+    "source": "b7545a065f87",
+    "text": "각 kit으로 만든 결과물을 쇼케이스에서 보기"
+  },
+  "agentTitle": {
+    "source": "750a4ad2a8e3",
+    "text": "에이전트"
+  },
+  "agentPoints.0.title": {
+    "source": "dcb2de7368ca",
+    "text": "정확한 편집"
+  },
+  "agentPoints.0.body": {
+    "source": "d4648b42223b",
+    "text": "수식 수정, 슬라이드 제목 조정, 레이어 이동을 에이전트에게 맡기세요. 에이전트가 해당 객체를 찾아 kit 자체 엔진으로 편집합니다."
+  },
+  "agentPoints.1.title": {
+    "source": "77bb8510bc11",
+    "text": "스스로 작업을 검사"
+  },
+  "agentPoints.1.body": {
+    "source": "d46cb90a8b1c",
+    "text": "에이전트는 kit에 편집한 파일의 검사를 요청하고, 그 결과로 문제를 고칠 수 있습니다."
+  },
+  "agentPoints.2.title": {
+    "source": "f3153b440c85",
+    "text": "직접 편집하거나, 초안 먼저"
+  },
+  "agentPoints.2.body": {
+    "source": "1e6886a2ccdd",
+    "text": "기본적으로 에이전트는 열려 있는 문서를 편집하고, 그 편집은 취소할 수 있습니다. ‘Draft first’(초안 먼저)를 선택하면 변경을 비교한 뒤 병합하거나 버릴 수 있습니다."
+  },
+  "agentPoints.3.title": {
+    "source": "288d36fe6e99",
+    "text": "바뀐 내용 목록"
+  },
+  "agentPoints.3.body": {
+    "source": "176fc280bf9a",
+    "text": "각 턴이 끝나면 바뀐 문서가 표시됩니다. 변경 위치로 이동하거나, 전후를 비교하거나, 그 턴을 취소하세요."
+  },
+  "agentPoints.4.title": {
+    "source": "65dbdc6a480a",
+    "text": "내 모델 또는 Kition 모델"
+  },
+  "agentPoints.4.body": {
+    "source": "714dbab2c52b",
+    "text": "Kition Cloud 크레딧을 쓰거나 자신의 제공업체를 연결하세요. 제공업체가 사용 요금을 청구할 수 있습니다."
+  },
+  "agentPoints.5.title": {
+    "source": "3e14b1a10bb3",
+    "text": "컴퓨터에 있는 에이전트"
+  },
+  "agentPoints.5.body": {
+    "source": "2200e3e6eeef",
+    "text": "앱 안에서 Kition의 에이전트 대신 Codex, Claude Code, Gemini, Grok을 쓰세요. 로그인과 모델은 각자의 것을 그대로 씁니다."
+  },
+  "filesTitle": {
+    "source": "a2b8baaa846d",
+    "text": "내 파일"
+  },
+  "filesPoints.0.title": {
+    "source": "a9e66c967abf",
+    "text": "내 폴더에"
+  },
+  "filesPoints.0.body": {
+    "source": "6059ef422467",
+    "text": "파일은 선택한 폴더에 원래 형식 그대로 있습니다. 계정 없이도 편집할 수 있습니다."
+  },
+  "filesPoints.1.title": {
+    "source": "a6df11e706c5",
+    "text": "버전 기록"
+  },
+  "filesPoints.1.body": {
+    "source": "9eea196989cf",
+    "text": "저장할 때와 에이전트가 편집한 뒤에 Kition이 버전을 남깁니다. 현재 문서와 비교하거나 복원하세요."
+  },
+  "filesPoints.2.title": {
+    "source": "355f79f29d7d",
+    "text": "댓글"
+  },
+  "filesPoints.2.body": {
+    "source": "1dda15f53747",
+    "text": "문서에 댓글을 달고, 답글을 쓰고, 해결로 표시하세요. 대부분의 kit에서 에이전트도 댓글을 읽고 답할 수 있습니다."
+  },
+  "elsewhereTitle": {
+    "source": "e37f34cb5a72",
+    "text": "내 에이전트에서도"
+  },
+  "elsewhereAgent": {
+    "source": "90c851bfa54c",
+    "text": "같은 kit이 Claude Code, Codex, Cursor, DeepSeek Harness에서도 작동합니다. <code>kition</code> 명령을 한 번 설치하고 에이전트에 추가하세요. Kition 앱을 실행할 필요가 없습니다."
+  },
+  "elsewhereAgentCta": {
+    "source": "d9b036b2566e",
+    "text": "에이전트 설정하기"
+  },
+  "elsewhereSdk": {
+    "source": "2d97e33a79bf",
+    "text": "제품을 만들고 계신가요? 오픈 소스 Kition SDK로 편집기를 임베드하거나, 같은 파일을 서버에서 스크립트로 처리하거나, kit 도구로 에이전트를 만드세요."
+  },
+  "moreTitle": {
+    "source": "dac837e8a1c5",
+    "text": "앱 안에서"
+  },
+  "guides": {
+    "source": "7183ba736668",
+    "text": "모든 kit과 설정에 대한 가이드"
+  }
+}

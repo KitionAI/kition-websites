@@ -1,0 +1,7 @@
+{
+  "feature": "Feature",
+  "yes": "Yes",
+  "no": "No",
+  "partial": "Partial",
+  "asOf": "As of {asOf}, from public pages:"
+}

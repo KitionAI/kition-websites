@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "Bảo mật Kition One — lưu tệp trên máy chủ của bạn"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Cách Kition One bảo vệ dữ liệu của bạn: tự triển khai, không thu thập dữ liệu sử dụng, quyền kế thừa, nhật ký kiểm toán, sao lưu theo lịch, đăng nhập OIDC và SAML, giấy phép ngoại tuyến, và những gì chúng tôi chưa có."
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Cách Kition One bảo vệ dữ liệu của bạn: tự triển khai, không thu thập dữ liệu sử dụng, quyền kế thừa, nhật ký kiểm toán, sao lưu theo lịch, đăng nhập OIDC và SAML, và những gì chúng tôi chưa có."
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "Bảo mật"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One · Bảo mật"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "Lưu tệp trên máy chủ của bạn"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "Xem Kition One lưu tệp ở đâu và cách bạn kiểm soát quyền truy cập. Xem lại việc ghi nhật ký, sao lưu và các dịch vụ bạn kết nối."
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "Quyền sở hữu dữ liệu"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "Dữ liệu nằm ở đâu"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "Tệp, tài khoản và nhật ký nằm trong cơ sở dữ liệu MySQL và trên ổ đĩa của bạn."
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "Những gì rời khỏi máy chủ"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "Mặc định là không có gì."
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "Yêu cầu AI có thể chứa nội dung tệp và được gửi tới endpoint mô hình bạn cấu hình."
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "Ai được đọc"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "Mô hình phân quyền"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "Quyền truy cập được cấp trên một không gian và áp dụng xuống mọi thư mục, mọi tệp trong đó. Giới hạn một thư mục để tách nó khỏi luồng kế thừa, hoặc cấp quyền cho một người trong thời gian có hạn."
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "Sơ đồ phân quyền: một tổ chức có các không gian; một không gian cấp quyền cho nhóm của nó; thư mục và tệp kế thừa quyền đó, trừ khi thư mục bị giới hạn hoặc quyền cấp đã hết hạn."
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "tổ chức · quản trị viên quản lý người dùng, không quản lý nội dung"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "Không gian Sản phẩm"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "Nhóm Sản phẩm · được chỉnh sửa"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "Kế hoạch"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "kế thừa từ không gian"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "kế thừa · thêm Jonas được xem"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "Tuyển dụng"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "bị giới hạn · chỉ quản lý"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "Brief cho agency"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "Agency · được xem đến 30/11"
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "Cấp trên không gian, kế thừa xuống dưới"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "Thư mục bị giới hạn"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "Quyền có thời hạn"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "Từng biện pháp kiểm soát"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "Danh tính"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "Người dùng đăng nhập bằng nhà cung cấp danh tính của bạn qua OIDC hoặc SAML 2.0, hoặc bằng email và mật khẩu mà bạn có thể bảo vệ bằng MFA."
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "Kiểm toán"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "Mọi thao tác liên quan đến bảo mật đều được ghi vào nhật ký kiểm toán, mà một vai trò kiểm toán viên riêng có thể đọc và xuất ra."
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "Sao lưu và khôi phục"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "Sao lưu chạy mỗi ngày vào thời điểm quản trị viên đặt, và có thể khôi phục từ bất kỳ bản nào. Bản sao lưu nằm trên máy chủ của bạn cho đến khi bạn sao chép chúng sang nơi khác."
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "Mã hóa"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "Trình duyệt truy cập One qua HTTPS, thông qua proxy và chứng chỉ của riêng bạn. MySQL trên máy khác được kết nối qua TLS có xác minh chứng chỉ. Lưu trữ được mã hóa theo cách máy chủ của bạn vốn đã mã hóa."
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "Giấy phép"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "Giấy phép là một tệp có chữ ký. One kiểm tra nó ngoại tuyến và không bao giờ cần kết nối tới Kition để tiếp tục hoạt động."
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "Tích hợp"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "Quản trị viên bật webhook và khóa API trong Admin. Một khóa hoạt động với đúng quyền truy cập của người sở hữu nó, nên script không bao giờ thấy nhiều hơn người đó; nội dung webhook không bao giờ chứa văn bản tài liệu hay bình luận."
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "Dữ liệu sử dụng"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "One không báo cáo việc sử dụng, lỗi hay nội dung cho bất kỳ ai. Tệp chẩn đoán do quản trị viên của bạn tải về và chỉ được gửi đi nếu họ muốn."
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members: tạo tài khoản với mật khẩu tạm thời, và danh sách thành viên kèm vai trò cùng các thao tác cho từng người."
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log: bộ lọc, xuất JSONL và các bản ghi mới nhất kèm người thực hiện và đối tượng."
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "Báo cáo lỗ hổng"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "Viết tới <email/>, địa chỉ liên hệ trong <a1>security.txt</a1> của chúng tôi, bằng tiếng Anh hoặc tiếng Trung. Vui lòng ghi rõ phiên bản, các bước tái hiện và cách chúng tôi có thể liên hệ với bạn."
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "Những gì chúng tôi chưa có"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "Nói thẳng"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}: hiện chưa có."
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "Vì One chạy trên hạ tầng của bạn, nhiều biện pháp kiểm soát mà kiểm toán viên hỏi tới (mạng, ổ đĩa, truy cập vật lý) thuộc về bạn. Chúng tôi sẵn lòng điền bảng câu hỏi bảo mật của bạn."
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "Đưa One vào quy trình đánh giá của bạn"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "Đặt lịch gọi với chính những người xây dựng nó, hoặc yêu cầu bảng câu hỏi bảo mật."
+  }
+}

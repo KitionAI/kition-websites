@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "Animer titres et formes avec des images clés"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "Construisez une composition à partir de calques, de textes, de masques et d’effets, laissez l’Agent l’animer avec des images clés, puis exportez le résultat en vidéo, en GIF ou en Lottie."
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "Motion design · Cartons de titre · Animations courtes"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "Animation"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "Illustration d’une composition de motion design au-dessus d’une timeline de calques avec des images clés"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "Monter une vidéo à partir de vos clips"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "Démarrez un projet à partir d’un clip MP4, MOV ou WebM, raccourcissez et coupez sur la timeline, ajoutez titres et transitions, et exportez la vidéo."
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "Montage vidéo · Bandes-annonces · Clips pour les réseaux sociaux"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "Montage vidéo"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "Illustration d’une visionneuse vidéo au-dessus d’une timeline avec un clip coupé et une forme d’onde audio"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "Retoucher un PSD à calques"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "Ouvrez un PSD ou un PSB, travaillez avec les calques, les réglages, les filtres et les sélections, enregistrez en PSD et exportez en PNG, JPEG, TIFF ou WebP."
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "Retouche photo · Images produit · Photomontages"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "Retouche photo"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "Illustration d’un canevas de calques d’image empilés à côté d’un panneau Calques"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "Modifier une illustration vectorielle sur des plans de travail"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "Importez une illustration SVG, AI ou EPS et modifiez formes, tracés, couleurs et texte sur des plans de travail, l’Agent ajoutant les plans de travail pour vous."
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "Illustration · Icônes · Visuels de marque"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "Illustration vectorielle"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "Illustration d’un plan de travail vectoriel avec un tracé courbe, ses points d’ancrage et ses poignées"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "Mettre en page avec des blocs et des styles"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "Ouvrez un fichier IDML ou une mise en page .klayout et travaillez sur les pages, les blocs, les articles, les styles de paragraphe, les nuances et les tableaux avec l’Agent."
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "Flyers · Brochures · Mises en page"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "Mise en page"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "Illustration d’une mise en page sur deux pages avec des blocs de texte, un bloc image et des nuances de couleur"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "Créer des diapositives à partir d’un fichier PPTX"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": "Ouvrez un fichier .pptx ou .kslide et faites ajouter par l’Agent des diapositives avec les mises en page et les espaces réservés du fichier, puis vérifiez-les en aperçu."
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "Présentations · Rapports · Pitchs"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "Présentations"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "Illustration d’une liste de diapositives à côté de la diapositive en cours, avec un titre, des espaces réservés et un graphique"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "Construire une note concurrentielle vérifiable"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "Partez d’un dossier de preuves complet, lancez l’Agent sur les vrais fichiers, et examinez le journal des outils et le rapport avant qu’il ne quitte l’espace de travail."
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "Études de marché · Analyse concurrentielle · Notes de synthèse"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "Recherche et rapports"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "Un rapport Markdown ouvert dans le kit Note"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "Relire les modifications de l’IA avant de les valider"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "Laissez l’Agent modifier un brouillon du vrai fichier, comparez-le au document, puis fusionnez ou abandonnez le brouillon."
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "Politiques internes · Propositions · Contenus longs"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "Relecture de documents"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "Une note Markdown ouverte dans le kit Note"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "Transformer des reçus en enregistrements structurés"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "Joignez des images de reçus et extrayez le fournisseur, l’adresse, la catégorie, un JSON structuré et le texte OCR complet dans des lignes modifiables."
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "Opérations financières · Notes de frais · Archives de documents"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "Extraction de données"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "Table OCR de reçus Kition extrayant le fournisseur, l’adresse, la catégorie, des données structurées et le texte brut d’images de reçus"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "Construire une chaîne complète de visuels produit"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "Déclinez un seul brief produit en pistes de design, vues orthographiques, images de fonctionnalités, photos d’ambiance, planches de style et textes de lancement."
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "Design produit · E-commerce · Campagnes de lancement"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "Production créative"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "Table de visuels produit Kition reliant les concepts aux designs, vues orthographiques, images de fonctionnalités, photos d’ambiance, planches de style et textes de lancement"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "Générer des visuels de campagne par lots"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "Transformez un message clé et un portrait en variantes créatives liées en 16:9 et 9:16, en gardant visibles l’identité, le format et l’état de validation."
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "Créateurs · Équipes réseaux sociaux · Opérations média"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "Production de campagne"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "Table Kition générant des variantes liées de miniatures vidéo horizontales et verticales à partir de messages, de portraits, de types de contenu et d’émotions"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "Analyser des données d’activité et rédiger le rapport"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "Gardez les indicateurs opérationnels dans une table typée, laissez l’Agent calculer et expliquer la tendance, puis enregistrez l’analyse comme document de gestion modifiable."
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "Opérations · Finance · Reporting de direction"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "Informatique décisionnelle"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "Les kits table et doc de Kition"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "Convertir des images de reçus en table de vérification structurée"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "Gardez chaque image source à côté du commerçant, de l’adresse, de la catégorie, du JSON et du texte OCR extraits, pour que les valeurs incomplètes restent corrigeables."
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "Archives de reçus · Opérations financières · Vérification OCR"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "Flux de travail en table"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "Images de reçus Kition à côté du commerçant, de la catégorie, des données structurées et du texte OCR extraits"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "Générer textes et images produit à partir d’une ligne de table"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "Utilisez un concept structuré comme source pour des pistes de design, des images produit, une direction de style et des textes de lancement adaptés à chaque canal."
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "Concepts produit · Production créative · Visuels de lancement"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "Flux de travail avec champs IA"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "Ligne de concept produit Kition reliée aux résultats générés : design, ambiance, planche de style et textes de lancement"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "Générer des miniatures YouTube et TikTok en un lot vérifiable"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "Gardez ensemble les portraits sources, les messages vidéo, l’émotion, la mise en page, les titres et les variantes d’image horizontales et verticales."
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "Créateurs vidéo · Réseaux sociaux · Revue créative"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "Création par lots"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "Flux de miniatures par lots Kition avec des variantes créatives horizontales et verticales"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "Construire un CRM client simple avec un suivi des devis à part"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "Suivez l’étape de la relation, les services, la valeur, la santé du compte, le responsable, les relances et l’état des devis, sans tout entasser dans une seule table."
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "Consultants · Indépendants · Petites équipes de services"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "Gestion de la relation client"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "Le kit table de Kition"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "Créer une carte mentale de recherche qui sépare faits et idées"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "Utilisez des branches distinctes pour les constats appuyés par des sources, les pistes possibles et les questions ouvertes avant de rédiger la note."
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "Planification de recherche · Exploration produit · Écriture"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "Planification sur tableau blanc"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "Une carte mentale sur un tableau blanc Kition"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "Cartographier un processus de validation avec une boucle de révision visible"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "Transformez une règle de relecture floue en états modifiables de début, d’action, de décision, de révision et de fin, avec des chemins oui et non étiquetés."
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "Opérations · Relecture éditoriale · Conception de processus"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "Flux de travail sur tableau blanc"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "Un logigramme sur un tableau blanc Kition"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "Générateur de tables IA : transformez un texte ou un tableur en table typée"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "Décrivez la table dont vous avez besoin, collez une liste ou importez une feuille CSV ou Excel, et laissez l’Agent construire des champs typés, des enregistrements et des vues que vous pouvez continuer à modifier."
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "Opérations · Recherche · Petites équipes"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "Données structurées"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "Une table typée dans le kit Table de Kition"
+  }
+}

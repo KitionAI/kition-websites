@@ -1,0 +1,13 @@
+---
+/**
+ * Text with `command` spans shown as code. `ticks` keeps the backticks inside the code (a sample's
+ * description has always shown them, and its text stays the same).
+ */
+interface Props {
+  text: string
+  ticks?: boolean
+}
+const { ticks = false } = Astro.props
+const parts = String(Astro.props.text).split(/`([^`]+)`/)
+---
+{parts.map((p, i) => (i % 2 ? <code>{ticks ? `\`${p}\`` : p}</code> : p))}

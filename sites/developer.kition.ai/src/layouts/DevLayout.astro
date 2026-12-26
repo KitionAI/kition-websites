@@ -1,0 +1,33 @@
+---
+/**
+ * Every developer.kition.ai page: the shared shell, the page's head, and the site's one browser
+ * script (lib/dev-page.ts: copy buttons, menus, tabs, the docs layout and search; each part does
+ * nothing on a page without its markup). A page's islands are placed by its page file.
+ */
+import MarketingLayout from '@kition-websites/ui/layouts/MarketingLayout.astro'
+import Seo from '@kition-websites/seo/Seo.astro'
+import type { SeoProps } from '@kition-websites/seo/seo-props'
+// The language from the address and the hreflang set (/zh-CN/docs/<slug>).
+import { localeHead } from '@kition-websites/seo/locale-head'
+import { basePath } from '@kition-websites/content/locales/locales'
+import { isOtherDocsVersion } from '@kition-websites/content/kits/dev-docs-versions'
+
+interface Props {
+  seo: SeoProps
+}
+const head = localeHead('dev', Astro.url.pathname, Astro.props.seo)
+// A page of another docs version points its canonical at the latest version's page,
+// so it states no hreflang set of its own (the header's language switch still has it).
+const versioned = isOtherDocsVersion(basePath(Astro.url.pathname).split('/')[2])
+---
+<MarketingLayout lang={head.lang} alternates={head.alternates}>
+  <Seo slot="head" {...head} alternates={versioned ? undefined : head.alternates} />
+  <slot />
+  <Fragment slot="scripts">
+    <script>
+      import { initDevPage } from '../lib/dev-page'
+      initDevPage()
+    </script>
+    <slot name="scripts" />
+  </Fragment>
+</MarketingLayout>

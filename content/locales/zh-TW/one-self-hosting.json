@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "自行架設 Kition One — 系統需求、安裝與維運"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "在你自己的 Linux 伺服器上執行 Kition One：系統需求、以 Docker Compose 或安裝指令碼安裝、架構、備份，以及 20、50 和 200 人的規模估算。"
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "在你自己的 Linux 伺服器上執行 Kition One：系統需求、以 Docker Compose 安裝、架構、備份，以及 20、50 和 200 人的規模估算。"
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "自行架設"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One · 自行架設"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "在你自己的伺服器上執行"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "對大多數團隊來說，一台裝有 Docker 的 Linux 伺服器就夠了；MySQL 和 One 寫在同一個 Compose 檔案中，一起執行。"
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "系統需求"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "以下是最多 20 人團隊的最低需求。One 在容器中執行；伺服器上不需要安裝 Node、Rust 或任何 SDK。"
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "伺服器需求"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 或 ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "伺服器"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "裝有 Docker 與 Docker Compose 2.29 或更新版本的 Linux；不需要安裝其他東西"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "4 核心以上，{arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "記憶體"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "8 GB 以上"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "磁碟"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "系統需 50 GB，另加存放你的檔案與備份的空間"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "資料庫"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0：由 Compose 檔案執行，或透過經驗證的 TLS 使用你自己的資料庫"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "檔案儲存"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "伺服器的磁碟，或與 S3 相容的儲存貯體（AWS S3、MinIO、Ceph、Cloudflare R2）"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "網路"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "兩個主機名稱（應用程式與它的 kit 編輯器），位於你的 HTTPS 代理伺服器後方，使用你自行管理的憑證"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "安裝"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "將兩個主機名稱指向伺服器"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "一個給應用程式，一個給在獨立來源上執行的 kit 編輯器。"
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "執行安裝"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "使用 Docker Compose，或使用會幫你寫好設定與機密資訊（密碼、金鑰）的安裝指令碼。"
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "使用 Docker Compose。"
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "開啟 <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "建立組織與第一位擁有者，再邀請你的團隊。"
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "容器映像檔與安裝指令碼尚未發布；將於正式推出時提供。"
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "容器映像檔尚未發布；將於正式推出時提供。"
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "安裝指令碼"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "架構"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "一切都在你的網路內部執行。kit 編輯器從自己的主機名稱載入，因此檔案的編輯器與應用程式的其他部分彼此隔離。"
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "架構圖：瀏覽器透過 HTTPS 連到 One 應用程式與 kit 套件來源。在你的伺服器上，One 應用程式負責帳號、空間、權限與即時編輯。資料存放在 MySQL 以及磁碟或物件儲存中。AI 呼叫只會送往你選擇的模型端點。"
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "使用者"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "你的伺服器"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "你的資料"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "瀏覽器"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "任何現代瀏覽器"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "你的身分識別提供者"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC 或 SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "One 應用程式"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "帳號 · 空間 · 稽核 · 即時編輯"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "kit 套件來源"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "編輯器，獨立來源"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "中繼資料 · 稽核"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "磁碟或物件儲存"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "檔案內容 · 版本"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "模型端點"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "選用 · 由你選擇"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "維運"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "備份"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "在 Admin 中設定每天的備份時間與保留份數。One 會自動備份，並保留每次執行的歷程；請用你自己的工具把備份複製到伺服器以外的地方。"
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "升級與版本回復"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "安裝指令碼會先備份，再切換到新的映像檔。如果新版本在十分鐘內未能正常運作，就會回到先前的版本和升級前的備份。"
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "健康檢查"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "讓你的監控系統指向狀態端點，或在 Operations 頁面上查看。"
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "支援套件"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "按一下就能下載一個診斷檔案，內含版本與健康狀態觀察結果，不含任何檔案內容。是否寄出由你的管理員決定。"
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "Admin 中的排程備份：以 UTC 表示的每日時間、要保留的備份份數，以及 Back up now；下方是已記錄的歷程。"
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "規模估算"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "依團隊規模的起始建議"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "團隊"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "記憶體"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "磁碟"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "資料庫"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} 人"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "MySQL 在同一台主機上"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "同一台主機，或獨立的 MySQL"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "獨立的 MySQL，並有自己的備份"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "磁碟用量主要取決於你的檔案：設計、影片與 CAD 檔案都很大，版本和備份還會再增加用量。請留意管理主控台上的空間配額，在空間用滿之前擴充儲存。"
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "和我們一起規劃安裝"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "告訴我們你的環境，我們會協助你規劃安裝。"
+  }
+}

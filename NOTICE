@@ -1,0 +1,12 @@
+Kition websites
+Copyright 2026 the Kition authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The built sites bundle React and React DOM (Meta Platforms, Inc. and affiliates) under the MIT
+License, and serve the Archivo, Inter Tight and JetBrains Mono fonts (through the Fontsource
+packages) under the SIL Open Font License 1.1. Icons come from Kition Tessera (Apache-2.0), which
+includes icons drawn from Lucide (ISC License). These are imported dependencies, not copied sources.
+
+The screenshots under content/pages/one/shots/ are pictures of Kition One, taken in a fictional
+organisation.

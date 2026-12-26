@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "用關鍵影格為標題與圖形製作動畫"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "用圖層、文字、遮色片與特效建立一個合成，讓 Agent 以關鍵影格加上動畫，再把結果匯出成影片、GIF 或 Lottie。"
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "動態圖像 · 標題卡 · 短動畫"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "動畫"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "插圖：圖層時間軸上方的一個動態圖像合成，時間軸上有關鍵影格"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "用你的片段剪出一支影片"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "從一段 MP4、MOV 或 WebM 片段開始一個專案，在時間軸上修剪與分割，加上標題和轉場，再匯出影片。"
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "影片剪輯 · 預告片 · 社群短片"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "影片剪輯"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "插圖：影片檢視器下方的時間軸，上面有一段分割過的片段和一條音訊波形"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "修飾多圖層的 PSD"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "開啟 PSD 或 PSB，處理圖層、調整、濾鏡與選取範圍，儲存為 PSD，並匯出 PNG、JPEG、TIFF 或 WebP。"
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "相片修圖 · 產品圖片 · 合成圖"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "相片編輯"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "插圖：疊放影像圖層的畫布，旁邊是圖層面板"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "在工作區域上編輯向量圖稿"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "匯入 SVG、AI 或 EPS 圖稿，在工作區域上編輯圖形、路徑、上色與文字，並由 Agent 幫你新增工作區域。"
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "插畫 · 圖示 · 品牌圖像"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "向量插畫"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "插圖：一個向量工作區域，上面有一條曲線路徑及其錨點與控制把手"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "用框架與樣式排版頁面"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "開啟 IDML 檔案或 .klayout 版面，和 Agent 一起處理頁面、框架、文章、段落樣式、色票與表格。"
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "傳單 · 手冊 · 頁面排版"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "頁面排版"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "插圖：一個雙頁版面，有文字框、圖片框與色票"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "從 PPTX 檔案建立投影片"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": "開啟 .pptx 或 .kslide 檔案，讓 Agent 用檔案本身的版面配置與預留位置新增投影片，再以預覽檢查。"
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "簡報 · 報告 · 提案"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "簡報"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "插圖：投影片清單旁是目前的投影片，上面有標題、預留位置和一張圖表"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "建立一份可審閱的競爭對手分析摘要"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "從一套完整的證據資料開始，讓 Agent 處理真實的檔案，並在報告離開工作區之前，檢查工具紀錄和報告本身。"
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "市場研究 · 競爭分析 · 簡報說明"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "研究與報告"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "在 Note kit 中開啟的一份 Markdown 報告"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "AI 對文件的修改，留下之前先審閱"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "讓 Agent 編輯真實檔案的草稿，與原文件比對，再決定合併或捨棄草稿。"
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "政策 · 提案 · 長篇內容"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "文件審閱"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "在 Note kit 中開啟的一則 Markdown 筆記"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "把收據變成結構化紀錄"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "附上收據圖片，將店家、地址、類別、結構化 JSON 與完整 OCR 文字擷取到可編輯的資料列中。"
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "財務作業 · 費用報帳 · 文件封存"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "資料擷取"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "Kition 收據 OCR 表格，從收據圖片擷取店家、地址、類別、結構化資料與純文字"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "建立完整的產品素材製作流程"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "把一份產品需求摘要展開成候選設計、三視圖、功能圖、情境照、風格板與上市文案。"
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "產品設計 · 電子商務 · 上市活動"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "創意製作"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "Kition 產品素材表格，把概念連到設計、三視圖、功能圖、情境照、風格板與上市文案"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "批次產生行銷活動素材"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "把一則核心訊息和一張人像，變成彼此連結的 16:9 與 9:16 創意版本，同時讓人物一致性、格式與核准狀態一目了然。"
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "創作者 · 社群團隊 · 媒體營運"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "行銷活動製作"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "Kition 表格根據訊息、人像、內容類型與情緒，產生彼此連結的橫式與直式影片縮圖版本"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "分析營運資料並起草報告"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "把營運指標放在具型別的表格中，讓 Agent 計算並解釋趨勢，再把分析存成一份可編輯的管理文件。"
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "營運 · 財務 · 管理階層報告"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "商業智慧"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "Kition 的 table 與 doc kit"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "把收據圖片轉成結構化的審閱表格"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "讓每張來源圖片與擷取出的店家、地址、類別、JSON 和 OCR 文字並列，不完整的值也能隨時修正。"
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "收據封存 · 財務作業 · OCR 審閱"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "表格工作流程"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "Kition 收據圖片，旁邊是擷取出的店家、類別、結構化資料與 OCR 文字"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "從一列表格資料產生產品文案與圖片"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "以結構化的概念為來源，產生候選設計、產品圖片、風格方向，以及針對各通路的上市文案。"
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "產品概念 · 創意製作 · 上市素材"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "AI 欄位工作流程"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "Kition 產品概念資料列，連到產生的設計、情境照、風格板與上市文案輸出"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "批次產生可審閱的 YouTube 與 TikTok 縮圖"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "把來源人像、影片訊息、情緒、版面、標題，以及橫式與直式圖片版本集中在一起。"
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "影片創作者 · 社群媒體 · 創意審閱"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "批次創意"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "Kition 批次縮圖工作流程，含橫式與直式創意版本"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "建立簡易客戶 CRM，並另外追蹤報價"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "追蹤關係階段、服務、金額、健康度、負責人、後續追蹤與報價狀態，不必把所有東西都塞進同一張表格。"
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "顧問 · 自由工作者 · 小型服務團隊"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "CRM 營運"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "Kition 的 table kit"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "建立一張區分事實與想法的研究心智圖"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "在撰寫摘要之前，用不同的分支分開有來源佐證的發現、可能的方向，以及尚未解決的問題。"
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "研究規劃 · 產品探索 · 寫作"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "白板規劃"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "Kition 白板上的一張心智圖"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "畫出核准流程，讓修改迴圈清楚可見"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "把模糊的審閱規定，變成可編輯的開始、動作、判斷、修改與結束狀態，並標明「是」與「否」的路徑。"
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "營運 · 編輯審閱 · 流程設計"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "白板工作流程"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "Kition 白板上的一張流程圖"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "AI 表格產生器：把文字或試算表變成具型別的表格"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "描述你需要的表格、貼上一份清單，或匯入 CSV 或 Excel 工作表，讓 Agent 建立你可以繼續編輯的型別欄位、紀錄與檢視。"
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "營運 · 研究 · 小型團隊"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "結構化資料"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "Kition Table kit 中一張具型別的表格"
+  }
+}

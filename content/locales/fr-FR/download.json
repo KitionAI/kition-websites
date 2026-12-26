@@ -1,0 +1,98 @@
+{
+  "seo.title": {
+    "source": "305ee76ec7d9",
+    "text": "Télécharger Kition Desktop"
+  },
+  "seo.description": {
+    "source": "b10b967b72af",
+    "text": "Téléchargez Kition Desktop gratuitement pour macOS (Apple silicon et Intel), Windows et Linux : 16 kits professionnels et un agent dans une seule application de bureau. Kition Desktop {version}."
+  },
+  "seo.titleBefore": {
+    "source": "3fd20330a788",
+    "text": "Kition Desktop : première version en décembre 2026"
+  },
+  "seo.descriptionBefore": {
+    "source": "cd8270bdbbd7",
+    "text": "Kition Desktop, gratuit pour macOS, Windows et Linux, sort sa première version publique en {month}. Il est open source : compilez-le dès aujourd’hui depuis les sources."
+  },
+  "header.title": {
+    "source": "305ee76ec7d9",
+    "text": "Télécharger Kition Desktop"
+  },
+  "header.subtitle": {
+    "source": "176f38fc9dc8",
+    "text": "La suite pro ouverte pour l’IA : 16 kits professionnels et un agent dans une seule application de bureau gratuite, pour macOS, Windows et Linux."
+  },
+  "before": {
+    "source": "6458b4d1e804",
+    "text": "La première version publique arrive en {month}. Kition Desktop est open source sous licence Apache-2.0 : d’ici là, vous pouvez <a1>le compiler depuis les sources</a1>."
+  },
+  "languages": {
+    "source": "ae1cdac0adae",
+    "text": "L’interface de Kition Desktop est disponible en {languages}."
+  },
+  "notYet": {
+    "source": "84d437c34bd5",
+    "text": "L’interface de l’application est pour l’instant en anglais : elle n’est pas encore disponible en {language}."
+  },
+  "installers.title": {
+    "source": "ffdf38d9ed6a",
+    "text": "Tous les installateurs"
+  },
+  "installers.published": {
+    "source": "14a4c836f234",
+    "text": "Kition Desktop {version}, publié le <date/>. Il fonctionne sur les ordinateurs sous macOS, Windows ou Linux. Kition Desktop est en bêta, avec une prise en charge expérimentale de Linux. Il n’existe pas de version mobile."
+  },
+  "installers.systems.mac": {
+    "source": "ce24679c4e46",
+    "text": "macOS 13.3 ou plus récent, Apple silicon (M1 ou plus récent)"
+  },
+  "installers.systems.macIntel": {
+    "source": "90d2ccbf694a",
+    "text": "macOS 13.3 ou plus récent, processeur Intel"
+  },
+  "installers.systems.windows": {
+    "source": "c253d3080600",
+    "text": "Windows, x64"
+  },
+  "installers.systems.linux": {
+    "source": "d5d9b91b3bef",
+    "text": "Linux, x64"
+  },
+  "installers.whichMac": {
+    "source": "0b2507fcb0a7",
+    "text": "Vous ne savez pas quel Mac vous avez ? Menu Apple › À propos de ce Mac : une puce nommée Apple M1 ou plus récente, c’est Apple silicon ; un processeur nommé Intel, c’est Intel. Tous les fichiers de la version, avec les fichiers et signatures de mise à jour, sont sur <a1>GitHub</a1> ; les changements sont dans les <a2>nouveautés</a2>."
+  },
+  "after.title": {
+    "source": "4a30573b8025",
+    "text": "Après l’installation"
+  },
+  "after.steps.0": {
+    "source": "8872e36fc045",
+    "text": "Commencez avec un nouvel espace de travail, un de vos dossiers ou l’espace de travail d’exemple."
+  },
+  "after.steps.1": {
+    "source": "f350e540e443",
+    "text": "Utilisez Kition Cloud, la clé de votre propre fournisseur ou un agent déjà présent sur votre ordinateur, ou travaillez sans IA."
+  },
+  "after.steps.2": {
+    "source": "a38ead6ed8a8",
+    "text": "Appuyez sur ⌘K sur macOS, ou sur Ctrl+K sur Windows et Linux, pour ouvrir la palette de commandes."
+  },
+  "after.guide": {
+    "source": "da8640314e40",
+    "text": "Besoin d’aide ? Consultez le <a1>guide de démarrage</a1>."
+  },
+  "elsewhere.title": {
+    "source": "b3472f84f3eb",
+    "text": "Pas sur ordinateur ?"
+  },
+  "elsewhere.agent": {
+    "source": "3c35b205f78c",
+    "text": "Vous utilisez déjà Claude Code, Codex, Cursor ou DeepSeek Harness ? Donnez-lui les mêmes kits en deux commandes : <a1>Kition dans votre agent</a1>."
+  },
+  "elsewhere.sdk": {
+    "source": "40969148d2cf",
+    "text": "Vous développez un produit ? Intégrez les éditeurs ou traitez les fichiers par script avec le <a1>Kition SDK</a1> open source."
+  }
+}

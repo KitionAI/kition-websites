@@ -1,0 +1,81 @@
+---
+/**
+ * A showcase page's head, in kition.ai's shell (which has the charset, the viewport and kition.ai's
+ * icons): what search engines and link previews read (title, description, canonical, robots, Open
+ * Graph and Twitter tags, JSON-LD), the one font file its headline paints with (Archivo; the SEO
+ * standard preloads only the font above the fold), and the boot script that runs before the first paint: `js` turns on the enhanced
+ * styles; with `search`, `filtered` hides the hero when the page opens on a shared search; `data-fx`
+ * is the replay effect (lib/fx.ts), the visitor's choice, else off with reduced motion.
+ */
+import { SITE_NAME, scriptJson, urls } from '../../lib/showcase/text.mjs'
+import { FX_KEY } from '../../lib/showcase/fx-key'
+import { ROBOTS_INDEX } from '@kition-websites/seo/head.mjs'
+
+export interface OgImage {
+  url: string
+  width: number
+  height: number
+  alt: string
+}
+export interface ShowcaseSeo {
+  title: string
+  description: string
+  /** Absolute; none on the 404 page. */
+  canonical?: string
+  robots?: string
+  image?: OgImage
+  type?: string
+  jsonLd?: unknown
+}
+interface Props {
+  seo: ShowcaseSeo
+  /** Whether the page has the search (the boot script hides the hero on a shared search). */
+  search?: boolean
+}
+const { seo, search = true } = Astro.props
+const og = seo.image
+const boot = `(function(d){d.classList.add("js");${search ? `if(/[?&](q|tag|cat)=/.test(location.search))d.classList.add("filtered");` : ''}var f;try{f=localStorage.getItem("${FX_KEY}")}catch(e){}if(!/^(cursors|spider|squid|off)$/.test(f||""))f=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches?"off":"cursors";d.setAttribute("data-fx",f)})(document.documentElement)`
+const font = (name: string) => urls().asset(`fonts/${name}`)
+// An indexable page's Markdown copy: <address>.md beside it, and the front page's /showcase/index.md
+// (the showcase's root; /showcase.md would be kition.ai's).
+const home = urls().abs(urls().home)
+// An indexable page (one with an address and no robots directive of its own) says ROBOTS_INDEX.
+const robots = seo.robots ?? (seo.canonical ? ROBOTS_INDEX : undefined)
+const markdown = seo.canonical && !seo.robots ? (seo.canonical === home ? `${home}/index.md` : `${seo.canonical}.md`) : null
+---
+<script is:inline set:html={boot} />
+<slot />
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07070c">
+<title>{seo.title}</title>
+<meta name="description" content={seo.description}>
+{seo.canonical && <link rel="canonical" href={seo.canonical}>}
+{robots && <meta name="robots" content={robots}>}
+{markdown && <link rel="alternate" type="text/markdown" href={markdown}>}
+{markdown && <link rel="alternate" type="text/plain" href={urls().abs(urls().asset('llms.txt'))} title="llms.txt">}
+<meta property="og:type" content={seo.type ?? 'website'}>
+<meta property="og:site_name" content={SITE_NAME}>
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content={seo.title}>
+<meta property="og:description" content={seo.description}>
+{seo.canonical && <meta property="og:url" content={seo.canonical}>}
+{og && (
+  <>
+    <meta property="og:image" content={og.url}>
+    <meta property="og:image:type" content={/\.jpe?g$/.test(og.url) ? 'image/jpeg' : 'image/png'}>
+    <meta property="og:image:width" content={String(og.width)}>
+    <meta property="og:image:height" content={String(og.height)}>
+    <meta property="og:image:alt" content={og.alt}>
+  </>
+)}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={seo.title}>
+<meta name="twitter:description" content={seo.description}>
+{og && (
+  <>
+    <meta name="twitter:image" content={og.url}>
+    <meta name="twitter:image:alt" content={og.alt}>
+  </>
+)}
+<link rel="preload" href={font('archivo-latin-wdth-normal.woff2')} as="font" type="font/woff2" crossorigin>
+{seo.jsonLd !== undefined && <script is:inline type="application/ld+json" set:html={scriptJson(seo.jsonLd)} />}

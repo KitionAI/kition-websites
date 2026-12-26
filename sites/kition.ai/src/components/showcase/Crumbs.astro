@@ -1,0 +1,8 @@
+---
+/** The breadcrumb: every item a link but the last, the current page. */
+interface Props {
+  items: Array<[string, string | null]>
+}
+const { items } = Astro.props
+---
+<nav class="crumbs label" aria-label="Breadcrumb"><ol>{items.map(([name, href], i) => <li>{i === items.length - 1 ? <span aria-current="page">{name}</span> : <a href={href ?? undefined}>{name}</a>}</li>)}</ol></nav>

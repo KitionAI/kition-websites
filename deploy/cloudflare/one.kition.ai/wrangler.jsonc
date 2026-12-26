@@ -1,0 +1,26 @@
+{
+  // one.kition.ai: the site's build as Cloudflare Workers Static Assets, and the
+  // Worker (worker.ts, packages/edge) for every request the build does not answer alone: the
+  // origin's paths, the redirects, Markdown negotiation, 404s, security probes, headers and
+  // page-view records. Routes on the kition.ai zone; nothing on workers.dev. No secret is here:
+  // ORIGIN_PATHS, PAGEVIEW_PATH and PAGEVIEW_SECRET are set on the Worker (docs/deploy.md).
+  // Before `wrangler deploy`, after the site's build: `node deploy/cloudflare/prepare.mjs one.kition.ai`
+  // writes .generated/rules.json and the build's _headers, and checks this file against them.
+  "name": "kition-site-one",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "one.kition.ai/*", "zone_name": "kition.ai" }],
+  "assets": {
+    "directory": "../../../sites/one.kition.ai/dist",
+    "binding": "ASSETS",
+    // The Worker maps an address to a file itself (as the Go server did): a path is exactly a file.
+    "html_handling": "none",
+    "not_found_handling": "none",
+    // Every request goes to the Worker first but the hashed and never-changing files, which
+    // Cloudflare serves with the headers of _headers (content/site/edge.yaml `direct`).
+    "run_worker_first": ["/*", "!/assets/*"]
+  },
+  "observability": { "enabled": true }
+}

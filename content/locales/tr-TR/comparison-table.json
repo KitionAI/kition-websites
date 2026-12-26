@@ -1,0 +1,22 @@
+{
+  "feature": {
+    "source": "3d377ae910dc",
+    "text": "Özellik"
+  },
+  "yes": {
+    "source": "85a39ab345d6",
+    "text": "Evet"
+  },
+  "no": {
+    "source": "1ea442a134b2",
+    "text": "Hayır"
+  },
+  "partial": {
+    "source": "a4d50fb85403",
+    "text": "Kısmen"
+  },
+  "asOf": {
+    "source": "cf9190d4b140",
+    "text": "{asOf} itibarıyla, herkese açık sayfalardan:"
+  }
+}

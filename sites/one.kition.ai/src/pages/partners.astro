@@ -1,0 +1,10 @@
+---
+import OneLayout from '../layouts/OneLayout.astro'
+import Partners, { PARTNER_FORM, seo } from '../components/pages/Partners'
+import { ContactForm } from '@kition-websites/ui/islands/ContactForm'
+---
+<OneLayout seo={seo()}>
+  <Partners>
+    <ContactForm slot="form" client:visible {...PARTNER_FORM} />
+  </Partners>
+</OneLayout>

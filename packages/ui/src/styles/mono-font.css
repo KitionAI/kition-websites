@@ -1,0 +1,7 @@
+/* JetBrains Mono, regular and semibold, latin: the very files landing.css loads from @fontsource for
+   kition.ai's landing pages (the build emits each once, under one hashed name). The showcase
+   (sites/kition.ai/src/styles/showcase.css) uses these, so the embeds framed by the home page's kit
+   windows find their commands' and replay cursors' face already loaded. Only the latin files: the
+   showcase's text is English, and the other subsets would be inlined into its stylesheet. */
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-display: swap; font-weight: 400; src: url(@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-display: swap; font-weight: 600; src: url(@fontsource/jetbrains-mono/files/jetbrains-mono-latin-600-normal.woff2) format("woff2"); }

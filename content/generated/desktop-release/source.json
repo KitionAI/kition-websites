@@ -1,0 +1,9 @@
+{
+  "upstream": [
+    "github.com/KitionAI/kition at v0.2.2026122611: src/features/settings/sections/sectionRegistry.ts (sha256 e30161a713665fa123e5cce9ae501ed5684d912a7aa741c413d5856631bf1265), src/i18n/locales/en-US/settings.json (sha256 bb2662ac9bef95c3732bec255e04e5aa46da6fc0801d14baa31382f831964974)"
+  ],
+  "tool": "tools/sync-desktop.mjs",
+  "files": {
+    "desktop.json": "cdeaae21936c186948107aff972edfa5e32f4f76b37de57698a87d01d6d3e7ce"
+  }
+}

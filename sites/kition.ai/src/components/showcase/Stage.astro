@@ -1,0 +1,17 @@
+---
+/**
+ * The stage (home and kit pages): sample `h` of kit `kit`, its finished picture, which the page
+ * script swaps for its replay when the effect is on. `of`: on a kit page, how many samples the stage
+ * takes turns with (shown as "01 / 05").
+ */
+import { fmt, pad, plural } from '../../lib/showcase/text.mjs'
+
+interface Props {
+  kit: { color: string }
+  h: { title: string; path: string; poster: string; thumbSize: [number, number]; alt: string; document: string; commands: number; ms: number }
+  of?: number
+}
+const { kit, h, of = 0 } = Astro.props
+const [w, hh] = h.thumbSize
+---
+<div class="hstage" id="run" style={`--c:${kit.color}`} translate="no"><div class="hs-top" id="hs-top"><a class="hs-k" id="shot-link" href={h.path}>{of > 1 ? <span class="hs-n label" id="hs-n">01 / {pad(of)}</span> : null}<b id="shot-title">{h.title}</b><span class="hs-open">Open &rarr;</span></a></div><div class="hs-panel" id="run-panel"><a class="hs-box" id="shot" href={h.path} aria-label={`Open ${h.title}`}><img id="shot-img" src={h.poster} width={w} height={hh} style={`--r:${(w / hh).toFixed(4)}`} fetchpriority="high" decoding="async" alt={h.alt}></a><div class="hs-hud" id="hs-hud"></div></div><div class="hs-cap" id="hs-cap"></div><p class="hs-foot label"><span class="saved" id="run-saved">saved &rarr; {h.document} ✓</span><span id="run-stat">{plural(h.commands, 'step')} &middot; {fmt(h.ms)} ms</span></p></div>

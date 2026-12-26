@@ -1,0 +1,250 @@
+{
+  "O1": {
+    "source": "6e80a7885172",
+    "text": "Tự triển khai: chạy trên máy chủ của chính bạn."
+  },
+  "O2": {
+    "source": "8d512ffb5bb0",
+    "text": "Miễn phí cho tối đa 10 kết nối đồng thời."
+  },
+  "O3": {
+    "source": "0a70996678bf",
+    "text": "Không thu thập dữ liệu sử dụng: không gửi gì về nhà sản xuất."
+  },
+  "O4": {
+    "source": "642dbd78404f",
+    "text": "Cả 16 loại tệp chuyên nghiệp đều mở trực tiếp, không cần chuyển đổi."
+  },
+  "O5": {
+    "source": "951b409e4a44",
+    "text": "Tệp mới được tạo bằng chính engine của từng kit."
+  },
+  "O6": {
+    "source": "9e6210dcaf7d",
+    "text": "Nhiều người cùng chỉnh sửa một tệp cùng lúc, với cả 16 loại tệp, mỗi người một màu. Nội dung gõ vào được hợp nhất; ô, hình hoặc lớp mà ai đó đang sửa vẫn thuộc về họ cho đến khi họ sửa xong."
+  },
+  "O8": {
+    "source": "eb21c54fe830",
+    "text": "Quyền kế thừa, thư mục bị giới hạn và quyền truy cập có thời hạn."
+  },
+  "O9": {
+    "source": "1bd38a087eec",
+    "text": "Nhật ký kiểm toán, có thể xuất ra."
+  },
+  "O10": {
+    "source": "00c6aa6739c3",
+    "text": "Sao lưu tự động hằng ngày, đặt lịch trong Admin, có lịch sử của mọi lần chạy và khôi phục từ bất kỳ bản sao lưu nào."
+  },
+  "O11": {
+    "source": "84f025b93615",
+    "text": "Đăng nhập một lần bằng OIDC hoặc SAML 2.0."
+  },
+  "O12": {
+    "source": "872b89df40a0",
+    "text": "Giấy phép ngoại tuyến: không cần kết nối về máy chủ để kích hoạt."
+  },
+  "O13": {
+    "source": "cce72b609e6d",
+    "text": "Khi đã hết chỗ chỉnh sửa, một tab sẽ theo dõi trực tiếp và thử lại nếu còn chỗ cho người đọc. Nếu không, tab đó hiển thị phiên bản đã lưu gần nhất."
+  },
+  "O14": {
+    "source": "2876670618fd",
+    "text": "Tích hợp sẵn cộng tác thời gian thực."
+  },
+  "O15": {
+    "source": "d68acfe1fc6e",
+    "text": "AI chỉnh sửa trên một bản nháp; con người so sánh và hợp nhất."
+  },
+  "O16": {
+    "source": "58788919f18c",
+    "text": "Dùng khóa mô hình của riêng bạn, hoặc một endpoint riêng."
+  },
+  "O17": {
+    "source": "e5b18db86fa5",
+    "text": "AI chỉ đọc những tệp mà người dùng đó được phép mở."
+  },
+  "O20": {
+    "source": "66bd7ec59b94",
+    "text": "Xây dựng hoàn toàn trên Kition SDK."
+  },
+  "O21": {
+    "source": "3e5796f49b53",
+    "text": "240 USD mỗi kết nối mỗi năm, sau 10 kết nối đầu tiên."
+  },
+  "O22": {
+    "source": "0c43adfd713e",
+    "text": "Tệp .docx thật: mở, chỉnh sửa và lưu dưới dạng Word, không chuyển đổi."
+  },
+  "O23": {
+    "source": "54a4dbccae72",
+    "text": "Bình luận gắn vào vùng chọn trong ghi chú, tài liệu, bảng tính và trang chiếu, có @nhắc tên."
+  },
+  "O24": {
+    "source": "b8719d6938c7",
+    "text": "Chuỗi bình luận trên mọi tệp, có trả lời, thả cảm xúc và đánh dấu đã giải quyết."
+  },
+  "O25": {
+    "source": "1d2648af5ba9",
+    "text": "Tạo tệp mới từ các mẫu của nhóm bạn."
+  },
+  "O26": {
+    "source": "3e8df606057b",
+    "text": "Lịch sử phiên bản: mở bất kỳ phiên bản cũ nào và khôi phục lại."
+  },
+  "O28": {
+    "source": "16005f554885",
+    "text": "Sổ làm việc .xlsx thật: công thức, định dạng và biểu đồ vẫn là Excel."
+  },
+  "O29": {
+    "source": "c5e6c4c4e76f",
+    "text": "Bản trình bày PowerPoint (.pptx) mở và chỉnh sửa ngay trong trình duyệt."
+  },
+  "O30": {
+    "source": "895fb736a15d",
+    "text": "Cột có kiểu dữ liệu, cùng chế độ xem lưới và kanban cho cùng các bản ghi."
+  },
+  "O31": {
+    "source": "654e896c510d",
+    "text": "Nhập một tệp CSV vào bảng mới."
+  },
+  "O32": {
+    "source": "7c295787f6aa",
+    "text": "Một canvas vô hạn: hình khối, giấy ghi chú, đường nối, khung và thẻ liên kết tới các tệp khác."
+  },
+  "O37": {
+    "source": "cbabc8abb9e1",
+    "text": "Liên kết chia sẻ cho người ngoài nhóm, có ngày hết hạn."
+  },
+  "O38": {
+    "source": "f07fdaed8f45",
+    "text": "Yêu cầu truy cập, do người quản lý tệp xem xét."
+  },
+  "O39": {
+    "source": "57d5e1530081",
+    "text": "Không gian cá nhân và không gian nhóm với thư mục lồng nhau."
+  },
+  "O40": {
+    "source": "18722a88a684",
+    "text": "Trang Wiki dạng cây, có liên kết ngược từ các lượt nhắc tên trong bình luận."
+  },
+  "O41": {
+    "source": "ef2ce84fb57a",
+    "text": "Lưu trữ một không gian nhóm: chuyển sang chỉ đọc và vẫn tìm kiếm được."
+  },
+  "O43": {
+    "source": "717ed505d534",
+    "text": "Đăng nhập bằng email và mật khẩu, tùy chọn MFA."
+  },
+  "O44": {
+    "source": "514f49377260",
+    "text": "Chủ sở hữu và quản trị viên bắt buộc dùng MFA."
+  },
+  "O45": {
+    "source": "0cee85a58dbb",
+    "text": "Tách biệt nhiệm vụ: người đọc nhật ký kiểm toán và người vận hành không phải quản trị viên nội dung."
+  },
+  "O46": {
+    "source": "b4b539af14a3",
+    "text": "Vai trò quản trị không bao giờ cấp quyền truy cập nội dung riêng tư."
+  },
+  "O47": {
+    "source": "0d660fe7e72d",
+    "text": "HTTPS phía sau proxy của riêng bạn, và TLS có xác minh chứng chỉ tới MySQL trên máy khác."
+  },
+  "O48": {
+    "source": "361c700cb73f",
+    "text": "Tệp chẩn đoán tải về để gửi bộ phận hỗ trợ, không chứa nội dung tệp."
+  },
+  "O53": {
+    "source": "4f3d1c996c24",
+    "text": "Mời thành viên từng người một hoặc từ tệp CSV."
+  },
+  "O55": {
+    "source": "49b4002274f2",
+    "text": "Bản xem trước đã lưu, tác tử AI và các lệnh gọi API thông thường không tính vào hạn mức nào trong hai hạn mức trên."
+  },
+  "O56": {
+    "source": "144219889d12",
+    "text": "Gói nào cũng có đầy đủ mọi tính năng."
+  },
+  "O57": {
+    "source": "2cd16df17035",
+    "text": "Doanh nghiệp: hợp đồng, hóa đơn, bảng câu hỏi bảo mật và SLA hỗ trợ."
+  },
+  "O59": {
+    "source": "81525c3b4757",
+    "text": "Chưa có chứng nhận SOC 2 hay ISO 27001."
+  },
+  "O60": {
+    "source": "b72d2b6c5bff",
+    "text": "Bản sao lưu nằm trên máy chủ của bạn: tự sao chép ra nơi khác bằng công cụ của bạn."
+  },
+  "O61": {
+    "source": "3e5ce62dcb17",
+    "text": "Báo cáo lỗ hổng qua security.txt; chúng tôi phản hồi trong vòng hai ngày làm việc."
+  },
+  "O62": {
+    "source": "8ff603f4ad84",
+    "text": "Nhật ký kiểm toán ghi lại đăng nhập, chia sẻ, thay đổi quyền, sự kiện tệp và thao tác quản trị, không bao giờ ghi nội dung tệp hay bình luận."
+  },
+  "O63": {
+    "source": "0a487ea52a14",
+    "text": "Mã hóa dữ liệu lưu trữ do máy chủ của bạn đảm nhận: tính năng mã hóa ổ đĩa hoặc volume mà bạn vốn đã kiểm soát."
+  },
+  "O64": {
+    "source": "a7a888e8c3aa",
+    "text": "Mỗi tổ chức một bản cài đặt riêng: dữ liệu của bạn không bao giờ dùng chung cơ sở dữ liệu với khách hàng khác."
+  },
+  "O66": {
+    "source": "9eb19db5179e",
+    "text": "SAML: đăng nhập khởi tạo từ IdP, assertion được mã hóa và đăng xuất một lần."
+  },
+  "O69": {
+    "source": "8e352de513eb",
+    "text": "Webhook: gửi các thay đổi có chữ ký tới dịch vụ của riêng bạn, có thử lại và nhật ký gửi."
+  },
+  "O70": {
+    "source": "35e6dfaec0d0",
+    "text": "Khóa API cho script của bạn, giới hạn ở đọc tệp, ghi tệp hoặc bình luận, hoạt động với đúng quyền truy cập của người sở hữu khóa."
+  },
+  "O71": {
+    "source": "9d6b0f6bce84",
+    "text": "Lưu tệp trên ổ đĩa của máy chủ hoặc trong kho lưu trữ đối tượng tương thích S3, như AWS S3, MinIO, Ceph hay Cloudflare R2."
+  },
+  "O72": {
+    "source": "4461a6ad302d",
+    "text": "Đặt câu hỏi cho cơ sở tri thức: AI trả lời từ những trang bạn được đọc và dẫn từng nguồn."
+  },
+  "O73": {
+    "source": "8a7598409899",
+    "text": "Hộp thư cho các lượt @nhắc tên và trả lời, có thông báo qua email bằng máy chủ thư của riêng bạn và bản tóm tắt khi có nhiều thông báo."
+  },
+  "O74": {
+    "source": "9b4e7fb095f0",
+    "text": "Tên, màu sắc và logo của tổ chức bạn trên không gian làm việc và trang đăng nhập."
+  },
+  "O76": {
+    "source": "8d5311f37b90",
+    "text": "Thiết kế giao diện, cảnh 3D và trang web cũng mở trong trình soạn thảo riêng; tệp Figma và Sketch mở ở chế độ chỉ đọc."
+  },
+  "O77": {
+    "source": "f2388f42a1c0",
+    "text": "Xây dựng trên các kit mã nguồn mở của Kition và Kition SDK: Apache-2.0, trên GitHub."
+  },
+  "O78": {
+    "source": "7104dcc0a2ae",
+    "text": "Kition Desktop cũng là mã nguồn mở, theo giấy phép Apache-2.0."
+  },
+  "O79": {
+    "source": "8b86f1f36cb9",
+    "text": "Bản thân Kition One không phải mã nguồn mở: miễn phí cho tối đa 10 kết nối đồng thời, cần giấy phép nếu dùng nhiều hơn."
+  },
+  "O83": {
+    "source": "0e8e9e586878",
+    "text": "Người chỉ có quyền xem theo dõi tệp trực tiếp, và thấy từng thay đổi ngay khi nó diễn ra."
+  },
+  "O86": {
+    "source": "d040f3860710",
+    "text": "Một tab chỉnh sửa dùng một kết nối. 10 tab chỉnh sửa và 10 tab chỉ đọc trực tiếp đầu tiên là miễn phí. Mỗi kết nối trả phí cho bạn thêm một tab chỉnh sửa và 10 tab chỉ đọc trực tiếp."
+  }
+}

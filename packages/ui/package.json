@@ -1,0 +1,26 @@
+{
+  "name": "@kition-websites/ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "The chrome the sites share: layout shell, header, footer, styles and shared components.",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/inter-tight": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.2.6",
+    "@kition-websites/content": "workspace:*",
+    "@kition/tessera": "0.1.0"
+  },
+  "peerDependencies": {
+    "astro": "^7.4.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@astrojs/react": "^7.1.9"
+  }
+}

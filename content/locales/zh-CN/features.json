@@ -1,0 +1,134 @@
+{
+  "seo.title": {
+    "source": "dae44f920632",
+    "text": "功能 — 16 个专业 kit 和一个 AI Agent，集成在一个免费应用中"
+  },
+  "seo.description": {
+    "source": "4e997e106611",
+    "text": "十六个 kit，覆盖文档、电子表格、幻灯片、PDF、图像、矢量、排版、界面设计、视频、动效、CAD 和 3D，还有一个用真实命令编辑它们的 Agent。免费，支持 macOS、Windows 和 Linux。Kition Desktop {version}。"
+  },
+  "eyebrow": {
+    "source": "9859710b0de9",
+    "text": "功能 · Kition Desktop {version}"
+  },
+  "title": {
+    "source": "816ce48739c4",
+    "text": "十六个 kit。一个 Agent。"
+  },
+  "lede": {
+    "source": "8543d981e3fb",
+    "text": "每个 kit 都是针对一种文件的专业编辑器。你和你的 Agent 用同一套命令处理同一个文件。"
+  },
+  "kitsTitle": {
+    "source": "de2f8ef67b84",
+    "text": "kit 一览"
+  },
+  "showcase": {
+    "source": "b7545a065f87",
+    "text": "在作品展示中看看每个 kit 能做出什么"
+  },
+  "agentTitle": {
+    "source": "750a4ad2a8e3",
+    "text": "Agent"
+  },
+  "agentPoints.0.title": {
+    "source": "dcb2de7368ca",
+    "text": "精准编辑"
+  },
+  "agentPoints.0.body": {
+    "source": "d4648b42223b",
+    "text": "让你的 Agent 修正一个公式、调整一张幻灯片的标题或移动一个图层。它会找到正确的对象，并通过 kit 自己的引擎进行编辑。"
+  },
+  "agentPoints.1.title": {
+    "source": "77bb8510bc11",
+    "text": "自己检查自己的工作"
+  },
+  "agentPoints.1.body": {
+    "source": "d46cb90a8b1c",
+    "text": "Agent 可以让 kit 检查编辑后的文件，并根据结果修正问题。"
+  },
+  "agentPoints.2.title": {
+    "source": "f3153b440c85",
+    "text": "直接编辑，或先出草稿"
+  },
+  "agentPoints.2.body": {
+    "source": "1e6886a2ccdd",
+    "text": "默认情况下，Agent 直接修改打开的文档，你可以撤销它的改动。选择“先出草稿”就能先对比，再合并或放弃。"
+  },
+  "agentPoints.3.title": {
+    "source": "288d36fe6e99",
+    "text": "改了什么，一目了然"
+  },
+  "agentPoints.3.body": {
+    "source": "176fc280bf9a",
+    "text": "每轮结束时会列出改过的文档。可以跳到某处改动、对比前后，或撤销这一轮。"
+  },
+  "agentPoints.4.title": {
+    "source": "65dbdc6a480a",
+    "text": "用你的模型，或用我们的"
+  },
+  "agentPoints.4.body": {
+    "source": "714dbab2c52b",
+    "text": "使用 Kition Cloud 积分，或连接你自己的服务商。你的服务商可能会按用量收费。"
+  },
+  "agentPoints.5.title": {
+    "source": "3e14b1a10bb3",
+    "text": "你电脑上的 Agent"
+  },
+  "agentPoints.5.body": {
+    "source": "2200e3e6eeef",
+    "text": "在应用里用 Codex、Claude Code、Gemini 或 Grok，代替 Kition 自带的 Agent。它们各用自己的登录和模型。"
+  },
+  "filesTitle": {
+    "source": "a2b8baaa846d",
+    "text": "你的文件"
+  },
+  "filesPoints.0.title": {
+    "source": "a9e66c967abf",
+    "text": "就在你的文件夹里"
+  },
+  "filesPoints.0.body": {
+    "source": "6059ef422467",
+    "text": "文件留在你选的文件夹里，保持原来的格式。没有账号也能编辑。"
+  },
+  "filesPoints.1.title": {
+    "source": "a6df11e706c5",
+    "text": "版本历史"
+  },
+  "filesPoints.1.body": {
+    "source": "9eea196989cf",
+    "text": "你保存时，以及 Agent 编辑之后，Kition 都会留一个版本。可以和当前文档对比，也可以恢复。"
+  },
+  "filesPoints.2.title": {
+    "source": "355f79f29d7d",
+    "text": "批注"
+  },
+  "filesPoints.2.body": {
+    "source": "1dda15f53747",
+    "text": "在文档上批注、回复和解决。在大多数 kit 里，你的 Agent 也能读到批注并回复。"
+  },
+  "elsewhereTitle": {
+    "source": "e37f34cb5a72",
+    "text": "也能在你的 Agent 中使用"
+  },
+  "elsewhereAgent": {
+    "source": "90c851bfa54c",
+    "text": "同样的 kit 可以在 Claude Code、Codex、Cursor 和 DeepSeek Harness 中使用：安装一次 <code>kition</code> 命令，再把它添加到你的 Agent。无需运行任何 Kition 应用。"
+  },
+  "elsewhereAgentCta": {
+    "source": "d9b036b2566e",
+    "text": "设置你的 Agent"
+  },
+  "elsewhereSdk": {
+    "source": "2d97e33a79bf",
+    "text": "在做产品？用开源的 Kition SDK 嵌入编辑器、在服务器上用脚本处理同样的文件，或基于 kit 工具构建 Agent。"
+  },
+  "moreTitle": {
+    "source": "dac837e8a1c5",
+    "text": "应用内功能"
+  },
+  "guides": {
+    "source": "7183ba736668",
+    "text": "每个 kit 和每项设置的指南"
+  }
+}

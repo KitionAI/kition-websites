@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "書寫。"
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "筆記與寫作"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "Markdown 筆記，完全照你寫的內容儲存，只改動你編輯的部分；留言保存在檔案旁，並可匯出 HTML 或 PDF。"
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "整理。"
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "資料庫與檢視"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "具備型別欄位、AI 欄位與多種檢視的表格文件，匯入 CSV、TSV 和 Excel 檔案時會推斷型別，可匯出 CSV 或 Markdown。"
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "發想。"
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "無限白板"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "無限延伸的白板，可放圖形、文字、連接線、手繪筆跡、圖片、框架，以及指向工作區其他檔案的卡片，並可匯出 PNG、SVG 或 PDF。"
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "撰稿。"
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "文件"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": "可開啟與儲存 .docx 檔案的文書處理器，也能開啟 .html 網頁閱讀，並匯出 PDF 與逐頁 PNG。"
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "計算。"
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "試算表編輯"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": "可開啟與儲存 .xlsx 和 .xlsm 檔案的試算表，也能開啟 .xls、.xlsb、.ods、.csv 等活頁簿閱讀，並可將工作表匯出為 PDF、CSV、網頁或 PNG。"
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "簡報。"
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "簡報編輯"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "可開啟 PowerPoint .pptx 與 .kslide 檔案的簡報編輯器，以相同格式存回，並可匯出 PDF、PNG、JPEG、MP4 影片和文字大綱。"
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "標註。"
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "閱讀、標註、填寫 PDF"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "閱讀、註解與編輯 PDF 檔案，儲存為 .pdf，並可匯出 Word 文件、網頁、文字，或將頁面匯出為 PNG、JPEG 圖片。"
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "發布。"
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "網頁"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": "附即時預覽的網頁編輯器，可開啟與儲存 .html 和 .htm 檔案，並匯出 MP4 影片。"
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "修圖。"
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "相片編輯與修圖"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "多圖層影像編輯，可開啟與儲存 PSD、PSB 和 .kphoto 檔案，並匯出平面化的 PNG、JPEG、TIFF 與 WebP 副本以及 MP4 影片。"
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "繪製。"
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "向量插畫"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": "向量插畫工具，可開啟與儲存 .svg 和 .kvector 檔案，讀取 AI 和 EPS，並匯出 SVG、PDF、AI、EPS、DXF、PNG 與其他影像格式。"
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "排版。"
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "版面與社群圖像"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": "頁面排版工具，可開啟 .klayout 與 IDML 檔案，儲存為 .klayout，並匯出 PDF、PNG、JPEG、HTML、IDML 和 EPUB。"
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "做原型。"
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "介面設計"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": "介面設計與原型製作，可開啟與儲存 .kdesign 檔案，讀取 .fig 與 Sketch 檔案，並匯出 SVG、PNG、JPEG、WebP、PDF、.fig 和 MP4 影片。"
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "剪輯。"
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "影片剪輯"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "在 .kfilm 專案中剪輯影片，可從 MP4、MOV 或 WebM 片段開始，匯出 MP4、MOV、MXF 與 GIF、音訊、靜態畫面，以及供其他剪輯軟體使用的時間軸。"
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "動畫。"
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "動態圖像與特效"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": "在 .kmotion 專案中製作動態圖像與視覺特效，匯出為 MP4、WebM、GIF 或 Lottie，也可匯出影格與音訊。"
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "製圖。"
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "2D CAD 繪圖"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "2D 製圖工具，可開啟與儲存 DXF 檔案，並匯出 PDF、SVG 和 PNG。"
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "建模。"
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "3D 建模、動畫、算繪"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": "在 .kscene 場景中進行 3D 建模、動畫與算繪，匯出 glTF、FBX、USD、OBJ 與 STL 模型、PNG 算繪圖和 MP4 動畫。"
+  }
+}

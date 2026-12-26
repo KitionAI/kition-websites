@@ -1,0 +1,38 @@
+/* kition.ai's content pages in the landing design (Features, About, Download, Pricing, Use cases). */
+.kl .pg-note { margin-top: 22px; }
+.kl .ft-group + .ft-group { margin-top: 34px; }
+.kl .ft-group-label { color: var(--mute); margin-bottom: 12px; }
+.kl .ft-kits { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 12px; }
+.kl .ft-kits a { display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 18px 20px; border-radius: 12px; background: var(--s1); box-shadow: inset 0 0 0 1px var(--line2); color: var(--body); text-decoration: none; transition: box-shadow .2s, transform .2s; }
+.kl .ft-kits a:hover { box-shadow: inset 0 0 0 1px var(--c); transform: translateY(-2px); }
+.kl .ft-kit-top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.kl .ft-kit-top i { width: 10px; height: 10px; border-radius: 3px; background: var(--c); align-self: center; }
+.kl .ft-kit-top b { font-family: var(--display); font-weight: 900; font-variation-settings: "wght" 900, "wdth" 90; font-size: 24px; letter-spacing: -.03em; color: var(--ink); }
+.kl .ft-kit-top span { color: var(--mute); font-size: 13px; }
+.kl .ft-kit-sum { font-size: 14px; line-height: 1.5; flex: 1; }
+.kl .ft-kit-fmt { display: flex; flex-wrap: wrap; gap: 6px; }
+.kl .ft-kit-fmt code { font-size: 11px; padding: 2px 7px; border-radius: 6px; background: var(--s2); color: var(--ink); }
+.kl .ft-h3 { font-family: var(--display); font-weight: 900; font-variation-settings: "wght" 900, "wdth" 90; font-size: clamp(22px, 2vw, 28px); line-height: 1.05; letter-spacing: -.03em; color: var(--ink); }
+.kl .ft-more { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); border-top: 1px solid var(--line); }
+.kl .ft-more a { display: flex; flex-direction: column; gap: 6px; padding: 18px 4px; border-bottom: 1px solid var(--line); color: var(--body); text-decoration: none; height: 100%; }
+.kl .ft-more a:hover b { color: var(--accent, #8b7cf0); }
+.kl .ft-more b { color: var(--ink); font-size: 17px; }
+.kl .ft-more span { font-size: 14px; }
+.kl .pg-prose { max-width: 760px; display: flex; flex-direction: column; gap: 16px; color: var(--body); font-size: 17px; line-height: 1.6; }
+.kl .pg-hero h1.pg-h1-long { font-size: clamp(36px, 5.6vw, 88px); max-width: 20ch; }
+.kl .sp-rows { border-top: 1px solid var(--line); }
+.kl .sp-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(16px, 4vw, 64px); padding: clamp(22px, 3vw, 40px) 0; border-bottom: 1px solid var(--line); }
+.kl .sp-row h2 { font-family: var(--display); font-weight: 900; font-variation-settings: "wght" 900, "wdth" 90; font-size: clamp(24px, 2.4vw, 36px); line-height: 1.02; letter-spacing: -.035em; color: var(--ink); }
+.kl .sp-row p { color: var(--body); font-size: 17px; line-height: 1.6; max-width: 70ch; }
+.kl .sp-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 12px; }
+@media (max-width: 760px) { .kl .sp-row { grid-template-columns: 1fr; } }
+.kl .cc { padding-bottom: clamp(48px, 7vw, 110px); }
+.kl .cc-lede { color: var(--body); font-size: clamp(17px, 1.35vw, 20px); max-width: 60ch; margin-bottom: clamp(20px, 2.4vw, 32px); }
+.kl .cc-ways .kit-fact { gap: 14px; }
+.kl .cc-ways .kit-fact .label { color: var(--mute); }
+.kl .cc-ways .kit-fact p { flex: 1; }
+.kl .cc-ways .btn { align-self: flex-start; }
+.kl .cc-foot { margin-top: 22px; color: var(--mute); font-size: 14px; }
+.kl .ph-actions { margin-top: clamp(20px, 2.4vw, 32px); display: flex; flex-wrap: wrap; gap: 12px; }
+/* A landing-design block inside an older page (PageHeader, ClosingCta): the page's own background shows through, so no seam. */
+.kl.kl-flush { background: transparent; }

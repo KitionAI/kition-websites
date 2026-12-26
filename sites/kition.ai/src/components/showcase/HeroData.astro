@@ -1,0 +1,10 @@
+---
+/** The data the page script reads for the stage and the headline, in a JSON script element. */
+import { scriptJson } from '../../lib/showcase/text.mjs'
+
+interface Props {
+  data: unknown
+}
+const json = scriptJson(Astro.props.data)
+---
+<script is:inline type="application/json" id="hero-data" set:html={json} />

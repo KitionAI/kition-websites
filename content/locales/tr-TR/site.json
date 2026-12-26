@@ -1,0 +1,294 @@
+{
+  "meta.siteName": {
+    "source": "884085c6c214",
+    "text": "Kition"
+  },
+  "meta.description": {
+    "source": "51ce78b8df6a",
+    "text": "Kition, yapay zekâ için açık profesyonel paket: 16 profesyonel kit ve bir ajan, macOS, Windows ve Linux için tek bir ücretsiz masaüstü uygulamasında."
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Fiyatlar"
+  },
+  "nav.download": {
+    "source": "1f5dc651678a",
+    "text": "Ücretsiz indirin"
+  },
+  "nav.login": {
+    "source": "bfd402b2f6f3",
+    "text": "Giriş yapın"
+  },
+  "nav.console": {
+    "source": "29a40861bafe",
+    "text": "Konsol"
+  },
+  "common.learnMore": {
+    "source": "1445799c033a",
+    "text": "Daha fazla bilgi"
+  },
+  "common.readMore": {
+    "source": "83b794145c0c",
+    "text": "Devamını okuyun"
+  },
+  "common.backToFeatures": {
+    "source": "a402a7770e6e",
+    "text": "Tüm özelliklere dön"
+  },
+  "common.perMonth": {
+    "source": "eec5d08bc9b2",
+    "text": "/ay"
+  },
+  "common.perYear": {
+    "source": "a2d5f1bcdaab",
+    "text": "/yıl"
+  },
+  "common.yes": {
+    "source": "85a39ab345d6",
+    "text": "Evet"
+  },
+  "common.no": {
+    "source": "1ea442a134b2",
+    "text": "Hayır"
+  },
+  "common.partial": {
+    "source": "a4d50fb85403",
+    "text": "Kısmen"
+  },
+  "hero.ctaPrimary": {
+    "source": "8bcac586edb6",
+    "text": "Kition’ı indirin"
+  },
+  "footer.tagline": {
+    "source": "e65afc8d5040",
+    "text": "Yapay zekâ için açık profesyonel paket."
+  },
+  "footer.kits": {
+    "source": "1cd93608deb9",
+    "text": "Kitler"
+  },
+  "footer.product": {
+    "source": "fb9ef894175c",
+    "text": "Ürün"
+  },
+  "footer.resources": {
+    "source": "e89b30aa1dc3",
+    "text": "Kaynaklar"
+  },
+  "footer.company": {
+    "source": "de4743c87973",
+    "text": "Şirket"
+  },
+  "footer.legal": {
+    "source": "4787eaf7c938",
+    "text": "Yasal"
+  },
+  "footer.rights": {
+    "source": "a87a59e2b90c",
+    "text": "© 2026 Kition. Tüm hakları saklıdır."
+  },
+  "footer.cookieSettings": {
+    "source": "df9b9219f0e5",
+    "text": "Çerez ayarları"
+  },
+  "footer.links.khp": {
+    "source": "042b9cf7e029",
+    "text": "KHP"
+  },
+  "footer.links.features": {
+    "source": "5697d03daef4",
+    "text": "Özellikler"
+  },
+  "footer.links.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Fiyatlar"
+  },
+  "footer.links.download": {
+    "source": "d6eafe823591",
+    "text": "İndir"
+  },
+  "footer.links.changelog": {
+    "source": "ead07c84baac",
+    "text": "Sürüm notları"
+  },
+  "footer.links.docs": {
+    "source": "7af023c43013",
+    "text": "Belgeler"
+  },
+  "footer.links.templates": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "footer.links.compare": {
+    "source": "e888155d8c7d",
+    "text": "Karşılaştır"
+  },
+  "footer.links.useCases": {
+    "source": "ff27a991e855",
+    "text": "Kullanım örnekleri"
+  },
+  "footer.links.about": {
+    "source": "4efca0d10c5f",
+    "text": "Hakkımızda"
+  },
+  "footer.links.contact": {
+    "source": "2b5c3d26721a",
+    "text": "İletişim"
+  },
+  "footer.links.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Güvenlik"
+  },
+  "footer.links.privacy": {
+    "source": "54a57c3147c4",
+    "text": "Gizlilik"
+  },
+  "footer.links.terms": {
+    "source": "ede548996483",
+    "text": "Koşullar"
+  },
+  "notFound.code": {
+    "source": "6b3c238ebcf1",
+    "text": "404"
+  },
+  "notFound.title": {
+    "source": "a469ab4ca4e5",
+    "text": "Sayfa bulunamadı"
+  },
+  "notFound.desc": {
+    "source": "168574d5fdc5",
+    "text": "Bağlantı taşınmış ya da kaldırılmış olabilir."
+  },
+  "notFound.cta": {
+    "source": "76c5505ff2e2",
+    "text": "Ana sayfaya dön"
+  },
+  "pageLabels.features": {
+    "source": "5697d03daef4",
+    "text": "Özellikler"
+  },
+  "pageLabels.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Fiyatlar"
+  },
+  "pageLabels.download": {
+    "source": "d6eafe823591",
+    "text": "İndir"
+  },
+  "pageLabels.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "Neden Kition"
+  },
+  "pageLabels.about": {
+    "source": "5c2a889b814a",
+    "text": "Kition hakkında"
+  },
+  "pageLabels.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Güvenlik"
+  },
+  "pageLabels.privacy": {
+    "source": "ba445cff3898",
+    "text": "Gizlilik politikası"
+  },
+  "pageLabels.terms": {
+    "source": "e69e06144877",
+    "text": "Hizmet koşulları"
+  },
+  "pageLabels.contact": {
+    "source": "47aaf31b83d6",
+    "text": "Bize ulaşın"
+  },
+  "pageLabels.changelog": {
+    "source": "ead07c84baac",
+    "text": "Sürüm notları"
+  },
+  "pageLabels.blog": {
+    "source": "8c6bc099534a",
+    "text": "Blog"
+  },
+  "pageLabels.docs": {
+    "source": "7af023c43013",
+    "text": "Belgeler"
+  },
+  "pageLabels.templates": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "pageLabels.examples": {
+    "source": "e68ee04dff59",
+    "text": "Örnekler"
+  },
+  "pageLabels.useCases": {
+    "source": "ff27a991e855",
+    "text": "Kullanım örnekleri"
+  },
+  "pageLabels.compare": {
+    "source": "e888155d8c7d",
+    "text": "Karşılaştır"
+  },
+  "pageLabels.login": {
+    "source": "bfd402b2f6f3",
+    "text": "Giriş yapın"
+  },
+  "oneShots.home": {
+    "source": "a2cb9853e3bd",
+    "text": "Kition One ana sayfası: bir arama kutusu; not, belge, hesap tablosu, slayt, tablo ve pano için New düğmeleri; son açılan dosyalar; dört bahsetmeden oluşan Waiting for you listesi ve altında Team handbook wiki’si."
+  },
+  "oneShots.docs-list": {
+    "source": "99e437760282",
+    "text": "Kition One Docs: bir ekibin Product alanı; Design, Research ve Roadmap klasörleri, her dosya türü için filtreler ve yan yana farklı türde dosyalar: bir Word belgesi, bir tablo, bir pano, bir slayt sunumu, bir not, bir HTML sayfası, bir PDF ve bir hesap tablosu."
+  },
+  "oneShots.doc-following": {
+    "source": "f31d549423a7",
+    "text": "Q3 launch plan.docx, Kition One’ın belge düzenleyicisinde bir takipçi için açık: üst çubukta Following Priya Raman yazıyor, Edit, Comments ve Share düğmeleri var; sayfa yalnızca görüntülenebilir, özeti, hedefleri, zaman çizelgesi ve riskleriyle birlikte, bir ifade de yorumla işaretlenmiş."
+  },
+  "oneShots.sheet": {
+    "source": "461a090600e5",
+    "text": "Launch budget.xlsx, Kition One’ın hesap tablosu düzenleyicisinde kendi sekmesinde açık: Home, Insert, Formulas ve Data sekmeli bir şerit, bir formül çubuğu ve Temmuz–Eylül arası sorumluya göre pazarlama giderlerini toplamlarıyla gösteren bir tablo."
+  },
+  "oneShots.slide": {
+    "source": "6023d9a39a96",
+    "text": "Customer kickoff.kslide, Kition One’ın slayt düzenleyicisinde açık: Home, Insert, Design, Transitions ve Animations sekmeli bir şerit, kenar çubuğunda dört slayt, tuvalde Customer kickoff başlık slaytı ve altta bir not bölmesi."
+  },
+  "oneShots.board": {
+    "source": "7b7e9e70ccb0",
+    "text": "Sprint planning.kboard, Kition One’ın pano düzenleyicisinde açık: bir çizim araç çubuğu, renkli kartlardan oluşan To do, In progress ve Done sütunları, bir stil paneli ve bir mini harita."
+  },
+  "oneShots.wiki-page": {
+    "source": "f4849805453f",
+    "text": "Bir Kition One bilgi bankası, Team handbook: giriş sayfası Welcome.md olan içindekiler ağacı, Onboarding ve Policies bölümleri ve not düzenleyicide açık, kime sorulacağını gösteren tablolu Welcome sayfası."
+  },
+  "oneShots.inbox": {
+    "source": "388dfcbd5866",
+    "text": "Kition One gelen kutusu: yorumlardaki dört bahsetme, dosyaya göre gruplanmış; her birinde sizden kimin, ne zaman bahsettiği ve ne yazdığı; Unread only, Mark all as read ve Also e-mail me anahtarıyla."
+  },
+  "oneShots.ai-draft": {
+    "source": "4258e21e872c",
+    "text": "Kition One’da Release notes 2.4.md üzerinde yapay zekâ asistanı: bir bant, belgenin bir taslakta değiştirildiğini bildiriyor ve Merge ile Discard düğmelerini gösteriyor; yan panelde istek kutusu, asistanın yanıtı, kendi ajanınızı bağlamanın bir yolu ve çalıştırma günlüğü var."
+  },
+  "oneShots.sharing": {
+    "source": "27d1f5a3dfa6",
+    "text": "Kition One’da bu dosyaya erişim: Board update draft.docx üzerinde doğrudan yetkisi olan kişiler ve rolleri (can view, can edit, can manage), dosyayı kısıtlı yapan bir anahtar ve üst düzeyden devralınan erişim."
+  },
+  "oneShots.table": {
+    "source": "5f0bff363b75",
+    "text": "Feature requests.ktable, Kition One’ın tablo düzenleyicisinde açık: By status görünümünün yanında bir All ızgara görünümü; renkli durum, sorumlu, öncelik ve sürüm etiketleri, bitiş tarihleri, talep sayıları ve notlarıyla on iki özellik talebi ve en altta taleplerin toplamı."
+  },
+  "oneShots.admin-members": {
+    "source": "0fa18f180238",
+    "text": "Kition One’da Admin › Members: ad, e-posta, geçici parola ve rol alanlı bir Create account formu ve altı kişilik üye listesi; rolleri, etkin durumları, katılma tarihleri ve hesabı devre dışı bırakma, parolayı sıfırlama, çoklu oturum açmayı (SSO) kurma ya da yönetici görevi verme işlemleriyle."
+  },
+  "oneShots.admin-audit": {
+    "source": "f86ef46dfdaf",
+    "text": "Kition One’da Admin › Audit log: JSONL’e denetim dışa aktarımı, eyleme, yapana, hedefe ve zamana göre filtreler ve en yeni kayıtlar; Maya Lindqvist’in Release notes 2.4.md üzerindeki yapay zekâ çağrıları ve yapay zekâ araç çalıştırmaları, her biri zamanı, eylemi, yapanı ve hedef kimliğiyle."
+  },
+  "oneShots.admin-backups": {
+    "source": "a0ebc68a6572",
+    "text": "Kition One’ın Admin bölümünde zamanlanmış yedeklemeler: 02:00 UTC’de günlük yedekleme, 14 yedek saklanıyor; bir sonraki yedeklemenin tarihi, Save schedule ve Back up now düğmeleri ve altta kayıtlı yedekleme geçmişinin başı."
+  },
+  "oneShots.admin-licence": {
+    "source": "7917cf78cba8",
+    "text": "Kition One’da Admin › Licence: kullanımdaki eşzamanlı bağlantılar ve sınır, lisanssız 10 bağlantıya kadar ücretsiz ve daha fazlası için lisans eklemeye yarayan bir form."
+  }
+}

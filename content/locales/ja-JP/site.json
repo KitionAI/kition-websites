@@ -1,0 +1,294 @@
+{
+  "meta.siteName": {
+    "source": "884085c6c214",
+    "text": "Kition"
+  },
+  "meta.description": {
+    "source": "51ce78b8df6a",
+    "text": "Kition は AI のためのオープンなプロ向けスイートです。16 のプロ向け kit とエージェントを、macOS・Windows・Linux 対応の無料デスクトップアプリ 1 つにまとめました。"
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "料金"
+  },
+  "nav.download": {
+    "source": "1f5dc651678a",
+    "text": "無料ダウンロード"
+  },
+  "nav.login": {
+    "source": "bfd402b2f6f3",
+    "text": "ログイン"
+  },
+  "nav.console": {
+    "source": "29a40861bafe",
+    "text": "コンソール"
+  },
+  "common.learnMore": {
+    "source": "1445799c033a",
+    "text": "詳しく見る"
+  },
+  "common.readMore": {
+    "source": "83b794145c0c",
+    "text": "続きを読む"
+  },
+  "common.backToFeatures": {
+    "source": "a402a7770e6e",
+    "text": "機能一覧に戻る"
+  },
+  "common.perMonth": {
+    "source": "eec5d08bc9b2",
+    "text": "/月"
+  },
+  "common.perYear": {
+    "source": "a2d5f1bcdaab",
+    "text": "/年"
+  },
+  "common.yes": {
+    "source": "85a39ab345d6",
+    "text": "あり"
+  },
+  "common.no": {
+    "source": "1ea442a134b2",
+    "text": "なし"
+  },
+  "common.partial": {
+    "source": "a4d50fb85403",
+    "text": "一部"
+  },
+  "hero.ctaPrimary": {
+    "source": "8bcac586edb6",
+    "text": "Kition をダウンロード"
+  },
+  "footer.tagline": {
+    "source": "e65afc8d5040",
+    "text": "AI のためのオープンなプロ向けスイート。"
+  },
+  "footer.kits": {
+    "source": "1cd93608deb9",
+    "text": "Kit"
+  },
+  "footer.product": {
+    "source": "fb9ef894175c",
+    "text": "製品"
+  },
+  "footer.resources": {
+    "source": "e89b30aa1dc3",
+    "text": "リソース"
+  },
+  "footer.company": {
+    "source": "de4743c87973",
+    "text": "会社情報"
+  },
+  "footer.legal": {
+    "source": "4787eaf7c938",
+    "text": "法的情報"
+  },
+  "footer.rights": {
+    "source": "a87a59e2b90c",
+    "text": "© 2026 Kition. All rights reserved."
+  },
+  "footer.cookieSettings": {
+    "source": "df9b9219f0e5",
+    "text": "Cookie の設定"
+  },
+  "footer.links.khp": {
+    "source": "042b9cf7e029",
+    "text": "KHP"
+  },
+  "footer.links.features": {
+    "source": "5697d03daef4",
+    "text": "機能"
+  },
+  "footer.links.pricing": {
+    "source": "dfe95783edfe",
+    "text": "料金"
+  },
+  "footer.links.download": {
+    "source": "d6eafe823591",
+    "text": "ダウンロード"
+  },
+  "footer.links.changelog": {
+    "source": "ead07c84baac",
+    "text": "変更履歴"
+  },
+  "footer.links.docs": {
+    "source": "7af023c43013",
+    "text": "ドキュメント"
+  },
+  "footer.links.templates": {
+    "source": "66d0f523a379",
+    "text": "スキル"
+  },
+  "footer.links.compare": {
+    "source": "e888155d8c7d",
+    "text": "比較"
+  },
+  "footer.links.useCases": {
+    "source": "ff27a991e855",
+    "text": "ユースケース"
+  },
+  "footer.links.about": {
+    "source": "4efca0d10c5f",
+    "text": "Kition について"
+  },
+  "footer.links.contact": {
+    "source": "2b5c3d26721a",
+    "text": "お問い合わせ"
+  },
+  "footer.links.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "セキュリティ"
+  },
+  "footer.links.privacy": {
+    "source": "54a57c3147c4",
+    "text": "プライバシー"
+  },
+  "footer.links.terms": {
+    "source": "ede548996483",
+    "text": "利用規約"
+  },
+  "notFound.code": {
+    "source": "6b3c238ebcf1",
+    "text": "404"
+  },
+  "notFound.title": {
+    "source": "a469ab4ca4e5",
+    "text": "ページが見つかりません"
+  },
+  "notFound.desc": {
+    "source": "168574d5fdc5",
+    "text": "リンク先が移動または削除された可能性があります。"
+  },
+  "notFound.cta": {
+    "source": "76c5505ff2e2",
+    "text": "ホームに戻る"
+  },
+  "pageLabels.features": {
+    "source": "5697d03daef4",
+    "text": "機能"
+  },
+  "pageLabels.pricing": {
+    "source": "dfe95783edfe",
+    "text": "料金"
+  },
+  "pageLabels.download": {
+    "source": "d6eafe823591",
+    "text": "ダウンロード"
+  },
+  "pageLabels.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "Kition を選ぶ理由"
+  },
+  "pageLabels.about": {
+    "source": "5c2a889b814a",
+    "text": "Kition について"
+  },
+  "pageLabels.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "セキュリティ"
+  },
+  "pageLabels.privacy": {
+    "source": "ba445cff3898",
+    "text": "プライバシーポリシー"
+  },
+  "pageLabels.terms": {
+    "source": "e69e06144877",
+    "text": "利用規約"
+  },
+  "pageLabels.contact": {
+    "source": "47aaf31b83d6",
+    "text": "お問い合わせ"
+  },
+  "pageLabels.changelog": {
+    "source": "ead07c84baac",
+    "text": "変更履歴"
+  },
+  "pageLabels.blog": {
+    "source": "8c6bc099534a",
+    "text": "ブログ"
+  },
+  "pageLabels.docs": {
+    "source": "7af023c43013",
+    "text": "ドキュメント"
+  },
+  "pageLabels.templates": {
+    "source": "66d0f523a379",
+    "text": "スキル"
+  },
+  "pageLabels.examples": {
+    "source": "e68ee04dff59",
+    "text": "サンプル"
+  },
+  "pageLabels.useCases": {
+    "source": "ff27a991e855",
+    "text": "ユースケース"
+  },
+  "pageLabels.compare": {
+    "source": "e888155d8c7d",
+    "text": "比較"
+  },
+  "pageLabels.login": {
+    "source": "bfd402b2f6f3",
+    "text": "ログイン"
+  },
+  "oneShots.home": {
+    "source": "a2cb9853e3bd",
+    "text": "Kition One のホーム画面：検索ボックス、ノート・doc・sheet・slide・table・board の New ボタン、最近開いたファイル、4 件のメンションが並ぶ Waiting for you リスト、その下に Team handbook の wiki。"
+  },
+  "oneShots.docs-list": {
+    "source": "99e437760282",
+    "text": "Kition One の Docs：チームの Product スペース。Design、Research、Roadmap の各フォルダー、ファイルの種類ごとのフィルター、そして Word 文書、テーブル、ボード、スライド、ノート、HTML ページ、PDF、スプレッドシートといった種類の異なるファイルが並んでいます。"
+  },
+  "oneShots.doc-following": {
+    "source": "f31d549423a7",
+    "text": "Kition One の doc エディターで、フォロー中のユーザーが見ている Q3 launch plan.docx。上部バーには Following Priya Raman と Edit、Comments、Share ボタン。ページは閲覧のみで、概要・目標・スケジュール・リスクが並び、ある語句にコメントが付いています。"
+  },
+  "oneShots.sheet": {
+    "source": "461a090600e5",
+    "text": "Kition One の sheet エディターで専用タブに開いた Launch budget.xlsx：Home、Insert、Formulas、Data のリボン、数式バー、担当者別の 7 月から 9 月までのマーケティング費用と合計の表。"
+  },
+  "oneShots.slide": {
+    "source": "6023d9a39a96",
+    "text": "Kition One の slide エディターで開いた Customer kickoff.kslide：Home、Insert、Design、Transitions、Animations のリボン、サイドバーに 4 枚のスライド、キャンバスにタイトルスライド Customer kickoff、下にノート欄。"
+  },
+  "oneShots.board": {
+    "source": "7b7e9e70ccb0",
+    "text": "Kition One の board エディターで開いた Sprint planning.kboard：描画ツールバー、色分けしたカードが並ぶ To do、In progress、Done の列、スタイルパネルとミニマップ。"
+  },
+  "oneShots.wiki-page": {
+    "source": "f4849805453f",
+    "text": "Kition One のナレッジベース Team handbook：Welcome.md を入口にした目次ツリー、Onboarding と Policies のセクション、そして note エディターで開いた Welcome ページと「誰に聞けばいいか」の表。"
+  },
+  "oneShots.inbox": {
+    "source": "388dfcbd5866",
+    "text": "Kition One の受信トレイ：コメントでの 4 件のメンションがファイルごとにまとまり、誰がいつ何を書いたかが表示されています。Unread only、Mark all as read、Also e-mail me のスイッチ付き。"
+  },
+  "oneShots.ai-draft": {
+    "source": "4258e21e872c",
+    "text": "Kition One で Release notes 2.4.md を開いた AI アシスタント：バナーには下書きで文書を変更したことと Merge・Discard ボタン。サイドパネルには依頼の入力欄、アシスタントの返答、自分のエージェントを接続する方法、実行ログ。"
+  },
+  "oneShots.sharing": {
+    "source": "27d1f5a3dfa6",
+    "text": "Kition One のファイルのアクセス設定：Board update draft.docx に直接権限を持つ人とその役割（閲覧可、編集可、管理可）、ファイルを制限付きにするスイッチ、上位から継承したアクセス。"
+  },
+  "oneShots.table": {
+    "source": "5f0bff363b75",
+    "text": "Kition One の table エディターで開いた Feature requests.ktable：All のグリッドビューと By status ビュー、色分けされたステータス・担当者・優先度・リリースのタグ付きの 12 件の機能要望、期日、要望数、メモ、最下部に要望数の合計。"
+  },
+  "oneShots.admin-members": {
+    "source": "0fa18f180238",
+    "text": "Kition One の Admin › Members：名前・メール・仮パスワード・役割を入力する Create account フォームと、6 人のメンバー一覧。役割、有効状態、参加日、アカウント無効化・パスワードリセット・シングルサインオン設定・管理者権限付与の操作。"
+  },
+  "oneShots.admin-audit": {
+    "source": "f86ef46dfdaf",
+    "text": "Kition One の Admin › Audit log：JSONL への監査ログ書き出し、操作・実行者・対象・時刻のフィルター、そして Maya Lindqvist による Release notes 2.4.md への AI 呼び出しと AI ツール実行を含む最新の記録。各記録に時刻、操作、実行者、対象 ID。"
+  },
+  "oneShots.admin-backups": {
+    "source": "a0ebc68a6572",
+    "text": "Kition One の Admin にある定期バックアップ：毎日 02:00 UTC にバックアップし 14 件を保持。次回のバックアップ日時、Save schedule と Back up now のボタン、その下に記録されたバックアップ履歴。"
+  },
+  "oneShots.admin-licence": {
+    "source": "7917cf78cba8",
+    "text": "Kition One の Admin › Licence：上限に対する使用中の同時接続数、ライセンスなしで 10 接続まで無料であること、それ以上のためのライセンス追加フォーム。"
+  }
+}

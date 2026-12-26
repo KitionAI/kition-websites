@@ -1,0 +1,22 @@
+{
+  "feature": {
+    "source": "3d377ae910dc",
+    "text": "Recurso"
+  },
+  "yes": {
+    "source": "85a39ab345d6",
+    "text": "Sim"
+  },
+  "no": {
+    "source": "1ea442a134b2",
+    "text": "Não"
+  },
+  "partial": {
+    "source": "a4d50fb85403",
+    "text": "Parcial"
+  },
+  "asOf": {
+    "source": "cf9190d4b140",
+    "text": "Em {asOf}, segundo páginas públicas:"
+  }
+}

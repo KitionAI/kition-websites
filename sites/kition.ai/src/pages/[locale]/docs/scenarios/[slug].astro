@@ -1,0 +1,12 @@
+---
+import { SCENARIO_DOC_LOCALES, SCENARIO_SLUGS } from '@kition-websites/content/docs/scenario-docs'
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../../../layouts/AiLayout.astro'
+import ScenariosRoute from '../../../../components/pages/docs/Scenarios'
+
+export function getStaticPaths() {
+  return SCENARIO_DOC_LOCALES.filter((l) => l !== 'en').flatMap((locale) => SCENARIO_SLUGS.map((slug) => ({ params: { locale, slug } })))
+}
+const { locale, slug } = Astro.params as { locale: string; slug: string }
+---
+<RoutePage layout={AiLayout} page={ScenariosRoute} route={{ pathname: `/${locale}/docs/scenarios/${slug}`, params: { locale, slug } }} />

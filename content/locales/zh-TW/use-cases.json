@@ -1,0 +1,178 @@
+{
+  "seo.title": {
+    "source": "d1f96264a1b3",
+    "text": "使用案例：依 kit 分類，你的 AI Agent 能完成的真實工作 — Kition"
+  },
+  "seo.description": {
+    "source": "f32829f0aad4",
+    "text": "看看 Kition 在動態圖像、影片剪輯、相片修圖、向量圖稿、頁面排版與簡報上的完整工作流程，以及研究、文件審閱、資料擷取和報告。"
+  },
+  "eyebrow": {
+    "source": "ff27a991e855",
+    "text": "使用案例"
+  },
+  "title": {
+    "source": "88066711220b",
+    "text": "你的 Agent 能從頭到尾完成的真實工作。"
+  },
+  "lede": {
+    "source": "2405e392e8a3",
+    "text": "橫跨 16 個 kit 的完整工作流程：動態圖像、影片、相片、向量、排版與簡報，以及研究、文件審閱、資料擷取和報告。每一個都從真實的檔案開始，最後交出一份由你審閱的成果。"
+  },
+  "download": {
+    "source": "8bcac586edb6",
+    "text": "下載 Kition"
+  },
+  "inAgent": {
+    "source": "6e77ff221fb2",
+    "text": "在你的 Agent 裡使用"
+  },
+  "scenarios": {
+    "source": "899db2a5d559",
+    "text": "閱讀完整情境"
+  },
+  "realPill": {
+    "source": "50da7683b196",
+    "text": "真實工作流程"
+  },
+  "realTitle": {
+    "source": "df0b042a0e00",
+    "text": "從<span>成果</span>出發，而不是空白的提示詞。"
+  },
+  "realLede": {
+    "source": "7f5baad5b0e8",
+    "text": "這些不是按職務角色開出的承諾。每個使用案例都從真實的輸入開始，產出具體的成品，並讓工作成果維持在任何人都能檢查、修正、再次執行的形式。"
+  },
+  "byKit": {
+    "source": "1f341ed459b8",
+    "text": "依 kit 分類的使用案例"
+  },
+  "kitTitle": {
+    "source": "44276e207ce2",
+    "text": "{kit} 使用案例"
+  },
+  "kitAll": {
+    "source": "e498e6f2383a",
+    "text": "所有 {kit} 使用案例"
+  },
+  "patternPill": {
+    "source": "1b0b8cd719ea",
+    "text": "可重複使用的模式"
+  },
+  "patternTitle": {
+    "source": "6de4048ad5db",
+    "text": "同一種工作方式，用在截然不同的問題上。"
+  },
+  "patternLede": {
+    "source": "094a82fa4014",
+    "text": "Kition 是 Agent 與日常工作物件之間的工作層；人們在這些物件中保存決策、資料、核准紀錄與可重複的流程。"
+  },
+  "pattern.0.title": {
+    "source": "24bd0c9d430f",
+    "text": "從熟悉的工作物件開始"
+  },
+  "pattern.0.body": {
+    "source": "677ef3602abb",
+    "text": "來源是一份文件、一張表格、一個附件或一個看得見的工作流程，而不是藏在提示詞裡的脈絡。"
+  },
+  "pattern.1.title": {
+    "source": "5e70927892a1",
+    "text": "讓 Agent 在脈絡中行動"
+  },
+  "pattern.1.body": {
+    "source": "1d58d6537e3b",
+    "text": "Agent 可以讀取並更新你正在使用的同一批專案物件，包括網路研究和結構化紀錄。"
+  },
+  "pattern.2.title": {
+    "source": "a61333610647",
+    "text": "審閱實際的成果"
+  },
+  "pattern.2.body": {
+    "source": "869fcc5a048a",
+    "text": "在工作往下推進之前，先檢查 Agent 的草稿、產生的欄位、來源附件、工具呼叫和工作流程的執行紀錄。"
+  },
+  "pattern.3.title": {
+    "source": "1b7f151923a5",
+    "text": "把驗證過的工作變成流程"
+  },
+  "pattern.3.body": {
+    "source": "d95659af3c72",
+    "text": "保留結構描述、提示詞、參考資料與核准狀態，讓下一次執行從一套可運作的系統開始，而不是從空白的對話開始。"
+  },
+  "guideTitle": {
+    "source": "687665d8f1bc",
+    "text": "挑一份實用的入門指南"
+  },
+  "guideLede": {
+    "source": "106463e22c08",
+    "text": "一個 Kition 使用案例，會把真實的輸入連到一份可以檢查的輸出。先從一個具代表性的項目開始，了解需要審閱的環節後，再擴大流程。更新於 <date/>。"
+  },
+  "caption": {
+    "source": "4305bfd14f44",
+    "text": "輸入與可審閱的輸出"
+  },
+  "headers.0": {
+    "source": "4bc74b21357c",
+    "text": "工作"
+  },
+  "headers.1": {
+    "source": "36ecb4f86691",
+    "text": "輸入"
+  },
+  "headers.2": {
+    "source": "b2439bcb8dee",
+    "text": "輸出"
+  },
+  "rows.0.0": {
+    "source": "c18296ad4fc0",
+    "text": "研究報告"
+  },
+  "rows.0.1": {
+    "source": "0360bbd64918",
+    "text": "一個問題與來源資料"
+  },
+  "rows.0.2": {
+    "source": "e0960e97d64c",
+    "text": "附引用的報告與證據表"
+  },
+  "rows.1.0": {
+    "source": "6d01bc65dfaf",
+    "text": "行銷活動審閱"
+  },
+  "rows.1.1": {
+    "source": "9cb1ba171ead",
+    "text": "需求摘要與候選圖片"
+  },
+  "rows.1.2": {
+    "source": "f5e198e8be46",
+    "text": "已核准的素材佇列"
+  },
+  "rows.2.0": {
+    "source": "5360d6b301ec",
+    "text": "專案交接"
+  },
+  "rows.2.1": {
+    "source": "3cf552fc4055",
+    "text": "可編輯的原始檔與素材"
+  },
+  "rows.2.2": {
+    "source": "0c1f05009aa5",
+    "text": "經過檢查的交付包"
+  },
+  "links.0": {
+    "source": "5a4e9a26304c",
+    "text": "建立研究證據表"
+  },
+  "links.1": {
+    "source": "c8c7511418a6",
+    "text": "建立行銷活動審閱佇列"
+  },
+  "links.2": {
+    "source": "288d307ed3ee",
+    "text": "準備專案交接"
+  },
+  "see": {
+    "source": "0a0abbea53f2",
+    "text": "查看使用案例"
+  }
+}

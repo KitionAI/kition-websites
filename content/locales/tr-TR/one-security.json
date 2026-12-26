@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "Kition One güvenliği — dosyalarınızı kendi sunucularınızda saklayın"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Kition One verilerinizi nasıl korur: kendi sunucunuzda barındırma, telemetri yok, devralınan izinler, denetim kaydı, zamanlanmış yedekler, OIDC ve SAML ile oturum açma, çevrimdışı lisans ve henüz sahip olmadıklarımız."
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Kition One verilerinizi nasıl korur: kendi sunucunuzda barındırma, telemetri yok, devralınan izinler, denetim kaydı, zamanlanmış yedekler, OIDC ve SAML ile oturum açma ve henüz sahip olmadıklarımız."
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "Güvenlik"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One · Güvenlik"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "Dosyalarınızı kendi sunucularınızda saklayın"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "Kition One'ın dosyaları nerede sakladığını ve erişimi nasıl denetlediğinizi görün. Kayıt tutmayı, yedekleri ve bağladığınız servisleri inceleyin."
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "Veri sahipliği"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "Veriler nerede durur"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "Dosyalar, hesaplar ve kayıtlar MySQL veritabanınızda ve disklerinizde durur."
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "Sunucudan ne çıkar"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "Varsayılan olarak hiçbir şey."
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "Yapay zekâ istekleri dosya içeriği içerebilir ve yapılandırdığınız model uç noktasına gider."
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "Kim okuyabilir"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "İzin modeli"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "Erişim bir alan üzerinde verilir ve içindeki her klasöre ve dosyaya aşağı doğru aktarılır. Bir klasörü bu akıştan çıkarmak için kısıtlayın ya da bir kişiye sınırlı bir süre için erişim verin."
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "İzin diyagramı: bir kuruluş alanları barındırır; bir alan ekibine erişim verir; klasörler ve dosyalar bu erişimi devralır, ancak bir klasör kısıtlanmışsa ya da bir iznin süresi dolmuşsa devralmaz."
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "kuruluş · yöneticiler içeriği değil, kişileri yönetir"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "Product space"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "Product ekibi · düzenleyebilir"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "Planning"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "alandan devralır"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "devralır · ayrıca Jonas görüntüleyebilir"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "Hiring"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "kısıtlı · yalnızca müdürler"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "Agency brief"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "Ajans · 30 Kasım'a kadar görüntüleyebilir"
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "Alan üzerinde verildi, aşağıya devralınır"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "Kısıtlı klasör"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "Süreli erişim izni"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "Kontroller, tek tek"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "Kimlik"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "Kullanıcılar OIDC veya SAML 2.0 üzerinden kimlik sağlayıcınızla ya da MFA ile koruyabileceğiniz e-posta ve parolayla oturum açar."
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "Denetim"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "Güvenlikle ilgili her işlem denetim kaydına yazılır; bu kaydı ayrı bir denetçi rolündeki kişi okuyabilir ve dışa aktarabilir."
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "Yedekleme ve geri yükleme"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "Yedekler her gün bir yöneticinin belirlediği saatte alınır ve herhangi biri geri yüklenebilir. Siz başka bir yere kopyalayana kadar sunucunuzda kalır."
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "Şifreleme"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "Tarayıcılar One’a kendi proxy’niz ve sertifikalarınız üzerinden HTTPS ile ulaşır. Başka bir makinedeki MySQL’e doğrulanmış TLS ile erişilir. Depolama, sunucularınız zaten nasıl şifreleniyorsa öyle şifrelenir."
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "Lisans"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "Lisans imzalı bir dosyadır. One onu çevrimdışı doğrular ve çalışmaya devam etmek için Kition'a hiçbir zaman bağlanması gerekmez."
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "Entegrasyonlar"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "Yöneticiler webhook'ları ve API anahtarlarını Admin'de açar. Bir anahtar, sahibi olan kişinin kendi erişimiyle çalışır; böylece bir betik o kişinin görebildiğinden fazlasını asla göremez. Webhook ayrıntıları hiçbir zaman belge veya yorum metni taşımaz."
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "Telemetri"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "One kullanım, hata veya içerik bilgisini kimseye bildirmez. Destek paketlerini yöneticiniz indirir ve yalnızca isterse gönderir."
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members: geçici parolayla hesap oluşturma ve rolleri ile kişi başına işlemleriyle üye listesi."
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log: filtreler, JSONL dışa aktarımı ve aktörü ile hedefiyle birlikte en yeni kayıtlar."
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "Güvenlik açığı bildirin"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "<a1>security.txt</a1> dosyamızdaki iletişim adresi olan <email/> adresine İngilizce veya Çince yazın. Lütfen sürümü, yeniden üretme adımlarını ve size nasıl ulaşabileceğimizi ekleyin."
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "Henüz sahip olmadıklarımız"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "Açıkça söylüyoruz"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}: henüz mevcut değil."
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "One sizin altyapınızda çalıştığı için, bir denetçinin sorduğu birçok kontrol (ağ, diskler, fiziksel erişim) sizin elinizdedir. Güvenlik anketinizi memnuniyetle doldururuz."
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "One'ı incelemenizden geçirin"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "One'ı geliştiren ekiple bir görüşme ayarlayın ya da güvenlik anketini isteyin."
+  }
+}

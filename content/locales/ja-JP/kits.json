@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "書く。"
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "ノートと執筆"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "書いたとおりに保存し、編集した箇所だけを変える Markdown ノート。コメントはファイルの横に保存され、HTML や PDF に書き出せます。"
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "整える。"
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "データベースとビュー"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "型付きフィールド、AI フィールド、複数のビューを持つ表のドキュメント。CSV、TSV、Excel ファイルを型推定付きで取り込み、CSV や Markdown に書き出します。"
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "描く。"
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "無限のホワイトボード"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "図形、テキスト、コネクター、フリーハンドの線、画像、フレーム、そしてワークスペースの他のファイルを指すカードを置ける無限のホワイトボード。PNG、SVG、PDF に書き出せます。"
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "綴る。"
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "文書"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": ".docx ファイルを開いて保存し、.html ページを閲覧用に開き、PDF とページごとの PNG を書き出すワープロ。"
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "計算する。"
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "表計算の編集"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": ".xlsx と .xlsm ファイルを開いて保存し、.xls、.xlsb、.ods、.csv などのブックを閲覧用に開き、シートを PDF、CSV、Web ページ、PNG に書き出す表計算ソフト。"
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "伝える。"
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "スライドの編集"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "PowerPoint の .pptx と .kslide ファイルを開き、同じ形式で保存し、PDF、PNG、JPEG、MP4 動画、テキストのアウトラインを書き出すスライドエディター。"
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "書き込む。"
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "PDF の閲覧・注釈・記入"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "PDF ファイルの閲覧、注釈、編集ができ、.pdf で保存します。Word 文書、Web ページ、テキスト、またはページごとの PNG・JPEG 画像として書き出せます。"
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "公開する。"
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "Web ページ"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": ".html と .htm ファイルを開いて保存し、MP4 動画も書き出せる、ライブプレビュー付きの Web ページエディター。"
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "レタッチする。"
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "写真の編集とレタッチ"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "PSD、PSB、.kphoto ファイルを開いて保存するレイヤー画像編集。統合した PNG、JPEG、TIFF、WebP のコピーと MP4 動画を書き出します。"
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "描き出す。"
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "ベクターイラスト"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": ".svg と .kvector ファイルを開いて保存し、AI と EPS を読み込み、SVG、PDF、AI、EPS、DXF、PNG などの画像形式に書き出すベクターイラスト。"
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "組む。"
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "レイアウトと SNS 用グラフィック"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": ".klayout と IDML ファイルを開き、.klayout で保存し、PDF、PNG、JPEG、HTML、IDML、EPUB に書き出すページレイアウト。"
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "試作する。"
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "インターフェースデザイン"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": ".kdesign ファイルを開いて保存し、.fig と Sketch のファイルを読み込み、SVG、PNG、JPEG、WebP、PDF、.fig、MP4 動画に書き出すインターフェースデザインとプロトタイピング。"
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "つなぐ。"
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "動画編集"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "MP4、MOV、WebM のクリップから始める .kfilm プロジェクトでの動画編集。MP4、MOV、MXF、GIF、音声、静止画と、ほかの編集ソフト向けのタイムラインを書き出します。"
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "動かす。"
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "モーショングラフィックスとエフェクト"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": ".kmotion プロジェクトで作るモーショングラフィックスと視覚効果。MP4、WebM、GIF、Lottie のほか、連番フレームと音声に書き出します。"
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "設計する。"
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "2D CAD 製図"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "DXF ファイルを開いて保存し、PDF、SVG、PNG に書き出す 2D 製図。"
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "造形する。"
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "3D のモデリング、アニメーション、レンダリング"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": ".kscene シーンでの 3D モデリング、アニメーション、レンダリング。glTF、FBX、USD、OBJ、STL のモデル、PNG のレンダリング画像、MP4 のアニメーションを書き出します。"
+  }
+}

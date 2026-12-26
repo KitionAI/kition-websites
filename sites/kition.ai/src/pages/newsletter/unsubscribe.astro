@@ -1,0 +1,11 @@
+---
+// The whole page is the unsubscribe step (it reads the token from the address): one island.
+import AiLayout from '../../layouts/AiLayout.astro'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import NewsletterUnsubscribe from '../../components/pages/NewsletterUnsubscribe'
+
+const route = { pathname: '/newsletter/unsubscribe' }
+---
+<AiLayout seo={pageSeo(NewsletterUnsubscribe, route)}>
+  <NewsletterUnsubscribe client:load />
+</AiLayout>

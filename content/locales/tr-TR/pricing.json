@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "Fiyatlandırma — Ücretsiz masaüstü uygulaması, aylık işlem gücü"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "Kition Desktop ücretsizdir. Barındırılan yapay zekâ için aylık işlem gücü kiralarsınız: ${rent} karşılığında {rentCredits} krediden başlar. Ya da kendi model anahtarınızı kullanın."
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "Masaüstü uygulaması ücretsiz. İşlem gücünü ihtiyacınız olduğunda kiralayın."
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "Her kit, ücretsiz olan Kition Desktop'ta çalışır. Barındırılan yapay zekâ için aylık işlem gücü kiralarsınız."
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "Ne yapmak istiyorsunuz?"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "Tüm Kition ürünleri, kimler için oldukları ve fiyatları"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "Yapmak istediğiniz"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "Kullanın"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "Fiyat"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "Bilgisayarınızdaki dosyaları yapay zekâyla ya da yapay zekâsız düzenlemek"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Ücretsiz"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "Claude Code, Codex ya da Cursor’a kitleri kazandırmak"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "kition komutu"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "Ücretsiz"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "Ajanı kendi anahtarınız olmadan bizim modellerimizle çalıştırmak"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "Kition Cloud kredileri"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "Ayda ${rent} ve üzeri"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "Kendi sunucunuzda ekip olarak birlikte düzenlemek"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One, erken erişimde"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "{free} eşzamanlı bağlantıya kadar ücretsiz, sonrasında her ek bağlantı yılda {connection}"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "Düzenleyicileri kendi ürününüze eklemek"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "Ücretsiz, anahtar gerekmez"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "Tüm kitleriyle eksiksiz masaüstü uygulaması. Ücretsiz; ücretli özellik katmanı yok."
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Ücretsiz"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "Sonsuza dek ücretsiz"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "İndir"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "Masaüstü uygulamasında her kit; macOS, Windows ve Linux için"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "Dosyaları kendi cihazınızda yerel olarak düzenleyin"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "Kendi model anahtarınızı kullanın. Sağlayıcı ücretleri uygulanabilir."
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "Ücretli özellik katmanı yok: yazılım ücretsiz"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "Barındırılan yapay zekâ"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "Modelleri biz Kition Cloud üzerinde çalıştırıyoruz. Siz işlem gücünü aylık olarak, kredilerle kiralarsınız."
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "${rent} ve üzeri"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "ayda, {rentCredits} kredi için"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "Kiralama seçin"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "Her ay sabit sayıda kredi, kredi başına en düşük fiyatla"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "Sağlayıcı anahtarı ya da model kurulumu gerekmez"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "Ücret; modele, istek boyutuna ve ürettiği görsellere göre alınır"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "Bir ay daha fazlası mı gerekti? Kredi paketiyle yükleme yapın"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "Hesabınız her isteğin ne kadar kullandığını gösterir."
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "Aylık işlem gücü kiralayın"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "Her ay sabit fiyata sabit sayıda kredi. İstediğiniz zaman iptal edin."
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "Faturalama dönemi"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "Aylık"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "Yıllık"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "2 ay bedava"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "İşlem gücü kiralama: ayda {credits} kredi"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "{perMonth} $/ay, yıllık faturalandırılır — 2 ay bedava"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "ya da {annual} $/yıl (2 ay bedava)"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "İşlem gücü kirala"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "İşlem gücü kiralama: ayda {credits} kredi"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "Bir ay daha fazlası mı gerekti? Yükleme yapın."
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "Kredi paketi tek seferlik bir ödemedir. Kredilerinin süresi hiç dolmaz ve önce aylık kredileriniz kullanılır."
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} kredi"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "Kredi paketi satın al"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "Kendi model anahtarınızı kullanın · İstediğiniz zaman iptal edin · Stripe üzerinden güvenli ödeme"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "Yapay zekâyı kullanmanın üç yolu"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "Uygulama yapay zekâ olmadan da çalışır. Bir ajan istediğinizde bunlardan birini seçin. İstediğiniz zaman değiştirebilirsiniz."
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "Kition Desktop’ta yapay zekâ kullanma yolları ve her birinin maliyeti"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "Seçenek"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "Ne ödersiniz"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "Neye ihtiyacınız var"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "Aylık işlem gücü, daha fazlası gerektiğinde bir kredi paketi"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "Bir Kition hesabı"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "Kendi sağlayıcı anahtarınız"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "Sağlayıcınızın fiyatları; Kition’a hiçbir şey"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "OpenAI, Anthropic, DeepSeek, Kimi ya da uyumlu bir hizmetten alınan anahtar"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "Bilgisayarınızdaki bir ajan"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "Onun için zaten ödediğiniz tutar; Kition’a hiçbir şey"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "Kurulu ve oturumu açık Codex, Claude Code, Gemini ya da Grok"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "Model sağlayıcı kurulumu"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "Kredileriniz ve kullanımınız"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "Sık sorulan sorular"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "Masaüstü uygulaması gerçekten ücretsiz mi?"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "Evet. Kition Desktop ve içindeki her kit ücretsizdir; ücretli özellik katmanı yoktur. Barındırılan yapay zekâyı kullanırsanız onun için ücret alırız. Kendi anahtarınızla bize değil, sağlayıcınıza ödersiniz."
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "Kredi nedir?"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "Kition Cloud’un ücretlendirme birimidir. Kiralama size her ay sabit sayıda kredi verir. Bir isteğin ne kadar harcayacağı modele ve isteğin boyutuna bağlıdır; bu nedenle bir kredi, sabit sayıda sohbet ya da görsel anlamına gelmez."
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "Kredim biterse ne olur?"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "Masaüstü uygulamasında hiçbir şey bozulmaz. Bir kredi paketiyle yükleme yapın ya da kiralamanızın sonraki ayını bekleyin. Yapay zekâyı kendi anahtarınıza da geçirebilirsiniz."
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "Aylık işlem gücü kiralamam gerekir mi?"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "Hayır. Uygulama barındırılan yapay zekâ olmadan da çalışır ve kendi anahtarınızı kullanabilirsiniz. Yalnızca bir kredi paketi de alabilirsiniz: ${pack} karşılığında {packCredits} kredi. Kiralamada kredi başına fiyat daha düşüktür."
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "Kullanılmayan krediler sonraki aya devreder mi?"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "Aylık krediler devretmez: yıllık ödemede de her ay yeniden tam sayıyla başlar. Paketten gelen kredilerin süresi hiç dolmaz."
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "Nasıl iptal ederim?"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "Hesabınızın Billing sayfasından, istediğiniz zaman. Kiralama, ödediğiniz dönemin sonuna kadar sürer ve yenilenmez. Satın aldığınız krediler sizde kalır."
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "İade alabilir miyim?"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "Makbuz numaranızı ve neyin ters gittiğini support@kition.ai adresine yazın. Her talebi bir insan okur."
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "Kendi yapay zekâ anahtarım gerekir mi?"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "Hayır. Kition Cloud kredilerini, kendi anahtarınızı ya da bilgisayarınızda zaten bulunan bir ajanı kullanabilirsiniz. Yapay zekâ istekleri dosyalarınızdan içerik içerebilir ve seçtiğiniz hizmete gider."
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "Bir ekip ne kadar öder?"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "Kendi sunucunuzda barındırdığınız çalışma alanı Kition One, tüm özellikleriyle {free} eşzamanlı bağlantıya kadar ücretsizdir. Bunun üzerindeki her bağlantı yılda {connection} tutar. Hesap sayısı sınırsızdır. Erken erişimdedir: one.kition.ai üzerinden isteyin."
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "Kition SDK nasıl fiyatlandırılır?"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "Kition SDK her biçimiyle ücretsizdir ve anahtar gerektirmez: developer.kition.ai/pricing."
+  }
+}

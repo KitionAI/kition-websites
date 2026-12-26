@@ -1,0 +1,55 @@
+/* NewsletterForm: one dark card used on kition.ai (landing and docs articles), one.kition.ai and
+   developer.kition.ai. Self-contained (own .nl-* classes, colour fallbacks) so it renders the same
+   inside .kl landing pages and inside the Tailwind docs layout. */
+.nl:is(form, div) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: clamp(16px, 3vw, 40px);
+  align-items: center;
+  padding: clamp(20px, 3vw, 36px);
+  border-radius: 16px;
+  background: var(--s1, #0d0d14);
+  box-shadow: inset 0 0 0 1px var(--line2, rgba(255, 255, 255, .14));
+  color: var(--ink, #ededf2);
+  text-align: left;
+}
+.nl .nl-title { margin: 0; font-size: clamp(20px, 2.2vw, 26px); font-weight: 700; line-height: 1.15; letter-spacing: -.01em; color: inherit; }
+.nl .nl-text { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--mute, #8b8b9e); }
+.nl .nl-fields { display: flex; flex-wrap: wrap; gap: 10px; }
+.nl .nl-input {
+  flex: 1 1 200px;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--paper, #07070c);
+  box-shadow: inset 0 0 0 1px var(--line2, rgba(255, 255, 255, .14));
+  color: var(--ink, #ededf2);
+  font: inherit;
+  font-size: 15px;
+}
+.nl .nl-select { flex: 0 1 220px; appearance: auto; }
+.nl .nl-input:focus { outline: none; box-shadow: inset 0 0 0 1px var(--accent, #8b7cf0); }
+.nl .nl-button {
+  flex: 0 0 auto;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--purple, #5645d4);
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.nl .nl-button:hover { background: var(--purple-hi, #6553e6); }
+.nl .nl-button:disabled { opacity: .6; cursor: default; }
+.nl .nl-error { grid-column: 1 / -1; margin: 0; color: #ff8a7a; font-size: 14px; }
+.nl .nl-done { grid-column: 1 / -1; margin: 0; font-size: 16px; }
+.nl .nl-sr, .nl .nl-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 720px) {
+  .nl:is(form, div) { grid-template-columns: 1fr; }
+}
+/* Placement wrappers on the landing pages. */
+section.nl-section { padding-top: clamp(32px, 5vw, 64px); padding-bottom: clamp(32px, 5vw, 64px); scroll-margin-top: 80px; }
+.nl:is(form, div) { scroll-margin-top: 96px; }

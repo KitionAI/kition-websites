@@ -1,0 +1,134 @@
+{
+  "seo.title": {
+    "source": "dae44f920632",
+    "text": "Funciones — 16 kits profesionales y un agente de IA en una app gratuita"
+  },
+  "seo.description": {
+    "source": "4e997e106611",
+    "text": "Dieciséis kits para documentos, hojas de cálculo, diapositivas, PDF, imágenes, vectores, maquetaciones, diseños de interfaz, vídeo, motion graphics, CAD y 3D, y un agente que los edita con comandos reales. Gratis para macOS, Windows y Linux. Kition Desktop {version}."
+  },
+  "eyebrow": {
+    "source": "9859710b0de9",
+    "text": "Funciones · Kition Desktop {version}"
+  },
+  "title": {
+    "source": "816ce48739c4",
+    "text": "Dieciséis kits. Un agente."
+  },
+  "lede": {
+    "source": "8543d981e3fb",
+    "text": "Cada kit es un editor profesional para un tipo de archivo. Tú y tu agente trabajáis en el mismo archivo, con los mismos comandos."
+  },
+  "kitsTitle": {
+    "source": "de2f8ef67b84",
+    "text": "Los kits"
+  },
+  "showcase": {
+    "source": "b7545a065f87",
+    "text": "Mira lo que hace cada kit en el showcase"
+  },
+  "agentTitle": {
+    "source": "750a4ad2a8e3",
+    "text": "El agente"
+  },
+  "agentPoints.0.title": {
+    "source": "dcb2de7368ca",
+    "text": "Cambios precisos"
+  },
+  "agentPoints.0.body": {
+    "source": "d4648b42223b",
+    "text": "Pide a tu agente que corrija una fórmula, ajuste el título de una diapositiva o mueva una capa. Encuentra el objeto correcto y lo edita con el propio motor del kit."
+  },
+  "agentPoints.1.title": {
+    "source": "77bb8510bc11",
+    "text": "Revisa su propio trabajo"
+  },
+  "agentPoints.1.body": {
+    "source": "d46cb90a8b1c",
+    "text": "El agente puede pedir al kit que compruebe el archivo editado y usar los resultados para corregir los problemas."
+  },
+  "agentPoints.2.title": {
+    "source": "f3153b440c85",
+    "text": "Editar directamente o borrador primero"
+  },
+  "agentPoints.2.body": {
+    "source": "1e6886a2ccdd",
+    "text": "Por defecto, el agente edita el documento abierto y tú puedes deshacer sus ediciones. Elige «Borrador primero» para compararlas y luego fusionarlas o descartarlas."
+  },
+  "agentPoints.3.title": {
+    "source": "288d36fe6e99",
+    "text": "Una lista de lo que ha cambiado"
+  },
+  "agentPoints.3.body": {
+    "source": "176fc280bf9a",
+    "text": "Cada turno termina con los documentos que ha cambiado. Ve a un cambio, compara el antes y el después, o deshaz el turno."
+  },
+  "agentPoints.4.title": {
+    "source": "65dbdc6a480a",
+    "text": "Tu modelo o el nuestro"
+  },
+  "agentPoints.4.body": {
+    "source": "714dbab2c52b",
+    "text": "Usa créditos de Kition Cloud o conecta tu propio proveedor. Puede que tu proveedor cobre por el uso."
+  },
+  "agentPoints.5.title": {
+    "source": "3e14b1a10bb3",
+    "text": "Agentes en tu ordenador"
+  },
+  "agentPoints.5.body": {
+    "source": "2200e3e6eeef",
+    "text": "Usa Codex, Claude Code, Gemini o Grok dentro de la app en lugar del agente de Kition. Cada uno conserva su propio inicio de sesión y su modelo."
+  },
+  "filesTitle": {
+    "source": "a2b8baaa846d",
+    "text": "Tus archivos"
+  },
+  "filesPoints.0.title": {
+    "source": "a9e66c967abf",
+    "text": "En tu carpeta"
+  },
+  "filesPoints.0.body": {
+    "source": "6059ef422467",
+    "text": "Los archivos se quedan en una carpeta que tú eliges, en su propio formato. Puedes editar sin cuenta."
+  },
+  "filesPoints.1.title": {
+    "source": "a6df11e706c5",
+    "text": "Historial de versiones"
+  },
+  "filesPoints.1.body": {
+    "source": "9eea196989cf",
+    "text": "Kition conserva una versión cuando guardas y después de que edite un agente. Compárala con el documento actual o restáurala."
+  },
+  "filesPoints.2.title": {
+    "source": "355f79f29d7d",
+    "text": "Comentarios"
+  },
+  "filesPoints.2.body": {
+    "source": "1dda15f53747",
+    "text": "Comenta un documento, responde y resuelve. En la mayoría de los kits, tu agente puede leer los comentarios y contestarlos."
+  },
+  "elsewhereTitle": {
+    "source": "e37f34cb5a72",
+    "text": "También en tu agente"
+  },
+  "elsewhereAgent": {
+    "source": "90c851bfa54c",
+    "text": "Los mismos kits funcionan en Claude Code, Codex, Cursor y DeepSeek Harness: instala el comando <code>kition</code> una vez y añádelo a tu agente. No hace falta tener abierta ninguna app de Kition."
+  },
+  "elsewhereAgentCta": {
+    "source": "d9b036b2566e",
+    "text": "Configura tu agente"
+  },
+  "elsewhereSdk": {
+    "source": "2d97e33a79bf",
+    "text": "¿Estás creando un producto? Integra los editores, automatiza los mismos archivos en un servidor o crea un agente sobre las herramientas de los kits con el Kition SDK de código abierto."
+  },
+  "moreTitle": {
+    "source": "dac837e8a1c5",
+    "text": "En la app"
+  },
+  "guides": {
+    "source": "7183ba736668",
+    "text": "Guías de cada kit y de cada ajuste"
+  }
+}

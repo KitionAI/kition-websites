@@ -1,0 +1,294 @@
+{
+  "meta.siteName": {
+    "source": "884085c6c214",
+    "text": "Kition"
+  },
+  "meta.description": {
+    "source": "51ce78b8df6a",
+    "text": "Kition — открытый профессиональный пакет для ИИ: 16 профессиональных kit и агент в одном бесплатном приложении для macOS, Windows и Linux."
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Цены"
+  },
+  "nav.download": {
+    "source": "1f5dc651678a",
+    "text": "Скачать бесплатно"
+  },
+  "nav.login": {
+    "source": "bfd402b2f6f3",
+    "text": "Войти"
+  },
+  "nav.console": {
+    "source": "29a40861bafe",
+    "text": "Консоль"
+  },
+  "common.learnMore": {
+    "source": "1445799c033a",
+    "text": "Подробнее"
+  },
+  "common.readMore": {
+    "source": "83b794145c0c",
+    "text": "Читать дальше"
+  },
+  "common.backToFeatures": {
+    "source": "a402a7770e6e",
+    "text": "Ко всем возможностям"
+  },
+  "common.perMonth": {
+    "source": "eec5d08bc9b2",
+    "text": "/мес."
+  },
+  "common.perYear": {
+    "source": "a2d5f1bcdaab",
+    "text": "/год"
+  },
+  "common.yes": {
+    "source": "85a39ab345d6",
+    "text": "Да"
+  },
+  "common.no": {
+    "source": "1ea442a134b2",
+    "text": "Нет"
+  },
+  "common.partial": {
+    "source": "a4d50fb85403",
+    "text": "Частично"
+  },
+  "hero.ctaPrimary": {
+    "source": "8bcac586edb6",
+    "text": "Скачать Kition"
+  },
+  "footer.tagline": {
+    "source": "e65afc8d5040",
+    "text": "Открытый профессиональный пакет для ИИ."
+  },
+  "footer.kits": {
+    "source": "1cd93608deb9",
+    "text": "Kit"
+  },
+  "footer.product": {
+    "source": "fb9ef894175c",
+    "text": "Продукт"
+  },
+  "footer.resources": {
+    "source": "e89b30aa1dc3",
+    "text": "Ресурсы"
+  },
+  "footer.company": {
+    "source": "de4743c87973",
+    "text": "Компания"
+  },
+  "footer.legal": {
+    "source": "4787eaf7c938",
+    "text": "Правовая информация"
+  },
+  "footer.rights": {
+    "source": "a87a59e2b90c",
+    "text": "© 2026 Kition. Все права защищены."
+  },
+  "footer.cookieSettings": {
+    "source": "df9b9219f0e5",
+    "text": "Настройки cookie"
+  },
+  "footer.links.khp": {
+    "source": "042b9cf7e029",
+    "text": "KHP"
+  },
+  "footer.links.features": {
+    "source": "5697d03daef4",
+    "text": "Возможности"
+  },
+  "footer.links.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Цены"
+  },
+  "footer.links.download": {
+    "source": "d6eafe823591",
+    "text": "Скачать"
+  },
+  "footer.links.changelog": {
+    "source": "ead07c84baac",
+    "text": "Список изменений"
+  },
+  "footer.links.docs": {
+    "source": "7af023c43013",
+    "text": "Документация"
+  },
+  "footer.links.templates": {
+    "source": "66d0f523a379",
+    "text": "Навыки"
+  },
+  "footer.links.compare": {
+    "source": "e888155d8c7d",
+    "text": "Сравнение"
+  },
+  "footer.links.useCases": {
+    "source": "ff27a991e855",
+    "text": "Сценарии"
+  },
+  "footer.links.about": {
+    "source": "4efca0d10c5f",
+    "text": "О нас"
+  },
+  "footer.links.contact": {
+    "source": "2b5c3d26721a",
+    "text": "Контакты"
+  },
+  "footer.links.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Безопасность"
+  },
+  "footer.links.privacy": {
+    "source": "54a57c3147c4",
+    "text": "Конфиденциальность"
+  },
+  "footer.links.terms": {
+    "source": "ede548996483",
+    "text": "Условия"
+  },
+  "notFound.code": {
+    "source": "6b3c238ebcf1",
+    "text": "404"
+  },
+  "notFound.title": {
+    "source": "a469ab4ca4e5",
+    "text": "Страница не найдена"
+  },
+  "notFound.desc": {
+    "source": "168574d5fdc5",
+    "text": "Возможно, ссылка изменилась или страница удалена."
+  },
+  "notFound.cta": {
+    "source": "76c5505ff2e2",
+    "text": "На главную"
+  },
+  "pageLabels.features": {
+    "source": "5697d03daef4",
+    "text": "Возможности"
+  },
+  "pageLabels.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Цены"
+  },
+  "pageLabels.download": {
+    "source": "d6eafe823591",
+    "text": "Скачать"
+  },
+  "pageLabels.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "Почему Kition"
+  },
+  "pageLabels.about": {
+    "source": "5c2a889b814a",
+    "text": "О Kition"
+  },
+  "pageLabels.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Безопасность"
+  },
+  "pageLabels.privacy": {
+    "source": "ba445cff3898",
+    "text": "Политика конфиденциальности"
+  },
+  "pageLabels.terms": {
+    "source": "e69e06144877",
+    "text": "Условия использования"
+  },
+  "pageLabels.contact": {
+    "source": "47aaf31b83d6",
+    "text": "Связаться с нами"
+  },
+  "pageLabels.changelog": {
+    "source": "ead07c84baac",
+    "text": "Список изменений"
+  },
+  "pageLabels.blog": {
+    "source": "8c6bc099534a",
+    "text": "Блог"
+  },
+  "pageLabels.docs": {
+    "source": "7af023c43013",
+    "text": "Документация"
+  },
+  "pageLabels.templates": {
+    "source": "66d0f523a379",
+    "text": "Навыки"
+  },
+  "pageLabels.examples": {
+    "source": "e68ee04dff59",
+    "text": "Примеры"
+  },
+  "pageLabels.useCases": {
+    "source": "ff27a991e855",
+    "text": "Сценарии"
+  },
+  "pageLabels.compare": {
+    "source": "e888155d8c7d",
+    "text": "Сравнение"
+  },
+  "pageLabels.login": {
+    "source": "bfd402b2f6f3",
+    "text": "Войти"
+  },
+  "oneShots.home": {
+    "source": "a2cb9853e3bd",
+    "text": "Главная Kition One: строка поиска, кнопки создания заметки, документа, таблицы, презентации, базы данных и доски, недавно открытые файлы, список «Ждут вас» с четырьмя упоминаниями и ниже — вики «Справочник команды»."
+  },
+  "oneShots.docs-list": {
+    "source": "99e437760282",
+    "text": "Docs в Kition One: пространство «Продукт» одной команды с папками «Дизайн», «Исследования» и «Планы развития», фильтры по типу файла и файлы разных типов рядом: документ Word, база данных, доска, презентация, заметка, HTML-страница, PDF и электронная таблица."
+  },
+  "oneShots.doc-following": {
+    "source": "f31d549423a7",
+    "text": "Q3 launch plan.docx открыт в редакторе документов Kition One у наблюдающего: в верхней панели написано «Вы следите за Priya Raman», есть кнопки «Редактировать», «Комментарии» и «Поделиться»; страница только для просмотра — с резюме, целями, сроками и рисками, а одна фраза отмечена комментарием."
+  },
+  "oneShots.sheet": {
+    "source": "461a090600e5",
+    "text": "Launch budget.xlsx открыт в редакторе таблиц Kition One в отдельной вкладке: лента с вкладками «Главная», «Вставка», «Формулы» и «Данные», строка формул и таблица маркетинговых расходов по ответственным за июль–сентябрь с итогами."
+  },
+  "oneShots.slide": {
+    "source": "6023d9a39a96",
+    "text": "Customer kickoff.kslide открыт в редакторе презентаций Kition One: лента с вкладками «Главная», «Вставка», «Дизайн», «Переходы» и «Анимация», четыре слайда на боковой панели, титульный слайд Customer kickoff на холсте и панель заметок внизу."
+  },
+  "oneShots.board": {
+    "source": "7b7e9e70ccb0",
+    "text": "Sprint planning.kboard открыт в редакторе досок Kition One: панель инструментов рисования, столбцы цветных карточек «К выполнению», «В работе» и «Готово», панель стилей и мини-карта."
+  },
+  "oneShots.wiki-page": {
+    "source": "f4849805453f",
+    "text": "База знаний Kition One «Справочник команды»: дерево содержания с Welcome.md в качестве стартовой страницы, разделы «Адаптация» и «Правила» и страница Welcome, открытая в редакторе заметок, с таблицей «к кому обращаться»."
+  },
+  "oneShots.inbox": {
+    "source": "388dfcbd5866",
+    "text": "Входящие Kition One: четыре упоминания в комментариях, сгруппированные по файлам, у каждого — кто вас упомянул, когда и что написал; есть фильтр «Только непрочитанные», кнопка «Отметить все как прочитанные» и переключатель «Дублировать мне на e-mail»."
+  },
+  "oneShots.ai-draft": {
+    "source": "4258e21e872c",
+    "text": "ИИ-помощник в файле Release notes 2.4.md в Kition One: баннер сообщает, что он изменил документ в черновике, с кнопками «Объединить» и «Отменить»; на боковой панели — поле запроса, ответ помощника, способ подключить собственного агента и журнал выполнения."
+  },
+  "oneShots.sharing": {
+    "source": "27d1f5a3dfa6",
+    "text": "Доступ к файлу в Kition One: люди с прямым доступом к Board update draft.docx и их роли (просмотр, редактирование, управление), переключатель, делающий файл закрытым, и доступ, унаследованный сверху."
+  },
+  "oneShots.table": {
+    "source": "5f0bff363b75",
+    "text": "Feature requests.ktable открыт в редакторе баз данных Kition One: табличное представление «Все» рядом с представлением «По статусу», двенадцать запросов на функции с цветными метками статуса, ответственного, приоритета и релиза, сроками, числом запросов и заметками, а внизу — сумма запросов."
+  },
+  "oneShots.admin-members": {
+    "source": "0fa18f180238",
+    "text": "Администрирование › Участники в Kition One: форма создания аккаунта с именем, e-mail, временным паролем и ролью и список из шести участников с ролями, статусом активности, датой присоединения и действиями: отключить аккаунт, сбросить пароль, настроить единый вход или назначить администратором."
+  },
+  "oneShots.admin-audit": {
+    "source": "f86ef46dfdaf",
+    "text": "Администрирование › Журнал аудита в Kition One: экспорт аудита в JSONL, фильтры по действию, исполнителю, объекту и времени и самые новые записи — вызовы ИИ и запуски инструментов ИИ пользователем Maya Lindqvist в файле Release notes 2.4.md, у каждой время, действие, исполнитель и ID объекта."
+  },
+  "oneShots.admin-backups": {
+    "source": "a0ebc68a6572",
+    "text": "Резервное копирование по расписанию в разделе администрирования Kition One: ежедневная копия в 02:00 UTC с хранением 14 копий, дата следующей копии, кнопки «Сохранить расписание» и «Создать копию сейчас», а ниже — начало истории резервных копий."
+  },
+  "oneShots.admin-licence": {
+    "source": "7917cf78cba8",
+    "text": "Администрирование › Лицензия в Kition One: число используемых одновременных подключений и лимит, бесплатно до 10 подключений без лицензии и форма для добавления лицензии на большее число."
+  }
+}

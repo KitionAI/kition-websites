@@ -1,0 +1,42 @@
+{
+  "ai-agent.label": {
+    "source": "92c7d7f84c3e",
+    "text": "AI agent"
+  },
+  "ai-agent.teaser": {
+    "source": "d49197050d75",
+    "text": "Một agent đọc tệp của bạn, chỉnh sửa chúng bằng lệnh của chính từng kit và tìm thông tin trên web."
+  },
+  "connected-workspace.label": {
+    "source": "a4277328874c",
+    "text": "Không gian làm việc kết nối"
+  },
+  "connected-workspace.teaser": {
+    "source": "817d34eb231f",
+    "text": "Bộ công cụ chuyên nghiệp mở cho AI: 16 kit cho tệp văn phòng, thiết kế, đa phương tiện và kỹ thuật, cùng một agent chỉnh sửa chúng theo lệnh của bạn."
+  },
+  "byom.label": {
+    "source": "608303a02578",
+    "text": "Dùng mô hình của riêng bạn"
+  },
+  "byom.teaser": {
+    "source": "cc3e0a5b1514",
+    "text": "Mặc định là Kition Cloud, hoặc khóa của riêng bạn từ OpenAI, Anthropic, DeepSeek, Kimi hay nhà cung cấp tùy chỉnh."
+  },
+  "mcp.label": {
+    "source": "5bb455661ea9",
+    "text": "Tích hợp MCP"
+  },
+  "mcp.teaser": {
+    "source": "2fb31271b7ef",
+    "text": "Các kit được cung cấp qua MCP cho Claude Code, Codex, Cursor và DeepSeek Harness, và Agent kết nối với các máy chủ MCP mà bạn liệt kê."
+  },
+  "hooks.label": {
+    "source": "d412a062620e",
+    "text": "Hook"
+  },
+  "hooks.teaser": {
+    "source": "cbb9558b949f",
+    "text": "Hook chạy trong môi trường runtime của agent; Kition Desktop chưa cho phép thiết lập hook ngay trong ứng dụng."
+  }
+}

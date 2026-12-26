@@ -1,0 +1,52 @@
+{
+  "name": "kition-websites",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "build:ai": "pnpm --filter kition.ai build",
+    "build:one": "pnpm --filter one.kition.ai build",
+    "build:dev": "pnpm --filter developer.kition.ai build",
+    "test": "vitest run",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "check": "pnpm test && pnpm typecheck && pnpm build:one && pnpm build:ai && pnpm build:dev && pnpm check:header && pnpm check:edge && pnpm check:private",
+    "check:private": "node packages/checks/src/check-private.mjs --require 3",
+    "check:edge": "node deploy/cloudflare/prepare.mjs && vitest run -c packages/edge/vitest.workers.config.mjs",
+    "check:live": "node packages/checks/src/check-live.mjs",
+    "check:fresh": "node packages/checks/src/check-fresh.mjs",
+    "check:demos": "node packages/checks/src/check-demos.mjs",
+    "check:landing": "node packages/checks/src/check-landing.mjs",
+    "check:overflow:ai": "node packages/checks/src/check-overflow.mjs --site ai --widths 360,390,1440 && pnpm check:header:ai",
+    "check:header": "node packages/checks/src/check-header.mjs",
+    "check:header:ai": "node packages/checks/src/check-header.mjs --site ai",
+    "check:header:one": "node packages/checks/src/check-header.mjs --site one",
+    "check:header:dev": "node packages/checks/src/check-header.mjs --site dev",
+    "check:ai:showcase": "node packages/checks/src/check-showcase.mjs --widths 360,390,1440",
+    "check:overflow:one": "node packages/checks/src/check-overflow.mjs --site one --widths 360,390,1440 && pnpm check:header:one",
+    "check:overflow:dev": "node packages/checks/src/check-overflow.mjs --site dev --widths 360,390,1440 && pnpm check:header:dev"
+  },
+  "devDependencies": {
+    "@kition-websites/checks": "workspace:*",
+    "@kition-websites/content": "workspace:*",
+    "@kition-websites/edge": "workspace:*",
+    "@kition-websites/seo": "workspace:*",
+    "@kition-websites/ui": "workspace:*",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "jsdom": "26.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

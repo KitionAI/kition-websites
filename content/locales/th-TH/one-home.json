@@ -1,0 +1,410 @@
+{
+  "seo.title": {
+    "source": "5816ecd5ee5f",
+    "text": "Kition One — เวิร์กสเปซของทีมที่คุณเป็นเจ้าของ"
+  },
+  "seo.description": {
+    "source": "0ddb3c2c6d38",
+    "text": "{apps} ในเวิร์กสเปซเดียวบนเซิร์ฟเวอร์ของคุณเอง เอกสาร ชีต สไลด์ ตาราง ไวท์บอร์ด และไฟล์อีกสิบเอ็ดประเภท แต่ละประเภทเปิดในเอดิเตอร์ของตัวเอง ใช้ฟรีสูงสุด 10 การเชื่อมต่อพร้อมกัน"
+  },
+  "apps.withAi": {
+    "source": "9c1282a6079f",
+    "text": "Docs, Wiki, Inbox และ AI"
+  },
+  "apps.withoutAi": {
+    "source": "e1eab0b680bc",
+    "text": "Docs, Wiki และ Inbox"
+  },
+  "shots.hero": {
+    "source": "3ff6752f5fc0",
+    "text": "หน้าแรกใน Kition One: ปุ่มสร้างใหม่สำหรับไฟล์แต่ละประเภท ไฟล์ที่คุณเปิดล่าสุด และการกล่าวถึงที่รอคุณอยู่"
+  },
+  "shots.files": {
+    "source": "91ee9c7f8845",
+    "text": "Q3 launch plan.docx เปิดอยู่ในเอดิเตอร์ doc โดยกำลังติดตาม Priya Raman: ดูได้อย่างเดียว มีปุ่ม Edit และมีความคิดเห็นบนวลีหนึ่ง"
+  },
+  "shots.control": {
+    "source": "f5079d69ee75",
+    "text": "ผู้ที่เปิดไฟล์ได้: สิทธิ์ที่ให้โดยตรงพร้อมบทบาท สวิตช์สำหรับหยุดการสืบทอดสิทธิ์ และสิทธิ์ที่สืบทอดมาจากระดับบน"
+  },
+  "shots.ai": {
+    "source": "e1200863197b",
+    "text": "ผู้ช่วย AI แก้ไข Release notes 2.4.md ในฉบับร่าง แล้วคนเป็นผู้ผสานรวมหรือทิ้งไป"
+  },
+  "hero.title": {
+    "source": "387024102972",
+    "text": "เวิร์กสเปซของทีม<br/> ที่คุณเป็นเจ้าของ"
+  },
+  "hero.lede": {
+    "source": "c7cc479a1f59",
+    "text": "{apps} ในเวิร์กสเปซเดียวบนเซิร์ฟเวอร์ของคุณเอง Docs เก็บทุกไฟล์: เอกสาร ชีต สไลด์ ตาราง ไวท์บอร์ด และอีกสิบเอ็ดประเภท แต่ละไฟล์เปิดในเอดิเตอร์ของตัวเอง ซึ่งทีมของคุณทำงานร่วมกันได้"
+  },
+  "hero.glance": {
+    "source": "46b396c85919",
+    "text": "ภาพรวม"
+  },
+  "hero.trust.O1": {
+    "source": "beafec79ffdd",
+    "text": "โฮสต์เอง"
+  },
+  "hero.trust.O2": {
+    "source": "40b931e82f5c",
+    "text": "ใช้ฟรีสูงสุด 10 การเชื่อมต่อพร้อมกัน"
+  },
+  "hero.trust.O3": {
+    "source": "ee4832c56c8d",
+    "text": "ไม่มีเทเลเมทรี"
+  },
+  "strip.label": {
+    "source": "b17981d5b26a",
+    "text": "แอปและประเภทไฟล์"
+  },
+  "files.title": {
+    "source": "d7ed5ff83c69",
+    "text": "ไฟล์มืออาชีพทุกแบบ ในเวิร์กสเปซเดียว"
+  },
+  "files.label": {
+    "source": "abc7e9892806",
+    "text": "ไฟล์"
+  },
+  "files.body": {
+    "source": "10edaa610d63",
+    "text": "ไฟล์ Photoshop ไม่ใช่แค่ไฟล์แนบ และสเปรดชีตไม่ใช่แค่พรีวิว ทุกไฟล์อยู่ใน Docs และแต่ละประเภทเปิดในเอดิเตอร์ที่สร้างมาเพื่อมัน ในแท็บเบราว์เซอร์ของตัวเอง และบันทึกกลับเป็นรูปแบบเดิม มีรูปแบบที่นำเข้าบางรูปแบบ เช่น Figma, Sketch, InDesign และไฟล์ Excel รุ่นเก่า ที่เปิดแบบอ่านอย่างเดียว"
+  },
+  "files.kinds": {
+    "source": "122d143f8ea8",
+    "text": "ไฟล์ 16 ประเภท"
+  },
+  "files.more": {
+    "source": "8d28af20d34a",
+    "text": "ดู Docs"
+  },
+  "modules.title": {
+    "source": "654fccd6c7c0",
+    "text": "ทุกอย่างที่ทีมใช้ทำงาน"
+  },
+  "modules.label": {
+    "source": "fd2bfafc6e57",
+    "text": "แอปและไฟล์"
+  },
+  "showcase.label": {
+    "source": "ec24eb1c0a5d",
+    "text": "แอปและประเภทไฟล์ของ Kition One"
+  },
+  "showcase.kind": {
+    "source": "a0cb60b0316c",
+    "text": "{name} · ไฟล์ประเภทหนึ่งใน Docs"
+  },
+  "showcase.app": {
+    "source": "68a4aced8fbe",
+    "text": "{name} · แอป"
+  },
+  "showcase.more": {
+    "source": "30d0ff474f8b",
+    "text": "ดูข้อมูลเพิ่มเติมเกี่ยวกับ {name}"
+  },
+  "control.title": {
+    "source": "ade05b0f255c",
+    "text": "เซิร์ฟเวอร์ของคุณ กฎของคุณ"
+  },
+  "control.label": {
+    "source": "32d7e8208247",
+    "text": "การควบคุม"
+  },
+  "control.body": {
+    "source": "7ff406d1536c",
+    "text": "One ทำงานบนเครื่องที่คุณควบคุม ทีมไอทีของคุณกำหนดว่าใครเห็นอะไร เก็บบันทึก และถือข้อมูลสำรองไว้เอง"
+  },
+  "control.more": {
+    "source": "57f48ad28334",
+    "text": "One ปกป้องข้อมูลอย่างไร"
+  },
+  "ai.title": {
+    "source": "5270719e1574",
+    "text": "AI ร่าง คนตัดสินใจ"
+  },
+  "ai.label": {
+    "source": "11fb682be0a0",
+    "text": "AI"
+  },
+  "ai.steps.ask.title": {
+    "source": "b8c209cdead6",
+    "text": "สั่ง"
+  },
+  "ai.steps.ask.text": {
+    "source": "c68e6b505201",
+    "text": "อธิบายสิ่งที่ต้องการเปลี่ยนด้วยภาษาธรรมดา ในไฟล์ใดก็ได้"
+  },
+  "ai.steps.draft.title": {
+    "source": "8ef320e5fa4f",
+    "text": "เอเจนต์ร่าง"
+  },
+  "ai.steps.draft.text": {
+    "source": "10c0d3b80722",
+    "text": "เอเจนต์แก้ไขในสำเนา ไม่แตะไฟล์ที่ทีมของคุณใช้อยู่"
+  },
+  "ai.steps.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "เปรียบเทียบ"
+  },
+  "ai.steps.compare.text": {
+    "source": "afc7035df9c8",
+    "text": "อ่านฉบับร่างเทียบกับไฟล์ปัจจุบัน ทีละการเปลี่ยนแปลง"
+  },
+  "ai.steps.merge.title": {
+    "source": "8851aaa7d08c",
+    "text": "ผสานรวม"
+  },
+  "ai.steps.merge.text": {
+    "source": "24afb6bdfdfc",
+    "text": "เก็บเฉพาะส่วนที่คุณเห็นด้วย คนเป็นผู้ตัดสินใจขั้นสุดท้ายเสมอ"
+  },
+  "ai.more": {
+    "source": "97e82b16e432",
+    "text": "ดู AI ใน One"
+  },
+  "install.title": {
+    "source": "9acd998e6626",
+    "text": "พร้อมใช้ใน 10 นาที"
+  },
+  "install.titleWithoutClaim": {
+    "source": "48ee99cc1d13",
+    "text": "ติดตั้งบนเซิร์ฟเวอร์ของคุณเอง"
+  },
+  "install.label": {
+    "source": "569ca49f4aaf",
+    "text": "ติดตั้ง"
+  },
+  "install.body": {
+    "source": "6193a6bc8202",
+    "text": "เซิร์ฟเวอร์เดียว ฐานข้อมูลเดียว โดเมนของคุณเอง"
+  },
+  "install.steps.run.title": {
+    "source": "958ca26c6a61",
+    "text": "เริ่มรัน"
+  },
+  "install.steps.run.text": {
+    "source": "873c6323966c",
+    "text": "กรอกการตั้งค่าสี่รายการ แล้วเริ่มไฟล์ Compose บนเซิร์ฟเวอร์ Linux ที่มี Docker"
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "เปิด <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "43167a01dd1f",
+    "text": "สร้างองค์กรและบัญชีผู้ดูแลระบบคนแรก"
+  },
+  "install.steps.invite.title": {
+    "source": "8caa939a8117",
+    "text": "เชิญทีมของคุณ"
+  },
+  "install.steps.invite.text": {
+    "source": "8371c5c31ba4",
+    "text": "ทีละคน จาก CSV หรือผ่านผู้ให้บริการยืนยันตัวตนของคุณ"
+  },
+  "install.more": {
+    "source": "c6f11526cd8e",
+    "text": "ข้อกำหนดและการประเมินขนาด"
+  },
+  "install.imageAtLaunch": {
+    "source": "62630cba2343",
+    "text": "อิมเมจพร้อมให้ใช้เมื่อเปิดตัว"
+  },
+  "compare.title": {
+    "source": "5051fd48fded",
+    "text": "One เทียบกับตัวเลือกอื่น"
+  },
+  "compare.label": {
+    "source": "e888155d8c7d",
+    "text": "เปรียบเทียบ"
+  },
+  "compare.caption": {
+    "source": "02991ff241e1",
+    "text": "Kition One เทียบกับชุดเครื่องมือที่ One เข้ามาแทน"
+  },
+  "compare.ownServers": {
+    "source": "57116495875f",
+    "text": "ทำงานบนเซิร์ฟเวอร์ของคุณเอง"
+  },
+  "compare.ownServersConfluenceGoogle": {
+    "source": "e21a06dec6d0",
+    "text": "Confluence Data Center: ไม่รับลูกค้าใหม่ตั้งแต่ 30 มีนาคม 2026; Google Workspace: ไม่ได้"
+  },
+  "compare.ownServersLark": {
+    "source": "eb502befdaf1",
+    "text": "ติดตั้งแบบส่วนตัวผ่านฝ่ายขาย"
+  },
+  "compare.yearlyFor": {
+    "source": "1d2f1e148e7d",
+    "text": "ค่าใช้จ่ายต่อปีสำหรับ {people} คน"
+  },
+  "compare.asOf": {
+    "source": "f000833228c9",
+    "text": "ณ {asOf} · ชำระรายปี เป็น USD ก่อนภาษี"
+  },
+  "compare.onlyInOne": {
+    "source": "4e3227a6c594",
+    "text": "มีเฉพาะใน One"
+  },
+  "kits.title": {
+    "source": "aec89e543b4a",
+    "text": "สร้างด้วย Kition SDK"
+  },
+  "kits.label": {
+    "source": "1cd93608deb9",
+    "text": "Kit"
+  },
+  "kits.body": {
+    "source": "7a2762004f5d",
+    "text": "ทุกเอดิเตอร์ใน One คือ kit จาก Kition SDK ซึ่งเป็น SDK เดียวกับที่นักพัฒนาทุกคนนำไปใส่ในผลิตภัณฑ์ของตัวเองได้ One เพิ่มชั้นสำหรับทีมไว้ด้านบน: บัญชี พื้นที่ สิทธิ์ และการสำรองข้อมูล ถ้า One สร้างด้วยวิธีนี้ได้ ผลิตภัณฑ์ของคุณก็ทำได้เช่นกัน"
+  },
+  "kits.oss": {
+    "source": "a1e68721c862",
+    "text": "โอเพนซอร์สบน GitHub"
+  },
+  "kits.sdkOnGithub": {
+    "source": "e47c85cfee64",
+    "text": "Kition SDK บน GitHub"
+  },
+  "kits.kitsOnDev": {
+    "source": "8bed10ce447a",
+    "text": "kit ทั้ง 16 ตัว บน developer.kition.ai"
+  },
+  "kits.desktopOnGithub": {
+    "source": "45d1b94c80af",
+    "text": "Kition Desktop บน GitHub"
+  },
+  "kits.stack": {
+    "source": "74d03f9ac6a8",
+    "text": "Kition One คือ kit ทั้ง 16 ตัว บวกการแก้ไขแบบสด บวกบัญชี พื้นที่ และสิทธิ์ ทั้งหมดอยู่ในเซิร์ฟเวอร์ของ One เอง"
+  },
+  "kits.stackTop": {
+    "source": "649c8975bd40",
+    "text": "เวิร์กสเปซของคุณ บนเซิร์ฟเวอร์ของคุณ"
+  },
+  "kits.kitsCell": {
+    "source": "cbbf341dad12",
+    "text": "kit ทั้ง 16 ตัว"
+  },
+  "kits.kitsCellText": {
+    "source": "54b16fefd63f",
+    "text": "เอดิเตอร์และเอนจินไฟล์ {kits} ชุด"
+  },
+  "kits.liveCell": {
+    "source": "3239900ccc9d",
+    "text": "การแก้ไขแบบสด"
+  },
+  "kits.liveCellText": {
+    "source": "88ec79a3607e",
+    "text": "อยู่ในเซิร์ฟเวอร์ของ One: การเปลี่ยนแปลงตามลำดับ การล็อก และสถานะการออนไลน์"
+  },
+  "kits.serverCell": {
+    "source": "bfb26d09e174",
+    "text": "เซิร์ฟเวอร์ One"
+  },
+  "kits.serverCellText": {
+    "source": "dc0d078f72f8",
+    "text": "บัญชี พื้นที่ สิทธิ์ การตรวจสอบ การสำรองข้อมูล"
+  },
+  "pricing.title": {
+    "source": "a8be00a9eae2",
+    "text": "ราคาเข้าใจง่าย"
+  },
+  "pricing.more": {
+    "source": "30cb3432b13e",
+    "text": "ราคาทั้งหมด"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "คำถาม"
+  },
+  "faq.items.data.q": {
+    "source": "4af1bcfba878",
+    "text": "ข้อมูลของเราอยู่ที่ไหน"
+  },
+  "faq.items.data.a": {
+    "source": "e40fdd67e8cb",
+    "text": "อยู่บนเซิร์ฟเวอร์ของคุณ ไฟล์ บัญชี และบันทึกการตรวจสอบจัดเก็บในฐานข้อมูล MySQL และบนดิสก์ของคุณ หากเปิดใช้ AI คำขออาจมีเนื้อหาไฟล์และถูกส่งไปยังผู้ให้บริการที่คุณกำหนด"
+  },
+  "faq.items.offline.q": {
+    "source": "7b32554b45b9",
+    "text": "ใช้งานได้โดยไม่ต้องต่ออินเทอร์เน็ตไหม"
+  },
+  "faq.items.offline.a": {
+    "source": "5137c8364778",
+    "text": "ได้ เพราะ One ทำงานภายในเครือข่ายของคุณ และไลเซนส์เป็นไฟล์ที่มีลายเซ็นซึ่งตรวจสอบแบบออฟไลน์ จึงไม่ต้องติดต่อเซิร์ฟเวอร์เปิดใช้งาน ฟีเจอร์ AI ต้องใช้เอนด์พอยต์โมเดลที่คุณเลือก ซึ่งอยู่ภายในเครือข่ายของคุณก็ได้"
+  },
+  "faq.items.connections.q": {
+    "source": "e98dce8d3f0d",
+    "text": "จะเกิดอะไรขึ้นเมื่อเกิน 10 การเชื่อมต่อพร้อมกัน"
+  },
+  "faq.items.connections.a": {
+    "source": "d3261eb056b3",
+    "text": "เริ่มต้นด้วยแท็บแก้ไข 10 แท็บ และแท็บอ่านอย่างเดียวแบบสด 10 แท็บ ทุก $240 ต่อปีเพิ่มแท็บแก้ไขหนึ่งแท็บและแท็บอ่านอย่างเดียวแบบสด 10 แท็บ เมื่อช่องแก้ไขเต็ม แท็บใหม่จะติดตามการเปลี่ยนแปลงแบบสดและลองใหม่ได้ หากช่องอ่านแบบสดก็เต็มด้วย จะแสดงเวอร์ชันที่บันทึกล่าสุด"
+  },
+  "faq.items.upgrades.q": {
+    "source": "8e64e24a2375",
+    "text": "การอัปเกรดทำอย่างไร"
+  },
+  "faq.items.upgrades.a": {
+    "source": "79b312af0d34",
+    "text": "ใช้คำสั่งเดียวในสคริปต์ติดตั้ง สคริปต์จะสำรองข้อมูลก่อน แล้วย้ายไปใช้อิมเมจใหม่ หากเวอร์ชันใหม่ไม่อยู่ในสถานะปกติภายในสิบนาที ระบบจะกลับไปใช้เวอร์ชันเดิมและข้อมูลสำรองก่อนอัปเกรด"
+  },
+  "faq.items.backups.q": {
+    "source": "b2777101ac0e",
+    "text": "การสำรองข้อมูลจัดการอย่างไร"
+  },
+  "faq.items.backups.a": {
+    "source": "17137d1d1a24",
+    "text": "One สำรองข้อมูลตัวเองทุกวันตามเวลาที่ผู้ดูแลระบบตั้งไว้ใน Admin เก็บข้อมูลสำรองตามจำนวนที่คุณเลือก และแสดงประวัติของทุกรอบ ข้อมูลสำรองแต่ละชุดมีทั้งฐานข้อมูลและไฟล์ ข้อมูลสำรองอยู่บนเซิร์ฟเวอร์ คัดลอกไปยังเครื่องอื่นด้วยเครื่องมือของคุณเอง"
+  },
+  "faq.items.sso.q": {
+    "source": "1263b3a582d9",
+    "text": "ใช้ single sign-on ของเราได้ไหม"
+  },
+  "faq.items.sso.a": {
+    "source": "6085b73ddaad",
+    "text": "ได้ ผ่านผู้ให้บริการ OIDC หรือ SAML 2.0 ใดก็ได้ เช่น Keycloak, Okta หรือ Microsoft Entra ID การลงชื่อเข้าใช้เริ่มจาก One ส่วนการลงชื่อเข้าใช้ที่เริ่มจาก IdP, assertion ที่เข้ารหัส และ single logout ยังไม่รองรับ อีเมลและรหัสผ่านพร้อม MFA แบบเลือกได้ก็ใช้ได้เช่นกัน"
+  },
+  "faq.items.models.q": {
+    "source": "6f420d9ddfd1",
+    "text": "ใช้โมเดล AI ใดได้บ้าง"
+  },
+  "faq.items.models.a": {
+    "source": "1f98cc7b40da",
+    "text": "ใช้คีย์ของคุณเองกับโมเดลแบบโฮสต์ หรือชี้ One ไปยังเอนด์พอยต์ส่วนตัวภายในเครือข่ายของคุณ เอเจนต์ทำงานได้เฉพาะในไฟล์ที่ผู้สั่งงานเปิดได้ และเขียนเป็นฉบับร่างที่คนเป็นผู้ผสานรวม"
+  },
+  "faq.items.openSource.q": {
+    "source": "43ce85e2292b",
+    "text": "Kition One เป็นโอเพนซอร์สไหม"
+  },
+  "faq.items.openSource.a": {
+    "source": "48b57db6d60b",
+    "text": "ไม่ใช่ {claim} แต่สิ่งที่ใช้สร้าง One เป็นโอเพนซอร์ส: kit ของ Kition ทั้ง 16 ตัวและ Kition SDK เป็น Apache-2.0 และอยู่บน GitHub เช่นเดียวกับ Kition Desktop"
+  },
+  "faq.items.moveIn.q": {
+    "source": "178a39cadd86",
+    "text": "ย้ายมาจากเครื่องมืออื่นได้ไหม"
+  },
+  "faq.items.moveIn.a": {
+    "source": "65289551d9af",
+    "text": "ไฟล์ Word, Excel, PowerPoint, PDF, Photoshop และไฟล์อื่นที่รองรับย้ายมาได้ตามสภาพเดิม: อัปโหลดโฟลเดอร์ แล้วไฟล์จะเปิดได้โดยตรงทันที ส่วนหน้าจาก Notion หรือ Confluence ย้ายมาในรูปไฟล์ Markdown หรือ Word ที่ส่งออก"
+  },
+  "newsletter.label": {
+    "source": "f84ca2e7716b",
+    "text": "จดหมายข่าว"
+  },
+  "newsletter.text": {
+    "source": "f8f77e72378e",
+    "text": "อีเมลหนึ่งฉบับเมื่อ Kition One พร้อมให้ดาวน์โหลด จากนั้นเฉพาะเมื่อมีรีลีสใหญ่เป็นครั้งคราว ไม่มีสแปม"
+  },
+  "close.title": {
+    "source": "849df91db382",
+    "text": "เป็นเจ้าของเวิร์กสเปซของทีมคุณ"
+  },
+  "close.text": {
+    "source": "d7b5ee4b4cbb",
+    "text": "ติดตั้งบนเซิร์ฟเวอร์ที่คุณมีอยู่แล้ว เชิญทีม และเก็บทุกไฟล์ไว้ในที่ที่คุณมองเห็น ทีมขนาด 20 ถึง 200 คนยัง<a1>เข้าร่วมโครงการพันธมิตรด้านการออกแบบ</a1>ได้ด้วย"
+  }
+}

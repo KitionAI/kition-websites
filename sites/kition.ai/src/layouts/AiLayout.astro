@@ -1,0 +1,21 @@
+---
+/**
+ * Every kition.ai page: the shared shell, the page's head, and its language from the address
+ * (/ja-JP/pricing is Japanese; docs/i18n.md): `<html lang>`, the head's hreflang set of a translated
+ * page, the header's language switch and the banner that offers the page in the visitor's language.
+ */
+import MarketingLayout from '@kition-websites/ui/layouts/MarketingLayout.astro'
+import Seo from '@kition-websites/seo/Seo.astro'
+import type { SeoProps } from '@kition-websites/seo/seo-props'
+import { localeHead } from '@kition-websites/seo/locale-head'
+
+interface Props {
+  seo: SeoProps
+}
+const head = localeHead('ai', Astro.url.pathname, Astro.props.seo)
+---
+<MarketingLayout lang={head.lang} alternates={head.alternates}>
+  <Seo slot="head" {...head} />
+  <slot />
+  <slot name="scripts" slot="scripts" />
+</MarketingLayout>

@@ -1,0 +1,23 @@
+{
+  "name": "@kition-websites/seo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Search and agent output: the <Seo> head, JSON-LD, Markdown copies, sitemap, robots, llms.txt and security.txt.",
+  "exports": {
+    "./assets/*": "./assets/*",
+    "./*": "./src/*"
+  },
+  "dependencies": {
+    "@kition-websites/content": "workspace:*",
+    "@kition-websites/ui": "workspace:*",
+    "jsdom": "26.1.0",
+    "playwright": "1.64.1",
+    "sharp": "0.35.6",
+    "turndown": "7.2.4"
+  },
+  "peerDependencies": {
+    "astro": "^7.4.2"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "groups.app": {
+    "source": "89dd748442c1",
+    "text": "アプリ"
+  },
+  "groups.kind": {
+    "source": "49038244dfcf",
+    "text": "ファイルの種類"
+  },
+  "kinds.note": {
+    "source": "d8da2c49df39",
+    "text": "Note"
+  },
+  "kinds.doc": {
+    "source": "49f4e57c2625",
+    "text": "Doc"
+  },
+  "kinds.sheet": {
+    "source": "54bf0ebbfb3e",
+    "text": "Sheet"
+  },
+  "kinds.slide": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "kinds.pdf": {
+    "source": "1d393b0081b6",
+    "text": "PDF"
+  },
+  "kinds.table": {
+    "source": "16d1c9050a0b",
+    "text": "Table"
+  },
+  "kinds.board": {
+    "source": "4816cbfd74aa",
+    "text": "Board"
+  },
+  "kinds.photo": {
+    "source": "d84eebada93e",
+    "text": "Photo"
+  },
+  "kinds.vector": {
+    "source": "a56ad3f24408",
+    "text": "Vector"
+  },
+  "kinds.layout": {
+    "source": "a511909161e1",
+    "text": "Layout"
+  },
+  "kinds.film": {
+    "source": "113af97940c3",
+    "text": "Film"
+  },
+  "kinds.motion": {
+    "source": "8ca344247c18",
+    "text": "Motion"
+  },
+  "kinds.cad": {
+    "source": "b2c48022f83b",
+    "text": "CAD"
+  },
+  "kinds.html": {
+    "source": "07239dbd2a1a",
+    "text": "HTML"
+  },
+  "kinds.design": {
+    "source": "0072e6b93494",
+    "text": "Design"
+  },
+  "kinds.scene": {
+    "source": "477e5af2fd7e",
+    "text": "Scene"
+  },
+  "modules.docs.name": {
+    "source": "7af023c43013",
+    "text": "Docs"
+  },
+  "modules.docs.line": {
+    "source": "1fc3c6f75ccc",
+    "text": "すべてのファイルを、チームで共有するフォルダーに"
+  },
+  "modules.docs.lede": {
+    "source": "ec98042fd7e1",
+    "text": "Docs はチームのファイルの置き場所です。個人スペースとチームスペース、フォルダー、権限、共有リンク。Word、Excel、PowerPoint のファイル、PDF、ノート、デザイン、動画、CAD のファイルが並び、それぞれが専用のエディターで、新しいブラウザータブに開きます。"
+  },
+  "modules.docs.caption": {
+    "source": "3bdfcc2bb1b0",
+    "text": "Docs の Product スペース：権限とアップロードリンク付きのフォルダー、ファイルの種類ごとのフィルター、そしてファイル。"
+  },
+  "modules.wiki.name": {
+    "source": "63ec69fde300",
+    "text": "Wiki"
+  },
+  "modules.wiki.line": {
+    "source": "e50f91f39c11",
+    "text": "チームの知識をツリーに"
+  },
+  "modules.wiki.lede": {
+    "source": "46fff65e96be",
+    "text": "ハンドブック、運用手順書、意思決定のためのナレッジベース。表紙が並ぶホーム、セクションとページのツリー、繰り返し書くページのテンプレート、そして出典をそれぞれ示した、ページからの回答。"
+  },
+  "modules.wiki.caption": {
+    "source": "c1e8a861bf26",
+    "text": "Team handbook ナレッジベース：ページのツリーと、note エディターで開いた入口ページの Welcome.md。"
+  },
+  "modules.inbox.name": {
+    "source": "94835ea2fcf7",
+    "text": "Inbox"
+  },
+  "modules.inbox.line": {
+    "source": "816aae5cd0e2",
+    "text": "仕事へのコメントと、あなたの対応が必要なものが届く受信箱"
+  },
+  "modules.inbox.lede": {
+    "source": "47e65f0f1a8d",
+    "text": "ノート、文書、表計算、スライドの選択範囲や、ファイル全体にコメントできます。@ でメンバーにメンションすると、その人の受信箱に届き、自社のメールサーバー経由でメールにも届きます。"
+  },
+  "modules.inbox.caption": {
+    "source": "38295bed562e",
+    "text": "受信箱：コメント内のメンションを、対象のファイルごとにまとめて表示。メールでも受け取るオプション付き。"
+  },
+  "modules.ai.name": {
+    "source": "11fb682be0a0",
+    "text": "AI"
+  },
+  "modules.ai.line": {
+    "source": "f7540ab42043",
+    "text": "ファイルの中で働くエージェント"
+  },
+  "modules.ai.lede": {
+    "source": "fcf26f19bb80",
+    "text": "自分のモデルを使えます。自分のキーでホスト型のプロバイダーを使うか、ネットワーク内のエンドポイントを使います。エージェントは人が開いているファイルで、その人のアクセス権で作業し、人が比較してマージする下書きに書き込みます。"
+  },
+  "modules.ai.caption": {
+    "source": "e1200863197b",
+    "text": "AI アシスタントが Release notes 2.4.md を下書きで編集しました。人がそれをマージするか破棄します。"
+  },
+  "modules.sheets.name": {
+    "source": "10e78b267d72",
+    "text": "Sheets"
+  },
+  "modules.sheets.line": {
+    "source": "dc1c7dfa2886",
+    "text": ".xlsx のままの表計算"
+  },
+  "modules.sheets.lede": {
+    "source": "19f1538e0cb9",
+    "text": "予算、進捗管理表、試算モデルが、元の Excel ファイルのまま開きます。数式、書式、グラフもそのまま。Docs の New で作るか、ブックをアップロードすると、専用のブラウザータブで開き、チームで一緒に作業できます。"
+  },
+  "modules.sheets.caption": {
+    "source": "cc07269829f0",
+    "text": "sheet エディターで開いた Launch budget.xlsx：7 月から 9 月までのマーケティング費用を担当者別に、合計付きで。"
+  },
+  "modules.slides.name": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "modules.slides.line": {
+    "source": "9e8227c750c3",
+    "text": "PowerPoint のプレゼンテーションをブラウザーで"
+  },
+  "modules.slides.lede": {
+    "source": "418ce2833088",
+    "text": "PowerPoint のプレゼンテーションをブラウザーで開き、チームで作業できます。複数の人が同じプレゼンテーションを同時に編集できます。Docs の New で作るか .pptx をアップロードすると、専用のブラウザータブで開きます。"
+  },
+  "modules.slides.caption": {
+    "source": "005f7d6eb29b",
+    "text": "slide エディターで開いた Customer kickoff.kslide：サイドバーに 4 枚のスライド、キャンバスにタイトルスライド、その下にノートペイン。"
+  },
+  "modules.bases.name": {
+    "source": "363bc61a6dd3",
+    "text": "Bases"
+  },
+  "modules.bases.line": {
+    "source": "64ad81bd0219",
+    "text": "型とビューを持つ表"
+  },
+  "modules.bases.lede": {
+    "source": "46b822193516",
+    "text": "商談、コンテンツ、依頼を、日付、担当者、ステージといった値の種類を理解する表ファイルで管理し、同じレコードをグリッド、かんばんボード、ギャラリー、カレンダーとして見られます。Docs の New で作ると、専用のブラウザータブで開きます。"
+  },
+  "modules.bases.caption": {
+    "source": "c73ef3b1c777",
+    "text": "table エディターで開いた Feature requests.ktable：12 件の依頼をグリッドで表示。ステータス、担当者、優先度、リリース、期日、メモ付きで、By status のボードビューもワンクリック。"
+  },
+  "modules.whiteboards.name": {
+    "source": "a3835ac2814f",
+    "text": "Whiteboards"
+  },
+  "modules.whiteboards.line": {
+    "source": "8d44f8deba77",
+    "text": "ファイルにつながる無限のキャンバス"
+  },
+  "modules.whiteboards.lede": {
+    "source": "d47b3f503c71",
+    "text": "計画を立て、振り返りを行い、システムを図に描きます。ボードは対象の文書と同じフォルダーに置かれ、それらを開くカードを置けます。Docs の New で作ると、専用のブラウザータブで開きます。"
+  },
+  "modules.whiteboards.caption": {
+    "source": "59597721b270",
+    "text": "board エディターで開いた Sprint planning.kboard：カードの列、描画ツール、ミニマップ。"
+  }
+}

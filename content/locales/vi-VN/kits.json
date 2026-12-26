@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "Viết."
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "Ghi chú và viết"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "Ghi chú Markdown lưu đúng những gì bạn viết, chỉ thay đổi phần bạn sửa, giữ bình luận bên cạnh tệp, và xuất HTML hoặc PDF."
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "Sắp xếp."
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "Cơ sở dữ liệu và chế độ xem"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "Tài liệu bảng với trường có kiểu, trường AI và nhiều chế độ xem, nhập tệp CSV, TSV và Excel với suy luận kiểu, và xuất CSV hoặc Markdown."
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "Phác thảo."
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "Bảng trắng vô hạn"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "Bảng trắng vô hạn gồm hình khối, văn bản, đường nối, nét vẽ tay, hình ảnh, khung và thẻ trỏ đến các tệp khác trong không gian làm việc, xuất ra PNG, SVG hoặc PDF."
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "Soạn thảo."
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "Tài liệu"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": "Trình xử lý văn bản mở và lưu tệp .docx, mở trang .html để đọc, và xuất PDF cùng PNG theo trang."
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "Tính toán."
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "Chỉnh sửa bảng tính"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": "Bảng tính mở và lưu tệp .xlsx và .xlsm, mở .xls, .xlsb, .ods, .csv và các sổ làm việc khác để đọc, và xuất một trang tính ra PDF, CSV, trang web hoặc PNG."
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "Trình bày."
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "Chỉnh sửa trang chiếu"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "Trình soạn trang chiếu mở tệp PowerPoint .pptx và .kslide, lưu lại đúng định dạng đó, và xuất PDF, PNG, JPEG, video MP4 cùng dàn ý văn bản."
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "Đánh dấu."
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "Đọc, đánh dấu, điền PDF"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "Đọc, đánh dấu và chỉnh sửa tệp PDF, lưu thành .pdf, đồng thời xuất ra tài liệu Word, trang web, văn bản hoặc các trang dưới dạng ảnh PNG và JPEG."
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "Xuất bản."
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "Trang web"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": "Trình soạn trang web có xem trước trực tiếp, mở và lưu tệp .html và .htm, và xuất video MP4."
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "Chỉnh ảnh."
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "Chỉnh sửa và làm đẹp ảnh"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "Chỉnh sửa ảnh theo layer, mở và lưu tệp PSD, PSB và .kphoto, và xuất bản sao phẳng PNG, JPEG, TIFF và WebP cùng video MP4."
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "Minh họa."
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "Minh họa vector"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": "Minh họa vector mở và lưu tệp .svg và .kvector, đọc AI và EPS, và xuất SVG, PDF, AI, EPS, DXF, PNG cùng các định dạng ảnh khác."
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "Dàn trang."
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "Dàn trang và đồ họa mạng xã hội"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": "Dàn trang mở tệp .klayout và IDML, lưu .klayout, và xuất PDF, PNG, JPEG, HTML, IDML và EPUB."
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "Tạo nguyên mẫu."
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "Thiết kế giao diện"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": "Thiết kế giao diện và tạo nguyên mẫu, mở và lưu tệp .kdesign, đọc tệp .fig và Sketch, và xuất SVG, PNG, JPEG, WebP, PDF, .fig và video MP4."
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "Dựng."
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "Dựng video"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "Dựng video trong dự án .kfilm, bắt đầu từ clip MP4, MOV hoặc WebM, xuất MP4, MOV, MXF và GIF, âm thanh, ảnh tĩnh và timeline cho các phần mềm dựng khác."
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "Tạo hoạt ảnh."
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "Đồ họa chuyển động và hiệu ứng"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": "Đồ họa chuyển động và hiệu ứng hình ảnh trong dự án .kmotion, xuất thành MP4, WebM, GIF hoặc Lottie, hoặc thành khung hình và âm thanh."
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "Thiết kế kỹ thuật."
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "Bản vẽ CAD 2D"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "Bản vẽ 2D mở và lưu tệp DXF, và xuất PDF, SVG và PNG."
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "Dựng mô hình."
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "Dựng mô hình, hoạt hình, kết xuất 3D"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": "Dựng mô hình, hoạt hình và kết xuất 3D trong cảnh .kscene, xuất mô hình glTF, FBX, USD, OBJ và STL, ảnh kết xuất PNG và hoạt hình MP4."
+  }
+}

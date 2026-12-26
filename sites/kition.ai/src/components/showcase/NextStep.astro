@@ -1,0 +1,10 @@
+---
+/** The end of a kit's samples and of a sample: how to make a document like these. */
+interface Props {
+  kitTitle: string
+}
+const { kitTitle } = Astro.props
+---
+<section class="sec" aria-labelledby="next-h"><div class="sec-head"><h2 class="d" id="next-h">Make your own</h2></div>
+<p class="sum">The {kitTitle} editor is in Kition Desktop, free for macOS, Windows and Linux. Claude Code, Codex and Cursor can use it too.</p>
+<p class="next-links"><a class="btn btn-primary btn-sm" href="/download">Download Kition free <span class="arr" aria-hidden="true">&darr;</span></a><a class="btn btn-ghost btn-sm" href="/agents">Use it in your agent <span class="arr" aria-hidden="true">&rarr;</span></a></p></section>

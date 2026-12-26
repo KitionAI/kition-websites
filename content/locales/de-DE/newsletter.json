@@ -1,0 +1,58 @@
+{
+  "title": {
+    "source": "767e87ff68a2",
+    "text": "Benachrichtigung erhalten"
+  },
+  "text": {
+    "source": "3eb6c96eef69",
+    "text": "Eine E-Mail, wenn es ein großes Release gibt. Kein Spam, und Sie können sich jederzeit abmelden."
+  },
+  "email": {
+    "source": "969ccbd3cf63",
+    "text": "E-Mail"
+  },
+  "interest": {
+    "source": "1b6fe741c853",
+    "text": "Wofür interessieren Sie sich? (optional)"
+  },
+  "interestNone": {
+    "source": "a23a76c638a8",
+    "text": "Interesse an … (optional)"
+  },
+  "interests.desktop": {
+    "source": "37b9788d55d1",
+    "text": "Die Desktop-App"
+  },
+  "interests.team": {
+    "source": "5f2030b9037c",
+    "text": "Kition One für Teams"
+  },
+  "interests.developers": {
+    "source": "75bf4b1ce072",
+    "text": "Kits für Entwickler"
+  },
+  "submit": {
+    "source": "a5b3a74811e6",
+    "text": "Mich benachrichtigen"
+  },
+  "sending": {
+    "source": "b8ed5279e897",
+    "text": "Wird gesendet …"
+  },
+  "done": {
+    "source": "c38cd047ce4d",
+    "text": "Sie stehen auf der Liste. Wir schreiben Ihnen, wenn es ein großes Release gibt."
+  },
+  "error": {
+    "source": "156a1291468a",
+    "text": "Etwas ist schiefgelaufen. Versuchen Sie es gleich noch einmal."
+  },
+  "tooMany": {
+    "source": "5f575f03ee5e",
+    "text": "Zu viele Anfragen. Versuchen Sie es später noch einmal."
+  },
+  "failed": {
+    "source": "7cfdd1f93398",
+    "text": "Etwas ist schiefgelaufen. Versuchen Sie es noch einmal, oder schreiben Sie uns direkt."
+  }
+}

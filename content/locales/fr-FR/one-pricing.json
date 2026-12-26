@@ -1,0 +1,182 @@
+{
+  "seo.title": {
+    "source": "4e79237f28e4",
+    "text": "Tarifs de Kition One — gratuit jusqu’à 10 connexions simultanées"
+  },
+  "seo.description": {
+    "source": "edec9d76a853",
+    "text": "10 onglets en édition et 10 onglets en lecture seule en direct sont gratuits. Chaque connexion supplémentaire coûte 240 $ par an. Toutes les formules incluent toutes les fonctionnalités et un nombre illimité de comptes."
+  },
+  "seo.breadcrumb": {
+    "source": "dfe95783edfe",
+    "text": "Tarifs"
+  },
+  "hero.label": {
+    "source": "1d3a19f11005",
+    "text": "Kition One · Tarifs"
+  },
+  "hero.title": {
+    "source": "40b931e82f5c",
+    "text": "Gratuit jusqu’à 10 connexions simultanées"
+  },
+  "hero.lede": {
+    "source": "449799ad956d",
+    "text": "Le nombre de comptes est illimité."
+  },
+  "plans": {
+    "source": "dfe8b2f0de26",
+    "text": "Formules"
+  },
+  "calcTitle": {
+    "source": "00a673bc4491",
+    "text": "Ce que vous paieriez"
+  },
+  "included": {
+    "source": "6e0c3ff9be94",
+    "text": "Dans toutes les formules"
+  },
+  "compare.title": {
+    "source": "43760c13b4fd",
+    "text": "Le coût annuel, côte à côte"
+  },
+  "compare.body": {
+    "source": "f84a3ba9dc86",
+    "text": "One réunit un drive, des fichiers bureautiques, un wiki, des commentaires et l’IA dans un seul produit ; il est donc comparé ici à l’ensemble qu’une équipe achète pour obtenir la même chose : un wiki ou un espace de travail, plus une suite bureautique."
+  },
+  "compare.caption": {
+    "source": "70f5f1f65b3c",
+    "text": "Prix catalogue annuel de l’ensemble, facturation annuelle"
+  },
+  "compare.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} personnes"
+  },
+  "compare.asOf": {
+    "source": "f3285e24fa7e",
+    "text": "{asOf}, USD hors taxes ; Confluence Standard est vendu par tranches d’utilisateurs"
+  },
+  "faq.title": {
+    "source": "5af83621f419",
+    "text": "Questions sur les tarifs"
+  },
+  "faq.items.0.q": {
+    "source": "5e7c6c3cf205",
+    "text": "Qu’est-ce qui compte comme une connexion ?"
+  },
+  "faq.items.0.a": {
+    "source": "63d1eff9bd01",
+    "text": "Chaque onglet de navigateur qui modifie un fichier utilise une connexion, même quand la même personne ouvre plusieurs onglets. Les onglets en lecture seule en direct ont une limite distincte. Fermer un onglet libère sa place."
+  },
+  "faq.items.1.q": {
+    "source": "2914f300a7e6",
+    "text": "Les agents IA, les lecteurs ou les comptes inactifs comptent-ils ?"
+  },
+  "faq.items.1.a": {
+    "source": "e0211334715c",
+    "text": "Le quota gratuit couvre 10 lecteurs en direct. Chaque connexion payante en ajoute 10. Par exemple, une personne qui modifie et 100 lecteurs en direct demandent neuf connexions payantes, soit 2 160 $ par an. Les aperçus enregistrés, les comptes inactifs, les agents IA et les appels d’API ordinaires ne consomment aucun des deux quotas."
+  },
+  "faq.items.2.q": {
+    "source": "f96c0eaf3a57",
+    "text": "Que se passe-t-il au-delà de nos connexions ?"
+  },
+  "faq.items.2.a": {
+    "source": "5b1b8137b7e2",
+    "text": "Quand toutes les places en édition sont prises, un onglet peut suivre les modifications en direct et réessayer automatiquement. Si les places de lecteur en direct sont elles aussi pleines, il affiche la dernière version enregistrée. Les personnes qui modifient déjà peuvent continuer à travailler. Les données d’utilisation restent sur votre serveur."
+  },
+  "faq.items.3.q": {
+    "source": "8d6dcf7c1757",
+    "text": "Comment fonctionnent les renouvellements ?"
+  },
+  "faq.items.3.a": {
+    "source": "66d3f0fc73ab",
+    "text": "Une licence correspond à un nombre de connexions simultanées pour un an. Avant la date de fin, nous vous envoyons un devis de renouvellement pour le nombre dont vous aurez besoin à ce moment-là. S’il vous faut plus de connexions en cours d’année, ajoutez une licence pour le nombre supérieur."
+  },
+  "faq.items.4.q": {
+    "source": "9141e22c1666",
+    "text": "Pouvons-nous payer sur facture ?"
+  },
+  "faq.items.4.a": {
+    "source": "996657166a5a",
+    "text": "Oui. Les licences payantes sont facturées à l’année, sur facture. Les contrats Entreprise peuvent suivre votre processus d’achat, vos bons de commande et vos conditions de paiement."
+  },
+  "faq.credits": {
+    "source": "d92529e7b145",
+    "text": "L’IA hébergée de Kition Desktop est facturée en crédits ; voir les <a1>tarifs pour particuliers</a1>."
+  },
+  "close.title": {
+    "source": "b711136d1954",
+    "text": "Commencez gratuitement, évoluez quand vous en avez besoin"
+  },
+  "close.text": {
+    "source": "118d62b57799",
+    "text": "Commencez avec 10 onglets en édition et 10 onglets en lecture seule en direct, avec un nombre illimité de comptes."
+  },
+  "buy.licenceFor": {
+    "source": "1ce42411e8a2",
+    "text": "Acheter une licence pour {connections} connexions"
+  },
+  "buy.licence": {
+    "source": "5c5d2a0d3af8",
+    "text": "Acheter une licence"
+  },
+  "buy.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "Demander un accès anticipé"
+  },
+  "calculator.editing": {
+    "source": "fd6ba304fb40",
+    "text": "Onglets en édition ouverts en même temps, au plus fort de l’activité"
+  },
+  "calculator.connections": {
+    "source": "1e5fac867454",
+    "text": "connexions"
+  },
+  "calculator.range": {
+    "source": "5e2a24920295",
+    "text": "Pic de connexions simultanées"
+  },
+  "calculator.presets": {
+    "source": "20129bab9c22",
+    "text": "Nombres de connexions courants"
+  },
+  "calculator.preset": {
+    "source": "b63db49d745e",
+    "text": "{connections} connexions"
+  },
+  "calculator.reading": {
+    "source": "a4b542ddfddf",
+    "text": "Onglets en lecture seule en direct, au plus fort de l’activité"
+  },
+  "calculator.readers": {
+    "source": "d53dbffa8c04",
+    "text": "lecteurs en direct"
+  },
+  "calculator.note": {
+    "source": "1b67e3aa3cb5",
+    "text": "Saisissez les deux pics. Chaque connexion payante ajoute un onglet en édition et 10 onglets en lecture seule en direct. Vous payez une seule fois une capacité suffisante pour couvrir les deux."
+  },
+  "calculator.yearly": {
+    "source": "cf8af01cb1f9",
+    "text": "Votre prix annuel"
+  },
+  "calculator.invalid": {
+    "source": "c3c8a79c0401",
+    "text": "Saisissez des nombres entiers, de 0 à {maxEditing} onglets en édition et de 0 à {maxReaders} lecteurs en direct. Au-delà, contactez le service commercial."
+  },
+  "calculator.free": {
+    "source": "3d59ef8eaf5b",
+    "text": "Gratuit jusqu’à {free} connexions simultanées, avec toutes les fonctionnalités."
+  },
+  "calculator.breakdown": {
+    "source": "139613a996f3",
+    "text": "{connections} connexions − {free} gratuites = {paid} payantes × {price} par an."
+  },
+  "calculator.includes": {
+    "source": "512f36ffed2e",
+    "text": "Comprend {connections} onglets en édition et {readers} onglets en lecture seule en direct en même temps."
+  },
+  "calculator.monthly": {
+    "source": "b6536356e9c9",
+    "text": "Environ {price} par mois, facturé à l’année."
+  }
+}

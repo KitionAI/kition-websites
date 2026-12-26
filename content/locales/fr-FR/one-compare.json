@@ -1,0 +1,46 @@
+{
+  "asOf": {
+    "source": "5061e77e507d",
+    "text": "novembre 2026"
+  },
+  "connections.note": {
+    "source": "0f7c956b1408",
+    "text": "Kition One est facturé par connexions simultanées, les autres par personne. Pour les comparer, nous comptons une connexion simultanée pour quatre membres de l’équipe. {examples}. Les {free} premières connexions simultanées sont gratuites, puis {price} chacune par an. Ces exemples supposent que la lecture en direct reste dans le quota inclus."
+  },
+  "connections.example": {
+    "source": "2d125af55513",
+    "text": "{people} personnes correspondent à {connections} connexions"
+  },
+  "connections.separator": {
+    "source": "0a07f6594619",
+    "text": ", "
+  },
+  "stacks": {
+    "source": "e56594f1ab0e",
+    "text": "Google Workspace et Lark incluent aussi l’e-mail, le chat et la visioconférence, ce que One ne propose pas ; le prix de One couvre le logiciel, et c’est vous qui faites tourner le serveur qui l’héberge."
+  },
+  "sources.notion": {
+    "source": "870c1dfe33d3",
+    "text": "Tarifs de Notion"
+  },
+  "sources.lark": {
+    "source": "807c435dbfef",
+    "text": "Formules de Lark"
+  },
+  "sources.larkPrivate": {
+    "source": "d5cca25f28da",
+    "text": "Lark et l’auto-hébergement"
+  },
+  "sources.confluence": {
+    "source": "fb7164441801",
+    "text": "Tarifs de Confluence"
+  },
+  "sources.confluenceDc": {
+    "source": "fafd38a7dc36",
+    "text": "Fin de vie d’Atlassian Data Center"
+  },
+  "sources.google": {
+    "source": "f60035782938",
+    "text": "Tarifs de Google Workspace"
+  }
+}

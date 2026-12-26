@@ -1,0 +1,109 @@
+{
+  "seo": {
+    "title": "Self-host Kition One — requirements, install and operations",
+    "description": "Run Kition One on your own Linux servers: requirements, a Docker Compose or install-script install, the architecture, backups and sizing for 20, 50 and 200 people.",
+    "descriptionWithoutScript": "Run Kition One on your own Linux servers: requirements, a Docker Compose install, the architecture, backups and sizing for 20, 50 and 200 people.",
+    "breadcrumb": "Self-hosting"
+  },
+  "hero": {
+    "label": "Kition One · Self-hosting",
+    "title": "Run it on your own servers",
+    "lede": "One Linux server with Docker is enough for most teams; MySQL runs next to One in the same Compose file."
+  },
+  "requirements": {
+    "title": "Requirements",
+    "body": "The minimum for a team of up to 20. One runs in containers; you do not need Node, Rust or any SDK on the server.",
+    "caption": "Server requirements",
+    "archesBoth": "x86_64 or ARM64",
+    "rows": {
+      "server": { "name": "Server", "value": "Linux with Docker and Docker Compose 2.29 or newer; nothing else to install" },
+      "cpu": { "name": "CPU", "value": "4 cores or more, {arches}" },
+      "memory": { "name": "Memory", "value": "8 GB or more" },
+      "disk": { "name": "Disk", "value": "50 GB for the system, plus room for your files and backups" },
+      "database": { "name": "Database", "value": "MySQL 8.0: the Compose file runs it, or use your own over verified TLS" },
+      "storage": { "name": "File storage", "value": "The server’s disk, or an S3-compatible bucket (AWS S3, MinIO, Ceph, Cloudflare R2)" },
+      "network": { "name": "Network", "value": "Two hostnames (the app and its kit editors) behind your HTTPS proxy, with certificates you manage" }
+    }
+  },
+  "install": {
+    "title": "Install",
+    "steps": {
+      "hostnames": { "title": "Point two hostnames at the server", "text": "One for the app, one for the kit editors, which run on their own origin." },
+      "run": {
+        "title": "Run the install",
+        "text": "With Docker Compose, or the install script, which writes the settings and secrets for you.",
+        "textWithoutScript": "With Docker Compose."
+      },
+      "setup": { "title": "Open <code>/setup</code>", "text": "Create the organisation and the first owner, then invite your team." }
+    },
+    "notPublished": "The container images and the install script are not published yet; they come out at launch.",
+    "notPublishedWithoutScript": "The container images are not published yet; they come out at launch.",
+    "tabs": {
+      "compose": "Docker Compose",
+      "script": "Install script"
+    }
+  },
+  "architecture": {
+    "title": "Architecture",
+    "body": "Everything runs inside your network. Kit editors load from their own hostname, so a file’s editor is isolated from the rest of the app.",
+    "diagram": "Architecture: browsers reach the One app and the kit packages origin over HTTPS. On your server, the One app holds accounts, spaces, permissions and live editing. Data lives in MySQL and on disk or object storage. AI calls go only to a model endpoint you choose.",
+    "tiers": {
+      "people": "People",
+      "server": "Your server",
+      "data": "Your data"
+    },
+    "nodes": {
+      "browser": { "name": "Browser", "note": "any modern browser" },
+      "idp": { "name": "Your identity provider", "note": "OIDC or SAML" },
+      "app": { "name": "One app", "note": "accounts · spaces · audit · live editing" },
+      "kits": { "name": "Kit packages origin", "note": "editors, separate origin" },
+      "mysql": { "name": "MySQL 8", "note": "metadata · audit" },
+      "storage": { "name": "Disk or object storage", "note": "file contents · versions" },
+      "model": { "name": "Model endpoint", "note": "optional · your choice" }
+    }
+  },
+  "operations": {
+    "title": "Operations",
+    "items": {
+      "backups": {
+        "title": "Backups",
+        "text": "Set the daily time and how many to keep in Admin. One backs itself up and keeps a history of every run; copy the backups off the server with your own tools."
+      },
+      "upgrade": {
+        "title": "Upgrade and roll back",
+        "text": "The install script backs up, then moves to the new image. If it is not healthy within ten minutes, the previous version and the pre-upgrade backup come back."
+      },
+      "health": {
+        "title": "Health checks",
+        "text": "Point your monitoring at the status endpoint, or read it on the Operations page."
+      },
+      "support": {
+        "title": "Support bundle",
+        "text": "One click downloads a diagnostic file with versions and health observations, and no file contents. Your admin decides whether to send it."
+      }
+    },
+    "backupsShot": "Scheduled backups in Admin: the daily time in UTC, how many backups to keep, and Back up now; the recorded history follows below."
+  },
+  "sizing": {
+    "title": "Sizing",
+    "caption": "Starting points by team size",
+    "columns": {
+      "team": "Team",
+      "cpu": "CPU",
+      "memory": "Memory",
+      "disk": "Disk",
+      "database": "Database"
+    },
+    "people": "{people} people",
+    "databases": [
+      "MySQL on the same host",
+      "Same host, or a separate MySQL",
+      "Separate MySQL, with its own backups"
+    ],
+    "note": "Disk depends most on your files: design, video and CAD files are large, and versions and backups add to them. Watch the space quotas on the admin console and grow storage before it fills."
+  },
+  "close": {
+    "title": "Plan your install with us",
+    "text": "Tell us about your environment and we will help you plan the install."
+  }
+}

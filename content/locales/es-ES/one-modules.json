@@ -1,0 +1,202 @@
+{
+  "groups.app": {
+    "source": "89dd748442c1",
+    "text": "Apps"
+  },
+  "groups.kind": {
+    "source": "49038244dfcf",
+    "text": "Tipos de archivo"
+  },
+  "kinds.note": {
+    "source": "d8da2c49df39",
+    "text": "Note"
+  },
+  "kinds.doc": {
+    "source": "49f4e57c2625",
+    "text": "Doc"
+  },
+  "kinds.sheet": {
+    "source": "54bf0ebbfb3e",
+    "text": "Sheet"
+  },
+  "kinds.slide": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "kinds.pdf": {
+    "source": "1d393b0081b6",
+    "text": "PDF"
+  },
+  "kinds.table": {
+    "source": "16d1c9050a0b",
+    "text": "Table"
+  },
+  "kinds.board": {
+    "source": "4816cbfd74aa",
+    "text": "Board"
+  },
+  "kinds.photo": {
+    "source": "d84eebada93e",
+    "text": "Photo"
+  },
+  "kinds.vector": {
+    "source": "a56ad3f24408",
+    "text": "Vector"
+  },
+  "kinds.layout": {
+    "source": "a511909161e1",
+    "text": "Layout"
+  },
+  "kinds.film": {
+    "source": "113af97940c3",
+    "text": "Film"
+  },
+  "kinds.motion": {
+    "source": "8ca344247c18",
+    "text": "Motion"
+  },
+  "kinds.cad": {
+    "source": "b2c48022f83b",
+    "text": "CAD"
+  },
+  "kinds.html": {
+    "source": "07239dbd2a1a",
+    "text": "HTML"
+  },
+  "kinds.design": {
+    "source": "0072e6b93494",
+    "text": "Design"
+  },
+  "kinds.scene": {
+    "source": "477e5af2fd7e",
+    "text": "Scene"
+  },
+  "modules.docs.name": {
+    "source": "7af023c43013",
+    "text": "Docs"
+  },
+  "modules.docs.line": {
+    "source": "1fc3c6f75ccc",
+    "text": "Todos los archivos, en carpetas que comparte tu equipo"
+  },
+  "modules.docs.lede": {
+    "source": "ec98042fd7e1",
+    "text": "Docs es donde viven los archivos del equipo: espacios personales y de equipo, carpetas, permisos y enlaces para compartir. Los archivos de Word, Excel y PowerPoint, los PDF, las notas y los archivos de diseño, vídeo y CAD conviven uno junto a otro, y cada uno se abre en su propio editor, en una pestaña nueva del navegador."
+  },
+  "modules.docs.caption": {
+    "source": "3bdfcc2bb1b0",
+    "text": "El espacio Product en Docs: carpetas con sus permisos y enlaces de subida, un filtro para cada tipo de archivo y los archivos."
+  },
+  "modules.wiki.name": {
+    "source": "63ec69fde300",
+    "text": "Wiki"
+  },
+  "modules.wiki.line": {
+    "source": "e50f91f39c11",
+    "text": "El conocimiento del equipo, en árbol"
+  },
+  "modules.wiki.lede": {
+    "source": "46fff65e96be",
+    "text": "Bases de conocimiento para manuales, procedimientos operativos y decisiones: una portada con fichas, un árbol de secciones y páginas, plantillas para las páginas que escribes una y otra vez, y respuestas a partir de tus páginas con cada fuente citada."
+  },
+  "modules.wiki.caption": {
+    "source": "c1e8a861bf26",
+    "text": "La base de conocimiento Team handbook: su árbol de páginas, con Welcome.md como página de entrada, abierta en el editor de notas."
+  },
+  "modules.inbox.name": {
+    "source": "94835ea2fcf7",
+    "text": "Inbox"
+  },
+  "modules.inbox.line": {
+    "source": "816aae5cd0e2",
+    "text": "Comentarios sobre el trabajo y una bandeja de entrada para lo que te necesita"
+  },
+  "modules.inbox.lede": {
+    "source": "47e65f0f1a8d",
+    "text": "Comenta una selección en una nota, un documento, una hoja de cálculo o una diapositiva, o el archivo entero. Menciona a un compañero con @ y le llega a su bandeja de entrada, y a su correo a través de tu propio servidor de correo."
+  },
+  "modules.inbox.caption": {
+    "source": "38295bed562e",
+    "text": "La bandeja de entrada: menciones en comentarios, agrupadas por el archivo en el que están, con la opción de recibirlas también por correo electrónico."
+  },
+  "modules.ai.name": {
+    "source": "11fb682be0a0",
+    "text": "IA"
+  },
+  "modules.ai.line": {
+    "source": "f7540ab42043",
+    "text": "Agentes que trabajan en tus archivos"
+  },
+  "modules.ai.lede": {
+    "source": "fcf26f19bb80",
+    "text": "Usa tu propio modelo: un proveedor alojado con tu clave o un endpoint dentro de tu red. Un agente trabaja en el archivo que una persona tiene abierto, con el acceso de esa persona, y escribe en un borrador que una persona compara y fusiona."
+  },
+  "modules.ai.caption": {
+    "source": "e1200863197b",
+    "text": "El asistente de IA ha editado Release notes 2.4.md en un borrador; una persona lo fusiona o lo descarta."
+  },
+  "modules.sheets.name": {
+    "source": "10e78b267d72",
+    "text": "Sheets"
+  },
+  "modules.sheets.line": {
+    "source": "dc1c7dfa2886",
+    "text": "Hojas de cálculo que siguen siendo .xlsx"
+  },
+  "modules.sheets.lede": {
+    "source": "19f1538e0cb9",
+    "text": "Presupuestos, hojas de seguimiento y modelos se abren como los archivos de Excel que son: fórmulas, formato y gráficos intactos. Crea uno con New en Docs o sube un libro; se abre en su propia pestaña del navegador, donde tu equipo trabaja en él a la vez."
+  },
+  "modules.sheets.caption": {
+    "source": "cc07269829f0",
+    "text": "Launch budget.xlsx abierto en el editor de hojas de cálculo: costes de marketing por responsable de julio a septiembre, con totales."
+  },
+  "modules.slides.name": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "modules.slides.line": {
+    "source": "9e8227c750c3",
+    "text": "Presentaciones de PowerPoint en el navegador"
+  },
+  "modules.slides.lede": {
+    "source": "418ce2833088",
+    "text": "Abre presentaciones de PowerPoint en el navegador y trabaja en ellas con tu equipo, varias personas a la vez en la misma presentación. Crea una con New en Docs o sube un .pptx; se abre en su propia pestaña del navegador."
+  },
+  "modules.slides.caption": {
+    "source": "005f7d6eb29b",
+    "text": "Customer kickoff.kslide abierto en el editor de diapositivas: sus cuatro diapositivas en la barra lateral, la diapositiva de título en el lienzo y un panel de notas debajo."
+  },
+  "modules.bases.name": {
+    "source": "363bc61a6dd3",
+    "text": "Bases"
+  },
+  "modules.bases.line": {
+    "source": "64ad81bd0219",
+    "text": "Tablas con tipos y vistas"
+  },
+  "modules.bases.lede": {
+    "source": "46b822193516",
+    "text": "Haz el seguimiento de oportunidades de venta, contenidos y peticiones en archivos de tabla que saben qué es una fecha, una persona o una etapa, y consulta los mismos registros como cuadrícula, tablero kanban, galería o calendario. Crea uno con New en Docs; se abre en su propia pestaña del navegador."
+  },
+  "modules.bases.caption": {
+    "source": "c73ef3b1c777",
+    "text": "Feature requests.ktable abierto en el editor de tablas: doce peticiones en una cuadrícula, con estado, responsable, prioridad, versión, fecha límite y notas, y una vista de tablero By status a un clic."
+  },
+  "modules.whiteboards.name": {
+    "source": "a3835ac2814f",
+    "text": "Whiteboards"
+  },
+  "modules.whiteboards.line": {
+    "source": "8d44f8deba77",
+    "text": "Un lienzo infinito enlazado con tus archivos"
+  },
+  "modules.whiteboards.lede": {
+    "source": "d47b3f503c71",
+    "text": "Planifica, haz retrospectivas y dibuja sistemas en una pizarra que está en la misma carpeta que los documentos de los que trata, con tarjetas que los abren. Crea una con New en Docs; se abre en su propia pestaña del navegador."
+  },
+  "modules.whiteboards.caption": {
+    "source": "59597721b270",
+    "text": "Sprint planning.kboard abierto en el editor de pizarras: columnas de tarjetas, las herramientas de dibujo y un minimapa."
+  }
+}

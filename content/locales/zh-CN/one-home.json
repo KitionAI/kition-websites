@@ -1,0 +1,410 @@
+{
+  "seo.title": {
+    "source": "5816ecd5ee5f",
+    "text": "Kition One — 属于你自己的团队工作区"
+  },
+  "seo.description": {
+    "source": "0ddb3c2c6d38",
+    "text": "{apps}，集于一个运行在你自己服务器上的工作区。文档、电子表格、幻灯片、表格、白板以及另外十一种文件，各自在专属编辑器中打开。最多 10 个并发连接免费。"
+  },
+  "apps.withAi": {
+    "source": "9c1282a6079f",
+    "text": "Docs、Wiki、Inbox 和 AI"
+  },
+  "apps.withoutAi": {
+    "source": "e1eab0b680bc",
+    "text": "Docs、Wiki 和 Inbox"
+  },
+  "shots.hero": {
+    "source": "3ff6752f5fc0",
+    "text": "Kition One 的 Home：每种文件的 New 入口、你最近打开的文件，以及等你处理的提及。"
+  },
+  "shots.files": {
+    "source": "91ee9c7f8845",
+    "text": "Q3 launch plan.docx 在文档编辑器中打开，正在跟随 Priya Raman：只读，带 Edit 按钮，一处短语上有评论。"
+  },
+  "shots.control": {
+    "source": "f5079d69ee75",
+    "text": "谁能打开某个文件：直接授权及其角色、停止继承访问权限的开关，以及从上级继承的访问权限。"
+  },
+  "shots.ai": {
+    "source": "e1200863197b",
+    "text": "AI 助手已在草稿中编辑了 Release notes 2.4.md；由人合并或丢弃。"
+  },
+  "hero.title": {
+    "source": "387024102972",
+    "text": "属于你自己的<br/>团队工作区"
+  },
+  "hero.lede": {
+    "source": "c7cc479a1f59",
+    "text": "{apps}，集成在你自己服务器上的一个工作区里。Docs 保存所有文件：文档、电子表格、幻灯片、表格、白板，以及另外十一种。每种都在自己的编辑器中打开，团队可以一起编辑。"
+  },
+  "hero.glance": {
+    "source": "46b396c85919",
+    "text": "一览"
+  },
+  "hero.trust.O1": {
+    "source": "beafec79ffdd",
+    "text": "自托管"
+  },
+  "hero.trust.O2": {
+    "source": "40b931e82f5c",
+    "text": "最多 10 个并发连接免费"
+  },
+  "hero.trust.O3": {
+    "source": "ee4832c56c8d",
+    "text": "没有遥测"
+  },
+  "strip.label": {
+    "source": "b17981d5b26a",
+    "text": "应用与文件类型"
+  },
+  "files.title": {
+    "source": "d7ed5ff83c69",
+    "text": "所有专业文件，一个工作区"
+  },
+  "files.label": {
+    "source": "abc7e9892806",
+    "text": "文件"
+  },
+  "files.body": {
+    "source": "10edaa610d63",
+    "text": "Photoshop 文件不是附件，电子表格也不只是预览。每个文件都在 Docs 中，每种文件都在为它打造的编辑器中、在独立的浏览器标签页里打开，并以原格式保存；少数导入格式，如 Figma、Sketch、InDesign 和旧版 Excel 文件，以只读方式打开。"
+  },
+  "files.kinds": {
+    "source": "122d143f8ea8",
+    "text": "16 种文件"
+  },
+  "files.more": {
+    "source": "8d28af20d34a",
+    "text": "了解 Docs"
+  },
+  "modules.title": {
+    "source": "654fccd6c7c0",
+    "text": "团队工作所需的一切"
+  },
+  "modules.label": {
+    "source": "fd2bfafc6e57",
+    "text": "应用与文件"
+  },
+  "showcase.label": {
+    "source": "ec24eb1c0a5d",
+    "text": "Kition One 的应用与文件类型"
+  },
+  "showcase.kind": {
+    "source": "a0cb60b0316c",
+    "text": "{name} · Docs 中的一种文件"
+  },
+  "showcase.app": {
+    "source": "68a4aced8fbe",
+    "text": "{name} · 一个应用"
+  },
+  "showcase.more": {
+    "source": "30d0ff474f8b",
+    "text": "进一步了解 {name}"
+  },
+  "control.title": {
+    "source": "ade05b0f255c",
+    "text": "你的服务器，你的规则"
+  },
+  "control.label": {
+    "source": "32d7e8208247",
+    "text": "掌控"
+  },
+  "control.body": {
+    "source": "7ff406d1536c",
+    "text": "One 运行在你掌控的机器上。由你的 IT 团队决定谁能看到什么、保管日志并持有备份。"
+  },
+  "control.more": {
+    "source": "57f48ad28334",
+    "text": "One 如何保护数据安全"
+  },
+  "ai.title": {
+    "source": "5270719e1574",
+    "text": "AI 起草，人来决定"
+  },
+  "ai.label": {
+    "source": "11fb682be0a0",
+    "text": "AI"
+  },
+  "ai.steps.ask.title": {
+    "source": "b8c209cdead6",
+    "text": "提出要求"
+  },
+  "ai.steps.ask.text": {
+    "source": "c68e6b505201",
+    "text": "在任何文件中，用平实的话描述你要的修改。"
+  },
+  "ai.steps.draft.title": {
+    "source": "8ef320e5fa4f",
+    "text": "Agent 起草"
+  },
+  "ai.steps.draft.text": {
+    "source": "10c0d3b80722",
+    "text": "它编辑的是副本，绝不是团队正在使用的文件。"
+  },
+  "ai.steps.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "对比"
+  },
+  "ai.steps.compare.text": {
+    "source": "afc7035df9c8",
+    "text": "把草稿和当前文件并排阅读，逐处查看修改。"
+  },
+  "ai.steps.merge.title": {
+    "source": "8851aaa7d08c",
+    "text": "合并"
+  },
+  "ai.steps.merge.text": {
+    "source": "24afb6bdfdfc",
+    "text": "保留你认可的部分。最后拍板的永远是人。"
+  },
+  "ai.more": {
+    "source": "97e82b16e432",
+    "text": "了解 One 中的 AI"
+  },
+  "install.title": {
+    "source": "9acd998e6626",
+    "text": "10 分钟上线"
+  },
+  "install.titleWithoutClaim": {
+    "source": "48ee99cc1d13",
+    "text": "安装在你自己的服务器上"
+  },
+  "install.label": {
+    "source": "569ca49f4aaf",
+    "text": "安装"
+  },
+  "install.body": {
+    "source": "6193a6bc8202",
+    "text": "一台服务器，一个数据库，你自己的域名。"
+  },
+  "install.steps.run.title": {
+    "source": "958ca26c6a61",
+    "text": "运行"
+  },
+  "install.steps.run.text": {
+    "source": "873c6323966c",
+    "text": "填写四项设置，在装有 Docker 的 Linux 服务器上启动 Compose 文件。"
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "打开 <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "43167a01dd1f",
+    "text": "创建组织和第一个管理员账号。"
+  },
+  "install.steps.invite.title": {
+    "source": "8caa939a8117",
+    "text": "邀请你的团队"
+  },
+  "install.steps.invite.text": {
+    "source": "8371c5c31ba4",
+    "text": "可以逐个邀请、用 CSV 导入，或通过你的身份提供方。"
+  },
+  "install.more": {
+    "source": "c6f11526cd8e",
+    "text": "系统要求与规模规划"
+  },
+  "install.imageAtLaunch": {
+    "source": "62630cba2343",
+    "text": "镜像将在发布时提供"
+  },
+  "compare.title": {
+    "source": "5051fd48fded",
+    "text": "One 与其他方案对比"
+  },
+  "compare.label": {
+    "source": "e888155d8c7d",
+    "text": "对比"
+  },
+  "compare.caption": {
+    "source": "02991ff241e1",
+    "text": "Kition One 与它所取代的工具组合对比"
+  },
+  "compare.ownServers": {
+    "source": "57116495875f",
+    "text": "运行在你自己的服务器上"
+  },
+  "compare.ownServersConfluenceGoogle": {
+    "source": "e21a06dec6d0",
+    "text": "Confluence Data Center：自 2026 年 3 月 30 日起不再接受新客户；Google Workspace：否"
+  },
+  "compare.ownServersLark": {
+    "source": "eb502befdaf1",
+    "text": "私有部署需联系销售"
+  },
+  "compare.yearlyFor": {
+    "source": "1d2f1e148e7d",
+    "text": "{people} 人的年度费用"
+  },
+  "compare.asOf": {
+    "source": "f000833228c9",
+    "text": "{asOf}，按年计费，USD，不含税"
+  },
+  "compare.onlyInOne": {
+    "source": "4e3227a6c594",
+    "text": "One 独有"
+  },
+  "kits.title": {
+    "source": "aec89e543b4a",
+    "text": "基于 Kition SDK 构建"
+  },
+  "kits.label": {
+    "source": "1cd93608deb9",
+    "text": "Kit"
+  },
+  "kits.body": {
+    "source": "7a2762004f5d",
+    "text": "One 中的每个编辑器都是来自 Kition SDK 的 kit，任何开发者都能把同一个 SDK 放进自己的产品。One 在其上增加了团队层：账号、空间、权限和备份。One 能这样构建，你的产品也能。"
+  },
+  "kits.oss": {
+    "source": "a1e68721c862",
+    "text": "在 GitHub 上开源"
+  },
+  "kits.sdkOnGithub": {
+    "source": "e47c85cfee64",
+    "text": "GitHub 上的 Kition SDK"
+  },
+  "kits.kitsOnDev": {
+    "source": "8bed10ce447a",
+    "text": "16 个 kit，见 developer.kition.ai"
+  },
+  "kits.desktopOnGithub": {
+    "source": "45d1b94c80af",
+    "text": "GitHub 上的 Kition Desktop"
+  },
+  "kits.stack": {
+    "source": "74d03f9ac6a8",
+    "text": "Kition One 由 16 个 kit、实时编辑以及账号、空间和权限组成，全部运行在 One 自己的服务器中。"
+  },
+  "kits.stackTop": {
+    "source": "649c8975bd40",
+    "text": "你的工作区，在你的服务器上"
+  },
+  "kits.kitsCell": {
+    "source": "cbbf341dad12",
+    "text": "16 个 kit"
+  },
+  "kits.kitsCellText": {
+    "source": "54b16fefd63f",
+    "text": "{kits} 个编辑器和文件引擎"
+  },
+  "kits.liveCell": {
+    "source": "3239900ccc9d",
+    "text": "实时编辑"
+  },
+  "kits.liveCellText": {
+    "source": "88ec79a3607e",
+    "text": "内置于 One 的服务器：有序修改、锁、在线状态"
+  },
+  "kits.serverCell": {
+    "source": "bfb26d09e174",
+    "text": "One 服务器"
+  },
+  "kits.serverCellText": {
+    "source": "dc0d078f72f8",
+    "text": "账号、空间、权限、审计、备份"
+  },
+  "pricing.title": {
+    "source": "a8be00a9eae2",
+    "text": "价格简单明了"
+  },
+  "pricing.more": {
+    "source": "30cb3432b13e",
+    "text": "完整价格"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "常见问题"
+  },
+  "faq.items.data.q": {
+    "source": "4af1bcfba878",
+    "text": "我们的数据存放在哪里？"
+  },
+  "faq.items.data.a": {
+    "source": "e40fdd67e8cb",
+    "text": "在你的服务器上。文件、账号和审计日志存储在你的 MySQL 数据库和你的磁盘上。如果启用 AI，请求可能包含文件内容，并发送到你配置的服务商。"
+  },
+  "faq.items.offline.q": {
+    "source": "7b32554b45b9",
+    "text": "没有互联网也能用吗？"
+  },
+  "faq.items.offline.a": {
+    "source": "5137c8364778",
+    "text": "能。One 在你的内网中运行，许可证是一个离线校验的签名文件，因此无需连接任何激活服务器。AI 功能需要一个由你选择的模型端点，它同样可以位于你的内网中。"
+  },
+  "faq.items.connections.q": {
+    "source": "e98dce8d3f0d",
+    "text": "超过 10 个并发连接会怎样？"
+  },
+  "faq.items.connections.a": {
+    "source": "d3261eb056b3",
+    "text": "起步即有 10 个编辑标签页和 10 个实时只读标签页。每增加一个付费连接（每年 $240），即可多一个编辑标签页和 10 个实时只读标签页。编辑名额已满时，新标签页可以实时跟随修改并重试。如果实时阅读名额也满了，则显示最后保存的版本。"
+  },
+  "faq.items.upgrades.q": {
+    "source": "8e64e24a2375",
+    "text": "如何升级？"
+  },
+  "faq.items.upgrades.a": {
+    "source": "79b312af0d34",
+    "text": "安装脚本中的一条命令。它会先备份，再切换到新镜像；如果新版本在十分钟内未能正常运行，就回到你原来的版本和升级前的备份。"
+  },
+  "faq.items.backups.q": {
+    "source": "b2777101ac0e",
+    "text": "备份如何处理？"
+  },
+  "faq.items.backups.a": {
+    "source": "17137d1d1a24",
+    "text": "One 每天在管理员于 Admin 中设定的时间自动备份，按你选择的数量保留备份，并显示每次运行的历史。每份备份都包含数据库和文件。备份保留在服务器上；用你自己的工具把它们复制到另一台机器。"
+  },
+  "faq.items.sso.q": {
+    "source": "1263b3a582d9",
+    "text": "能用我们自己的单点登录吗？"
+  },
+  "faq.items.sso.a": {
+    "source": "6085b73ddaad",
+    "text": "能，通过任何 OIDC 或 SAML 2.0 提供方，例如 Keycloak、Okta 或 Microsoft Entra ID。登录从 One 发起；暂不支持由 IdP 发起的登录、加密断言和单点登出。也可以使用邮箱和密码登录，并可选 MFA。"
+  },
+  "faq.items.models.q": {
+    "source": "6f420d9ddfd1",
+    "text": "可以使用哪些 AI 模型？"
+  },
+  "faq.items.models.a": {
+    "source": "1f98cc7b40da",
+    "text": "为托管模型使用你自己的密钥，或让 One 指向你内网中的私有端点。Agent 只在提问者本人能打开的文件中工作，并写入由人来合并的草稿。"
+  },
+  "faq.items.openSource.q": {
+    "source": "43ce85e2292b",
+    "text": "Kition One 开源吗？"
+  },
+  "faq.items.openSource.a": {
+    "source": "48b57db6d60b",
+    "text": "不开源。{claim} 它所基于的部分是开源的：16 个 Kition kit 和 Kition SDK 采用 Apache-2.0 许可并托管在 GitHub 上，Kition Desktop 也是如此。"
+  },
+  "faq.items.moveIn.q": {
+    "source": "178a39cadd86",
+    "text": "可以从其他工具迁移过来吗？"
+  },
+  "faq.items.moveIn.a": {
+    "source": "65289551d9af",
+    "text": "Word、Excel、PowerPoint、PDF、Photoshop 和其他受支持的文件原样迁入：上传文件夹，即可原生打开。来自 Notion 或 Confluence 的页面以导出的 Markdown 或 Word 文件迁入。"
+  },
+  "newsletter.label": {
+    "source": "f84ca2e7716b",
+    "text": "订阅通讯"
+  },
+  "newsletter.text": {
+    "source": "f8f77e72378e",
+    "text": "Kition One 开放下载时发一封邮件，之后只在有重大版本时偶尔发送。绝不发送垃圾邮件。"
+  },
+  "close.title": {
+    "source": "849df91db382",
+    "text": "拥有你团队自己的工作区"
+  },
+  "close.text": {
+    "source": "d7b5ee4b4cbb",
+    "text": "装在你现有的服务器上，邀请你的团队，让每个文件都在你看得见的地方。20 到 200 人的团队还可以<a1>加入设计合作伙伴计划</a1>。"
+  }
+}

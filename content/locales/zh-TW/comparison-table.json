@@ -1,0 +1,22 @@
+{
+  "feature": {
+    "source": "3d377ae910dc",
+    "text": "功能"
+  },
+  "yes": {
+    "source": "85a39ab345d6",
+    "text": "有"
+  },
+  "no": {
+    "source": "1ea442a134b2",
+    "text": "否"
+  },
+  "partial": {
+    "source": "a4d50fb85403",
+    "text": "部分"
+  },
+  "asOf": {
+    "source": "cf9190d4b140",
+    "text": "截至 {asOf}，根據公開頁面："
+  }
+}

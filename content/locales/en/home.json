@@ -1,0 +1,352 @@
+{
+  "seo": {
+    "title": "Kition — The open pro suite for AI: {kits} kits, free desktop app",
+    "description": "{kits} professional editors, one for each kind of file. You, your AI agent and your code work on the same file, with the same commands. Free for macOS, Windows and Linux.",
+    "kitList": "Kition kits"
+  },
+  "hero": {
+    "withLead": "with ",
+    "withAi": "AI.",
+    "kit": "{kit} kit",
+    "tag": "The open pro suite for AI.",
+    "lede": "{kits} professional editors, one for each kind of file. You, your AI agent and your code work on the same file, with the same engine and the same commands. <claim/>",
+    "seeKits": "See the {kits} kits",
+    "agentLabel": "For Claude Code, Codex and Cursor",
+    "agentNote": "For Codex or Cursor, put codex or cursor in place of claude.",
+    "kitsList": "The {kits} Kition kits",
+    "beat": "{kits} kits · one beat"
+  },
+  "doors": {
+    "title": "Three ways in",
+    "desktopWho": "For you",
+    "desktopLine": "The free desktop app: 16 pro kits your AI can drive.",
+    "oneWho": "For teams",
+    "oneLine": "A team workspace you host yourself. Free for up to 10 concurrent connections.",
+    "oneCta": "See Kition One",
+    "devWho": "For developers",
+    "devLine": "Open source, for 16 pro file types. Embed an editor or a read-only viewer, script, or run headless.",
+    "devCta": "npm i · see the docs"
+  },
+  "tape": {
+    "stats": [
+      "{kits} kits",
+      "1 protocol",
+      "0 accounts",
+      "Free desktop",
+      "Open SDK"
+    ],
+    "agent": [
+      "Retouch photo",
+      "Animate logo",
+      "Cut and title",
+      "Verify",
+      "Save"
+    ]
+  },
+  "users": {
+    "label": "(01) One kit, three users",
+    "title": "One kit. <em>Three users.</em>",
+    "lede": "A person in the editor, an AI agent and a program all change a file through the same engine, with the same commands. Whoever makes the edit, it is the same file.",
+    "cards": {
+      "you": {
+        "who": "You",
+        "title": "In the editor",
+        "body": "Menus, toolbars and shortcuts, as in any professional editor."
+      },
+      "agent": {
+        "who": "Your AI agent",
+        "title": "With the kit’s tools",
+        "body": "It reads the document, runs commands and checks the result, in Kition Desktop or in the agent you already use."
+      },
+      "code": {
+        "who": "Your code",
+        "title": "With the Kition SDK",
+        "body": "A script or your own product runs a command by its id, in a page or with no window."
+      }
+    },
+    "example": "One command, three ways: insert three rows in a spreadsheet."
+  },
+  "windows": {
+    "label": "Showcase · live",
+    "title": "Watch the kits <em>work.</em>",
+    "lede": "Every window is a real replay of the kit's own commands, not a video: cursors work on the document while the commands scroll by.",
+    "all": "Open the full Showcase →",
+    "frame": "Live replay: the {kit} kit building a document",
+    "more": "See all {kit} samples →"
+  },
+  "fan": {
+    "label": "(02) The kits",
+    "title": "{kits} pro tools.<br/><span>One</span> suite.",
+    "lede": "Each kit is a real professional editor with its own engine. Open one, or let your AI open five. Doc, Sheet, Slide and PDF open with a classic ribbon; Photo, Film and the other creative kits with menus.",
+    "dealt": "/ {kits} kits<br/>dealt",
+    "soon": "Soon"
+  },
+  "compact": {
+    "compact-kits": "Every kit, on your desktop. Free.",
+    "compact-agent": "Let your AI do real work. Locally.",
+    "compact-numbers": "No account. Free.",
+    "compact-sdk": "Try the kits before you embed them.",
+    "compact-khp": "Every kit speaks KHP. Get them all.",
+    "compact-pricing": "The desktop app is free.",
+    "fallback": "Free desktop app for macOS, Windows and Linux.",
+    "labels": {
+      "compact-kits": "kits",
+      "compact-agent": "agent",
+      "compact-numbers": "numbers",
+      "compact-sdk": "sdk",
+      "compact-khp": "khp",
+      "compact-pricing": "pricing"
+    },
+    "otherLabel": "Download for {os}",
+    "or": "or <os/>"
+  },
+  "agent": {
+    "label": "(03) AI talks to Kition",
+    "title": "You ask.<br/>It <em>does</em> the work.",
+    "lede": "Follow a sample request from retouching a product photo to exporting a short launch video.",
+    "chat": "Example agent conversation",
+    "bar": "scripted demo · kition",
+    "you": "You",
+    "agent": "Agent",
+    "prompt": "Retouch the product photo and turn it into a 6-second launch animation with the logo.",
+    "steps": "Agent steps",
+    "stepNames": [
+      "Retouch photo",
+      "Animate logo",
+      "Cut and title",
+      "Verify",
+      "Export MP4"
+    ],
+    "done": "Done.",
+    "output": "Example output",
+    "worksWith": "Works with → Claude Code · Codex · Cursor · local MCP clients"
+  },
+  "modes": {
+    "label": "You decide",
+    "title": "Your file. <em>Your call.</em>",
+    "lede": "Let your agent edit directly, or in a draft that only you can merge.",
+    "cards": [
+      {
+        "title": "Edit directly",
+        "body": "The agent changes the document you have open, and you see each edit as it lands."
+      },
+      {
+        "title": "Draft first",
+        "body": "The agent works in a draft and the document stays as it is. Compare the two, then merge or discard the draft."
+      },
+      {
+        "title": "Separate undo",
+        "body": "Your undo takes back your edits; the agent’s takes back its own. After each turn you can compare what changed, or undo the turn."
+      }
+    ]
+  },
+  "headless": {
+    "label": "(04) Headless",
+    "title": "The same editor, <em>with no window.</em>",
+    "cli": "The <code>kition</code> command line pulls kits and runs them, as Docker pulls and runs images: <code>kition kit install</code> fetches a kit from the kit index, and <code>kition serve</code>, <code>mcp</code> or <code>gateway</code> runs it on a folder, for a program in any language, an agent or a browser.",
+    "more": "Headless on the developer site",
+    "cliMore": "The kition command line",
+    "scriptExample": "Headless script example",
+    "cliExample": "kition command line example"
+  },
+  "inAgent": {
+    "label": "(05) In your agent",
+    "title": "Put it in the agent <em>you already use.</em>",
+    "lede": "Install the kition command once with npm install -g @kition/cli, then add it to your agent. DeepSeek Harness takes a plugin that brings its own.",
+    "lines": {
+      "claude": "Run it in your project folder.",
+      "codex": "Codex keeps the server for your user, in ~/.codex/config.toml.",
+      "cursor": "Run it in your project folder: it adds the server to .cursor/mcp.json.",
+      "dsh": "Its plugin, @kition/dsh-kits, opens the kits’ editors in its sidebar, shows its agents’ edits live, and reviews their drafts after each turn.",
+      "any": "A stdio server on one workspace folder: register this command with your client."
+    },
+    "anyName": "Any MCP client",
+    "foot": "One server, <span>every kit.</span>",
+    "setup": "Agent setup",
+    "command": "The kition command"
+  },
+  "numbers": {
+    "label": "(06) The whole pitch",
+    "title": "Two numbers.",
+    "kits": "kits",
+    "kitsNote": "Animation, film, photo, slides, vector, 3D, sheets, docs and more",
+    "tools": "toolset"
+  },
+  "why": {
+    "label": "Why it works",
+    "title": "Why agents work well <em>with Kition.</em>",
+    "points": {
+      "D87": "It reads the document",
+      "D88": "Every call is checked first",
+      "D89": "A failed run is undone",
+      "D90": "The kit checks the result"
+    },
+    "more": "Read the principles"
+  },
+  "learned": {
+    "label": "(07) Built to be learned",
+    "title": "Built for models <em>to learn.</em>",
+    "lede": "A model uses a tool well when it already knows it. So the kits are open, and their commands follow one standard.",
+    "naming": "Shared actions have the same names. edit.undo and edit.redo are in all {kits} kits, edit.copy and edit.paste in {copies}.",
+    "points": {
+      "D68": {
+        "title": "One naming standard",
+        "more": "How commands are named"
+      },
+      "D69": {
+        "title": "The whole catalog is public",
+        "more": "Command reference"
+      },
+      "D70": {
+        "title": "Samples are command lists",
+        "more": "See the samples"
+      },
+      "D83": {
+        "title": "Skills included",
+        "more": "Agent skills"
+      },
+      "D40": {
+        "title": "Open source",
+        "more": "KitionAI on GitHub"
+      }
+    },
+    "blueprint": "Read the blueprint"
+  },
+  "sdk": {
+    "label": "(08) Kition SDK",
+    "title": "Any product can use <em>Kition’s kits.</em>",
+    "big": "Drop a pro editor into your app with one call.",
+    "points": [
+      "Each kit is a self-contained package: editor + WebAssembly engine.",
+      "KitionEmbed.mount fills your element with the editor in a sandboxed frame, so it never fights your app.",
+      "Your page keeps the file in its own storage. The editor reads it and writes it back on save."
+    ],
+    "example": "Code example"
+  },
+  "khp": {
+    "label": "(09) How Kition is built",
+    "title": "Three layers. <em>One open protocol.</em>",
+    "lede": "KHP, the Kit Harness Protocol, is the open protocol for AI to use professional software. The two layers under it say what an agent can change, and how the document is stored.",
+    "layers": {
+      "KHP": "How an agent talks to a kit: the same tools, checks and drafts on every kit.",
+      "KCA": "What it can read and change: each kit’s objects and commands, with one name for each thing.",
+      "KDM": "How the document is stored: objects, changes, undo and drafts."
+    },
+    "foot": "Every kit is an <span>MCP server</span> that follows KHP.",
+    "more": "See the three layers"
+  },
+  "finale": {
+    "label": "(10) Desktop",
+    "pre": "Kition Desktop: free for macOS, Windows and Linux.",
+    "lead": "Download",
+    "word": "free.",
+    "leadBefore": "Out in",
+    "wordBefore": "December.",
+    "points": [
+      "Edit local files.",
+      "No account needed to start.",
+      "macOS, Windows and Linux."
+    ],
+    "other": "Download for <os/>"
+  },
+  "newsletter": "Newsletter",
+  "pricing": {
+    "label": "(11) Pricing",
+    "title": "Free where it <em>counts.</em>",
+    "cards": [
+      {
+        "label": "Desktop",
+        "big": "Free",
+        "title": "Kition Desktop.",
+        "body": "Free desktop app for macOS, Windows and Linux."
+      },
+      {
+        "label": "Hosted AI",
+        "big": "From ${rent}",
+        "title": "Compute by the month.",
+        "body": "We run the models and you rent the compute. Or bring your own model key and pay us nothing."
+      },
+      {
+        "label": "Teams",
+        "big": "{free} free",
+        "title": "Kition One.",
+        "body": "Edit together on your own server, free to start. See every price →"
+      }
+    ]
+  },
+  "universe": {
+    "label": "(12) Family · Kition Universe",
+    "title": "Explore the Kition <em>Universe.</em>",
+    "lede": "Kition Universe is the map of everything Kition: a 3D star map of the Kition kits, around one protocol.",
+    "enter": "Enter the Universe",
+    "stage": "Explore the Kition Universe"
+  },
+  "explore": {
+    "label": "(13) Explore",
+    "title": "Explore <em>Kition.</em>",
+    "lede": "Animation, images and design, plus the docs and tables behind them: Skills, examples, guides and comparisons.",
+    "hubs": {
+      "use-cases": {
+        "title": "Use cases",
+        "body": "Animation, video, photo, vector, layout and slide work, then research, document review and reporting."
+      },
+      "skills": {
+        "title": "Skills",
+        "body": "Templates your AI runs with the kits: free table starters and whiteboards."
+      },
+      "features": {
+        "title": "Features",
+        "body": "The full list: the kits, the agent, agents on your computer, your own model and MCP."
+      },
+      "compare": {
+        "title": "Compare",
+        "body": "Kition next to Notion, Obsidian, Cursor, ChatGPT and other tools."
+      },
+      "blueprint": {
+        "title": "Blueprint",
+        "body": "How Kition is designed: the principles, the architecture, the data model, commands and collaboration."
+      },
+      "docs": {
+        "title": "Docs",
+        "body": "Guides for AI document editing, AI tables, layouts and design exports."
+      }
+    }
+  },
+  "faq": {
+    "label": "(14) FAQ",
+    "title": "Questions",
+    "items": [
+      {
+        "q": "Is Kition free?",
+        "a": "Yes. The desktop app, all sixteen kits and the Kition SDK are free. You pay only for hosted AI, if you use it, and for Kition One beyond {free} concurrent connections."
+      },
+      {
+        "q": "Which platforms does Kition run on?",
+        "a": "macOS, Windows and Linux (an AppImage; Linux builds are experimental). You can edit files locally without an account. When you use remote AI, requests may include file content."
+      },
+      {
+        "q": "Can my product use Kition kits?",
+        "a": "Yes. Each kit is a self-contained package that any web product can embed with the Kition SDK — free, no key. Real-time co-editing is part of Kition One, free for up to {free} concurrent connections."
+      },
+      {
+        "q": "Can I review what the agent changes?",
+        "a": "Yes. Choose Draft first and the agent works in a draft while your file stays as it is. Compare the two, then merge or discard the draft. Only you can merge it."
+      },
+      {
+        "q": "Can I use the kits from Claude Code, Codex or Cursor?",
+        "a": "Yes. Install the kition command (npm install -g @kition/cli) and run kition agent add claude, codex or cursor: your agent gets the same sixteen kits without the app. Kition Desktop also works with agents already on your computer: Codex, Claude Code, Gemini and Grok."
+      },
+      {
+        "q": "Does Kition collect usage data?",
+        "a": "No. Kition Desktop collects and sends no usage analytics, and there is no setting that turns them on."
+      },
+      {
+        "q": "What is the Kit Harness Protocol?",
+        "a": "KHP is the open protocol for AI to use professional software: observe, act, execute, verify and recover. Every Kition kit is an MCP server that follows it."
+      }
+    ]
+  },
+  "sticky": {
+    "title": "Kition · the open pro suite for AI"
+  }
+}

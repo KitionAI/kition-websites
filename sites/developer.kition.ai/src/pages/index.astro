@@ -1,0 +1,22 @@
+---
+// The home page: its static sections (components/pages/Home.tsx) and, in their slots, the parts that
+// run in the browser. The hero's stage (the agent replay, and the live editors one click away) is
+// above the fold: it loads at once. The path tabs load when they scroll into view, as does the
+// newsletter form.
+import DevLayout from '../layouts/DevLayout.astro'
+import { NewsletterForm } from '@kition-websites/ui/islands/NewsletterForm'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import Home, { NEWSLETTER_TEXT } from '../components/pages/Home'
+import { HeroStage } from '../components/islands/HeroStage'
+import { Paths } from '../components/islands/Paths'
+
+const route = { pathname: '/' }
+---
+<DevLayout seo={pageSeo(Home, route)}>
+  <Routed page={Home} route={route}>
+    <HeroStage slot="stage" client:load />
+    <Paths slot="paths" client:visible />
+    <NewsletterForm slot="newsletter" client:visible placement="dev-home" anchor text={NEWSLETTER_TEXT} />
+  </Routed>
+</DevLayout>

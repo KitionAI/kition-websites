@@ -1,0 +1,20 @@
+---
+import type { GetStaticPaths } from 'astro'
+import Kit from '../../../components/showcase/pages/Kit.astro'
+import ShowcaseLayout from '../../../layouts/ShowcaseLayout.astro'
+import { showcase } from '../../../lib/showcase/showcase'
+import { kitDescription, kitLd, kitTitle } from '../../../lib/showcase/text.mjs'
+
+export const getStaticPaths = (async () => (await showcase()).kits.map((k) => ({ params: { kit: k.id } }))) satisfies GetStaticPaths
+
+const data = await showcase()
+const kit = data.kitById[Astro.params.kit]
+const { u } = data
+const url = u.abs(kit.path)
+const homeUrl = u.abs(u.home)
+const head = { title: kitTitle(kit), description: kitDescription(kit) }
+const jsonLd = kitLd({ url, ...head, homeUrl, crumbs: [['Showcase', homeUrl], [kit.title, url]], samples: kit.own.map((s) => ({ title: s.title, url: u.abs(s.path) })) })
+---
+<ShowcaseLayout seo={{ ...head, canonical: url, image: kit.og, jsonLd }} page="kit" stage={kit.reel.some((h: { replay: string | null }) => h.replay)}>
+  <Kit data={data} kit={kit} />
+</ShowcaseLayout>

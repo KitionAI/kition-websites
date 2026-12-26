@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "Tự triển khai Kition One — yêu cầu, cài đặt và vận hành"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "Chạy Kition One trên máy chủ Linux của bạn: yêu cầu, cài đặt bằng Docker Compose hoặc script cài đặt, kiến trúc, sao lưu và cấu hình cho 20, 50 và 200 người."
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "Chạy Kition One trên máy chủ Linux của bạn: yêu cầu, cài đặt bằng Docker Compose, kiến trúc, sao lưu và cấu hình cho 20, 50 và 200 người."
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "Tự triển khai"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One · Tự triển khai"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "Chạy trên máy chủ của bạn"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "Một máy chủ Linux có Docker là đủ cho hầu hết các nhóm; MySQL chạy cạnh One trong cùng tệp Compose."
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "Yêu cầu"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "Mức tối thiểu cho nhóm tối đa 20 người. One chạy trong container; bạn không cần Node, Rust hay SDK nào trên máy chủ."
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "Yêu cầu máy chủ"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 hoặc ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "Máy chủ"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "Linux có Docker và Docker Compose 2.29 trở lên; không cần cài gì khác"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "Từ 4 nhân trở lên, {arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "Bộ nhớ"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "Từ 8 GB trở lên"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "Ổ đĩa"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "50 GB cho hệ thống, cộng thêm dung lượng cho tệp và bản sao lưu của bạn"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "Cơ sở dữ liệu"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0: tệp Compose tự chạy, hoặc dùng MySQL của bạn qua TLS có xác minh"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "Lưu trữ tệp"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "Ổ đĩa của máy chủ, hoặc một bucket tương thích S3 (AWS S3, MinIO, Ceph, Cloudflare R2)"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "Mạng"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "Hai tên miền (ứng dụng và các trình soạn thảo kit của nó) đặt sau proxy HTTPS của bạn, với chứng chỉ do bạn quản lý"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "Cài đặt"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "Trỏ hai tên miền về máy chủ"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "Một cho ứng dụng, một cho các trình soạn thảo kit, vốn chạy trên origin riêng."
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "Chạy cài đặt"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "Bằng Docker Compose, hoặc script cài đặt, script này tự ghi các thiết lập và khóa bí mật cho bạn."
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "Bằng Docker Compose."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "Mở <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "Tạo tổ chức và chủ sở hữu đầu tiên, rồi mời nhóm của bạn."
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "Các container image và script cài đặt chưa được phát hành; chúng sẽ có khi ra mắt."
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "Các container image chưa được phát hành; chúng sẽ có khi ra mắt."
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "Script cài đặt"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "Kiến trúc"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "Mọi thứ chạy bên trong mạng của bạn. Các trình soạn thảo kit tải từ tên miền riêng, nên trình soạn thảo của một tệp được cách ly khỏi phần còn lại của ứng dụng."
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "Kiến trúc: trình duyệt truy cập ứng dụng One và origin gói kit qua HTTPS. Trên máy chủ của bạn, ứng dụng One quản lý tài khoản, không gian, phân quyền và chỉnh sửa trực tiếp. Dữ liệu nằm trong MySQL và trên ổ đĩa hoặc kho lưu trữ đối tượng. Lệnh gọi AI chỉ đi tới endpoint mô hình do bạn chọn."
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "Người dùng"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "Máy chủ của bạn"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "Dữ liệu của bạn"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "Trình duyệt"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "mọi trình duyệt hiện đại"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "Nhà cung cấp danh tính của bạn"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC hoặc SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "Ứng dụng One"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "tài khoản · không gian · kiểm toán · chỉnh sửa trực tiếp"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "Origin gói kit"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "trình soạn thảo, origin riêng"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "siêu dữ liệu · kiểm toán"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "Ổ đĩa hoặc kho lưu trữ đối tượng"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "nội dung tệp · phiên bản"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "Endpoint mô hình"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "tùy chọn · do bạn chọn"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "Vận hành"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "Sao lưu"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "Đặt giờ sao lưu hằng ngày và số bản cần giữ trong Admin. One tự sao lưu và giữ lịch sử của mọi lần chạy; hãy sao chép bản sao lưu ra khỏi máy chủ bằng công cụ của bạn."
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "Nâng cấp và quay lui"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "Script cài đặt sao lưu trước, rồi chuyển sang image mới. Nếu phiên bản mới không ổn định trong vòng mười phút, phiên bản trước và bản sao lưu trước khi nâng cấp sẽ được khôi phục."
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "Kiểm tra tình trạng"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "Trỏ hệ thống giám sát của bạn tới endpoint trạng thái, hoặc xem trên trang Operations."
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "Tệp chẩn đoán"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "Một cú nhấp tải về tệp chẩn đoán chứa phiên bản và các quan sát về tình trạng, không có nội dung tệp. Quản trị viên của bạn quyết định có gửi hay không."
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "Sao lưu theo lịch trong Admin: giờ hằng ngày theo UTC, số bản sao lưu cần giữ và nút Back up now; lịch sử đã ghi nằm bên dưới."
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "Cấu hình"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "Điểm khởi đầu theo quy mô nhóm"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "Nhóm"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "Bộ nhớ"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "Ổ đĩa"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "Cơ sở dữ liệu"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} người"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "MySQL trên cùng máy chủ"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "Cùng máy chủ, hoặc MySQL riêng"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "MySQL riêng, có bản sao lưu riêng"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "Dung lượng ổ đĩa phụ thuộc nhiều nhất vào tệp của bạn: tệp thiết kế, video và CAD có kích thước lớn, các phiên bản và bản sao lưu còn làm tăng thêm. Theo dõi hạn mức dung lượng trên bảng điều khiển quản trị và mở rộng lưu trữ trước khi đầy."
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "Lên kế hoạch cài đặt cùng chúng tôi"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "Cho chúng tôi biết về môi trường của bạn, chúng tôi sẽ giúp bạn lên kế hoạch cài đặt."
+  }
+}

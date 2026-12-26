@@ -1,0 +1,34 @@
+---
+/**
+ * The language banner (docs/i18n.md, lib/language-banner.ts): hidden in the HTML, the same for every
+ * visitor; the browser shows it when the visitor's language is another one this page exists in. It
+ * lies over the top of the page, under the sticky header, so nothing moves when it appears. The
+ * offers carry each language's own words; a page in one language has none, and no script.
+ */
+import { languageOffers } from '../lib/language-links'
+
+interface Props {
+  lang: string
+  alternates?: Array<{ hrefLang: string; href: string }>
+}
+const { lang, alternates } = Astro.props
+const offers = languageOffers(lang, alternates)
+const json = JSON.stringify(offers).replace(/</g, '\\u003c')
+---
+{Object.keys(offers).length > 0 && (
+  <>
+    <div class="lang-offer" role="region" aria-live="polite" data-lang-offer hidden>
+      <div class="container-content lang-offer-in">
+        <p><span data-lang-offer-text></span> <a data-lang-offer-link class="lang-offer-link" href="/"></a></p>
+        <button type="button" class="lang-offer-close" data-lang-offer-close aria-label="Close">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+        </button>
+      </div>
+    </div>
+    <script type="application/json" data-lang-offers set:html={json} />
+    <script>
+      import { initLanguageBanner } from '../lib/language-banner'
+      initLanguageBanner()
+    </script>
+  </>
+)}

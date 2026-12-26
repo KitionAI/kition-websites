@@ -1,0 +1,14 @@
+---
+// /agents in each language it is translated into (content/locales `agents-hub`); its setup pages are
+// in English and Simplified Chinese (pages/agents/[slug].astro, pages/zh-CN/agents/[slug].astro).
+import { localizedStaticPaths } from '@kition-websites/content/locales/pages'
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import CopyCommandScript from '@kition-websites/ui/chrome/CopyCommandScript.astro'
+import AiLayout from '../../../layouts/AiLayout.astro'
+import Agents from '../../../components/pages/Agents'
+
+export const getStaticPaths = () => localizedStaticPaths('ai', '/agents')
+---
+<RoutePage layout={AiLayout} page={Agents} route={{ pathname: `/${Astro.params.locale}/agents` }}>
+  <CopyCommandScript slot="scripts" />
+</RoutePage>

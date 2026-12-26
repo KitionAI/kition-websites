@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "Kition One のセルフホスト — 要件、インストール、運用"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "Kition One を自社の Linux サーバーで動かす：要件、Docker Compose またはインストールスクリプトによるインストール、アーキテクチャ、バックアップ、20 人・50 人・200 人向けのサイジング。"
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "Kition One を自社の Linux サーバーで動かす：要件、Docker Compose によるインストール、アーキテクチャ、バックアップ、20 人・50 人・200 人向けのサイジング。"
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "セルフホスト"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One・セルフホスト"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "自社のサーバーで動かす"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "ほとんどのチームには Docker の入った Linux サーバー 1 台で十分です。MySQL は同じ Compose ファイルで One と一緒に動きます。"
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "要件"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "20 人までのチームの最小構成です。One はコンテナで動くので、サーバーに Node、Rust、SDK は必要ありません。"
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "サーバーの要件"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 または ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "サーバー"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "Docker と Docker Compose 2.29 以降の入った Linux。他にインストールするものはありません"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "4 コア以上、{arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "メモリー"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "8 GB 以上"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "ディスク"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "システム用に 50 GB、加えてファイルとバックアップの容量"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "データベース"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0：Compose ファイルで起動するか、証明書を検証する TLS 接続で既存の MySQL を使用"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "ファイルストレージ"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "サーバーのディスク、または S3 互換のバケット（AWS S3、MinIO、Ceph、Cloudflare R2）"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "ネットワーク"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "HTTPS プロキシの背後に 2 つのホスト名（アプリとその kit エディター）。証明書はご自身で管理"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "インストール"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "2 つのホスト名をサーバーに向ける"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "1 つはアプリ用、もう 1 つは独自のオリジンで動く kit エディター用です。"
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "インストールを実行"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "Docker Compose で、または設定とシークレットを書き出してくれるインストールスクリプトで。"
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "Docker Compose で。"
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "<code>/setup</code> を開く"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "組織と最初のオーナーを作成し、チームを招待します。"
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "コンテナイメージとインストールスクリプトはまだ公開されていません。ローンチ時に公開します。"
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "コンテナイメージはまだ公開されていません。ローンチ時に公開します。"
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "インストールスクリプト"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "アーキテクチャ"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "すべてがあなたのネットワーク内で動きます。kit エディターは独自のホスト名から読み込まれるので、ファイルのエディターはアプリの他の部分から隔離されます。"
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "アーキテクチャ：ブラウザーは HTTPS で One アプリと kit パッケージのオリジンにアクセスします。あなたのサーバーでは、One アプリがアカウント、スペース、権限、ライブ編集を担います。データは MySQL と、ディスクまたはオブジェクトストレージに置かれます。AI の呼び出しは、あなたが選んだモデルのエンドポイントにだけ送られます。"
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "人"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "あなたのサーバー"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "あなたのデータ"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "ブラウザー"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "任意のモダンブラウザー"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "あなたの ID プロバイダー"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC または SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "One アプリ"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "アカウント・スペース・監査・ライブ編集"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "kit パッケージのオリジン"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "エディター、別オリジン"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "メタデータ・監査"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "ディスクまたはオブジェクトストレージ"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "ファイルの内容・バージョン"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "モデルのエンドポイント"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "任意・お好みで"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "運用"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "バックアップ"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "毎日の時刻と保持する数を Admin で設定します。One は自動でバックアップし、すべての実行の履歴を残します。バックアップのサーバー外への複製はご自身のツールで。"
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "アップグレードとロールバック"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "インストールスクリプトがバックアップを取り、それから新しいイメージに移ります。10 分以内に正常にならなければ、以前のバージョンとアップグレード前のバックアップが戻ります。"
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "ヘルスチェック"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "監視をステータスエンドポイントに向けるか、Operations ページで確認します。"
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "サポートバンドル"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "ワンクリックで、バージョンとヘルスの観測結果を含み、ファイルの内容を含まない診断ファイルをダウンロードできます。送るかどうかは管理者が決めます。"
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "Admin の定期バックアップ：UTC での毎日の時刻、保持するバックアップの数、Back up now。その下に記録された履歴が続きます。"
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "サイジング"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "チームの規模ごとの目安"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "チーム"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "メモリー"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "ディスク"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "データベース"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} 人"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "同じホストの MySQL"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "同じホスト、または別の MySQL"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "独自のバックアップを持つ別の MySQL"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "ディスクは何よりファイル次第です。デザイン、動画、CAD のファイルは大きく、バージョンとバックアップがさらに容量を使います。管理コンソールでスペースごとの容量上限を確認し、いっぱいになる前にストレージを増やしてください。"
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "インストールの計画を一緒に"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "環境についてお聞かせください。インストールの計画をお手伝いします。"
+  }
+}

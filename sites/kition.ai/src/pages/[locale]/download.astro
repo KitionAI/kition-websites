@@ -1,0 +1,9 @@
+---
+import { localizedStaticPaths } from '@kition-websites/content/locales/pages'
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../layouts/AiLayout.astro'
+import Download from '../../components/pages/Download'
+
+export const getStaticPaths = () => localizedStaticPaths('ai', '/download')
+---
+<RoutePage layout={AiLayout} page={Download} route={{ pathname: `/${Astro.params.locale}/download` }} />

@@ -1,0 +1,22 @@
+{
+  "feature": {
+    "source": "3d377ae910dc",
+    "text": "Функция"
+  },
+  "yes": {
+    "source": "85a39ab345d6",
+    "text": "Да"
+  },
+  "no": {
+    "source": "1ea442a134b2",
+    "text": "Нет"
+  },
+  "partial": {
+    "source": "a4d50fb85403",
+    "text": "Частично"
+  },
+  "asOf": {
+    "source": "cf9190d4b140",
+    "text": "По состоянию на {asOf}, по общедоступным страницам:"
+  }
+}

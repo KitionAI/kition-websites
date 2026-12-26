@@ -1,0 +1,124 @@
+{
+  "seo": {
+    "title": "Pricing — Free desktop app, compute by the month",
+    "description": "Kition Desktop is free. Hosted AI runs on compute you rent by the month, from ${rent} for {rentCredits} credits. Or use your own model key."
+  },
+  "header": {
+    "title": "The desktop app is free. Rent compute when you need it.",
+    "subtitle": "Every kit runs in Kition Desktop, which is free. For hosted AI, you rent compute by the month."
+  },
+  "overview": {
+    "title": "What do you want to do?",
+    "caption": "Every Kition product, who it is for and what it costs",
+    "headers": ["You want to", "Use", "Price"],
+    "rows": {
+      "desktop": { "want": "Edit files on your computer, with or without AI", "use": "Kition Desktop", "price": "Free" },
+      "agent": { "want": "Give Claude Code, Codex or Cursor the kits", "use": "The kition command", "price": "Free" },
+      "cloud": { "want": "Run the agent on our models, with no key of your own", "use": "Kition Cloud credits", "price": "From ${rent} a month" },
+      "one": { "want": "Edit together as a team, on your own server", "use": "Kition One, in early access", "price": "Free for up to {free} concurrent connections, then {connection} a year for each one more" },
+      "sdk": { "want": "Put the editors in your own product", "use": "Kition SDK", "price": "Free, no key" }
+    }
+  },
+  "desktop": {
+    "lede": "The complete desktop app with every kit. Free, with no paid feature tiers.",
+    "price": "Free",
+    "note": "Free forever",
+    "cta": "Download",
+    "features": [
+      "Every kit in the desktop app, for macOS, Windows and Linux",
+      "Edit files locally on your device",
+      "Use your own model key. Provider charges may apply.",
+      "No paid feature tiers: the software is free"
+    ]
+  },
+  "hosted": {
+    "title": "Hosted AI",
+    "lede": "We run the models, on Kition Cloud. You rent the compute by the month, in credits.",
+    "price": "From ${rent}",
+    "note": "a month, for {rentCredits} credits",
+    "cta": "Choose a rental",
+    "features": [
+      "A set number of credits every month, at the lowest price per credit",
+      "No provider key or model setup",
+      "Charged by the model, the size of the request and the images it makes",
+      "Need more in a month? Top up with a credit pack"
+    ],
+    "usage": "Your account shows what each request used."
+  },
+  "rent": {
+    "title": "Rent compute by the month",
+    "lede": "A set number of credits each month, at a set price. Cancel anytime.",
+    "interval": "Billing interval",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "save": "Save 2 months",
+    "bundle": "Rent compute: {credits} credits a month",
+    "annualNote": "${perMonth}/mo billed annually — save 2 months",
+    "monthlyNote": "or ${annual}/year (save 2 months)",
+    "cta": "Rent compute",
+    "ctaLabel": "Rent compute: {credits} credits a month"
+  },
+  "topUp": {
+    "title": "Need more in a month? Top up.",
+    "lede": "A credit pack is a one-time payment. Its credits never expire, and your monthly credits are used first.",
+    "packs": "{packs} credits",
+    "cta": "Buy a credit pack"
+  },
+  "foot": "Bring your own model key · Cancel anytime · Secure checkout through Stripe",
+  "choose": {
+    "title": "Three ways to use AI",
+    "lede": "The app works without AI. When you want an agent, pick one of these. You can switch whenever you like.",
+    "caption": "Ways to use AI in Kition Desktop, and what each one costs",
+    "headers": ["Option", "What you pay", "What you need"],
+    "rows": [
+      ["Kition Cloud", "Compute by the month, and a credit pack when you need more", "A Kition account"],
+      ["Your own provider key", "Your provider’s rates, and nothing to Kition", "A key from OpenAI, Anthropic, DeepSeek, Kimi or a compatible service"],
+      ["An agent on your computer", "What you already pay for it, and nothing to Kition", "Codex, Claude Code, Gemini or Grok, installed and signed in"]
+    ],
+    "providerSetup": "Model provider setup",
+    "billing": "Your credits and usage"
+  },
+  "faqTitle": "Frequently asked questions",
+  "faq": [
+    {
+      "q": "Is the desktop app really free?",
+      "a": "Yes. Kition Desktop and every kit in it are free, with no paid feature tiers. We charge for hosted AI, if you use it. With your own key, you pay your provider and not us."
+    },
+    {
+      "q": "What is a credit?",
+      "a": "It is the unit Kition Cloud charges in. A rental gives you a set number every month. How many a request uses depends on the model and the size of the request, so a credit is not a fixed number of chats or images."
+    },
+    {
+      "q": "What happens when I run out?",
+      "a": "Nothing breaks in the desktop app. Top up with a credit pack, or wait for the next month of your rental. You can also switch AI to your own key."
+    },
+    {
+      "q": "Do I need to rent compute monthly?",
+      "a": "No. The app works without hosted AI, and you can use your own key. You can also buy a credit pack on its own: ${pack} for {packCredits} credits. Renting costs less per credit."
+    },
+    {
+      "q": "Do unused credits carry over?",
+      "a": "Monthly credits do not: each month starts with the full number again, with annual billing too. Credits from a pack never expire."
+    },
+    {
+      "q": "How do I cancel?",
+      "a": "On the Billing page of your account, at any time. The rental runs to the end of the period you paid for and is not renewed. Credits you bought stay yours."
+    },
+    {
+      "q": "Can I get a refund?",
+      "a": "Write to support@kition.ai with your receipt number and what went wrong. A person reads every request."
+    },
+    {
+      "q": "Do I need my own AI key?",
+      "a": "No. You can use Kition Cloud credits, your own key, or an agent already on your computer. AI requests can include content from your files, and they go to the service you choose."
+    },
+    {
+      "q": "What does a team pay?",
+      "a": "Kition One, the workspace you host yourself, is free for up to {free} concurrent connections, with every feature. Each one beyond that is {connection} a year. Accounts are unlimited. It is in early access: ask for it on one.kition.ai."
+    },
+    {
+      "q": "How is the Kition SDK priced?",
+      "a": "The Kition SDK is free and needs no key, in every form: developer.kition.ai/pricing."
+    }
+  ]
+}

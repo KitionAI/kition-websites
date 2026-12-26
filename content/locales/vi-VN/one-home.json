@@ -1,0 +1,410 @@
+{
+  "seo.title": {
+    "source": "5816ecd5ee5f",
+    "text": "Kition One — không gian làm việc nhóm của riêng bạn"
+  },
+  "seo.description": {
+    "source": "0ddb3c2c6d38",
+    "text": "{apps} trong một không gian làm việc trên máy chủ của bạn. Tài liệu, bảng tính, trang chiếu, bảng dữ liệu, bảng trắng và mười một loại tệp khác, mỗi loại mở trong trình soạn thảo riêng. Miễn phí cho tối đa 10 kết nối đồng thời."
+  },
+  "apps.withAi": {
+    "source": "9c1282a6079f",
+    "text": "Docs, Wiki, Inbox và AI"
+  },
+  "apps.withoutAi": {
+    "source": "e1eab0b680bc",
+    "text": "Docs, Wiki và Inbox"
+  },
+  "shots.hero": {
+    "source": "3ff6752f5fc0",
+    "text": "Trang chủ (Home) trong Kition One: nút New cho từng loại tệp, các tệp bạn mở gần đây và những lượt nhắc tên đang chờ bạn."
+  },
+  "shots.files": {
+    "source": "91ee9c7f8845",
+    "text": "Q3 launch plan.docx mở trong trình soạn thảo tài liệu, đang theo dõi Priya Raman: chỉ xem, có nút Edit và một bình luận trên một cụm từ."
+  },
+  "shots.control": {
+    "source": "f5079d69ee75",
+    "text": "Ai được mở một tệp: các quyền cấp trực tiếp kèm vai trò, công tắc ngừng kế thừa quyền, và quyền kế thừa từ cấp trên."
+  },
+  "shots.ai": {
+    "source": "e1200863197b",
+    "text": "Trợ lý AI đã chỉnh sửa Release notes 2.4.md trong một bản nháp; một người sẽ hợp nhất hoặc bỏ bản nháp đó."
+  },
+  "hero.title": {
+    "source": "387024102972",
+    "text": "Không gian làm việc nhóm<br/> của riêng bạn"
+  },
+  "hero.lede": {
+    "source": "c7cc479a1f59",
+    "text": "{apps} trong một không gian làm việc trên máy chủ của bạn. Docs chứa mọi tệp: tài liệu, bảng tính, trang chiếu, bảng dữ liệu, bảng trắng và mười một loại khác. Mỗi tệp mở trong trình soạn thảo riêng, nơi nhóm bạn cùng làm việc trên đó."
+  },
+  "hero.glance": {
+    "source": "46b396c85919",
+    "text": "Tóm tắt nhanh"
+  },
+  "hero.trust.O1": {
+    "source": "beafec79ffdd",
+    "text": "Tự triển khai"
+  },
+  "hero.trust.O2": {
+    "source": "40b931e82f5c",
+    "text": "Miễn phí cho tối đa 10 kết nối đồng thời"
+  },
+  "hero.trust.O3": {
+    "source": "ee4832c56c8d",
+    "text": "Không thu thập dữ liệu sử dụng"
+  },
+  "strip.label": {
+    "source": "b17981d5b26a",
+    "text": "Ứng dụng và loại tệp"
+  },
+  "files.title": {
+    "source": "d7ed5ff83c69",
+    "text": "Mọi tệp chuyên nghiệp, một không gian"
+  },
+  "files.label": {
+    "source": "abc7e9892806",
+    "text": "Tệp"
+  },
+  "files.body": {
+    "source": "10edaa610d63",
+    "text": "Tệp Photoshop không phải tệp đính kèm, và bảng tính không chỉ là bản xem trước. Mọi tệp nằm trong Docs, mỗi loại mở trong trình soạn thảo dành riêng cho nó, ở một tab trình duyệt riêng, và lưu lại đúng định dạng gốc; một số định dạng nhập vào, như Figma, Sketch, InDesign và tệp Excel cũ, mở ở chế độ chỉ đọc."
+  },
+  "files.kinds": {
+    "source": "122d143f8ea8",
+    "text": "16 loại tệp"
+  },
+  "files.more": {
+    "source": "8d28af20d34a",
+    "text": "Xem Docs"
+  },
+  "modules.title": {
+    "source": "654fccd6c7c0",
+    "text": "Mọi công cụ nhóm bạn cần để làm việc"
+  },
+  "modules.label": {
+    "source": "fd2bfafc6e57",
+    "text": "Ứng dụng và tệp"
+  },
+  "showcase.label": {
+    "source": "ec24eb1c0a5d",
+    "text": "Ứng dụng và loại tệp của Kition One"
+  },
+  "showcase.kind": {
+    "source": "a0cb60b0316c",
+    "text": "{name} · một loại tệp trong Docs"
+  },
+  "showcase.app": {
+    "source": "68a4aced8fbe",
+    "text": "{name} · một ứng dụng"
+  },
+  "showcase.more": {
+    "source": "30d0ff474f8b",
+    "text": "Tìm hiểu thêm về {name}"
+  },
+  "control.title": {
+    "source": "ade05b0f255c",
+    "text": "Máy chủ của bạn, quy tắc của bạn"
+  },
+  "control.label": {
+    "source": "32d7e8208247",
+    "text": "Kiểm soát"
+  },
+  "control.body": {
+    "source": "7ff406d1536c",
+    "text": "One chạy trên máy bạn kiểm soát. Đội IT của bạn quyết định ai được xem gì, lưu giữ nhật ký và nắm giữ các bản sao lưu."
+  },
+  "control.more": {
+    "source": "57f48ad28334",
+    "text": "Cách One bảo vệ dữ liệu"
+  },
+  "ai.title": {
+    "source": "5270719e1574",
+    "text": "AI soạn nháp, con người quyết định"
+  },
+  "ai.label": {
+    "source": "11fb682be0a0",
+    "text": "AI"
+  },
+  "ai.steps.ask.title": {
+    "source": "b8c209cdead6",
+    "text": "Yêu cầu"
+  },
+  "ai.steps.ask.text": {
+    "source": "c68e6b505201",
+    "text": "Mô tả thay đổi bằng lời thường, trong bất kỳ tệp nào."
+  },
+  "ai.steps.draft.title": {
+    "source": "8ef320e5fa4f",
+    "text": "Tác tử soạn nháp"
+  },
+  "ai.steps.draft.text": {
+    "source": "10c0d3b80722",
+    "text": "Nó chỉnh sửa một bản sao, không bao giờ đụng vào tệp nhóm bạn đang dùng."
+  },
+  "ai.steps.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "So sánh"
+  },
+  "ai.steps.compare.text": {
+    "source": "afc7035df9c8",
+    "text": "Đọc bản nháp cạnh tệp hiện tại, từng thay đổi một."
+  },
+  "ai.steps.merge.title": {
+    "source": "8851aaa7d08c",
+    "text": "Hợp nhất"
+  },
+  "ai.steps.merge.text": {
+    "source": "24afb6bdfdfc",
+    "text": "Giữ lại những gì bạn đồng ý. Quyết định cuối cùng luôn thuộc về con người."
+  },
+  "ai.more": {
+    "source": "97e82b16e432",
+    "text": "Xem AI trong One"
+  },
+  "install.title": {
+    "source": "9acd998e6626",
+    "text": "Sẵn sàng sau 10 phút"
+  },
+  "install.titleWithoutClaim": {
+    "source": "48ee99cc1d13",
+    "text": "Cài đặt trên máy chủ của bạn"
+  },
+  "install.label": {
+    "source": "569ca49f4aaf",
+    "text": "Cài đặt"
+  },
+  "install.body": {
+    "source": "6193a6bc8202",
+    "text": "Một máy chủ, một cơ sở dữ liệu, tên miền của riêng bạn."
+  },
+  "install.steps.run.title": {
+    "source": "958ca26c6a61",
+    "text": "Khởi chạy"
+  },
+  "install.steps.run.text": {
+    "source": "873c6323966c",
+    "text": "Điền bốn thiết lập và khởi động tệp Compose trên một máy chủ Linux có Docker."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "Mở <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "43167a01dd1f",
+    "text": "Tạo tổ chức và tài khoản quản trị đầu tiên."
+  },
+  "install.steps.invite.title": {
+    "source": "8caa939a8117",
+    "text": "Mời nhóm của bạn"
+  },
+  "install.steps.invite.text": {
+    "source": "8371c5c31ba4",
+    "text": "Từng người một, từ tệp CSV, hoặc qua nhà cung cấp danh tính của bạn."
+  },
+  "install.more": {
+    "source": "c6f11526cd8e",
+    "text": "Yêu cầu và cấu hình"
+  },
+  "install.imageAtLaunch": {
+    "source": "62630cba2343",
+    "text": "image có sẵn khi ra mắt"
+  },
+  "compare.title": {
+    "source": "5051fd48fded",
+    "text": "One so với các giải pháp khác"
+  },
+  "compare.label": {
+    "source": "e888155d8c7d",
+    "text": "So sánh"
+  },
+  "compare.caption": {
+    "source": "02991ff241e1",
+    "text": "Kition One bên cạnh các bộ công cụ mà nó thay thế"
+  },
+  "compare.ownServers": {
+    "source": "57116495875f",
+    "text": "Chạy trên máy chủ của bạn"
+  },
+  "compare.ownServersConfluenceGoogle": {
+    "source": "e21a06dec6d0",
+    "text": "Confluence Data Center: không nhận khách hàng mới từ 30 tháng 3 năm 2026; Google Workspace: không"
+  },
+  "compare.ownServersLark": {
+    "source": "eb502befdaf1",
+    "text": "Triển khai riêng qua bộ phận kinh doanh"
+  },
+  "compare.yearlyFor": {
+    "source": "1d2f1e148e7d",
+    "text": "Chi phí hằng năm cho {people} người"
+  },
+  "compare.asOf": {
+    "source": "f000833228c9",
+    "text": "Giá tại thời điểm {asOf}, thanh toán theo năm, USD trước thuế"
+  },
+  "compare.onlyInOne": {
+    "source": "4e3227a6c594",
+    "text": "Chỉ có trong One"
+  },
+  "kits.title": {
+    "source": "aec89e543b4a",
+    "text": "Xây dựng bằng Kition SDK"
+  },
+  "kits.label": {
+    "source": "1cd93608deb9",
+    "text": "Kit"
+  },
+  "kits.body": {
+    "source": "7a2762004f5d",
+    "text": "Mỗi trình soạn thảo trong One là một kit của Kition SDK, chính SDK mà bất kỳ nhà phát triển nào cũng có thể đưa vào sản phẩm của mình. One thêm lớp làm việc nhóm bên trên: tài khoản, không gian, phân quyền và sao lưu. Nếu One xây dựng được theo cách này, sản phẩm của bạn cũng vậy."
+  },
+  "kits.oss": {
+    "source": "a1e68721c862",
+    "text": "Mã nguồn mở trên GitHub"
+  },
+  "kits.sdkOnGithub": {
+    "source": "e47c85cfee64",
+    "text": "Kition SDK trên GitHub"
+  },
+  "kits.kitsOnDev": {
+    "source": "8bed10ce447a",
+    "text": "16 kit, trên developer.kition.ai"
+  },
+  "kits.desktopOnGithub": {
+    "source": "45d1b94c80af",
+    "text": "Kition Desktop trên GitHub"
+  },
+  "kits.stack": {
+    "source": "74d03f9ac6a8",
+    "text": "Kition One gồm 16 kit, cùng tính năng chỉnh sửa trực tiếp, tài khoản, không gian và phân quyền, tất cả chạy trong máy chủ riêng của One."
+  },
+  "kits.stackTop": {
+    "source": "649c8975bd40",
+    "text": "không gian làm việc của bạn, trên máy chủ của bạn"
+  },
+  "kits.kitsCell": {
+    "source": "cbbf341dad12",
+    "text": "16 kit"
+  },
+  "kits.kitsCellText": {
+    "source": "54b16fefd63f",
+    "text": "{kits} trình soạn thảo và engine tệp"
+  },
+  "kits.liveCell": {
+    "source": "3239900ccc9d",
+    "text": "Chỉnh sửa trực tiếp"
+  },
+  "kits.liveCellText": {
+    "source": "88ec79a3607e",
+    "text": "tích hợp trong máy chủ của One: thay đổi có thứ tự, khóa, trạng thái hiện diện"
+  },
+  "kits.serverCell": {
+    "source": "bfb26d09e174",
+    "text": "Máy chủ One"
+  },
+  "kits.serverCellText": {
+    "source": "dc0d078f72f8",
+    "text": "tài khoản, không gian, phân quyền, kiểm toán, sao lưu"
+  },
+  "pricing.title": {
+    "source": "a8be00a9eae2",
+    "text": "Giá đơn giản"
+  },
+  "pricing.more": {
+    "source": "30cb3432b13e",
+    "text": "Bảng giá đầy đủ"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "Câu hỏi"
+  },
+  "faq.items.data.q": {
+    "source": "4af1bcfba878",
+    "text": "Dữ liệu của chúng tôi nằm ở đâu?"
+  },
+  "faq.items.data.a": {
+    "source": "e40fdd67e8cb",
+    "text": "Trên máy chủ của bạn. Tệp, tài khoản và nhật ký kiểm toán được lưu trong cơ sở dữ liệu MySQL và trên ổ đĩa của bạn. Nếu bạn bật AI, các yêu cầu có thể chứa nội dung tệp và được gửi tới nhà cung cấp bạn cấu hình."
+  },
+  "faq.items.offline.q": {
+    "source": "7b32554b45b9",
+    "text": "Có hoạt động khi không có internet không?"
+  },
+  "faq.items.offline.a": {
+    "source": "5137c8364778",
+    "text": "Có. One chạy bên trong mạng của bạn, và giấy phép là một tệp có chữ ký được kiểm tra ngoại tuyến, nên không có máy chủ kích hoạt nào cần kết nối tới. Tính năng AI cần một endpoint mô hình do bạn chọn, endpoint này cũng có thể nằm trong mạng của bạn."
+  },
+  "faq.items.connections.q": {
+    "source": "e98dce8d3f0d",
+    "text": "Điều gì xảy ra khi chúng tôi vượt quá 10 kết nối đồng thời?"
+  },
+  "faq.items.connections.a": {
+    "source": "d3261eb056b3",
+    "text": "Bắt đầu với 10 tab chỉnh sửa và 10 tab chỉ đọc trực tiếp. Cứ mỗi 240 USD/năm, bạn có thêm một tab chỉnh sửa và 10 tab chỉ đọc trực tiếp. Khi đã hết chỗ chỉnh sửa, tab mới có thể theo dõi thay đổi trực tiếp và thử lại. Nếu chỗ đọc trực tiếp cũng đã hết, tab đó hiển thị phiên bản đã lưu gần nhất."
+  },
+  "faq.items.upgrades.q": {
+    "source": "8e64e24a2375",
+    "text": "Nâng cấp hoạt động thế nào?"
+  },
+  "faq.items.upgrades.a": {
+    "source": "79b312af0d34",
+    "text": "Một lệnh trong script cài đặt. Nó sao lưu trước, rồi chuyển sang image mới; nếu phiên bản mới không hoạt động bình thường trong vòng mười phút, nó quay về phiên bản bạn dùng trước đó cùng bản sao lưu trước khi nâng cấp."
+  },
+  "faq.items.backups.q": {
+    "source": "b2777101ac0e",
+    "text": "Sao lưu được xử lý thế nào?"
+  },
+  "faq.items.backups.a": {
+    "source": "17137d1d1a24",
+    "text": "One tự sao lưu mỗi ngày vào thời điểm quản trị viên đặt trong Admin, giữ số bản sao lưu bạn chọn và hiển thị lịch sử của mọi lần chạy. Mỗi bản sao lưu chứa cơ sở dữ liệu và các tệp. Bản sao lưu nằm trên máy chủ; hãy sao chép chúng sang máy khác bằng công cụ của bạn."
+  },
+  "faq.items.sso.q": {
+    "source": "1263b3a582d9",
+    "text": "Chúng tôi có dùng được hệ thống đăng nhập một lần (SSO) hiện có không?"
+  },
+  "faq.items.sso.a": {
+    "source": "6085b73ddaad",
+    "text": "Có, qua bất kỳ nhà cung cấp OIDC hoặc SAML 2.0 nào, như Keycloak, Okta hay Microsoft Entra ID. Đăng nhập bắt đầu từ One; đăng nhập khởi tạo từ IdP, assertion được mã hóa và đăng xuất một lần hiện chưa được hỗ trợ. Đăng nhập bằng email và mật khẩu, tùy chọn MFA, cũng dùng được."
+  },
+  "faq.items.models.q": {
+    "source": "6f420d9ddfd1",
+    "text": "Chúng tôi dùng được những mô hình AI nào?"
+  },
+  "faq.items.models.a": {
+    "source": "1f98cc7b40da",
+    "text": "Dùng khóa của riêng bạn cho một mô hình trên đám mây, hoặc trỏ One tới một endpoint riêng trong mạng của bạn. Tác tử chỉ làm việc trong những tệp mà người yêu cầu được phép mở, và viết bản nháp để một người hợp nhất."
+  },
+  "faq.items.openSource.q": {
+    "source": "43ce85e2292b",
+    "text": "Kition One có phải mã nguồn mở không?"
+  },
+  "faq.items.openSource.a": {
+    "source": "48b57db6d60b",
+    "text": "Không. {claim} Nền tảng của nó là mã nguồn mở: 16 kit của Kition và Kition SDK dùng giấy phép Apache-2.0 và có trên GitHub, Kition Desktop cũng vậy."
+  },
+  "faq.items.moveIn.q": {
+    "source": "178a39cadd86",
+    "text": "Chúng tôi có thể chuyển từ công cụ khác sang không?"
+  },
+  "faq.items.moveIn.a": {
+    "source": "65289551d9af",
+    "text": "Word, Excel, PowerPoint, PDF, Photoshop và các tệp được hỗ trợ khác chuyển sang nguyên trạng: tải các thư mục lên là mở được ngay. Trang từ Notion hoặc Confluence được chuyển sang dưới dạng tệp Markdown hoặc Word đã xuất."
+  },
+  "newsletter.label": {
+    "source": "f84ca2e7716b",
+    "text": "Bản tin"
+  },
+  "newsletter.text": {
+    "source": "f8f77e72378e",
+    "text": "Một email khi Kition One sẵn sàng để tải về, sau đó thỉnh thoảng là các bản phát hành lớn. Không spam."
+  },
+  "close.title": {
+    "source": "849df91db382",
+    "text": "Làm chủ không gian làm việc của nhóm bạn"
+  },
+  "close.text": {
+    "source": "d7b5ee4b4cbb",
+    "text": "Cài đặt trên máy chủ bạn đã có, mời nhóm của bạn và giữ mọi tệp ở nơi bạn nhìn thấy được. Các nhóm từ 20 đến 200 người cũng có thể <a1>tham gia chương trình đối tác phát triển sản phẩm</a1>."
+  }
+}

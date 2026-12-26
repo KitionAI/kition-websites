@@ -1,0 +1,410 @@
+{
+  "seo.title": {
+    "source": "5816ecd5ee5f",
+    "text": "Kition One — l’espace de travail d’équipe qui vous appartient"
+  },
+  "seo.description": {
+    "source": "0ddb3c2c6d38",
+    "text": "{apps} dans un seul espace de travail, sur vos propres serveurs. Documents, feuilles de calcul, présentations, tables, tableaux blancs et onze autres types de fichiers s’ouvrent chacun dans leur propre éditeur. Gratuit jusqu’à 10 connexions simultanées."
+  },
+  "apps.withAi": {
+    "source": "9c1282a6079f",
+    "text": "Docs, Wiki, Inbox et IA"
+  },
+  "apps.withoutAi": {
+    "source": "e1eab0b680bc",
+    "text": "Docs, Wiki et Inbox"
+  },
+  "shots.hero": {
+    "source": "3ff6752f5fc0",
+    "text": "L’accueil (Home) de Kition One : New pour chaque type de fichier, les derniers fichiers ouverts et les mentions qui vous attendent."
+  },
+  "shots.files": {
+    "source": "91ee9c7f8845",
+    "text": "Q3 launch plan.docx ouvert dans l’éditeur doc, qui suit en direct les modifications de Priya Raman : lecture seule, avec un bouton Edit et un commentaire sur une phrase."
+  },
+  "shots.control": {
+    "source": "f5079d69ee75",
+    "text": "Qui peut ouvrir un fichier : les accès directs et leurs rôles, un interrupteur pour ne plus hériter des accès, et les accès hérités du niveau supérieur."
+  },
+  "shots.ai": {
+    "source": "e1200863197b",
+    "text": "L’assistant IA a modifié Release notes 2.4.md dans un brouillon ; une personne le fusionne ou l’abandonne."
+  },
+  "hero.title": {
+    "source": "387024102972",
+    "text": "L’espace d’équipe<br/> qui vous appartient"
+  },
+  "hero.lede": {
+    "source": "c7cc479a1f59",
+    "text": "{apps} dans un seul espace de travail, sur vos propres serveurs. Docs contient tous les fichiers : documents, feuilles de calcul, présentations, tables, tableaux blancs et onze autres types. Chacun s’ouvre dans son propre éditeur, où votre équipe y travaille ensemble."
+  },
+  "hero.glance": {
+    "source": "46b396c85919",
+    "text": "En bref"
+  },
+  "hero.trust.O1": {
+    "source": "beafec79ffdd",
+    "text": "Auto-hébergé"
+  },
+  "hero.trust.O2": {
+    "source": "40b931e82f5c",
+    "text": "Gratuit jusqu’à 10 connexions simultanées"
+  },
+  "hero.trust.O3": {
+    "source": "ee4832c56c8d",
+    "text": "Aucune télémétrie"
+  },
+  "strip.label": {
+    "source": "b17981d5b26a",
+    "text": "Applications et types de fichiers"
+  },
+  "files.title": {
+    "source": "d7ed5ff83c69",
+    "text": "Tous les fichiers pro, un seul espace"
+  },
+  "files.label": {
+    "source": "abc7e9892806",
+    "text": "Fichiers"
+  },
+  "files.body": {
+    "source": "10edaa610d63",
+    "text": "Un fichier Photoshop n’est pas une pièce jointe et une feuille de calcul n’est pas un aperçu. Chaque fichier vit dans Docs, et chaque type s’ouvre dans l’éditeur conçu pour lui, dans son propre onglet du navigateur, et s’enregistre dans son propre format ; quelques formats importés, comme Figma, Sketch, InDesign et les anciens fichiers Excel, s’ouvrent en lecture seule."
+  },
+  "files.kinds": {
+    "source": "122d143f8ea8",
+    "text": "Les 16 types de fichiers"
+  },
+  "files.more": {
+    "source": "8d28af20d34a",
+    "text": "Découvrir Docs"
+  },
+  "modules.title": {
+    "source": "654fccd6c7c0",
+    "text": "Tous les outils de travail de l’équipe"
+  },
+  "modules.label": {
+    "source": "fd2bfafc6e57",
+    "text": "Applications et fichiers"
+  },
+  "showcase.label": {
+    "source": "ec24eb1c0a5d",
+    "text": "Applications et types de fichiers de Kition One"
+  },
+  "showcase.kind": {
+    "source": "a0cb60b0316c",
+    "text": "{name} · un type de fichier dans Docs"
+  },
+  "showcase.app": {
+    "source": "68a4aced8fbe",
+    "text": "{name} · une application"
+  },
+  "showcase.more": {
+    "source": "30d0ff474f8b",
+    "text": "En savoir plus sur {name}"
+  },
+  "control.title": {
+    "source": "ade05b0f255c",
+    "text": "Vos serveurs, vos règles"
+  },
+  "control.label": {
+    "source": "32d7e8208247",
+    "text": "Contrôle"
+  },
+  "control.body": {
+    "source": "7ff406d1536c",
+    "text": "One tourne sur des machines que vous contrôlez. Votre équipe informatique décide qui voit quoi, conserve les journaux et détient les sauvegardes."
+  },
+  "control.more": {
+    "source": "57f48ad28334",
+    "text": "Comment One protège les données"
+  },
+  "ai.title": {
+    "source": "5270719e1574",
+    "text": "L’IA rédige, les personnes décident"
+  },
+  "ai.label": {
+    "source": "11fb682be0a0",
+    "text": "IA"
+  },
+  "ai.steps.ask.title": {
+    "source": "b8c209cdead6",
+    "text": "Demandez"
+  },
+  "ai.steps.ask.text": {
+    "source": "c68e6b505201",
+    "text": "Décrivez la modification avec vos mots, dans n’importe quel fichier."
+  },
+  "ai.steps.draft.title": {
+    "source": "8ef320e5fa4f",
+    "text": "L’agent rédige"
+  },
+  "ai.steps.draft.text": {
+    "source": "10c0d3b80722",
+    "text": "Il modifie une copie, jamais le fichier que votre équipe utilise."
+  },
+  "ai.steps.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "Comparez"
+  },
+  "ai.steps.compare.text": {
+    "source": "afc7035df9c8",
+    "text": "Lisez le brouillon à côté du fichier actuel, modification par modification."
+  },
+  "ai.steps.merge.title": {
+    "source": "8851aaa7d08c",
+    "text": "Fusionnez"
+  },
+  "ai.steps.merge.text": {
+    "source": "24afb6bdfdfc",
+    "text": "Gardez ce qui vous convient. Une personne a toujours le dernier mot."
+  },
+  "ai.more": {
+    "source": "97e82b16e432",
+    "text": "Découvrir l’IA dans One"
+  },
+  "install.title": {
+    "source": "9acd998e6626",
+    "text": "En service en 10 minutes"
+  },
+  "install.titleWithoutClaim": {
+    "source": "48ee99cc1d13",
+    "text": "Installez-le sur votre propre serveur"
+  },
+  "install.label": {
+    "source": "569ca49f4aaf",
+    "text": "Installation"
+  },
+  "install.body": {
+    "source": "6193a6bc8202",
+    "text": "Un serveur, une base de données, votre propre domaine."
+  },
+  "install.steps.run.title": {
+    "source": "958ca26c6a61",
+    "text": "Lancez-le"
+  },
+  "install.steps.run.text": {
+    "source": "873c6323966c",
+    "text": "Renseignez quatre paramètres et démarrez le fichier Compose sur un serveur Linux avec Docker."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "Ouvrez <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "43167a01dd1f",
+    "text": "Créez l’organisation et le premier compte administrateur."
+  },
+  "install.steps.invite.title": {
+    "source": "8caa939a8117",
+    "text": "Invitez votre équipe"
+  },
+  "install.steps.invite.text": {
+    "source": "8371c5c31ba4",
+    "text": "Un par un, à partir d’un CSV ou via votre fournisseur d’identité."
+  },
+  "install.more": {
+    "source": "c6f11526cd8e",
+    "text": "Prérequis et dimensionnement"
+  },
+  "install.imageAtLaunch": {
+    "source": "62630cba2343",
+    "text": "image disponible au lancement"
+  },
+  "compare.title": {
+    "source": "5051fd48fded",
+    "text": "One face aux autres"
+  },
+  "compare.label": {
+    "source": "e888155d8c7d",
+    "text": "Comparer"
+  },
+  "compare.caption": {
+    "source": "02991ff241e1",
+    "text": "Kition One face aux solutions qu’il remplace"
+  },
+  "compare.ownServers": {
+    "source": "57116495875f",
+    "text": "Fonctionne sur vos propres serveurs"
+  },
+  "compare.ownServersConfluenceGoogle": {
+    "source": "e21a06dec6d0",
+    "text": "Confluence Data Center : plus de nouveaux clients depuis le 30 mars 2026 ; Google Workspace : non"
+  },
+  "compare.ownServersLark": {
+    "source": "eb502befdaf1",
+    "text": "Déploiement privé via le service commercial"
+  },
+  "compare.yearlyFor": {
+    "source": "1d2f1e148e7d",
+    "text": "Coût annuel pour {people} personnes"
+  },
+  "compare.asOf": {
+    "source": "f000833228c9",
+    "text": "{asOf}, facturation annuelle, USD hors taxes"
+  },
+  "compare.onlyInOne": {
+    "source": "4e3227a6c594",
+    "text": "Seulement dans One"
+  },
+  "kits.title": {
+    "source": "aec89e543b4a",
+    "text": "Construit avec le Kition SDK"
+  },
+  "kits.label": {
+    "source": "1cd93608deb9",
+    "text": "Kits"
+  },
+  "kits.body": {
+    "source": "7a2762004f5d",
+    "text": "Chaque éditeur de One est un kit du Kition SDK, le même SDK que n’importe quel développeur peut intégrer à son propre produit. One y ajoute la couche d’équipe : comptes, espaces, permissions et sauvegardes. Si One peut être construit ainsi, votre produit aussi."
+  },
+  "kits.oss": {
+    "source": "a1e68721c862",
+    "text": "Open source sur GitHub"
+  },
+  "kits.sdkOnGithub": {
+    "source": "e47c85cfee64",
+    "text": "Le Kition SDK sur GitHub"
+  },
+  "kits.kitsOnDev": {
+    "source": "8bed10ce447a",
+    "text": "Les 16 kits, sur developer.kition.ai"
+  },
+  "kits.desktopOnGithub": {
+    "source": "45d1b94c80af",
+    "text": "Kition Desktop sur GitHub"
+  },
+  "kits.stack": {
+    "source": "74d03f9ac6a8",
+    "text": "Kition One, ce sont les 16 kits, plus l’édition en direct, plus les comptes, les espaces et les permissions, le tout dans le propre serveur de One."
+  },
+  "kits.stackTop": {
+    "source": "649c8975bd40",
+    "text": "votre espace de travail, sur vos serveurs"
+  },
+  "kits.kitsCell": {
+    "source": "cbbf341dad12",
+    "text": "Les 16 kits"
+  },
+  "kits.kitsCellText": {
+    "source": "54b16fefd63f",
+    "text": "{kits} éditeurs et moteurs de fichiers"
+  },
+  "kits.liveCell": {
+    "source": "3239900ccc9d",
+    "text": "Édition en direct"
+  },
+  "kits.liveCellText": {
+    "source": "88ec79a3607e",
+    "text": "intégrée au serveur de One : modifications ordonnées, verrous, présence"
+  },
+  "kits.serverCell": {
+    "source": "bfb26d09e174",
+    "text": "Le serveur One"
+  },
+  "kits.serverCellText": {
+    "source": "dc0d078f72f8",
+    "text": "comptes, espaces, permissions, audit, sauvegardes"
+  },
+  "pricing.title": {
+    "source": "a8be00a9eae2",
+    "text": "Des tarifs simples"
+  },
+  "pricing.more": {
+    "source": "30cb3432b13e",
+    "text": "Tous les tarifs"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "Questions"
+  },
+  "faq.items.data.q": {
+    "source": "4af1bcfba878",
+    "text": "Où sont stockées nos données ?"
+  },
+  "faq.items.data.a": {
+    "source": "e40fdd67e8cb",
+    "text": "Sur vos serveurs. Les fichiers, les comptes et le journal d’audit sont stockés dans votre base de données MySQL et sur vos disques. Si vous activez l’IA, les requêtes peuvent inclure le contenu de fichiers et sont envoyées au fournisseur que vous configurez."
+  },
+  "faq.items.offline.q": {
+    "source": "7b32554b45b9",
+    "text": "Fonctionne-t-il sans accès à Internet ?"
+  },
+  "faq.items.offline.a": {
+    "source": "5137c8364778",
+    "text": "Oui. One tourne dans votre réseau, et la licence est un fichier signé vérifié hors ligne : il n’y a aucun serveur d’activation à joindre. Les fonctionnalités d’IA ont besoin d’un point de terminaison de modèle de votre choix, qui peut lui aussi se trouver dans votre réseau."
+  },
+  "faq.items.connections.q": {
+    "source": "e98dce8d3f0d",
+    "text": "Que se passe-t-il au-delà de 10 connexions simultanées ?"
+  },
+  "faq.items.connections.a": {
+    "source": "d3261eb056b3",
+    "text": "Vous commencez avec 10 onglets en édition et 10 onglets en lecture seule en direct. Chaque tranche de 240 $ par an ajoute un onglet en édition et 10 onglets en lecture seule en direct. Quand toutes les places en édition sont prises, un nouvel onglet peut suivre les modifications en direct et réessayer. Si les places de lecture en direct sont elles aussi prises, il affiche la dernière version enregistrée."
+  },
+  "faq.items.upgrades.q": {
+    "source": "8e64e24a2375",
+    "text": "Comment se passent les mises à jour ?"
+  },
+  "faq.items.upgrades.a": {
+    "source": "79b312af0d34",
+    "text": "Une seule commande dans le script d’installation. Il fait d’abord une sauvegarde, puis passe à la nouvelle image ; si la nouvelle version n’est pas opérationnelle dans les dix minutes, il revient à la version précédente et à la sauvegarde faite avant la mise à jour."
+  },
+  "faq.items.backups.q": {
+    "source": "b2777101ac0e",
+    "text": "Comment les sauvegardes sont-elles gérées ?"
+  },
+  "faq.items.backups.a": {
+    "source": "17137d1d1a24",
+    "text": "One se sauvegarde chaque jour à l’heure qu’un administrateur fixe dans l’Admin, conserve autant de sauvegardes que vous le souhaitez et affiche l’historique de chaque exécution. Chaque sauvegarde contient les bases de données et les fichiers. Les sauvegardes restent sur le serveur ; copiez-les sur une autre machine avec vos propres outils."
+  },
+  "faq.items.sso.q": {
+    "source": "1263b3a582d9",
+    "text": "Pouvons-nous utiliser notre authentification unique ?"
+  },
+  "faq.items.sso.a": {
+    "source": "6085b73ddaad",
+    "text": "Oui, avec n’importe quel fournisseur OIDC ou SAML 2.0, comme Keycloak, Okta ou Microsoft Entra ID. La connexion part de One ; la connexion initiée par l’IdP, les assertions chiffrées et la déconnexion unique ne sont pas encore prises en charge. La connexion par e-mail et mot de passe, avec MFA en option, fonctionne aussi."
+  },
+  "faq.items.models.q": {
+    "source": "6f420d9ddfd1",
+    "text": "Quels modèles d’IA pouvons-nous utiliser ?"
+  },
+  "faq.items.models.a": {
+    "source": "1f98cc7b40da",
+    "text": "Utilisez votre propre clé pour un modèle hébergé, ou dirigez One vers un point de terminaison privé dans votre réseau. Les agents ne travaillent que dans les fichiers que la personne qui demande peut ouvrir, et rédigent des brouillons qu’une personne fusionne."
+  },
+  "faq.items.openSource.q": {
+    "source": "43ce85e2292b",
+    "text": "Kition One est-il open source ?"
+  },
+  "faq.items.openSource.a": {
+    "source": "48b57db6d60b",
+    "text": "Non. {claim} Ce sur quoi il repose est open source : les 16 kits Kition et le Kition SDK sont sous Apache-2.0 et sur GitHub, tout comme Kition Desktop."
+  },
+  "faq.items.moveIn.q": {
+    "source": "178a39cadd86",
+    "text": "Pouvons-nous migrer depuis un autre outil ?"
+  },
+  "faq.items.moveIn.a": {
+    "source": "65289551d9af",
+    "text": "Les fichiers Word, Excel, PowerPoint, PDF, Photoshop et les autres fichiers pris en charge arrivent tels quels : téléversez les dossiers et ils s’ouvrent nativement. Les pages de Notion ou de Confluence arrivent sous forme de fichiers Markdown ou Word exportés."
+  },
+  "newsletter.label": {
+    "source": "f84ca2e7716b",
+    "text": "Newsletter"
+  },
+  "newsletter.text": {
+    "source": "f8f77e72378e",
+    "text": "Un e-mail quand Kition One sera prêt à télécharger, puis, de temps en temps, lors d’une version majeure. Pas de spam."
+  },
+  "close.title": {
+    "source": "849df91db382",
+    "text": "Votre espace d’équipe, chez vous"
+  },
+  "close.text": {
+    "source": "d7b5ee4b4cbb",
+    "text": "Installez-le sur un serveur que vous avez déjà, invitez votre équipe et gardez chaque fichier là où vous pouvez le voir. Les équipes de 20 à 200 personnes peuvent aussi <a1>rejoindre le programme de partenaires de conception</a1>."
+  }
+}

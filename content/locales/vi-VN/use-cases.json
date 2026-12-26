@@ -1,0 +1,178 @@
+{
+  "seo.title": {
+    "source": "d1f96264a1b3",
+    "text": "Trường hợp sử dụng: việc thật mà AI agent của bạn làm được, theo từng kit — Kition"
+  },
+  "seo.description": {
+    "source": "f32829f0aad4",
+    "text": "Xem các quy trình hoàn chỉnh trong Kition cho đồ họa chuyển động, dựng video, chỉnh sửa ảnh, minh họa vector, dàn trang và trang chiếu, cùng với nghiên cứu, rà soát tài liệu, trích xuất dữ liệu và lập báo cáo."
+  },
+  "eyebrow": {
+    "source": "ff27a991e855",
+    "text": "Trường hợp sử dụng"
+  },
+  "title": {
+    "source": "88066711220b",
+    "text": "Việc thật mà agent của bạn làm được, từ đầu đến cuối."
+  },
+  "lede": {
+    "source": "2405e392e8a3",
+    "text": "Các quy trình hoàn chỉnh trên mười sáu kit: chuyển động, video, ảnh, vector, dàn trang và trang chiếu, cùng với nghiên cứu, rà soát tài liệu, trích xuất dữ liệu và lập báo cáo. Mỗi quy trình bắt đầu từ tệp thật và kết thúc bằng một kết quả để bạn xem lại."
+  },
+  "download": {
+    "source": "8bcac586edb6",
+    "text": "Tải Kition"
+  },
+  "inAgent": {
+    "source": "6e77ff221fb2",
+    "text": "Dùng trong agent của bạn"
+  },
+  "scenarios": {
+    "source": "899db2a5d559",
+    "text": "Đọc các kịch bản hoàn chỉnh"
+  },
+  "realPill": {
+    "source": "50da7683b196",
+    "text": "Quy trình thực tế"
+  },
+  "realTitle": {
+    "source": "df0b042a0e00",
+    "text": "Bắt đầu từ <span>kết quả</span>, không phải một prompt trống."
+  },
+  "realLede": {
+    "source": "7f5baad5b0e8",
+    "text": "Đây không phải là những lời hứa theo vai trò. Mỗi trường hợp sử dụng bắt đầu từ dữ liệu đầu vào thật, tạo ra một sản phẩm cụ thể, và để lại công việc ở dạng mà con người có thể kiểm tra, sửa và chạy lại."
+  },
+  "byKit": {
+    "source": "1f341ed459b8",
+    "text": "Trường hợp sử dụng theo kit"
+  },
+  "kitTitle": {
+    "source": "44276e207ce2",
+    "text": "Trường hợp sử dụng {kit}"
+  },
+  "kitAll": {
+    "source": "e498e6f2383a",
+    "text": "Tất cả trường hợp sử dụng {kit}"
+  },
+  "patternPill": {
+    "source": "1b0b8cd719ea",
+    "text": "Mô thức tái sử dụng"
+  },
+  "patternTitle": {
+    "source": "6de4048ad5db",
+    "text": "Một cách làm việc, cho những bài toán rất khác nhau."
+  },
+  "patternLede": {
+    "source": "094a82fa4014",
+    "text": "Kition là lớp làm việc giữa Agent và những đối tượng hằng ngày nơi mọi người lưu quyết định, dữ liệu, phê duyệt và các quy trình lặp lại."
+  },
+  "pattern.0.title": {
+    "source": "24bd0c9d430f",
+    "text": "Bắt đầu từ những đối tượng công việc quen thuộc"
+  },
+  "pattern.0.body": {
+    "source": "677ef3602abb",
+    "text": "Nguồn là một tài liệu, một bảng, một tệp đính kèm hoặc một quy trình hiển thị rõ ràng — không phải ngữ cảnh ẩn trong prompt."
+  },
+  "pattern.1.title": {
+    "source": "5e70927892a1",
+    "text": "Để Agent hành động trong ngữ cảnh"
+  },
+  "pattern.1.body": {
+    "source": "1d58d6537e3b",
+    "text": "Agent có thể đọc và cập nhật chính những đối tượng dự án bạn đang dùng, kể cả nghiên cứu trên web và các bản ghi có cấu trúc."
+  },
+  "pattern.2.title": {
+    "source": "a61333610647",
+    "text": "Xem lại kết quả thực tế"
+  },
+  "pattern.2.body": {
+    "source": "869fcc5a048a",
+    "text": "Kiểm tra bản nháp của Agent, các trường được tạo, tệp đính kèm nguồn, lệnh gọi công cụ và các lượt chạy quy trình trước khi công việc đi tiếp."
+  },
+  "pattern.3.title": {
+    "source": "1b7f151923a5",
+    "text": "Biến công việc đã kiểm chứng thành quy trình"
+  },
+  "pattern.3.body": {
+    "source": "d95659af3c72",
+    "text": "Giữ lại schema, prompt, tài liệu tham chiếu và trạng thái phê duyệt để lượt chạy tiếp theo bắt đầu từ một hệ thống đang hoạt động thay vì một cuộc trò chuyện trống."
+  },
+  "guideTitle": {
+    "source": "687665d8f1bc",
+    "text": "Chọn một hướng dẫn khởi đầu thực tế"
+  },
+  "guideLede": {
+    "source": "106463e22c08",
+    "text": "Một trường hợp sử dụng Kition nối một đầu vào thật với một đầu ra có thể kiểm tra. Hãy bắt đầu với một mục tiêu biểu, rồi mở rộng quy trình khi bạn đã hiểu các điểm cần xem lại. Cập nhật <date/>."
+  },
+  "caption": {
+    "source": "4305bfd14f44",
+    "text": "Đầu vào và đầu ra có thể xem lại"
+  },
+  "headers.0": {
+    "source": "4bc74b21357c",
+    "text": "Công việc"
+  },
+  "headers.1": {
+    "source": "36ecb4f86691",
+    "text": "Đầu vào"
+  },
+  "headers.2": {
+    "source": "b2439bcb8dee",
+    "text": "Đầu ra"
+  },
+  "rows.0.0": {
+    "source": "c18296ad4fc0",
+    "text": "Báo cáo nghiên cứu"
+  },
+  "rows.0.1": {
+    "source": "0360bbd64918",
+    "text": "Một câu hỏi và tài liệu nguồn"
+  },
+  "rows.0.2": {
+    "source": "e0960e97d64c",
+    "text": "Một báo cáo có trích dẫn và bảng bằng chứng"
+  },
+  "rows.1.0": {
+    "source": "6d01bc65dfaf",
+    "text": "Rà soát chiến dịch"
+  },
+  "rows.1.1": {
+    "source": "9cb1ba171ead",
+    "text": "Bản brief và các ảnh ứng viên"
+  },
+  "rows.1.2": {
+    "source": "f5e198e8be46",
+    "text": "Một hàng đợi tài nguyên đã được duyệt"
+  },
+  "rows.2.0": {
+    "source": "5360d6b301ec",
+    "text": "Bàn giao dự án"
+  },
+  "rows.2.1": {
+    "source": "3cf552fc4055",
+    "text": "Nguồn và tài nguyên có thể chỉnh sửa"
+  },
+  "rows.2.2": {
+    "source": "0c1f05009aa5",
+    "text": "Một gói bàn giao đã được kiểm tra"
+  },
+  "links.0": {
+    "source": "5a4e9a26304c",
+    "text": "Lập bảng bằng chứng nghiên cứu"
+  },
+  "links.1": {
+    "source": "c8c7511418a6",
+    "text": "Tạo hàng đợi rà soát chiến dịch"
+  },
+  "links.2": {
+    "source": "288d307ed3ee",
+    "text": "Chuẩn bị bàn giao dự án"
+  },
+  "see": {
+    "source": "0a0abbea53f2",
+    "text": "Xem trường hợp sử dụng"
+  }
+}

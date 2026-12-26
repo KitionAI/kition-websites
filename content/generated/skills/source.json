@@ -1,0 +1,35 @@
+{
+  "upstream": [
+    "github.com/KitionAI/kition-sdk at sdk-v0.2.2026122601 (b6981ae870786dd3dd09aa4994b91ae332477340): docs/sdk/skill/, plugins/claude-code/kition-kits/skills/, plugins/deepseek-harness/kition-kits/skills/, plugins/deepseek-harness/kition-kits/office-skills/, plugins/claude-code/.claude-plugin/marketplace.json, plugins/claude-code/kition-kits/README.md"
+  ],
+  "tool": "tools/sync-skills.mjs",
+  "files": {
+    "agent-skills/board-editing/SKILL.md": "b141bcc1e8c8e6238b66e9fab869eec4b0500219ed4bbdd3d6e47c497af154fd",
+    "agent-skills/cad-editing/SKILL.md": "477a2babb5d0760219ca4c3cd4779653c4d4f71c91df41785c5c2650f8feda3a",
+    "agent-skills/design-editing/SKILL.md": "7fcb319a438ac16ae950237758e711fdc637a6ee510825c49fb4a4548b912124",
+    "agent-skills/doc-editing/SKILL.md": "ae4b926b8864b8a2bdc8983f2eb6a56d2f90b29acd868e8ef0716afb7500abd3",
+    "agent-skills/drafts-compare/SKILL.md": "cb45b258bc12cc3a9d264b4ff1f749177a5eaf0966fe8ac2ec76d1550b76ce92",
+    "agent-skills/drafts-discard/SKILL.md": "7866329eeeb105fdd0edb156b171c6f3c94980619eef844bd9daa8b4b3717f40",
+    "agent-skills/drafts-list/SKILL.md": "75ab1f02f92c2d03a11fac2fade364bb79bd0d98ea97bd0b4f7e862729e03d64",
+    "agent-skills/drafts-merge/SKILL.md": "74fa16e18164f6305878e1d6f21b48b46955142ae66c9d1e962048d16dbca7d3",
+    "agent-skills/film-editing/SKILL.md": "95e3a27edb095cb900308007e1fa8272c33a4116d294b055bfd31e4be57c13c1",
+    "agent-skills/html-editing/SKILL.md": "a20795d71b1dc43cb3933b67e52d5c8d07e3b1bab82d79f07f3424a3d0eec0a6",
+    "agent-skills/layout-editing/SKILL.md": "5b6e337470161db454070bcd9cc95d2855a3242fd761d8384f947837f1f944f7",
+    "agent-skills/motion-editing/SKILL.md": "6af34540acab9bb419a9b8fe642b597b9381ee0cee282ac4a7a45541399973bd",
+    "agent-skills/note-editing/SKILL.md": "43113434a3da941d944252f701f7492232bf366c025bc18e0d8303ac5c10a249",
+    "agent-skills/office-docx/SKILL.md": "3b36521459ee9150cd67f6f4ca254104b4efe9a404d34e10b8084cf66c8cfe90",
+    "agent-skills/office-pptx/SKILL.md": "ce79d903fe207c2ab369235ad5b07a5857eae34ddf2f2f11c833d304e1059ab4",
+    "agent-skills/office-xlsx/SKILL.md": "53a0123ecf4181913e29b6e8c94d43dcdbdde4a32909ae31174eab23bd2d3d19",
+    "agent-skills/office/SKILL.md": "ae864abb1cd0e55d9ec89011c8a81422470f96b9cb5f577aa700ac52526c3309",
+    "agent-skills/pdf-editing/SKILL.md": "5aa53698f71223f4a4ba08d8110706bd969586d1b14a98d6552eff63e9978357",
+    "agent-skills/photo-editing/SKILL.md": "5bda2efdf74a3de3fcb7277921c3ce0c71522c27077a3590ea76a1c5701f4c0e",
+    "agent-skills/scene-editing/SKILL.md": "3f5ef4b9a384457ce0190b69efe4ec052dcee0c8274144c305e4b8e7b1aaeef7",
+    "agent-skills/sheet-editing/SKILL.md": "c0ad1b43f8929f01f9f6c66af38de8e8c97ff68ecb29241495ac60cb5082d14b",
+    "agent-skills/slide-editing/SKILL.md": "748680053f409195d768a96cc3a588ff53739c7298449e1ea92a44f4578584ba",
+    "agent-skills/source.json": "d6381afe2f24fe4ca5ce088d28e6dba898915a894d4049765b4a32381bf0b517",
+    "agent-skills/table-editing/SKILL.md": "cb11c73e74c0767d7be986b23cf6771f1b31d496fdbac59aa199d13f14dbee27",
+    "agent-skills/vector-editing/SKILL.md": "ddcf4bc2f379ea402a7eca3f9b20e2a5f70cdbf46cc1c7bb9390add8b6cd96bc",
+    "dev-skill/SKILL.md": "65c39f592b44f007e08ba4f79315f4cd2d51d167149e2477a7e3b7862eb967d5",
+    "dev-skill/source.json": "25aa7905fff8531bf18237857c8cd00f01ce0384cb458539b5570cac22239a26"
+  }
+}

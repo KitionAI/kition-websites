@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@kition-websites/content/*": ["./content/*"],
+      "@kition-websites/ui/*": ["./packages/ui/src/*"],
+      "@kition-websites/seo/assets/*": ["./packages/seo/assets/*"],
+      "@kition-websites/seo/*": ["./packages/seo/src/*"],
+      "@kition-websites/checks/*": ["./packages/checks/src/*"]
+    }
+  }
+}

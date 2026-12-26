@@ -1,0 +1,82 @@
+{
+  "eyebrow": {
+    "source": "9e00a2379d28",
+    "text": "Neden Kition"
+  },
+  "title": {
+    "source": "bebb0aca05b7",
+    "text": "Siz ve ajanınız, aynı dosyada"
+  },
+  "subtitle": {
+    "source": "422856efa1c8",
+    "text": "Kition, her dosya türü için bir tane olmak üzere on altı profesyonel düzenleyicidir. Siz, yapay zekâ ajanınız ve kodunuz aynı dosyada, aynı motorla ve aynı komutlarla çalışırsınız."
+  },
+  "sections.0.title": {
+    "source": "070da123ef87",
+    "text": "Kopyası değil, dosyanın kendisi"
+  },
+  "sections.0.body": {
+    "source": "7a2ba0eea726",
+    "text": "Bir `.docx`, `.xlsx`, `.pptx`, `.psd` ya da `.dxf` dosyası açın; ajanınız o dosyanın içinde çalışır. Bir sohbete yapıştırıp sonra yeniden birleştirmeniz gereken bir şey yoktur. Siz düzenlemeye devam edersiniz, dosya kendi biçiminde kaydedilir."
+  },
+  "sections.1.title": {
+    "source": "60215132b237",
+    "text": "Ajan gerçek komutları kullanır"
+  },
+  "sections.1.body": {
+    "source": "a213cc19a73b",
+    "text": "Ajanınız ekran görüntüsünü değil, belgenin kendisini okur: bu paragrafı, şu hücreyi, bu katmanı. Ardından düzenleyicinin menüleriyle aynı komutları çalıştırır. Her çağrı çalışmadan önce denetlenir. Bir çalıştırmadaki bir adım başarısız olursa çalıştırmanın tamamı geri alınır."
+  },
+  "sections.2.title": {
+    "source": "42a7dc3f4554",
+    "text": "İşi kit denetler"
+  },
+  "sections.2.body": {
+    "source": "8158da8760e2",
+    "text": "Her kit, kendi motoru olan eksiksiz bir düzenleyicidir. Formülleri yeniden hesaplar, sayfaları yerleştirir ve görüntüyü render eder. Ajanınız da neyin yanlış olduğunu, örneğin kutusundan taşan bir metni, sorup düzeltebilir."
+  },
+  "sections.3.title": {
+    "source": "6a93d45962ec",
+    "text": "Karar sizin"
+  },
+  "sections.3.body": {
+    "source": "f22d48e2d21a",
+    "text": "Ajan doğrudan düzenlesin, siz de her değişikliğin gelişini izleyin. Ya da **Draft first** (önce taslak) seçeneğini seçin, taslağı dosyanızla karşılaştırın, birleştirin ya da atın. Yalnızca siz birleştirebilirsiniz. Ajanın geri alması ile sizinki ayrıdır."
+  },
+  "sections.4.title": {
+    "source": "f9fb52d74e05",
+    "text": "Modeli de ajanı da siz seçersiniz"
+  },
+  "sections.4.body": {
+    "source": "449e7c7df11a",
+    "text": "Kition Cloud'u, kendi sağlayıcınızın anahtarını ya da Codex veya Claude Code gibi bilgisayarınızda zaten bulunan bir ajanı kullanın. Aynı kitler uygulama olmadan Claude Code, Codex, Cursor ve diğer ajanlarda da çalışır."
+  },
+  "sections.4.links.0": {
+    "source": "4118982cf0b2",
+    "text": "Ajanınızda Kition"
+  },
+  "sections.5.title": {
+    "source": "858b6bfc17ef",
+    "text": "Dosyalar sizin"
+  },
+  "sections.5.body": {
+    "source": "afab4dd5156c",
+    "text": "Seçtiğiniz klasörde, kendi biçimlerinde kalırlar. Hesap olmadan düzenleyebilirsiniz. Uzak bir model kullanırsanız modelin sağlayıcısı istemlerinizi alır, dosyalarınızdan içerik de alabilir."
+  },
+  "sections.5.links.0": {
+    "source": "8f6fb4eb7f42",
+    "text": "Güvenlik"
+  },
+  "sections.6.title": {
+    "source": "859714b405c3",
+    "text": "Açık kaynak, açık bir protokol üzerinde"
+  },
+  "sections.6.body": {
+    "source": "b074185ea121",
+    "text": "Uygulama, on altı kit ve Kition SDK, Apache-2.0 lisansıyla açık kaynaktır. Ajanlar kitlere KHP, yani Kit Harness Protocol üzerinden erişir; bu protokolü herkes başka bir ajan ya da başka bir dosya türü için uygulayabilir."
+  },
+  "sections.6.links.0": {
+    "source": "8120c736ab14",
+    "text": "Nasıl kuruldu"
+  }
+}

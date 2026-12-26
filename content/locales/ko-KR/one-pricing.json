@@ -1,0 +1,182 @@
+{
+  "seo.title": {
+    "source": "4e79237f28e4",
+    "text": "Kition One 요금 — 동시 연결 10개까지 무료"
+  },
+  "seo.description": {
+    "source": "edec9d76a853",
+    "text": "편집 탭 10개와 실시간 읽기 전용 탭 10개는 무료입니다. 추가 연결은 하나에 연 $240입니다. 모든 플랜에 모든 기능과 무제한 계정이 포함됩니다."
+  },
+  "seo.breadcrumb": {
+    "source": "dfe95783edfe",
+    "text": "요금"
+  },
+  "hero.label": {
+    "source": "1d3a19f11005",
+    "text": "Kition One · 요금"
+  },
+  "hero.title": {
+    "source": "40b931e82f5c",
+    "text": "동시 연결 10개까지 무료"
+  },
+  "hero.lede": {
+    "source": "449799ad956d",
+    "text": "계정은 무제한입니다."
+  },
+  "plans": {
+    "source": "dfe8b2f0de26",
+    "text": "플랜"
+  },
+  "calcTitle": {
+    "source": "00a673bc4491",
+    "text": "예상 비용"
+  },
+  "included": {
+    "source": "6e0c3ff9be94",
+    "text": "모든 플랜에 포함"
+  },
+  "compare.title": {
+    "source": "43760c13b4fd",
+    "text": "연간 비용 나란히 비교"
+  },
+  "compare.body": {
+    "source": "f84a3ba9dc86",
+    "text": "One은 드라이브, 오피스 파일, 위키, 댓글, AI를 하나로 묶은 제품이므로, 팀이 같은 것을 갖추려고 사는 조합, 즉 위키나 워크스페이스에 오피스 제품군을 더한 조합과 비교해 가격을 매겼습니다."
+  },
+  "compare.caption": {
+    "source": "70f5f1f65b3c",
+    "text": "전체 조합의 연간 정가, 연간 결제"
+  },
+  "compare.people": {
+    "source": "74ee6b324e79",
+    "text": "{people}명"
+  },
+  "compare.asOf": {
+    "source": "f3285e24fa7e",
+    "text": "{asOf}, 세전 USD. Confluence Standard는 사용자 구간 단위로 판매됩니다"
+  },
+  "faq.title": {
+    "source": "5af83621f419",
+    "text": "요금 관련 질문"
+  },
+  "faq.items.0.q": {
+    "source": "5e7c6c3cf205",
+    "text": "무엇이 연결 하나로 계산되나요?"
+  },
+  "faq.items.0.a": {
+    "source": "63d1eff9bd01",
+    "text": "파일을 편집하는 브라우저 탭 하나가 연결 하나를 사용합니다. 같은 사람이 탭을 여러 개 열어도 마찬가지입니다. 실시간 읽기 전용 탭은 한도가 따로 있습니다. 탭을 닫으면 그 자리가 비워집니다."
+  },
+  "faq.items.1.q": {
+    "source": "2914f300a7e6",
+    "text": "AI 에이전트, 열람자, 휴면 계정도 계산되나요?"
+  },
+  "faq.items.1.a": {
+    "source": "e0211334715c",
+    "text": "무료 허용량에는 실시간 열람자 10명이 포함됩니다. 유료 연결 하나마다 10명이 추가됩니다. 예를 들어 편집자 1명과 실시간 열람자 100명에게는 유료 연결 9개, 연 $2,160가 필요합니다. 저장된 미리보기, 휴면 계정, AI 에이전트, 일반 API 호출은 어느 허용량도 사용하지 않습니다."
+  },
+  "faq.items.2.q": {
+    "source": "f96c0eaf3a57",
+    "text": "연결 수를 넘으면 어떻게 되나요?"
+  },
+  "faq.items.2.a": {
+    "source": "5b1b8137b7e2",
+    "text": "편집 자리가 모두 사용 중이면 탭은 변경 사항을 실시간으로 따라가며 자동으로 다시 시도할 수 있습니다. 실시간 읽기 자리도 다 차면 마지막으로 저장된 버전을 보여 줍니다. 기존 편집자는 계속 작업할 수 있습니다. 사용량 정보는 서버에 남습니다."
+  },
+  "faq.items.3.q": {
+    "source": "8d6dcf7c1757",
+    "text": "갱신은 어떻게 하나요?"
+  },
+  "faq.items.3.a": {
+    "source": "66d3f0fc73ab",
+    "text": "라이선스는 1년간의 동시 연결 수입니다. 종료일 전에 그 시점에 필요한 수에 맞춘 갱신 견적을 보내 드립니다. 연중에 연결이 더 필요하면 더 큰 수의 라이선스를 추가하세요."
+  },
+  "faq.items.4.q": {
+    "source": "9141e22c1666",
+    "text": "인보이스로 결제할 수 있나요?"
+  },
+  "faq.items.4.a": {
+    "source": "996657166a5a",
+    "text": "네. 유료 라이선스는 인보이스로 연간 청구됩니다. 엔터프라이즈 계약은 귀사의 구매 절차, 구매 주문서, 결제 조건을 따를 수 있습니다."
+  },
+  "faq.credits": {
+    "source": "d92529e7b145",
+    "text": "Kition Desktop의 호스팅 AI는 크레딧으로 청구됩니다. <a1>개인 요금</a1>을 참고하세요."
+  },
+  "close.title": {
+    "source": "b711136d1954",
+    "text": "무료로 시작하고, 필요할 때 늘리세요"
+  },
+  "close.text": {
+    "source": "118d62b57799",
+    "text": "편집 탭 10개와 실시간 읽기 전용 탭 10개, 무제한 계정으로 시작하세요."
+  },
+  "buy.licenceFor": {
+    "source": "1ce42411e8a2",
+    "text": "연결 {connections}개 라이선스 구매"
+  },
+  "buy.licence": {
+    "source": "5c5d2a0d3af8",
+    "text": "라이선스 구매"
+  },
+  "buy.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "얼리 액세스 신청"
+  },
+  "calculator.editing": {
+    "source": "fd6ba304fb40",
+    "text": "가장 바쁠 때 동시에 열린 편집 탭 수"
+  },
+  "calculator.connections": {
+    "source": "1e5fac867454",
+    "text": "연결"
+  },
+  "calculator.range": {
+    "source": "5e2a24920295",
+    "text": "최대 동시 연결 수"
+  },
+  "calculator.presets": {
+    "source": "20129bab9c22",
+    "text": "자주 쓰는 연결 수"
+  },
+  "calculator.preset": {
+    "source": "b63db49d745e",
+    "text": "연결 {connections}개"
+  },
+  "calculator.reading": {
+    "source": "a4b542ddfddf",
+    "text": "가장 바쁠 때의 실시간 읽기 전용 탭 수"
+  },
+  "calculator.readers": {
+    "source": "d53dbffa8c04",
+    "text": "실시간 열람자"
+  },
+  "calculator.note": {
+    "source": "1b67e3aa3cb5",
+    "text": "두 최댓값을 모두 입력하세요. 유료 연결 하나마다 편집 탭 1개와 실시간 읽기 전용 탭 10개가 추가됩니다. 두 가지를 모두 감당할 만큼의 용량을 한 번만 결제합니다."
+  },
+  "calculator.yearly": {
+    "source": "cf8af01cb1f9",
+    "text": "연간 가격"
+  },
+  "calculator.invalid": {
+    "source": "c3c8a79c0401",
+    "text": "편집 탭은 0부터 {maxEditing}까지, 실시간 열람자는 0부터 {maxReaders}까지의 정수를 입력하세요. 그 이상은 영업팀에 문의하세요."
+  },
+  "calculator.free": {
+    "source": "3d59ef8eaf5b",
+    "text": "동시 연결 {free}개까지 모든 기능 무료."
+  },
+  "calculator.breakdown": {
+    "source": "139613a996f3",
+    "text": "연결 {connections}개 − 무료 {free}개 = 유료 {paid}개 × 연 {price}."
+  },
+  "calculator.includes": {
+    "source": "512f36ffed2e",
+    "text": "편집 탭 {connections}개와 실시간 읽기 전용 탭 {readers}개를 동시에 쓸 수 있습니다."
+  },
+  "calculator.monthly": {
+    "source": "b6536356e9c9",
+    "text": "월 약 {price}, 연간 청구."
+  }
+}

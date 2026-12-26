@@ -1,0 +1,178 @@
+{
+  "seo.title": {
+    "source": "d1f96264a1b3",
+    "text": "Cas d’usage : du vrai travail pour votre agent IA, kit par kit — Kition"
+  },
+  "seo.description": {
+    "source": "f32829f0aad4",
+    "text": "Découvrez des flux de travail Kition complets pour le motion design, le montage vidéo, la retouche photo, l’illustration vectorielle, la mise en page et les présentations, ainsi que la recherche, la relecture de documents, l’extraction de données et les rapports."
+  },
+  "eyebrow": {
+    "source": "ff27a991e855",
+    "text": "Cas d’usage"
+  },
+  "title": {
+    "source": "88066711220b",
+    "text": "Du vrai travail pour votre agent, de bout en bout."
+  },
+  "lede": {
+    "source": "2405e392e8a3",
+    "text": "Des flux de travail complets sur les seize kits : motion design, vidéo, photo, vectoriel, mise en page et présentations, ainsi que recherche, relecture de documents, extraction de données et rapports. Chacun part de vrais fichiers et aboutit à un résultat que vous relisez."
+  },
+  "download": {
+    "source": "8bcac586edb6",
+    "text": "Télécharger Kition"
+  },
+  "inAgent": {
+    "source": "6e77ff221fb2",
+    "text": "L’utiliser dans votre agent"
+  },
+  "scenarios": {
+    "source": "899db2a5d559",
+    "text": "Lire les scénarios complets"
+  },
+  "realPill": {
+    "source": "50da7683b196",
+    "text": "De vrais flux de travail"
+  },
+  "realTitle": {
+    "source": "df0b042a0e00",
+    "text": "Partez du <span>résultat</span>, pas d’un prompt vide."
+  },
+  "realLede": {
+    "source": "7f5baad5b0e8",
+    "text": "Ce ne sont pas des promesses par métier. Chaque cas d’usage part de vraies données d’entrée, produit un livrable concret et laisse le travail sous une forme qu’une personne peut examiner, corriger et relancer."
+  },
+  "byKit": {
+    "source": "1f341ed459b8",
+    "text": "Cas d’usage par kit"
+  },
+  "kitTitle": {
+    "source": "44276e207ce2",
+    "text": "Cas d’usage {kit}"
+  },
+  "kitAll": {
+    "source": "e498e6f2383a",
+    "text": "Tous les cas d’usage {kit}"
+  },
+  "patternPill": {
+    "source": "1b0b8cd719ea",
+    "text": "La méthode réutilisable"
+  },
+  "patternTitle": {
+    "source": "6de4048ad5db",
+    "text": "Une même façon de travailler, pour des problèmes très différents."
+  },
+  "patternLede": {
+    "source": "094a82fa4014",
+    "text": "Kition est la couche de travail entre un Agent et les objets du quotidien où l’on conserve décisions, données, validations et processus répétables."
+  },
+  "pattern.0.title": {
+    "source": "24bd0c9d430f",
+    "text": "Partir d’objets de travail familiers"
+  },
+  "pattern.0.body": {
+    "source": "677ef3602abb",
+    "text": "La source est un document, une table, une pièce jointe ou un flux de travail visible — pas un contexte caché dans un prompt."
+  },
+  "pattern.1.title": {
+    "source": "5e70927892a1",
+    "text": "Laisser l’Agent agir en contexte"
+  },
+  "pattern.1.body": {
+    "source": "1d58d6537e3b",
+    "text": "L’Agent peut lire et mettre à jour les mêmes objets de projet que vous utilisez déjà, y compris la recherche web et les enregistrements structurés."
+  },
+  "pattern.2.title": {
+    "source": "a61333610647",
+    "text": "Relire le résultat réel"
+  },
+  "pattern.2.body": {
+    "source": "869fcc5a048a",
+    "text": "Examinez les brouillons de l’Agent, les champs générés, les pièces jointes sources, les appels d’outils et les exécutions de flux avant que le travail n’avance."
+  },
+  "pattern.3.title": {
+    "source": "1b7f151923a5",
+    "text": "Faire du travail vérifié un processus"
+  },
+  "pattern.3.body": {
+    "source": "d95659af3c72",
+    "text": "Conservez le schéma, les prompts, les références et l’état des validations pour que la prochaine exécution parte d’un système qui fonctionne, et non d’un chat vide."
+  },
+  "guideTitle": {
+    "source": "687665d8f1bc",
+    "text": "Choisissez un guide pratique pour commencer"
+  },
+  "guideLede": {
+    "source": "106463e22c08",
+    "text": "Un cas d’usage Kition relie une vraie entrée à un résultat vérifiable. Commencez par un élément représentatif, puis étendez le processus une fois ses points de contrôle compris. Mis à jour le <date/>."
+  },
+  "caption": {
+    "source": "4305bfd14f44",
+    "text": "Entrées et résultats vérifiables"
+  },
+  "headers.0": {
+    "source": "4bc74b21357c",
+    "text": "Tâche"
+  },
+  "headers.1": {
+    "source": "36ecb4f86691",
+    "text": "Entrée"
+  },
+  "headers.2": {
+    "source": "b2439bcb8dee",
+    "text": "Résultat"
+  },
+  "rows.0.0": {
+    "source": "c18296ad4fc0",
+    "text": "Rapport de recherche"
+  },
+  "rows.0.1": {
+    "source": "0360bbd64918",
+    "text": "Une question et des sources"
+  },
+  "rows.0.2": {
+    "source": "e0960e97d64c",
+    "text": "Un rapport sourcé et un tableau de preuves"
+  },
+  "rows.1.0": {
+    "source": "6d01bc65dfaf",
+    "text": "Revue de campagne"
+  },
+  "rows.1.1": {
+    "source": "9cb1ba171ead",
+    "text": "Des briefs et des images candidates"
+  },
+  "rows.1.2": {
+    "source": "f5e198e8be46",
+    "text": "Une file de visuels validés"
+  },
+  "rows.2.0": {
+    "source": "5360d6b301ec",
+    "text": "Passation de projet"
+  },
+  "rows.2.1": {
+    "source": "3cf552fc4055",
+    "text": "Sources et fichiers modifiables"
+  },
+  "rows.2.2": {
+    "source": "0c1f05009aa5",
+    "text": "Un livrable vérifié"
+  },
+  "links.0": {
+    "source": "5a4e9a26304c",
+    "text": "Construire un tableau de preuves de recherche"
+  },
+  "links.1": {
+    "source": "c8c7511418a6",
+    "text": "Créer une file de revue de campagne"
+  },
+  "links.2": {
+    "source": "288d307ed3ee",
+    "text": "Préparer une passation de projet"
+  },
+  "see": {
+    "source": "0a0abbea53f2",
+    "text": "Voir le cas d’usage"
+  }
+}

@@ -1,0 +1,23 @@
+---
+// Unknown addresses: the server answers them with this page and status 404 (the build ships it as
+// __spa-fallback.html, the name the server looks for). An address the earlier site's router sent on
+// in the browser goes on the same way (lib/paths.ts notFoundRedirects: /url while embedding by link
+// is hidden; today, none).
+import { en } from '@kition-websites/content/i18n/en'
+import NotFound from '@kition-websites/ui/pages/NotFound.astro'
+import DevLayout from '../layouts/DevLayout.astro'
+import { notFoundRedirects } from '../lib/paths'
+
+const table = JSON.stringify(notFoundRedirects())
+---
+<DevLayout seo={{ title: en.notFound.title, description: en.notFound.desc, noindex: true, canonical: null }}>
+  <NotFound />
+  <Fragment slot="scripts">
+    <script type="application/json" id="not-found-redirects" set:html={table} />
+    <script>
+      const table: Record<string, string> = JSON.parse(document.getElementById('not-found-redirects')?.textContent ?? '{}')
+      const path = window.location.pathname.replace(/\/+$/, '') || '/'
+      if (Object.hasOwn(table, path)) window.location.replace(table[path])
+    </script>
+  </Fragment>
+</DevLayout>

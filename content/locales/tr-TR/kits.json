@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "Yazın."
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "Notlar ve yazı"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "Yazdığınızı birebir kaydeden ve yalnızca düzenlediğiniz yeri değiştiren Markdown notları; yorumlar dosyanın yanında tutulur, HTML ya da PDF olarak dışa aktarılır."
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "Organize edin."
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "Veritabanları ve görünümler"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "Türü belirli alanlar, yapay zekâ alanları ve birden çok görünüm içeren tablo belgeleri; CSV, TSV ve Excel dosyalarını tür çıkarımıyla içe aktarır, CSV ya da Markdown olarak dışa aktarır."
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "Çizin."
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "Sonsuz beyaz tahta"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "Şekiller, metin, bağlayıcılar, serbest çizimler, resimler, çerçeveler ve çalışma alanındaki diğer dosyaları gösteren kartlardan oluşan sonsuz bir beyaz tahta; PNG, SVG ya da PDF olarak dışa aktarılır."
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "Taslak yazın."
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "Belgeler"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": ".docx dosyalarını açıp kaydeden, .html sayfalarını okumak için açan ve PDF ile sayfa PNG’leri dışa aktaran bir kelime işlemci."
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "Hesaplayın."
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "Hesap tablosu düzenleme"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": ".xlsx ve .xlsm dosyalarını açıp kaydeden; .xls, .xlsb, .ods, .csv ve diğer çalışma kitaplarını okumak için açan ve bir sayfayı PDF, CSV, web sayfası ya da PNG olarak dışa aktaran bir hesap tablosu."
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "Sunun."
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "Slayt düzenleme"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "PowerPoint .pptx ve .kslide dosyalarını açan, aynı biçimde geri kaydeden ve PDF, PNG, JPEG, MP4 video ile metin ana hattı dışa aktaran bir slayt düzenleyici."
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "İşaretleyin."
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "PDF okuyun, işaretleyin, doldurun"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "PDF dosyalarını okur, işaretler ve düzenler, .pdf olarak kaydeder; Word belgesi, web sayfası, metin ya da PNG ve JPEG sayfa görselleri olarak dışa aktarır."
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "Yayımlayın."
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "Web sayfaları"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": ".html ve .htm dosyalarını açıp kaydeden ve MP4 video dışa aktaran, canlı önizlemeli bir web sayfası düzenleyici."
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "Rötuşlayın."
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "Fotoğraf düzenleme ve rötuş"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "PSD, PSB ve .kphoto dosyalarını açıp kaydeden, düzleştirilmiş PNG, JPEG, TIFF ve WebP kopyaları ile MP4 video dışa aktaran katmanlı görüntü düzenleme."
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "Resmedin."
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "Vektör illüstrasyon"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": ".svg ve .kvector dosyalarını açıp kaydeden, AI ve EPS okuyan ve SVG, PDF, AI, EPS, DXF, PNG ile diğer görüntü biçimlerini dışa aktaran vektör illüstrasyon."
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "Mizanpaj yapın."
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "Sayfa düzenleri ve sosyal medya görselleri"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": ".klayout ve IDML dosyalarını açan, .klayout kaydeden ve PDF, PNG, JPEG, HTML, IDML ve EPUB dışa aktaran sayfa düzeni."
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "Prototipleyin."
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "Arayüz tasarımı"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": ".kdesign dosyalarını açıp kaydeden, .fig ve Sketch dosyalarını okuyan ve SVG, PNG, JPEG, WebP, PDF, .fig ve MP4 video dışa aktaran arayüz tasarımı ve prototipleme."
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "Kurgulayın."
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "Video düzenleme"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "MP4, MOV ya da WebM kliplerinden başlayan .kfilm projelerinde video kurgusu; MP4, MOV, MXF ve GIF, ses, durağan kareler ve diğer kurgu programları için zaman çizelgeleri dışa aktarır."
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "Canlandırın."
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "Hareketli grafik ve efektler"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": ".kmotion projelerinde hareketli grafikler ve görsel efektler; MP4, WebM, GIF ya da Lottie olarak veya kareler ve ses olarak dışa aktarılır."
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "Tasarlayın."
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "2D CAD çizimi"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "DXF dosyalarını açıp kaydeden ve PDF, SVG ve PNG dışa aktaran 2D teknik çizim."
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "Modelleyin."
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "3D modelleme, animasyon, render"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": ".kscene sahnelerinde 3D modelleme, animasyon ve render; glTF, FBX, USD, OBJ ve STL modelleri, PNG renderları ve MP4 animasyon dışa aktarır."
+  }
+}

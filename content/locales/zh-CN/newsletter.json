@@ -1,0 +1,58 @@
+{
+  "title": {
+    "source": "767e87ff68a2",
+    "text": "获取通知"
+  },
+  "text": {
+    "source": "3eb6c96eef69",
+    "text": "有重大版本发布时发一封邮件。没有垃圾邮件，随时可以退订。"
+  },
+  "email": {
+    "source": "969ccbd3cf63",
+    "text": "邮箱"
+  },
+  "interest": {
+    "source": "1b6fe741c853",
+    "text": "你对什么感兴趣？（可选）"
+  },
+  "interestNone": {
+    "source": "a23a76c638a8",
+    "text": "感兴趣的内容…（可选）"
+  },
+  "interests.desktop": {
+    "source": "37b9788d55d1",
+    "text": "桌面应用"
+  },
+  "interests.team": {
+    "source": "5f2030b9037c",
+    "text": "面向团队的 Kition One"
+  },
+  "interests.developers": {
+    "source": "75bf4b1ce072",
+    "text": "面向开发者的 kit"
+  },
+  "submit": {
+    "source": "a5b3a74811e6",
+    "text": "通知我"
+  },
+  "sending": {
+    "source": "b8ed5279e897",
+    "text": "正在发送…"
+  },
+  "done": {
+    "source": "c38cd047ce4d",
+    "text": "已加入名单。有重大版本发布时，我们会给你发邮件。"
+  },
+  "error": {
+    "source": "156a1291468a",
+    "text": "出了点问题。请稍后再试。"
+  },
+  "tooMany": {
+    "source": "5f575f03ee5e",
+    "text": "请求过多。请过一会儿再试。"
+  },
+  "failed": {
+    "source": "7cfdd1f93398",
+    "text": "出了点问题。请重试，或直接给我们发邮件。"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cta.deploy": {
+    "source": "c16847051f50",
+    "text": "Déployer gratuitement — jusqu’à 10 connexions simultanées"
+  },
+  "cta.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "Demander un accès anticipé"
+  },
+  "cta.demo": {
+    "source": "f149d8534427",
+    "text": "Réserver une démo"
+  },
+  "prices.small.label": {
+    "source": "292353b5a6e5",
+    "text": "Petites équipes"
+  },
+  "prices.small.title": {
+    "source": "690018dfd7a0",
+    "text": "Jusqu’à 10 connexions simultanées"
+  },
+  "prices.small.price": {
+    "source": "f411a1fb6275",
+    "text": "Gratuit"
+  },
+  "prices.small.unit": {
+    "source": "ed3af0b8c28f",
+    "text": "10 onglets en édition et 10 onglets en lecture seule en direct, avec un nombre illimité de comptes"
+  },
+  "prices.growing.label": {
+    "source": "34b33447751f",
+    "text": "Équipes en croissance"
+  },
+  "prices.growing.title": {
+    "source": "70cf5d27e7c3",
+    "text": "Plus de 10 connexions simultanées"
+  },
+  "prices.growing.unit": {
+    "source": "4ddb51ce9b1d",
+    "text": "par an pour chaque onglet en édition supplémentaire et 10 onglets en lecture seule en direct de plus"
+  },
+  "prices.large.label": {
+    "source": "99caeeda7d26",
+    "text": "Grandes organisations"
+  },
+  "prices.large.title": {
+    "source": "3fbe5ed156f1",
+    "text": "Entreprise"
+  },
+  "prices.large.price": {
+    "source": "d3ff4e33d665",
+    "text": "Parlons-en"
+  },
+  "compare.plansCompared": {
+    "source": "0b62982ccbe0",
+    "text": "Formules comparées"
+  },
+  "compare.oneCell": {
+    "source": "052280924d4e",
+    "text": "{price} ({connections} connexions)"
+  }
+}

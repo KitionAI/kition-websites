@@ -1,0 +1,17 @@
+---
+/** /self-hosting in a language (pages/self-hosting.astro, pages/[locale]/self-hosting.astro; docs/i18n.md). */
+import OneLayout from '../../layouts/OneLayout.astro'
+import SelfHosting, { installTabs, seo, showInstall } from '../pages/SelfHosting'
+import { CodeTabs } from '@kition-websites/ui/islands/CodeTabs'
+import { copyFor } from '@kition-websites/ui/i18n/server'
+
+interface Props {
+  locale: string
+}
+const { locale } = Astro.props
+---
+<OneLayout seo={seo(locale)}>
+  <SelfHosting locale={locale}>
+    {showInstall && <CodeTabs slot="codeTabs" client:visible tabs={installTabs(locale)} copy={copyFor('code-tabs', locale)} />}
+  </SelfHosting>
+</OneLayout>

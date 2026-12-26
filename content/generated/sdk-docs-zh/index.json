@@ -1,0 +1,1122 @@
+{
+  "locale": "zh-CN",
+  "versions": {
+    "0.2.2026122601": [
+      {
+        "slug": "overview",
+        "order": 0,
+        "title": "Kition SDK 开发者文档",
+        "nav": "Kition SDK 开发者文档",
+        "description": "Kition SDK 把真正的 docx、xlsx、pptx、PDF、PSD 等编辑器放进你的产品：嵌入它们、用脚本操作它们、以 headless 方式运行它们，或者把它们交给 AI agent。",
+        "source": "content/docs-zh/README.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "两种可编程接口",
+            "id": "two-programmable-interfaces"
+          },
+          {
+            "depth": 2,
+            "text": "接入方式",
+            "id": "ways-in"
+          },
+          {
+            "depth": 2,
+            "text": "获取 kit",
+            "id": "getting-the-kits"
+          },
+          {
+            "depth": 2,
+            "text": "连接 agent",
+            "id": "connecting-an-agent"
+          },
+          {
+            "depth": 2,
+            "text": "人和 agent 一起工作",
+            "id": "people-and-agents-together"
+          },
+          {
+            "depth": 2,
+            "text": "客户的使用路径",
+            "id": "the-path-a-customer-takes"
+          },
+          {
+            "depth": 2,
+            "text": "版本",
+            "id": "versions"
+          },
+          {
+            "depth": 2,
+            "text": "许可",
+            "id": "licence"
+          }
+        ]
+      },
+      {
+        "slug": "agent",
+        "order": 16,
+        "title": "Agent：通过 MCP 使用 kit 工具",
+        "nav": "Agent",
+        "description": "kition mcp（npm install -g @kition/cli）在一个工作区上为 Claude、Cursor 或任何 MCP 客户端提供每个 kit 的工具：inspect、run、query、batch 和 check，以及由用户审阅并合并的草稿。",
+        "source": "content/docs-zh/agent.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "连接你的 agent",
+            "id": "connect-your-agent"
+          },
+          {
+            "depth": 3,
+            "text": "手动配置",
+            "id": "by-hand"
+          },
+          {
+            "depth": 2,
+            "text": "服务器",
+            "id": "the-server"
+          },
+          {
+            "depth": 3,
+            "text": "说明和 kit 资源",
+            "id": "instructions-and-kit-resources"
+          },
+          {
+            "depth": 3,
+            "text": "一次写入改了什么",
+            "id": "what-a-write-changed"
+          },
+          {
+            "depth": 3,
+            "text": "别人改了什么",
+            "id": "what-others-changed"
+          },
+          {
+            "depth": 3,
+            "text": "回执、替换和声明",
+            "id": "receipts-replacements-and-declarations"
+          },
+          {
+            "depth": 2,
+            "text": "连接到 gateway 的编辑器",
+            "id": "editors-attached-to-a-gateway"
+          },
+          {
+            "depth": 2,
+            "text": "草稿",
+            "id": "drafts"
+          },
+          {
+            "depth": 2,
+            "text": "打开的嵌入（agentPort）",
+            "id": "agent-port"
+          },
+          {
+            "depth": 2,
+            "text": "存储之外的 kit",
+            "id": "kits-outside-the-store"
+          }
+        ]
+      },
+      {
+        "slug": "agents-why",
+        "order": 2,
+        "title": "为什么 agent 用 Kition 更顺手：原理",
+        "nav": "为什么 agent 用 Kition 更顺手",
+        "description": "这一页说明，为什么 AI agent 通过 Kition 的 kit 来新建、编辑和检查文档，比在编辑器里点来点去或直接改写文件字节更可靠。每条原理都讲清它解决什么问题、Kition 怎样做、背后的机制，并给出一个真实的例子。",
+        "source": "content/docs-zh/agents-why.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "agent 处理文档的难处",
+            "id": "where-agents-struggle-with-documents"
+          },
+          {
+            "depth": 2,
+            "text": "1. 每个 kit 都是同样几个工具",
+            "id": "1-the-same-few-tools-on-every-kit"
+          },
+          {
+            "depth": 2,
+            "text": "2. agent 读的是文档的模型，不是像素",
+            "id": "2-the-agent-reads-the-documents-model-not-pixels"
+          },
+          {
+            "depth": 2,
+            "text": "3. 每个值一个名字、一种写法",
+            "id": "3-one-name-and-one-form-for-each-value"
+          },
+          {
+            "depth": 2,
+            "text": "4. 每次调用先检查，每个错误都说明该怎么做",
+            "id": "4-every-call-is-checked-first-and-every-error-says-what-to-do"
+          },
+          {
+            "depth": 2,
+            "text": "5. kit 算出结果，并检查结果",
+            "id": "5-the-kit-computes-the-result-and-checks-it"
+          },
+          {
+            "depth": 2,
+            "text": "6. 修改是事务，人可以审阅和撤回",
+            "id": "6-edits-are-transactions-a-person-can-review-and-take-back"
+          },
+          {
+            "depth": 2,
+            "text": "7. 人和 agent 在同一份打开的文档上工作",
+            "id": "7-a-person-and-an-agent-work-on-the-same-open-document"
+          },
+          {
+            "depth": 2,
+            "text": "8. agent 看到的是一个小的接口，而不是整个编辑器",
+            "id": "8-the-agent-sees-a-small-surface-not-the-whole-editor"
+          },
+          {
+            "depth": 2,
+            "text": "9. 告诉 agent 的内容来自 kit 本身",
+            "id": "9-what-the-agent-is-told-comes-from-the-kits-themselves"
+          },
+          {
+            "depth": 2,
+            "text": "这对你意味着什么",
+            "id": "what-this-means-for-you"
+          }
+        ],
+        "images": [
+          {
+            "src": "/docs/images/zh-CN/agent-loop.svg",
+            "width": 960,
+            "height": 360
+          }
+        ]
+      },
+      {
+        "slug": "architecture",
+        "order": 1,
+        "title": "架构：一个集成由哪些部分组成，以及为什么这样设计",
+        "nav": "架构",
+        "description": "这一页是地图。它说明一个集成由哪些部分组成，展示文档被打开、编辑和保存时这些部分如何相互通信，并给出每个主要设计决定的理由，这样你就能分清哪些要在你这边构建、可以指望我们这边提供什么。它链接的各篇指南里有细节。",
+        "source": "content/docs-zh/architecture.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "组成部分",
+            "id": "the-pieces"
+          },
+          {
+            "depth": 2,
+            "text": "打开、编辑和保存一个文档",
+            "id": "opening-editing-and-saving-a-document"
+          },
+          {
+            "depth": 2,
+            "text": "为什么这样构建",
+            "id": "why-it-is-built-this-way"
+          },
+          {
+            "depth": 3,
+            "text": "编辑器是 iframe 里的一个 kit，通过协议通信",
+            "id": "an-editor-is-a-kit-in-an-iframe-that-speaks-a-protocol"
+          },
+          {
+            "depth": 3,
+            "text": "宿主服务由你实现；Kition 不保存文件，也没有账号",
+            "id": "you-implement-the-host-services-kition-keeps-no-files-and-no-accounts"
+          },
+          {
+            "depth": 3,
+            "text": "文件就是文档",
+            "id": "the-file-is-the-document"
+          },
+          {
+            "depth": 3,
+            "text": "人、程序和 agent 使用同一套命令",
+            "id": "one-set-of-commands-for-people-programs-and-agents"
+          },
+          {
+            "depth": 3,
+            "text": "同一个引擎，在浏览器里，也在 headless 下",
+            "id": "one-engine-in-the-browser-and-headless"
+          },
+          {
+            "depth": 3,
+            "text": "同一时间只有一个写入者：版本和冲突，而不是合并",
+            "id": "one-writer-at-a-time-versions-and-conflicts-not-merges"
+          },
+          {
+            "depth": 3,
+            "text": "批注的锚点是一个不透明令牌",
+            "id": "a-comments-anchor-is-an-opaque-token"
+          },
+          {
+            "depth": 3,
+            "text": "角色在 iframe 内和宿主边界上都会被强制执行",
+            "id": "roles-are-enforced-in-the-frame-and-at-the-host-boundary"
+          },
+          {
+            "depth": 2,
+            "text": "文档的数据存放在哪里",
+            "id": "where-a-documents-data-lives"
+          },
+          {
+            "depth": 2,
+            "text": "没有页面时：headless 和 agent",
+            "id": "without-a-page-headless-and-agents"
+          }
+        ],
+        "images": [
+          {
+            "src": "/docs/images/zh-CN/architecture.svg",
+            "width": 960,
+            "height": 650
+          },
+          {
+            "src": "/docs/images/zh-CN/open-edit-save.svg",
+            "width": 960,
+            "height": 1287
+          }
+        ]
+      },
+      {
+        "slug": "cli",
+        "order": 14,
+        "title": "kition 命令行：按需获取 kit",
+        "nav": "kition 命令行",
+        "description": "kition 从 kit 索引把 kit 安装到本地存储，并在一个工作区文件夹上运行它们，就像 Docker 拉取并运行镜像：kit install、upgrade、add 和 pack，agent add，mcp，serve，gateway 和 doctor。免费，不需要密钥。",
+        "source": "content/docs-zh/cli.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "安装它",
+            "id": "installing-it"
+          },
+          {
+            "depth": 2,
+            "text": "命令",
+            "id": "commands"
+          },
+          {
+            "depth": 3,
+            "text": "不在索引中的 kit，以及没有网络的机器",
+            "id": "kits-that-are-not-in-the-index-and-machines-without-a-network"
+          },
+          {
+            "depth": 2,
+            "text": "本地媒体",
+            "id": "local-media"
+          },
+          {
+            "depth": 3,
+            "text": "信号操作",
+            "id": "signal-operations"
+          },
+          {
+            "depth": 2,
+            "text": "你的 agent",
+            "id": "your-agent"
+          },
+          {
+            "depth": 3,
+            "text": "首次使用时安装的 kit",
+            "id": "kits-installed-on-first-use"
+          },
+          {
+            "depth": 2,
+            "text": "gateway",
+            "id": "the-gateway"
+          },
+          {
+            "depth": 3,
+            "text": "编辑器包",
+            "id": "editor-packages"
+          },
+          {
+            "depth": 2,
+            "text": "出问题时",
+            "id": "when-something-is-wrong"
+          },
+          {
+            "depth": 2,
+            "text": "kit 存储",
+            "id": "the-store"
+          },
+          {
+            "depth": 2,
+            "text": "kit 索引",
+            "id": "the-kit-index"
+          },
+          {
+            "depth": 2,
+            "text": "npm 仓库",
+            "id": "the-registries"
+          },
+          {
+            "depth": 2,
+            "text": "环境变量",
+            "id": "environment"
+          },
+          {
+            "depth": 2,
+            "text": "构建它",
+            "id": "building-it"
+          }
+        ]
+      },
+      {
+        "slug": "collab",
+        "order": 17,
+        "title": "协同编辑：Kition One 的一部分",
+        "nav": "协同编辑",
+        "description": "Kition SDK 是单用户的；协同编辑由 Kition One 提供。同步协议 kition-sync/1 及其客户端和类型保持开放，供自己构建协同编辑的宿主使用。",
+        "source": "content/docs-zh/collab.md",
+        "stale": false,
+        "headings": []
+      },
+      {
+        "slug": "comments",
+        "order": 10,
+        "title": "批注：批注线程在文档里，人来自你的产品",
+        "nav": "批注",
+        "description": "每个 kit 中的批注线程，分三个层次接到你产品中的人，并说明权限、锚点、存储的数据、命令和错误，附参考。",
+        "source": "content/docs-zh/comments.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "三个层次",
+            "id": "three-levels"
+          },
+          {
+            "depth": 2,
+            "text": "L0：嵌入编辑器",
+            "id": "l0-embed-the-editor"
+          },
+          {
+            "depth": 2,
+            "text": "L1：你的人和你的通知",
+            "id": "l1-your-people-and-your-notices"
+          },
+          {
+            "depth": 3,
+            "text": "事件",
+            "id": "the-events"
+          },
+          {
+            "depth": 2,
+            "text": "L2：由你的页面保存的线程",
+            "id": "l2-threads-your-page-keeps"
+          },
+          {
+            "depth": 2,
+            "text": "人和身份",
+            "id": "people-and-identity"
+          },
+          {
+            "depth": 3,
+            "text": "identity.users 必须按被问到的 id 应答",
+            "id": "identity-users-must-answer-by-the-id-it-was-asked"
+          },
+          {
+            "depth": 2,
+            "text": "权限",
+            "id": "permissions"
+          },
+          {
+            "depth": 2,
+            "text": "锚点",
+            "id": "anchors"
+          },
+          {
+            "depth": 2,
+            "text": "数据存放在哪里",
+            "id": "where-the-data-lives"
+          },
+          {
+            "depth": 2,
+            "text": "命令",
+            "id": "commands"
+          },
+          {
+            "depth": 2,
+            "text": "错误",
+            "id": "errors"
+          },
+          {
+            "depth": 2,
+            "text": "参考",
+            "id": "reference"
+          },
+          {
+            "depth": 3,
+            "text": "事件（editor.on）",
+            "id": "events-editor-on"
+          },
+          {
+            "depth": 3,
+            "text": "你实现的（identity、services）",
+            "id": "what-you-implement-identity-services"
+          },
+          {
+            "depth": 3,
+            "text": "你调用的（editor）",
+            "id": "what-you-call-editor"
+          }
+        ],
+        "images": [
+          {
+            "src": "/docs/images/zh-CN/comment-mention-notify.svg",
+            "width": 960,
+            "height": 1000
+          }
+        ]
+      },
+      {
+        "slug": "distribution",
+        "order": 18,
+        "title": "分发：SDK 发布和 kit 包",
+        "nav": "分发",
+        "description": "一次 Kition SDK 发布包含什么：npm 上的 kition（@kition/cli）、@kition/sdk 中的 TypeScript 库、以 @kition/<kit> 和 @kition/<kit>-<platform> 发布的每个 kit，以及 kit 索引 @kition/kits；如何校验和安装它们。",
+        "source": "content/docs-zh/distribution.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "一次发布包含什么",
+            "id": "what-a-release-holds"
+          },
+          {
+            "depth": 2,
+            "text": "kition 及其安装脚本",
+            "id": "kition-and-its-installers"
+          },
+          {
+            "depth": 2,
+            "text": "Linux：glibc 下限",
+            "id": "linux-the-glibc-floor"
+          },
+          {
+            "depth": 2,
+            "text": "kit 包和 kit 索引",
+            "id": "kit-packages-and-the-kit-index"
+          },
+          {
+            "depth": 3,
+            "text": "每次发布中的快照",
+            "id": "the-snapshot-in-each-release"
+          },
+          {
+            "depth": 2,
+            "text": "获取一份",
+            "id": "getting-one"
+          },
+          {
+            "depth": 2,
+            "text": "版本一经发布永不改变",
+            "id": "versions-never-change-once-published"
+          },
+          {
+            "depth": 2,
+            "text": "发布中途停止时",
+            "id": "when-a-release-stops-half-way"
+          },
+          {
+            "depth": 2,
+            "text": "发布之后",
+            "id": "after-a-release"
+          },
+          {
+            "depth": 2,
+            "text": "在本地制作一份",
+            "id": "making-one-locally"
+          }
+        ]
+      },
+      {
+        "slug": "document-data",
+        "order": 11,
+        "title": "文档数据：文档在文件之外保存什么",
+        "nav": "文档数据",
+        "description": "这一页讲每个 Kition 编辑器底下的存储：什么写进用户的文件，什么保存在文件旁边，文件的身份由谁给，两者怎样写入才不会丢掉人写下的东西。每个决定都说明理由，并说明嵌入编辑器时你要实现什么、在工作区文件夹上 kition 替你做了什么。",
+        "source": "content/docs-zh/document-data.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "三个位置，各放什么",
+            "id": "three-places-and-what-goes-where"
+          },
+          {
+            "depth": 2,
+            "text": "文件的身份由你给：fileId",
+            "id": "the-files-identity-is-yours-fileid"
+          },
+          {
+            "depth": 2,
+            "text": "部件",
+            "id": "the-parts"
+          },
+          {
+            "depth": 3,
+            "text": "批注部件",
+            "id": "the-comments-part"
+          },
+          {
+            "depth": 2,
+            "text": "一次提交，一个版本",
+            "id": "one-commit-one-version"
+          },
+          {
+            "depth": 2,
+            "text": "打开一份文档",
+            "id": "opening-a-document"
+          },
+          {
+            "depth": 2,
+            "text": "读不出来的时候",
+            "id": "when-the-data-does-not-read"
+          },
+          {
+            "depth": 2,
+            "text": "在工作区文件夹上",
+            "id": "on-a-workspace-folder"
+          },
+          {
+            "depth": 2,
+            "text": "把文档发给别人",
+            "id": "sending-a-document-to-someone-else"
+          },
+          {
+            "depth": 2,
+            "text": "为什么这样设计",
+            "id": "why-it-is-built-this-way"
+          },
+          {
+            "depth": 2,
+            "text": "对你来说",
+            "id": "for-you"
+          }
+        ],
+        "images": [
+          {
+            "src": "/docs/images/zh-CN/document-data.svg",
+            "width": 960,
+            "height": 560
+          }
+        ]
+      },
+      {
+        "slug": "embed",
+        "order": 7,
+        "title": "在你的页面中嵌入：用 @kition/sdk/embed 使用 kit 编辑器",
+        "nav": "在你的页面中嵌入",
+        "description": "用 KitionEmbed.mount 基于你的存储和你的用户挂载一个 kit 的编辑器（编辑器及其 WebAssembly 引擎从你的 CDN 加载），检查文档，并审阅 agent 的草稿，或者让你的 agent 在打开的编辑器中工作。",
+        "source": "content/docs-zh/embed.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "两种模式：编辑器，或带你的助手的只读查看器",
+            "id": "two-modes"
+          },
+          {
+            "depth": 3,
+            "text": "显示权限",
+            "id": "display-permissions"
+          },
+          {
+            "depth": 2,
+            "text": "链接、网址和你的快捷键",
+            "id": "links-web-addresses-and-your-shortcuts"
+          },
+          {
+            "depth": 2,
+            "text": "在你的页面中审阅 agent 的草稿",
+            "id": "drafts"
+          },
+          {
+            "depth": 2,
+            "text": "你的 agent 在打开的编辑器中（editor.agentPort）",
+            "id": "agent-port"
+          }
+        ]
+      },
+      {
+        "slug": "headless",
+        "order": 13,
+        "title": "Headless kit：没有页面，没有窗口",
+        "nav": "Headless kit",
+        "description": "在没有窗口的情况下运行 kit 的原生引擎，在服务器上、批处理作业中和测试中打开、编辑、渲染和保存文件，可以从代码调用，也可以由 agent 调用。免费，不需要密钥。",
+        "source": "content/docs-zh/headless.md",
+        "stale": false,
+        "headings": []
+      },
+      {
+        "slug": "hosts",
+        "order": 15,
+        "title": "任何语言的宿主：kition serve",
+        "nav": "任何语言的宿主",
+        "description": "在一个工作区文件夹上启动 kition serve，通过向它的标准输入发送 JSON 行，在任何 kit 中打开、编辑、检查和保存文件，可以用 Python、Node、Go 或任何语言。",
+        "source": "content/docs-zh/hosts.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "启动它",
+            "id": "start-it"
+          },
+          {
+            "depth": 2,
+            "text": "与它通信",
+            "id": "talk-to-it"
+          },
+          {
+            "depth": 2,
+            "text": "错误",
+            "id": "errors"
+          },
+          {
+            "depth": 2,
+            "text": "自己提供文件的宿主",
+            "id": "hosts-that-serve-files-themselves"
+          },
+          {
+            "depth": 2,
+            "text": "基于 gateway 的桌面应用",
+            "id": "a-desktop-app-on-the-gateway"
+          }
+        ]
+      },
+      {
+        "slug": "kca",
+        "order": 4,
+        "title": "KCA：agent 能读、能改什么",
+        "nav": "KCA",
+        "description": "这一页讲 Kit Control API（KCA），即 Kition 三层中的中间层：agent、脚本和编辑器用来读取和修改文档的 API。它说明这个 API 由什么组成（每个 kit 的命令、它的对象类型和字段，以及描述它们的值的一套词汇），让它的名字在 16 个 kit 中保持稳定的规则，执行这些规则的检查，它怎样处在 [KHP](khp.md) 和 [KDM](kdm.md) 之间，以及每条规则为什么是这样。",
+        "source": "content/docs-zh/kca.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "它在哪一层",
+            "id": "where-it-sits"
+          },
+          {
+            "depth": 2,
+            "text": "它由什么组成",
+            "id": "what-it-is-made-of"
+          },
+          {
+            "depth": 2,
+            "text": "命令",
+            "id": "commands"
+          },
+          {
+            "depth": 2,
+            "text": "对象",
+            "id": "objects"
+          },
+          {
+            "depth": 2,
+            "text": "16 个 kit 一套词汇",
+            "id": "one-vocabulary-in-16-kits"
+          },
+          {
+            "depth": 2,
+            "text": "是什么让名字保持稳定",
+            "id": "what-keeps-the-names-stable"
+          },
+          {
+            "depth": 2,
+            "text": "为什么这样设计",
+            "id": "why-it-is-built-this-way"
+          },
+          {
+            "depth": 3,
+            "text": "人、程序和 agent 用同一个 API",
+            "id": "one-api-for-people-programs-and-agents"
+          },
+          {
+            "depth": 3,
+            "text": "命令和对象并存",
+            "id": "commands-beside-objects"
+          },
+          {
+            "depth": 3,
+            "text": "命名空间是对象，不是菜单",
+            "id": "the-namespace-is-the-object-not-the-menu"
+          },
+          {
+            "depth": 3,
+            "text": "一个概念一个名字，没有别名",
+            "id": "one-name-for-one-concept-and-no-aliases"
+          },
+          {
+            "depth": 3,
+            "text": "具名成员、完整单词、普通的枚举值",
+            "id": "named-members-whole-words-plain-enum-values"
+          },
+          {
+            "depth": 3,
+            "text": "名字不带单位，每种量一个单位",
+            "id": "no-unit-in-a-name-one-unit-per-quantity"
+          },
+          {
+            "depth": 3,
+            "text": "存的是 tick，显示的是秒",
+            "id": "ticks-stored-seconds-shown"
+          },
+          {
+            "depth": 3,
+            "text": "稳定由检查来保证",
+            "id": "stability-enforced-by-checks"
+          }
+        ],
+        "images": [
+          {
+            "src": "/docs/images/zh-CN/three-layers.svg",
+            "width": 960,
+            "height": 660
+          }
+        ]
+      },
+      {
+        "slug": "kdm",
+        "order": 5,
+        "title": "KDM：文档怎样存储",
+        "nav": "KDM",
+        "description": "这一页讲 Kit Data Model（KDM），即 Kition 三层中的最底层：每个 Kition kit 都用来存储文档的那一个数据模型。它说明文档怎样组织成对象，每次修改怎样成为一个带作者的事务，撤销和草稿怎样在这些修改上工作，什么写进用户的文件、什么由宿主保存在文件旁边，它怎样处在 [KHP](khp.md) 和 [KCA](kca.md) 之下，以及每个部分为什么这样设计。",
+        "source": "content/docs-zh/kdm.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "它在哪一层",
+            "id": "where-it-sits"
+          },
+          {
+            "depth": 2,
+            "text": "一张对象表",
+            "id": "one-table-of-objects"
+          },
+          {
+            "depth": 2,
+            "text": "schema",
+            "id": "the-schema"
+          },
+          {
+            "depth": 2,
+            "text": "每次修改都是一个事务",
+            "id": "every-change-is-a-transaction"
+          },
+          {
+            "depth": 2,
+            "text": "按作者撤销",
+            "id": "undo-per-author"
+          },
+          {
+            "depth": 2,
+            "text": "草稿",
+            "id": "drafts"
+          },
+          {
+            "depth": 2,
+            "text": "什么写进文件",
+            "id": "what-goes-into-the-file"
+          },
+          {
+            "depth": 2,
+            "text": "宿主在文件旁边保存什么",
+            "id": "what-the-host-keeps-beside-the-file"
+          },
+          {
+            "depth": 2,
+            "text": "格式怎样演进",
+            "id": "how-the-format-evolves"
+          },
+          {
+            "depth": 2,
+            "text": "为什么这样设计",
+            "id": "why-it-is-built-this-way"
+          },
+          {
+            "depth": 3,
+            "text": "每个 kit 用同一张对象表",
+            "id": "one-table-of-objects-for-every-kit"
+          },
+          {
+            "depth": 3,
+            "text": "对象按 id 引用，而不是嵌套",
+            "id": "objects-refer-by-id-instead-of-nesting"
+          },
+          {
+            "depth": 3,
+            "text": "id 由模型生成，与文件格式的 id 分开",
+            "id": "ids-made-by-the-model-kept-apart-from-the-file-formats"
+          },
+          {
+            "depth": 3,
+            "text": "普通的模型，一个写入者，一个顺序",
+            "id": "a-plain-model-one-writer-one-order"
+          },
+          {
+            "depth": 3,
+            "text": "每个修改都有来源",
+            "id": "every-change-has-an-origin"
+          },
+          {
+            "depth": 3,
+            "text": "撤销应用逆操作，而不是恢复某个状态",
+            "id": "undo-applies-inverses-instead-of-restoring-a-state"
+          },
+          {
+            "depth": 3,
+            "text": "草稿按字段合并，有冲突就拒绝",
+            "id": "drafts-merge-by-fields-and-refuse-what-collides"
+          },
+          {
+            "depth": 3,
+            "text": "文件只有内容，只有一种编码",
+            "id": "the-file-holds-content-only-in-one-encoding"
+          },
+          {
+            "depth": 3,
+            "text": "表达不了的东西保留下来，而不是丢掉",
+            "id": "what-cannot-be-expressed-is-kept-not-dropped"
+          },
+          {
+            "depth": 3,
+            "text": "schema 只增不减",
+            "id": "the-schema-only-grows"
+          }
+        ],
+        "images": [
+          {
+            "src": "/docs/images/zh-CN/three-layers.svg",
+            "width": 960,
+            "height": 660
+          }
+        ]
+      },
+      {
+        "slug": "khp",
+        "order": 3,
+        "title": "KHP：agent 怎样和 kit 通信",
+        "nav": "KHP",
+        "description": "这一页讲 Kit Harness Protocol（KHP），即 Kition 三层中的最上层：AI agent 使用 kit 的开放协议。它说明这个协议定义了什么，向 agent 和启动 agent 的人承诺了什么，Kition 的 kit 和 kition 命令行怎样实现它，它和另外两层（[KCA](kca.md) 和 [KDM](kdm.md)）怎样衔接，以及每个主要部分为什么这样设计。",
+        "source": "content/docs-zh/khp.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "三层，一张图",
+            "id": "three-layers-one-picture"
+          },
+          {
+            "depth": 2,
+            "text": "KHP 是什么",
+            "id": "what-khp-is"
+          },
+          {
+            "depth": 2,
+            "text": "一次会话",
+            "id": "a-session"
+          },
+          {
+            "depth": 2,
+            "text": "KHP 保证什么",
+            "id": "what-khp-guarantees"
+          },
+          {
+            "depth": 2,
+            "text": "Kition 怎样实现它",
+            "id": "how-kition-implements-it"
+          },
+          {
+            "depth": 2,
+            "text": "为什么这样设计",
+            "id": "why-it-is-built-this-way"
+          },
+          {
+            "depth": 3,
+            "text": "kit 是 MCP 服务器",
+            "id": "a-kit-is-an-mcp-server"
+          },
+          {
+            "depth": 3,
+            "text": "每个 kit 都是同样的几个工具，而不是每条命令一个工具",
+            "id": "the-same-few-tools-on-every-kit-not-one-tool-per-command"
+          },
+          {
+            "depth": 3,
+            "text": "每条命令都有 schema，每个结果也有",
+            "id": "every-command-has-a-schema-and-every-result-has-one"
+          },
+          {
+            "depth": 3,
+            "text": "绝对地址，没有隐藏状态",
+            "id": "absolute-addresses-no-hidden-state"
+          },
+          {
+            "depth": 3,
+            "text": "全部步骤生效，或全部不生效",
+            "id": "all-steps-or-none"
+          },
+          {
+            "depth": 3,
+            "text": "kit 检查自己的输出",
+            "id": "the-kit-checks-its-own-output"
+          },
+          {
+            "depth": 3,
+            "text": "草稿，以及只有人能合并",
+            "id": "drafts-and-only-a-person-merges"
+          },
+          {
+            "depth": 3,
+            "text": "协议不管内部",
+            "id": "the-protocol-says-nothing-about-the-inside"
+          }
+        ],
+        "images": [
+          {
+            "src": "/docs/images/zh-CN/three-layers.svg",
+            "width": 960,
+            "height": 660
+          }
+        ]
+      },
+      {
+        "slug": "quick-start",
+        "order": 6,
+        "title": "快速开始：在你的页面中放一个真正的编辑器",
+        "nav": "快速开始",
+        "description": "安装 @kition/sdk，把 kit 包（静态文件：编辑器及其 WebAssembly 引擎）放到你自己的 CDN 上，把编辑器挂载到一个元素上，并通过你自己的存储保存：四步得到一个可用的文档编辑器。",
+        "source": "content/docs-zh/quick-start.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "1. 安装",
+            "id": "1-install"
+          },
+          {
+            "depth": 2,
+            "text": "2. 在你的 CDN 上托管 kit 包",
+            "id": "2-host-the-kit-package-on-your-cdn"
+          },
+          {
+            "depth": 2,
+            "text": "3. 挂载",
+            "id": "3-mount"
+          },
+          {
+            "depth": 2,
+            "text": "4. 保存到你的存储",
+            "id": "4-save-to-your-storage"
+          },
+          {
+            "depth": 2,
+            "text": "接下来",
+            "id": "where-to-go-from-here"
+          }
+        ]
+      },
+      {
+        "slug": "script",
+        "order": 12,
+        "title": "用对象模型以脚本操作文档",
+        "nav": "用对象模型以脚本操作文档",
+        "description": "用 @kition/sdk/script 把文档作为带类型的对象来读取和编辑：同一个脚本可以在页面中、在 Node 中，或针对 headless kit 运行。",
+        "source": "content/docs-zh/script.md",
+        "stale": false,
+        "headings": []
+      },
+      {
+        "slug": "url",
+        "order": 8,
+        "title": "通过链接嵌入：带签名 iframe 中的 kit 编辑器（@kition/sdk/embed/server）",
+        "nav": "通过链接嵌入",
+        "description": "运行 @kition/sdk/embed/server，在你的服务器上为一个用户和一个文件生成一个带签名的 iframe URL，并应答以 HMAC 签名的回调，这些回调在你的存储中读取和保存文件。单用户，免费，不需要密钥。",
+        "source": "content/docs-zh/url.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "1. 运行嵌入服务器",
+            "id": "1-run-the-embed-server"
+          },
+          {
+            "depth": 2,
+            "text": "2. 生成 iframe URL",
+            "id": "2-mint-the-iframe-url"
+          },
+          {
+            "depth": 3,
+            "text": "只读查看器",
+            "id": "a-read-only-viewer"
+          },
+          {
+            "depth": 2,
+            "text": "3. 应答回调",
+            "id": "3-answer-the-callbacks"
+          },
+          {
+            "depth": 2,
+            "text": "4. 监听编辑器",
+            "id": "4-hear-the-editor"
+          },
+          {
+            "depth": 2,
+            "text": "安全说明",
+            "id": "security-notes"
+          }
+        ]
+      },
+      {
+        "slug": "viewer",
+        "order": 9,
+        "title": "查看器：以只读方式预览文件，并向你的助手询问它们",
+        "nav": "查看器",
+        "description": "以只读方式、不带工具栏打开附件：文件名选择 kit，你的存储只做读取，你的助手可以回答关于打开的文档的问题，但无法修改它。",
+        "source": "content/docs-zh/viewer.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "显示一个文件",
+            "id": "show-a-file"
+          },
+          {
+            "depth": 3,
+            "text": "查看器可以带走什么",
+            "id": "what-a-viewer-may-take-out"
+          },
+          {
+            "depth": 2,
+            "text": "它能打开的文件",
+            "id": "the-files-it-opens"
+          },
+          {
+            "depth": 2,
+            "text": "向你的助手询问文档",
+            "id": "ask-your-assistant-about-the-document"
+          },
+          {
+            "depth": 2,
+            "text": "加载多少",
+            "id": "how-much-loads"
+          },
+          {
+            "depth": 2,
+            "text": "页面中不写代码：URL 嵌入",
+            "id": "without-code-in-your-page-url-embedding"
+          }
+        ]
+      }
+    ]
+  }
+}

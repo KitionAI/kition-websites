@@ -1,0 +1,15 @@
+---
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../layouts/AiLayout.astro'
+import Page from '../../components/pages/features/Detail'
+import { mainPaths } from '../../lib/paths'
+
+export function getStaticPaths() {
+  return mainPaths()
+    .map((path) => path.match(/^\/features\/([^/]+)$/))
+    .filter((m): m is RegExpMatchArray => m !== null)
+    .map((m) => ({ params: { slug: m[1] } }))
+}
+const params = Astro.params as Record<string, string>
+---
+<RoutePage layout={AiLayout} page={Page} route={{ pathname: Astro.url.pathname.replace(/\/+$/, ''), params }} />

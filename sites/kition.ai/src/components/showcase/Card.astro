@@ -1,0 +1,15 @@
+---
+/** One sample card. `load`: "eager", "high" (eager, fetchpriority=high) or "lazy". */
+import type { Showcase } from '../../lib/showcase/showcase'
+
+type Sample = Showcase['samples'][number]
+interface Props {
+  s: Sample
+  kit: Showcase['kits'][number]
+  load?: 'eager' | 'high' | 'lazy'
+}
+const { s, kit, load = 'lazy' } = Astro.props
+const [w, h] = s.thumbSize
+const imgLoad = load === 'lazy' ? { loading: 'lazy' as const } : load === 'high' ? { fetchpriority: 'high' as const } : {}
+---
+<article class="card" style={`--c:${kit.color}`} data-cat={s.category} data-tags={s.tags.join('|')} data-s={[kit.title, ...s.features].join(' ')} data-preview={s.previewUrl ?? undefined} data-thumb={s.previewUrl ? s.thumbUrl : undefined}><a class="stage" href={s.path} tabindex="-1" aria-hidden="true">{s.previewUrl ? <span class="badge">animated</span> : null}{s.replayUrl ? <span class="badge rp" title="Has a replay of its build">replay</span> : null}<span class="fit"><img src={s.thumbUrl} width={w} height={h} style={`--r:${(w / h).toFixed(4)}`} {...imgLoad} decoding="async" alt={s.alt}></span></a><div class="card-body"><div class="meta"><span class="kchip">{s.kit}</span><span class="cat">{s.category}</span></div><h3><a href={s.path}>{s.title}</a></h3><p>{s.summary}</p><div class="st" title={s.stats}>{s.stats}</div><div class="tags">{s.tags.map((t: string) => <button type="button" class="tag" data-tag={t}>{t}</button>)}</div></div></article>

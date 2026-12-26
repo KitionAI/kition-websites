@@ -1,0 +1,62 @@
+{
+  "cta.deploy": {
+    "source": "c16847051f50",
+    "text": "Implante grátis — até 10 conexões simultâneas"
+  },
+  "cta.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "Peça acesso antecipado"
+  },
+  "cta.demo": {
+    "source": "f149d8534427",
+    "text": "Agende uma demonstração"
+  },
+  "prices.small.label": {
+    "source": "292353b5a6e5",
+    "text": "Equipes pequenas"
+  },
+  "prices.small.title": {
+    "source": "690018dfd7a0",
+    "text": "Até 10 conexões simultâneas"
+  },
+  "prices.small.price": {
+    "source": "f411a1fb6275",
+    "text": "Grátis"
+  },
+  "prices.small.unit": {
+    "source": "ed3af0b8c28f",
+    "text": "10 abas de edição e 10 abas de leitura ao vivo, com contas ilimitadas"
+  },
+  "prices.growing.label": {
+    "source": "34b33447751f",
+    "text": "Equipes em crescimento"
+  },
+  "prices.growing.title": {
+    "source": "70cf5d27e7c3",
+    "text": "Mais de 10 conexões simultâneas"
+  },
+  "prices.growing.unit": {
+    "source": "4ddb51ce9b1d",
+    "text": "por ano para cada aba de edição extra e mais 10 abas de leitura ao vivo"
+  },
+  "prices.large.label": {
+    "source": "99caeeda7d26",
+    "text": "Grandes organizações"
+  },
+  "prices.large.title": {
+    "source": "3fbe5ed156f1",
+    "text": "Enterprise"
+  },
+  "prices.large.price": {
+    "source": "d3ff4e33d665",
+    "text": "Vamos conversar"
+  },
+  "compare.plansCompared": {
+    "source": "0b62982ccbe0",
+    "text": "Comparação de planos"
+  },
+  "compare.oneCell": {
+    "source": "052280924d4e",
+    "text": "{price} ({connections} conexões)"
+  }
+}

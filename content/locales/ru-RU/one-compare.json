@@ -1,0 +1,46 @@
+{
+  "asOf": {
+    "source": "5061e77e507d",
+    "text": "ноябрь 2026"
+  },
+  "connections.note": {
+    "source": "0f7c956b1408",
+    "text": "Kition One оплачивается по одновременным подключениям, остальные — за пользователя. Для сравнения мы считаем одно одновременное подключение на четырёх участников команды. {examples}. Первые {free} одновременных подключений бесплатны, далее {price} за каждое в год. В этих примерах предполагается, что просмотр в реальном времени не выходит за включённую квоту."
+  },
+  "connections.example": {
+    "source": "2d125af55513",
+    "text": "{people} человек — это {connections} подключений"
+  },
+  "connections.separator": {
+    "source": "0a07f6594619",
+    "text": ", "
+  },
+  "stacks": {
+    "source": "e56594f1ab0e",
+    "text": "Google Workspace и Lark также включают почту, чат и видеовстречи, которых в One нет; цена One покрывает программное обеспечение, а сервер, на котором он работает, обслуживаете вы."
+  },
+  "sources.notion": {
+    "source": "870c1dfe33d3",
+    "text": "Цены Notion"
+  },
+  "sources.lark": {
+    "source": "807c435dbfef",
+    "text": "Тарифы Lark"
+  },
+  "sources.larkPrivate": {
+    "source": "d5cca25f28da",
+    "text": "Lark о самостоятельном размещении"
+  },
+  "sources.confluence": {
+    "source": "fb7164441801",
+    "text": "Цены Confluence"
+  },
+  "sources.confluenceDc": {
+    "source": "fafd38a7dc36",
+    "text": "Прекращение поддержки Atlassian Data Center"
+  },
+  "sources.google": {
+    "source": "f60035782938",
+    "text": "Цены Google Workspace"
+  }
+}

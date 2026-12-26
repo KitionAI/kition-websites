@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "Precios — App de escritorio gratis, cómputo por meses"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "Kition Desktop es gratis. Para la IA alojada, alquilas cómputo por meses, desde ${rent} por {rentCredits} créditos. O usa tu propia clave de modelo."
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "La app de escritorio es gratis. Alquila cómputo cuando lo necesites."
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "Todos los kits funcionan en Kition Desktop, que es gratis. Para la IA alojada, alquilas cómputo por meses."
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "¿Qué quieres hacer?"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "Todos los productos de Kition, para quién son y cuánto cuestan"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "Quieres"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "Usa"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "Precio"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "Editar archivos en tu ordenador, con o sin IA"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Gratis"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "Dar los kits a Claude Code, Codex o Cursor"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "El comando kition"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "Gratis"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "Ejecutar el agente con nuestros modelos, sin clave propia"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "Créditos de Kition Cloud"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "Desde ${rent} al mes"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "Editar en equipo, en tu propio servidor"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One, en acceso anticipado"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "Gratis hasta {free} conexiones simultáneas; después, {connection} al año por cada una más"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "Poner los editores en tu propio producto"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "Gratis, sin clave"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "La app de escritorio completa con todos los kits. Gratis, sin niveles de funciones de pago."
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Gratis"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "Gratis para siempre"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "Descargar"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "Todos los kits en la app de escritorio, para macOS, Windows y Linux"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "Edita archivos en local, en tu dispositivo"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "Usa tu propia clave de modelo. Puede que el proveedor cobre por ello."
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "Sin niveles de funciones de pago: el software es gratis"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "IA alojada"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "Nosotros ejecutamos los modelos, en Kition Cloud. Tú alquilas el cómputo por meses, en créditos."
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "Desde ${rent}"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "al mes, por {rentCredits} créditos"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "Elegir un alquiler"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "Un número fijo de créditos cada mes, al precio más bajo por crédito"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "Sin clave de proveedor ni configuración de modelos"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "Se cobra según el modelo, el tamaño de la petición y las imágenes que genera"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "¿Necesitas más en un mes? Recarga con un paquete de créditos"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "Tu cuenta muestra lo que ha consumido cada petición."
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "Alquila cómputo por meses"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "Un número fijo de créditos cada mes, a un precio fijo. Cancela cuando quieras."
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "Periodo de facturación"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "Mensual"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "Anual"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "Ahorra 2 meses"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "Alquila cómputo: {credits} créditos al mes"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "${perMonth}/mes con facturación anual — ahorra 2 meses"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "o ${annual}/año (ahorra 2 meses)"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "Alquilar cómputo"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "Alquilar cómputo: {credits} créditos al mes"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "¿Necesitas más en un mes? Recarga."
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "Un paquete de créditos es un pago único. Sus créditos no caducan, y primero se gastan tus créditos mensuales."
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} créditos"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "Comprar un paquete de créditos"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "Usa tu propia clave de modelo · Cancela cuando quieras · Pago seguro con Stripe"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "Tres formas de usar la IA"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "La app funciona sin IA. Cuando quieras un agente, elige una de estas opciones. Puedes cambiar cuando quieras."
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "Formas de usar la IA en Kition Desktop y cuánto cuesta cada una"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "Opción"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "Qué pagas"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "Qué necesitas"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "Cómputo por meses, y un paquete de créditos cuando necesites más"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "Una cuenta de Kition"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "Tu propia clave de proveedor"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "Las tarifas de tu proveedor, y nada a Kition"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "Una clave de OpenAI, Anthropic, DeepSeek, Kimi o un servicio compatible"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "Un agente en tu ordenador"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "Lo que ya pagas por él, y nada a Kition"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "Codex, Claude Code, Gemini o Grok, instalado y con la sesión iniciada"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "Configurar el proveedor de modelos"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "Tus créditos y tu consumo"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "Preguntas frecuentes"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "¿De verdad es gratis la app de escritorio?"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "Sí. Kition Desktop y todos sus kits son gratis, sin niveles de funciones de pago. Cobramos por la IA alojada, si la usas. Con tu propia clave, pagas a tu proveedor y no a nosotros."
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "¿Qué es un crédito?"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "Es la unidad en la que cobra Kition Cloud. Un alquiler te da un número fijo cada mes. Cuántos consume una petición depende del modelo y del tamaño de la petición, así que un crédito no equivale a un número fijo de chats o imágenes."
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "¿Qué pasa si me quedo sin créditos?"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "En la app de escritorio no se rompe nada. Recarga con un paquete de créditos o espera al mes siguiente de tu alquiler. También puedes pasar la IA a tu propia clave."
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "¿Tengo que alquilar cómputo cada mes?"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "No. La app funciona sin IA alojada, y puedes usar tu propia clave. También puedes comprar solo un paquete de créditos: ${pack} por {packCredits} créditos. Con el alquiler, cada crédito cuesta menos."
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "¿Se acumulan los créditos que no uso?"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "Los créditos mensuales no: cada mes empieza de nuevo con el número completo, también con facturación anual. Los créditos de un paquete no caducan."
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "¿Cómo cancelo?"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "En la página Billing de tu cuenta, cuando quieras. El alquiler sigue hasta el final del periodo que has pagado y no se renueva. Los créditos que compraste siguen siendo tuyos."
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "¿Puedo pedir un reembolso?"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "Escribe a support@kition.ai con tu número de recibo y lo que ha fallado. Una persona lee cada solicitud."
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "¿Necesito mi propia clave de IA?"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "No. Puedes usar créditos de Kition Cloud, tu propia clave o un agente que ya esté en tu ordenador. Las peticiones de IA pueden incluir contenido de tus archivos y se envían al servicio que elijas."
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "¿Cuánto paga un equipo?"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "Kition One, el espacio de trabajo que alojas tú, es gratis hasta {free} conexiones simultáneas, con todas las funciones. Cada una más cuesta {connection} al año. Las cuentas son ilimitadas. Está en acceso anticipado: pídelo en one.kition.ai."
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "¿Cuánto cuesta el Kition SDK?"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "El Kition SDK es gratis y no necesita clave, en todas sus formas: developer.kition.ai/pricing."
+  }
+}

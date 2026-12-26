@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" width="960" height="1000" xml:lang="zh-CN" role="img" aria-labelledby="cmt-title cmt-desc">
+  <title id="cmt-title">发布一条提及某人的批注，以及你的页面怎样得知</title>
+  <desc id="cmt-desc">页面带着它的 identity 和 services 挂载编辑器；嵌入层告诉 kit 这个人是谁。这个人在批注里输入 @ 时，kit 请求 people.mention 服务，你的页面从你的服务器取得结果来应答。这个人发布批注时，kit 以这个人的身份把线程写进文档，然后带着被提及的人请求一次 people.notify 服务，你的页面把它转给你的服务器。kit 报告它的 KDM 状态的变化；嵌入层读取线程，为还没见过的作者询问 identity.users，并发出 comments 和 commentChanged 事件，你的页面把它们同步到你的服务器。通知和事件相互独立，没有固定的先后顺序。这些事件需要 storage.documentData。</desc>
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", Helvetica, Arial, sans-serif; }
+    .bg { fill: #ffffff; }
+    .box { fill: #f6f5f4; stroke: #dfdcd9; stroke-width: 1.25; }
+    .box-accent { fill: #ecebfb; stroke: #5645d4; stroke-width: 1.5; }
+    .act { fill: #ecebfb; stroke: #5645d4; stroke-width: 1.25; }
+    .title { fill: #1f1f1f; font-size: 14px; font-weight: 600; }
+    .sub { fill: #6b6b6b; font-size: 12px; }
+    .heading { fill: #1f1f1f; font-size: 17px; font-weight: 600; }
+    .life { stroke: #c9c6c2; stroke-width: 1.25; stroke-dasharray: 3 4; }
+    .band { fill: #f1efed; }
+    .phase { fill: #4a4a4a; font-size: 12.5px; font-weight: 600; }
+    .msg { stroke: #5a5a5a; stroke-width: 1.4; fill: none; }
+    .dashed { stroke-dasharray: 5 4; }
+    .lbl { fill: #2b2b2b; font-size: 12px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; }
+    .head { fill: #5a5a5a; }
+    .note { fill: #6b6b6b; font-size: 12px; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #17181c; }
+      .box { fill: #23252b; stroke: #3a3d45; }
+      .box-accent, .act { fill: #2a2550; stroke: #8b7ff0; }
+      .title, .heading { fill: #f2f2f2; }
+      .sub, .note { fill: #9a9a9a; }
+      .life { stroke: #4a4d55; }
+      .band { fill: #22242a; }
+      .phase { fill: #c4c4c4; }
+      .msg { stroke: #a8a8a8; }
+      .lbl { fill: #dcdcdc; }
+      .head { fill: #a8a8a8; }
+    }
+  </style>
+  <defs>
+    <marker id="cmt-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0,0 L10,5 L0,10 z"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="960" height="1000"/>
+  <text class="heading" x="12" y="28">一条提及某人的批注</text>
+
+  <rect class="box" x="20" y="44" width="110" height="50" rx="8"/>
+  <text class="title" x="75" y="74" text-anchor="middle">用户</text>
+  <line class="life" x1="75" y1="94" x2="75" y2="960"/>
+  <rect class="box" x="175" y="44" width="130" height="50" rx="8"/>
+  <text class="title" x="240" y="65" text-anchor="middle">kit 编辑器</text>
+  <text class="sub" x="240" y="84" text-anchor="middle">iframe</text>
+  <line class="life" x1="240" y1="94" x2="240" y2="960"/>
+  <rect class="box-accent" x="355" y="44" width="170" height="50" rx="8"/>
+  <text class="title" x="440" y="65" text-anchor="middle">@kition/sdk/embed</text>
+  <text class="sub" x="440" y="84" text-anchor="middle">在你的页面中</text>
+  <line class="life" x1="440" y1="94" x2="440" y2="960"/>
+  <rect class="box" x="635" y="44" width="130" height="50" rx="8"/>
+  <text class="title" x="700" y="65" text-anchor="middle">你的页面</text>
+  <text class="sub" x="700" y="84" text-anchor="middle">identity, services</text>
+  <line class="life" x1="700" y1="94" x2="700" y2="960"/>
+  <rect class="box" x="820" y="44" width="130" height="50" rx="8"/>
+  <text class="title" x="885" y="65" text-anchor="middle">你的服务器</text>
+  <text class="sub" x="885" y="84" text-anchor="middle">用户、收件箱</text>
+  <line class="life" x1="885" y1="94" x2="885" y2="960"/>
+
+  <rect class="band" x="12" y="112" width="936" height="22" rx="4"/>
+  <text class="phase" x="22" y="127">打开</text>
+  <line class="msg" x1="697" y1="154" x2="443" y2="154" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="148" text-anchor="middle">mount(…, { identity, services })</text>
+  <line class="msg" x1="443" y1="181" x2="697" y2="181" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="175" text-anchor="middle">identity.permissions, identity.user</text>
+  <line class="msg" x1="437" y1="208" x2="243" y2="208" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="340" y="202" text-anchor="middle">ui/initialize (me, name)</text>
+
+  <rect class="band" x="12" y="241" width="936" height="22" rx="4"/>
+  <text class="phase" x="22" y="256">提及</text>
+  <line class="msg" x1="78" y1="283" x2="237" y2="283" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl" x="157.5" y="277" text-anchor="middle">输入 @ 和名字</text>
+  <line class="msg" x1="243" y1="310" x2="437" y2="310" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="340" y="304" text-anchor="middle">host/service people.mention</text>
+  <line class="msg" x1="443" y1="337" x2="697" y2="337" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="331" text-anchor="middle">services['people.mention']</text>
+  <line class="msg" x1="703" y1="364" x2="882" y2="364" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl" x="792.5" y="358" text-anchor="middle">这个人能看到的人</text>
+  <line class="msg dashed" x1="697" y1="391" x2="443" y2="391" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="385" text-anchor="middle">{ people: [{ id, name }] }</text>
+  <line class="msg dashed" x1="437" y1="418" x2="243" y2="418" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl" x="340" y="412" text-anchor="middle">@ 下方的推荐</text>
+
+  <rect class="band" x="12" y="451" width="936" height="22" rx="4"/>
+  <text class="phase" x="22" y="466">发布和通知</text>
+  <line class="msg" x1="78" y1="493" x2="237" y2="493" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl" x="157.5" y="487" text-anchor="middle">发布批注</text>
+  <rect class="act" x="168" y="505" width="144" height="40" rx="6"/>
+  <text class="lbl mono" x="240" y="522" text-anchor="middle">comment.add</text>
+  <text class="sub" x="240" y="538" text-anchor="middle">author：你的用户 id</text>
+  <line class="msg" x1="243" y1="572" x2="437" y2="572" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="340" y="566" text-anchor="middle">host/service people.notify</text>
+  <line class="msg" x1="443" y1="599" x2="697" y2="599" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="593" text-anchor="middle">services['people.notify']</text>
+  <line class="msg" x1="703" y1="626" x2="882" y2="626" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl" x="792.5" y="620" text-anchor="middle">通知被提及的人</text>
+  <line class="msg dashed" x1="697" y1="653" x2="443" y2="653" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="647" text-anchor="middle">{ notified }</text>
+
+  <rect class="band" x="12" y="686" width="936" height="22" rx="4"/>
+  <text class="phase" x="22" y="701">你的页面得知（需要 storage.documentData）</text>
+  <line class="msg" x1="243" y1="728" x2="437" y2="728" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="340" y="722" text-anchor="middle">kdmState/changed</text>
+  <line class="msg" x1="437" y1="755" x2="243" y2="755" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="340" y="749" text-anchor="middle">kdmState/export</text>
+  <line class="msg dashed" x1="243" y1="782" x2="437" y2="782" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl" x="340" y="776" text-anchor="middle">变化：批注线程</text>
+  <line class="msg" x1="443" y1="809" x2="697" y2="809" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="803" text-anchor="middle">identity.users（尚未见过的 id）</text>
+  <line class="msg dashed" x1="443" y1="836" x2="697" y2="836" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="830" text-anchor="middle">'comments'（每个线程）</text>
+  <line class="msg dashed" x1="443" y1="863" x2="697" y2="863" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl mono" x="570" y="857" text-anchor="middle">'commentChanged'（每处变化）</text>
+  <line class="msg" x1="703" y1="890" x2="882" y2="890" marker-end="url(#cmt-arrow)"/>
+  <text class="lbl" x="792.5" y="884" text-anchor="middle">同步：收件箱、未读、搜索</text>
+
+  <text class="note" x="12" y="955">实线：调用。虚线：应答或事件。通知和事件相互独立：</text>
+  <text class="note" x="12" y="973">它们没有固定的先后顺序；agent 的批注或不带提及的批注不发送通知。</text>
+</svg>

@@ -1,0 +1,40 @@
+{
+  "seo": {
+    "title": "Download Kition Desktop",
+    "description": "Download Kition Desktop free for macOS (Apple silicon and Intel), Windows and Linux: 16 professional kits and an agent in one desktop app. Kition Desktop {version}.",
+    "titleBefore": "Kition Desktop: first release in December 2026",
+    "descriptionBefore": "Kition Desktop, free for macOS, Windows and Linux, has its first public release in {month}. It is open source: build it from source today."
+  },
+  "header": {
+    "title": "Download Kition Desktop",
+    "subtitle": "The open pro suite for AI: 16 professional kits and an agent in one free desktop app, for macOS, Windows and Linux."
+  },
+  "before": "The first public release comes in {month}. Kition Desktop is open source under Apache-2.0: until then you can <a1>build it from source</a1>.",
+  "languages": "Kition Desktop’s interface is available in {languages}.",
+  "notYet": "The app’s interface is currently in English: it is not yet available in {language}.",
+  "installers": {
+    "title": "Every installer",
+    "published": "Kition Desktop {version}, published <date/>. It runs on computers with macOS, Windows or Linux. Kition Desktop is in beta, with experimental Linux support. There is no mobile version.",
+    "systems": {
+      "mac": "macOS 13.3 or later, Apple silicon (M1 and later)",
+      "macIntel": "macOS 13.3 or later, Intel processor",
+      "windows": "Windows, x64",
+      "linux": "Linux, x64"
+    },
+    "whichMac": "Not sure which Mac you have? Apple menu › About This Mac: a chip named Apple M1 or later is Apple silicon; a processor named Intel is Intel. Every file of the release, with the updater's files and signatures, is on <a1>GitHub</a1>; what changed is in the <a2>changelog</a2>."
+  },
+  "after": {
+    "title": "After you install",
+    "steps": [
+      "Start with a new workspace, a folder of yours or the sample workspace.",
+      "Use Kition Cloud, your own provider key or an agent already on your computer, or work without AI.",
+      "Press ⌘K on macOS, or Ctrl+K on Windows and Linux, to open the command palette."
+    ],
+    "guide": "Need a hand? Take a look at the <a1>getting started guide</a1>."
+  },
+  "elsewhere": {
+    "title": "Not on the desktop?",
+    "agent": "Already use Claude Code, Codex, Cursor or DeepSeek Harness? Give it the same kits with two commands: <a1>Kition in your agent</a1>.",
+    "sdk": "Building a product? Embed the editors or script the files with the open-source <a1>Kition SDK</a1>."
+  }
+}

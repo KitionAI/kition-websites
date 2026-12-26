@@ -1,0 +1,88 @@
+---
+/**
+ * A page's search and sharing head: title, description, canonical URL, robots, hreflang, the
+ * Markdown copy and llms.txt links, the theme colour, Open Graph and Twitter tags, and its JSON-LD.
+ *
+ * - The title gets " — Kition" unless it already names the site.
+ * - The canonical URL is the site's origin plus the page's path, with no trailing slash except
+ *   for the root.
+ * - An indexable page says `index, follow, max-image-preview:large, ...` (ROBOTS_INDEX); a page that
+ *   is not keeps its own directive.
+ * - hreflang only where the page states its translations (`alternates`): a page in one language has
+ *   none.
+ * - An indexable page links its Markdown copy (`/index.md` for the root, `<path>.md` otherwise)
+ *   and the site's llms.txt.
+ * - The Open Graph image's width and height are read from its file (og-image.mjs); its alt text is
+ *   what the image shows, else the page's title. A page with `ogCard` gets a card the build makes
+ *   (og-build.mjs, 1200×630).
+ * - Every JSON-LD block goes into one `@graph` (jsonld-graph.mjs).
+ * - `displayFont`: the page's headline is in the display face; its one font file is preloaded.
+ */
+import { en } from '@kition-websites/content/i18n/en'
+import { SITE, SITE_URL } from '@kition-websites/ui/site'
+import { canonicalPath } from './canonical'
+import { ROBOTS_INDEX, ROBOTS_NOINDEX, THEME_COLOR, isNoindex } from './head.mjs'
+import { jsonLdGraph, scriptJson, withLanguage } from './jsonld-graph.mjs'
+import { ogLocaleOf } from './locale-head'
+import { SITE_NAMES } from './jsonld'
+import { ogImageMeta, publicImageFile } from './og-image.mjs'
+import { ogBuildCard } from './og-build.mjs'
+import type { SeoProps } from './seo-props'
+import DisplayFontPreload from '@kition-websites/ui/chrome/DisplayFontPreload.astro'
+
+type Props = SeoProps
+
+const { title, description, canonical, jsonLd, ogImage, ogImageAlt, ogCard, ogType = 'website', noindex, robots, alternates, lang = 'en', article, displayFont } = Astro.props
+const ogLocale = Astro.props.ogLocale ?? ogLocaleOf(lang)
+
+const siteName = en.meta.siteName
+const desc = description ?? en.meta.description
+const addressed = canonical !== null
+const currentCanonicalPath = canonicalPath(canonical ?? Astro.url.pathname)
+const currentUrl = SITE_URL + currentCanonicalPath
+const fullTitle = title.includes(siteName) ? title : `${title} — ${siteName}`
+// A card the build makes (not in `astro dev`, which serves no build): its picture is a file of the site.
+const pictureFile = ogCard?.picture ? publicImageFile(SITE_URL + ogCard.picture, { origin: SITE_URL, site: SITE }) : null
+if (ogCard?.picture && !pictureFile) throw new Error(`share card ${ogCard.path}: no file for its picture ${ogCard.picture}`)
+const built = ogCard && !import.meta.env.DEV ? ogBuildCard({ ...ogCard, picture: pictureFile, origin: SITE_URL }) : null
+const image = built?.url ?? ogImage ?? `${SITE_URL}/og/default.png`
+const imageMeta = built ?? ogImageMeta(image, { origin: SITE_URL, site: SITE, title: fullTitle, alt: ogImageAlt })
+const notIndexed = Boolean(robots ? isNoindex(robots) : noindex)
+const indexable = addressed && !notIndexed
+const robotsContent = robots ?? (noindex ? ROBOTS_NOINDEX : indexable ? ROBOTS_INDEX : undefined)
+const markdownPath = currentCanonicalPath === '/' ? '/index.md' : `${currentCanonicalPath.replace(/\/$/, '')}.md`
+const markdownUrl = SITE_URL + markdownPath
+const languageAlternates = addressed && alternates && new Set(alternates.filter((a) => a.hrefLang !== 'x-default').map((a) => a.hrefLang)).size > 1 ? alternates : []
+const blocks = jsonLd && (!Array.isArray(jsonLd) || jsonLd.length) ? jsonLdGraph(jsonLd, { origin: SITE_URL }) : null
+// A page with translations says its language in its structured data and its other languages to Open Graph.
+const graph = languageAlternates.length ? withLanguage(blocks ?? jsonLdGraph([], { origin: SITE_URL }), { lang, url: currentUrl, name: fullTitle, origin: SITE_URL }) : blocks
+const ogAlternates = [...new Set(languageAlternates.map((a) => a.hrefLang).filter((l) => l !== 'x-default' && l !== lang).map(ogLocaleOf))]
+---
+<title>{fullTitle}</title>
+<meta name="description" content={desc} />
+{addressed && <link rel="canonical" href={currentUrl} />}
+{robotsContent && <meta name="robots" content={robotsContent} />}
+{languageAlternates.map((alternate) => <link rel="alternate" hreflang={alternate.hrefLang} href={alternate.href} />)}
+{indexable && <link rel="alternate" type="text/markdown" href={markdownUrl} />}
+{indexable && <link rel="alternate" type="text/plain" href={`${SITE_URL}/llms.txt`} title="llms.txt" />}
+<meta name="theme-color" content={THEME_COLOR} />
+{displayFont && <DisplayFontPreload />}
+<meta property="og:type" content={ogType} />
+<meta property="og:site_name" content={SITE_NAMES[SITE].name} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={desc} />
+{addressed && <meta property="og:url" content={currentUrl} />}
+<meta property="og:image" content={image} />
+<meta property="og:image:width" content={String(imageMeta.width)} />
+<meta property="og:image:height" content={String(imageMeta.height)} />
+<meta property="og:image:alt" content={imageMeta.alt} />
+<meta property="og:locale" content={ogLocale} />
+{ogAlternates.map((l) => <meta property="og:locale:alternate" content={l} />)}
+{article?.publishedTime && <meta property="article:published_time" content={article.publishedTime} />}
+{article?.modifiedTime && <meta property="article:modified_time" content={article.modifiedTime} />}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={fullTitle} />
+<meta name="twitter:description" content={desc} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={imageMeta.alt} />
+{graph && <script type="application/ld+json" is:inline set:html={scriptJson(graph)} />}

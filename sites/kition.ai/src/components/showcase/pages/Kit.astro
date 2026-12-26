@@ -1,0 +1,37 @@
+---
+/** A kit's samples (its Cases tab): the head with its stage, the kit row, and its samples by category. */
+import Card from '../Card.astro'
+import HeroData from '../HeroData.astro'
+import KitHead from '../KitHead.astro'
+import KitRow from '../KitRow.astro'
+import NextStep from '../NextStep.astro'
+import SearchForm from '../SearchForm.astro'
+import type { Showcase } from '../../../lib/showcase/showcase'
+import { catId, pad, plural } from '../../../lib/showcase/text.mjs'
+
+interface Props {
+  data: Showcase
+  kit: Showcase['kits'][number]
+}
+const { data, kit } = Astro.props
+const EAGER_CARDS = 4
+const own = kit.own
+const reel = kit.reel?.length ? kit.reel : [kit.hero]
+const cats = [...new Set<string>(own.map((s) => s.category))].sort()
+const animated = own.filter((s) => s.previewUrl).length
+const label = `Kit ${pad(kit.index + 1)} / ${pad(data.kits.length)} &middot; ${plural(own.length, 'sample')} &middot; ${plural(cats.length, 'category', 'categories')}${animated ? ` &middot; ${animated} animated` : ''}`
+const sections = cats.map((c) => ({ c, id: catId(c), list: own.filter((s) => s.category === c) }))
+let n = 0
+const load = () => (n++ < EAGER_CARDS ? 'eager' : 'lazy')
+---
+<div id="list">
+<KitHead data={data} kit={kit} tab="cases" label={label} title="samples"><p slot="lede">{kit.tagline}</p></KitHead>
+<KitRow data={data} current={kit.id} />
+<div class="bar" id="bar"><div class="wrap bar-in" id="bar-in"><span class="bar-kit" style={`--c:${kit.color}`}><i></i><b>{kit.title}</b></span><nav class="chips" aria-label="Categories" style={`--c:${kit.color}`}><a class="chip" href="#samples" data-cat="" aria-current="true">All <small>{own.length}</small></a>{sections.map((x) => <a class="chip" href={`#${x.id}`} data-cat={x.c}>{x.c} <small>{x.list.length}</small></a>)}</nav><SearchForm action={kit.path} total={data.totals.samples} /><span class="count label"><b id="count">{own.length}</b> samples</span></div></div>
+<div class="wrap" id="samples" style={`--c:${kit.color}`}>
+{sections.map((x, i) => <Fragment>{i > 0 ? '\n' : null}<section class="cat-sec" id={x.id} data-cat={x.c} aria-labelledby={`${x.id}-h`}><h2 class="cat-h label" id={`${x.id}-h`}>{x.c} <small>{x.list.length}</small></h2><div class="grid">{x.list.map((s) => <Card s={s} kit={kit} load={load()} />)}</div></section></Fragment>)}
+<div id="empty" hidden></div>
+</div>
+</div>
+<div class="wrap"><NextStep kitTitle={kit.title} /></div>
+<HeroData data={{ prefix: data.u.prefix, kit: kit.id, color: kit.color, reel }} />

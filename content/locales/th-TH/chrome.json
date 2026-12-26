@@ -1,0 +1,326 @@
+{
+  "nav.product": {
+    "source": "fb9ef894175c",
+    "text": "ผลิตภัณฑ์"
+  },
+  "nav.desktopText": {
+    "source": "9b29f4cfc1e6",
+    "text": "แอปฟรี จะใช้ AI หรือไม่ก็ได้"
+  },
+  "nav.inAgent": {
+    "source": "8b70d4370e13",
+    "text": "ในเอเจนต์ของคุณ"
+  },
+  "nav.inAgentText": {
+    "source": "60563e9addf8",
+    "text": "สำหรับ Claude Code, Codex, Cursor และอื่น ๆ ใช้ฟรี"
+  },
+  "nav.oneText": {
+    "source": "18b85bab8e59",
+    "text": "พื้นที่ทำงานของทีมบนเซิร์ฟเวอร์ของคุณเอง ใช้ฟรีได้สูงสุด {free} การเชื่อมต่อพร้อมกัน"
+  },
+  "nav.sdkText": {
+    "source": "a98e9872a77e",
+    "text": "สำหรับนักพัฒนา: ใส่เอดิเตอร์ไว้ในผลิตภัณฑ์ของคุณเอง ฟรี ไม่ต้องใช้คีย์"
+  },
+  "nav.showcase": {
+    "source": "9a15dc9c62db",
+    "text": "Showcase"
+  },
+  "nav.showcaseText": {
+    "source": "81093f918156",
+    "text": "ไฟล์จริงจาก kit ทั้ง {kits} ตัว"
+  },
+  "nav.useCases": {
+    "source": "ff27a991e855",
+    "text": "กรณีการใช้งาน"
+  },
+  "nav.useCasesText": {
+    "source": "ea65851936d0",
+    "text": "งานแต่ละอย่างทำอย่างไรตั้งแต่ต้นจนจบ แยกตาม kit"
+  },
+  "nav.skills": {
+    "source": "66d0f523a379",
+    "text": "สกิล"
+  },
+  "nav.skillsText": {
+    "source": "17a284e1a970",
+    "text": "เทมเพลตที่ AI ของคุณใช้ทำงานกับ kit"
+  },
+  "nav.compare": {
+    "source": "e888155d8c7d",
+    "text": "เปรียบเทียบ"
+  },
+  "nav.compareText": {
+    "source": "79f815b417e2",
+    "text": "Kition เทียบกับ Notion, Obsidian และอื่น ๆ"
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "ราคา"
+  },
+  "nav.universe": {
+    "source": "7572e44117a8",
+    "text": "Universe"
+  },
+  "nav.docs": {
+    "source": "7af023c43013",
+    "text": "เอกสาร"
+  },
+  "nav.guides": {
+    "source": "ebae211ee75f",
+    "text": "คู่มือการใช้งาน"
+  },
+  "nav.guidesText": {
+    "source": "6f429c338153",
+    "text": "วิธีใช้ Kition Desktop และ kit ต่าง ๆ"
+  },
+  "nav.devDocs": {
+    "source": "68cfb8137789",
+    "text": "เอกสารสำหรับนักพัฒนา"
+  },
+  "nav.devDocsText": {
+    "source": "fccf6cb1f066",
+    "text": "Kition SDK, KHP และคำสั่งทั้งหมด"
+  },
+  "nav.changelog": {
+    "source": "ead07c84baac",
+    "text": "บันทึกการเปลี่ยนแปลง"
+  },
+  "nav.changelogText": {
+    "source": "7199156681a2",
+    "text": "สิ่งที่เปลี่ยนไปในแต่ละรุ่น"
+  },
+  "nav.primary": {
+    "source": "efe10c80ec8a",
+    "text": "เมนูหลัก"
+  },
+  "nav.mobile": {
+    "source": "cbaad3cf4a65",
+    "text": "เมนูมือถือ"
+  },
+  "nav.openMenu": {
+    "source": "b40b3713b43d",
+    "text": "เปิดเมนู"
+  },
+  "nav.closeMenu": {
+    "source": "6ccd5c785604",
+    "text": "ปิดเมนู"
+  },
+  "nav.backToMain": {
+    "source": "373b4f468602",
+    "text": "Kition กลับไปที่ kition.ai"
+  },
+  "nav.githubStars": {
+    "source": "d77bc625547a",
+    "text": "Kition บน GitHub มี {stars} ดาว"
+  },
+  "one.product": {
+    "source": "fb9ef894175c",
+    "text": "ผลิตภัณฑ์"
+  },
+  "one.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "ความปลอดภัย"
+  },
+  "one.selfHosting": {
+    "source": "b817cbd4d6df",
+    "text": "โฮสต์เอง"
+  },
+  "one.pricing": {
+    "source": "dfe95783edfe",
+    "text": "ราคา"
+  },
+  "one.deployFree": {
+    "source": "a008afc0c47e",
+    "text": "ติดตั้งใช้งานฟรี"
+  },
+  "one.earlyAccess": {
+    "source": "321217e9e556",
+    "text": "ทดลองใช้ก่อนใคร"
+  },
+  "doors.desktop": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "doors.one": {
+    "source": "5f2030b9037c",
+    "text": "Kition One สำหรับทีม"
+  },
+  "doors.developers": {
+    "source": "319ff94cda39",
+    "text": "Kition สำหรับนักพัฒนา"
+  },
+  "footer.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "ทำไมต้อง Kition"
+  },
+  "footer.blueprint": {
+    "source": "696f52e5d179",
+    "text": "พิมพ์เขียว"
+  },
+  "language.label": {
+    "source": "a4fe65264ef7",
+    "text": "ภาษา"
+  },
+  "language.current": {
+    "source": "c09c83fed7aa",
+    "text": "ภาษา: {language}"
+  },
+  "language.offer": {
+    "source": "d069fa1270a3",
+    "text": "หน้านี้มีให้อ่านเป็นภาษาอังกฤษด้วย"
+  },
+  "language.offerLink": {
+    "source": "340d82826f0d",
+    "text": "ดูเป็นภาษาอังกฤษ"
+  },
+  "language.dismiss": {
+    "source": "7d9eb7acb13e",
+    "text": "ปิด"
+  },
+  "cookies.title": {
+    "source": "a57cb2590dbc",
+    "text": "คุกกี้และการวิเคราะห์"
+  },
+  "cookies.text": {
+    "source": "98f335baf5d8",
+    "text": "เราต้องการใช้ Google Analytics และคุกกี้ผู้เยี่ยมชมของ Kition เพื่อทำความเข้าใจว่ามีการใช้งานเว็บไซต์อย่างไร ทั้งสองอย่างจะโหลดเมื่อคุณยอมรับเท่านั้น หากปฏิเสธ จะเหลือเพียงพื้นที่จัดเก็บที่เว็บไซต์จำเป็นต้องใช้ในการทำงาน"
+  },
+  "cookies.textCompact": {
+    "source": "97e9cfe5de71",
+    "text": "เราขอใช้ Google Analytics และคุกกี้ผู้เยี่ยมชมของ Kition เพื่อดูว่ามีการใช้งานเว็บไซต์อย่างไรได้ไหม ทั้งสองอย่างจะโหลดเมื่อคุณยอมรับเท่านั้น"
+  },
+  "cookies.privacy": {
+    "source": "ba445cff3898",
+    "text": "นโยบายความเป็นส่วนตัว"
+  },
+  "cookies.accept": {
+    "source": "b9dae63cc251",
+    "text": "ยอมรับการวิเคราะห์"
+  },
+  "cookies.decline": {
+    "source": "a2d285b35287",
+    "text": "ปฏิเสธ"
+  },
+  "download.free": {
+    "source": "1f5dc651678a",
+    "text": "ดาวน์โหลดฟรี"
+  },
+  "download.headerButton": {
+    "source": "1f5dc651678a",
+    "text": "ดาวน์โหลดฟรี"
+  },
+  "download.getDesktop": {
+    "source": "b0b7f470a74b",
+    "text": "รับ Kition Desktop"
+  },
+  "download.forOs": {
+    "source": "1f24f33ab2cb",
+    "text": "ดาวน์โหลดสำหรับ {os}"
+  },
+  "download.yourPlatform": {
+    "source": "627a9e7130cd",
+    "text": "แพลตฟอร์มของคุณ"
+  },
+  "download.allDownloads": {
+    "source": "c32efbf1f24a",
+    "text": "ดูการดาวน์โหลดทั้งหมด"
+  },
+  "download.buildFromSource": {
+    "source": "2f6a2e837148",
+    "text": "บิลด์จากซอร์สโค้ด"
+  },
+  "download.firstRelease": {
+    "source": "8d29ba13877c",
+    "text": "รุ่นแรก: {month}"
+  },
+  "download.noAccount": {
+    "source": "0d59f7d9458c",
+    "text": "ไม่ต้องมีบัญชี"
+  },
+  "download.meta": {
+    "source": "c945a6a46329",
+    "text": "ฟรี · macOS, Windows และ Linux · {note}"
+  },
+  "download.platforms": {
+    "source": "65aae3f13428",
+    "text": "ฟรี · macOS, Windows และ Linux"
+  },
+  "download.alsoFor": {
+    "source": "3bf23d72cfe3",
+    "text": "มีสำหรับ <os/> ด้วย →"
+  },
+  "download.orOther": {
+    "source": "ccfbb4eba190",
+    "text": "หรือ <os/>"
+  },
+  "download.downloadForOther": {
+    "source": "1f24f33ab2cb",
+    "text": "ดาวน์โหลดสำหรับ {os}"
+  },
+  "download.viewOnGithub": {
+    "source": "20672423d716",
+    "text": "ดูบน GitHub"
+  },
+  "closing.title": {
+    "source": "5c54e7b034ad",
+    "text": "พร้อมเมื่อ<em>คุณพร้อม</em>"
+  },
+  "closing.yourselfEyebrow": {
+    "source": "18ccb2637f4c",
+    "text": "ใช้เอง"
+  },
+  "closing.yourselfText": {
+    "source": "0889449073eb",
+    "text": "kit 16 ตัวและเอเจนต์ AI ในแอปฟรีแอปเดียวสำหรับ macOS, Windows และ Linux"
+  },
+  "closing.agentEyebrow": {
+    "source": "8b70d4370e13",
+    "text": "ในเอเจนต์ของคุณ"
+  },
+  "closing.agentTitle": {
+    "source": "e1676a285eca",
+    "text": "Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "closing.agentText": {
+    "source": "36194161e8ea",
+    "text": "เพียงสองคำสั่ง เอเจนต์ที่คุณใช้อยู่ก็ได้ kit ไปใช้: เปิด แก้ไข และตรวจสอบไฟล์ docx, xlsx, pptx, PDF และ PSD แล้วทิ้งฉบับร่างไว้ให้คุณผสาน"
+  },
+  "closing.agentCta": {
+    "source": "d9b036b2566e",
+    "text": "ตั้งค่าเอเจนต์ของคุณ"
+  },
+  "closing.productEyebrow": {
+    "source": "7f8ea31cff89",
+    "text": "ในผลิตภัณฑ์ของคุณ"
+  },
+  "closing.productTitle": {
+    "source": "8c92ed87ac71",
+    "text": "Kition SDK"
+  },
+  "closing.productText": {
+    "source": "e17845eba6a9",
+    "text": "ฝังตัวแก้ไขลงในแอปของคุณ เขียนสคริปต์จัดการไฟล์ชุดเดียวกันบนเซิร์ฟเวอร์ หรือสร้างเอเจนต์บนเครื่องมือของ kit โอเพนซอร์ส ฟรี ไม่ต้องใช้คีย์"
+  },
+  "closing.seeFirst": {
+    "source": "64c1720f062a",
+    "text": "ดูก่อนว่า kit สร้างอะไรได้บ้าง: <a1>Showcase</a1>"
+  },
+  "pricingFor.label": {
+    "source": "c0e537f4a15b",
+    "text": "ราคาสำหรับ"
+  },
+  "pricingFor.personal": {
+    "source": "845f9286400f",
+    "text": "ส่วนตัว"
+  },
+  "pricingFor.teams": {
+    "source": "eb3273125d14",
+    "text": "ทีม · Kition One"
+  },
+  "pricingFor.developers": {
+    "source": "fc799da2088d",
+    "text": "นักพัฒนา"
+  }
+}

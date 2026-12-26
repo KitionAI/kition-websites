@@ -1,0 +1,162 @@
+{
+  "ui.setup": {
+    "source": "a044b6731216",
+    "text": "安装"
+  },
+  "ui.other": {
+    "source": "507b1b211009",
+    "text": "其他方式"
+  },
+  "ui.pick": {
+    "source": "7cafea620a42",
+    "text": "选择你的 Agent"
+  },
+  "ui.agents": {
+    "source": "279b44d2ab4b",
+    "text": "Agent"
+  },
+  "ui.more": {
+    "source": "a044b6731216",
+    "text": "安装"
+  },
+  "ui.inDesktop": {
+    "source": "ea8cd3aa158e",
+    "text": "想看着它干活？"
+  },
+  "ui.inDesktopText": {
+    "source": "7c3a82dd2b04",
+    "text": "Kition Desktop 免费。Codex、Claude Code、Gemini 或 Grok 可以直接在它的 AI Chat 里运行，用你已有的套餐。文档就在你眼前改，你也可以动手改。"
+  },
+  "ui.inDesktopLink": {
+    "source": "b0b7f470a74b",
+    "text": "下载 Kition Desktop"
+  },
+  "ui.forDevelopers": {
+    "source": "1b3515a8ff5b",
+    "text": "在做自己的产品？"
+  },
+  "ui.forDevelopersText": {
+    "source": "22c4cb6adb56",
+    "text": "嵌入编辑器、在服务器上跑脚本，以及完整的命令参考，都在开发者站。"
+  },
+  "ui.kition": {
+    "source": "5461f20d5ab6",
+    "text": "kition 命令"
+  },
+  "title": {
+    "source": "770d5f748160",
+    "text": "给你的 AI Agent 装上 Kition：Claude Code、Codex、Cursor、DeepSeek Harness"
+  },
+  "description": {
+    "source": "8c290c1fc136",
+    "text": "让你正在用的 Agent 打开、编辑、检查 {kits} 种专业文件（docx、xlsx、pptx、PDF、PSD、SVG、DXF 等），用的是 kit 自己的命令和检查，改动可以先进草稿由你合并。免费，不需要密钥。"
+  },
+  "eyebrow": {
+    "source": "279b44d2ab4b",
+    "text": "Agent"
+  },
+  "h1": {
+    "source": "afe140878512",
+    "text": "让你的 Agent 处理真实文件"
+  },
+  "lede": {
+    "source": "fc3befdfd245",
+    "text": "装一次 kition，把它添加到你用的 Agent。之后 Word、Excel、PowerPoint、PDF 和 Photoshop 文件都交给各个 kit 自己的引擎处理：Agent 用真实的命令编辑，让 kit 检查自己的工作，还可以先留一份草稿给你审阅。"
+  },
+  "sections.0.heading": {
+    "source": "662a7d1be7fb",
+    "text": "你的 Agent 能做什么"
+  },
+  "sections.0.list.0": {
+    "source": "9d96809ac7c7",
+    "text": "打开 {kits} 种文件：文档、电子表格、幻灯片、PDF、图片、矢量图、版式、界面设计、视频、动态图形、CAD、3D 场景、白板、笔记、数据表、网页。"
+  },
+  "sections.0.list.1": {
+    "source": "156cea1eaa99",
+    "text": "用 kit 真实的命令去改，不是生成一份相似的文件：命令的 id 和参数都来自 kit 本身。"
+  },
+  "sections.0.list.2": {
+    "source": "2376b71f69b9",
+    "text": "改完让 kit 自己检查（_check），按错误码修，直到没有问题。"
+  },
+  "sections.0.list.3": {
+    "source": "15f7ce7cb14b",
+    "text": "改动先进草稿：原文件不动，由你对比、合并或丢弃。"
+  },
+  "sections.0.list.4": {
+    "source": "fec6fb9a7c90",
+    "text": "所有 Agent 共用一个 kit 仓库：kit 装一次，Claude Code、Codex、Cursor、DeepSeek Harness 都能用。"
+  },
+  "sections.1.heading": {
+    "source": "b5346eabec7e",
+    "text": "在 Kition Desktop 里"
+  },
+  "sections.1.paras.0": {
+    "source": "05a53a47ea27",
+    "text": "Kition Desktop 也能用你电脑上已有的 Agent。在 AI 对话里选 Codex、Claude Code、Gemini 或 Grok，代替 Kition 自带的 Agent。它们用自己的登录和模型，并且已经接好 kit 的工具，不用另外安装 kition。"
+  },
+  "sections.1.paras.1": {
+    "source": "2e3bc1e02b90",
+    "text": "在“设置 › 本地智能体”里可以看到装了哪些、选默认的 Agent，还可以选 Kition 自带的 Agent 怎么改文档：直接编辑，或者先出草稿。你电脑上的 Agent 总是直接编辑。"
+  },
+  "sections.2.heading": {
+    "source": "9c870aa6e5e9",
+    "text": "怎么运作"
+  },
+  "sections.2.paras.0": {
+    "source": "1d50f4be1e72",
+    "text": "你的 Agent 启动 kition mcp，这是一个 MCP 服务，只管一个工作区文件夹。它启动每个 kit 的无头引擎，并把 kit 的工具交给 Agent。工作区之外的路径一律拒绝，也不需要打开 Kition 应用。"
+  },
+  "sections.2.paras.1": {
+    "source": "19fabbbcc6fb",
+    "text": "想看 Agent 实时改？kition gateway 会在浏览器里用 kit 自己的编辑器打开工作区文件；同一个文件夹上的 kition mcp 会转给它，Agent 的每一步都会出现在编辑器里。"
+  },
+  "cards.claude-code.name": {
+    "source": "246ef8c1130d",
+    "text": "Claude Code"
+  },
+  "cards.claude-code.card": {
+    "source": "0c41dc5cf330",
+    "text": "在项目文件夹里运行；也有 Claude Code 插件。"
+  },
+  "cards.codex.name": {
+    "source": "616efbe96852",
+    "text": "Codex"
+  },
+  "cards.codex.card": {
+    "source": "115424369f33",
+    "text": "Codex 按用户保存 MCP 服务器配置，位于 ~/.codex/config.toml。"
+  },
+  "cards.cursor.name": {
+    "source": "2c014f8f8986",
+    "text": "Cursor"
+  },
+  "cards.cursor.card": {
+    "source": "d06f3d793aca",
+    "text": "在项目文件夹里运行：它会把服务器添加到 .cursor/mcp.json。"
+  },
+  "cards.deepseek-harness.name": {
+    "source": "e562a9c52c7a",
+    "text": "DeepSeek Harness"
+  },
+  "cards.deepseek-harness.card": {
+    "source": "826fc742dd6c",
+    "text": "插件 @kition/dsh-kits：kit 的编辑器开在侧边栏，Agent 的改动实时可见，每轮结束给出审阅卡片。"
+  },
+  "cards.mcp.name": {
+    "source": "cc9699bebf74",
+    "text": "任意 MCP 客户端"
+  },
+  "cards.mcp.card": {
+    "source": "3e4aaa49fcfb",
+    "text": "一个 stdio 服务器，只管一个工作区文件夹。把这条命令注册到你的客户端。"
+  },
+  "cards.kition.name": {
+    "source": "5461f20d5ab6",
+    "text": "kition 命令"
+  },
+  "cards.kition.card": {
+    "source": "a3736526d273",
+    "text": "像 Docker 拉镜像一样拉 kit：装一次，所有 Agent 共用。"
+  }
+}

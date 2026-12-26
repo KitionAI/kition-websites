@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "Bảng giá — Ứng dụng desktop miễn phí, thuê năng lực tính toán theo tháng"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "Kition Desktop miễn phí. Với AI trên đám mây, bạn thuê năng lực tính toán theo tháng, từ ${rent} cho {rentCredits} credit. Hoặc dùng khóa mô hình của riêng bạn."
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "Ứng dụng desktop miễn phí. Thuê năng lực tính toán khi bạn cần."
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "Mọi kit đều chạy trong Kition Desktop, hoàn toàn miễn phí. Với AI trên đám mây, bạn thuê năng lực tính toán theo tháng."
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "Bạn muốn làm gì?"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "Mọi sản phẩm của Kition, dành cho ai và giá bao nhiêu"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "Bạn muốn"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "Dùng"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "Giá"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "Chỉnh sửa tệp trên máy tính của bạn, có hoặc không dùng AI"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Miễn phí"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "Đưa các kit cho Claude Code, Codex hoặc Cursor"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "Lệnh kition"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "Miễn phí"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "Chạy agent trên mô hình của chúng tôi, không cần khóa của riêng bạn"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "Credit Kition Cloud"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "Từ ${rent} mỗi tháng"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "Cùng chỉnh sửa theo nhóm, trên máy chủ của bạn"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One, đang cho truy cập sớm"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "Miễn phí cho tối đa {free} kết nối đồng thời, sau đó {connection} mỗi năm cho mỗi kết nối thêm"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "Đưa các trình soạn thảo vào sản phẩm của bạn"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "Miễn phí, không cần khóa"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "Ứng dụng desktop đầy đủ với mọi kit. Miễn phí, không có gói tính năng trả phí."
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Miễn phí"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "Miễn phí mãi mãi"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "Tải xuống"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "Mọi kit trong ứng dụng desktop, cho macOS, Windows và Linux"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "Chỉnh sửa tệp ngay trên thiết bị của bạn"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "Dùng khóa mô hình của riêng bạn. Nhà cung cấp có thể tính phí."
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "Không có gói tính năng trả phí: phần mềm miễn phí"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "AI trên đám mây"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "Chúng tôi chạy các mô hình trên Kition Cloud. Bạn thuê năng lực tính toán theo tháng, tính bằng credit."
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "Từ ${rent}"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "mỗi tháng, cho {rentCredits} credit"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "Chọn gói thuê"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "Một lượng credit cố định mỗi tháng, với giá mỗi credit thấp nhất"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "Không cần khóa nhà cung cấp hay thiết lập mô hình"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "Tính phí theo mô hình, kích thước yêu cầu và hình ảnh được tạo ra"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "Tháng nào cần thêm? Nạp thêm bằng gói credit"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "Tài khoản của bạn cho biết mỗi yêu cầu đã dùng bao nhiêu."
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "Thuê năng lực tính toán theo tháng"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "Một lượng credit cố định mỗi tháng, với mức giá cố định. Hủy bất cứ lúc nào."
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "Chu kỳ thanh toán"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "Hằng tháng"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "Hằng năm"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "Tiết kiệm 2 tháng"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "Thuê năng lực tính toán: {credits} credit mỗi tháng"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "{perMonth} USD/tháng, thanh toán theo năm — tiết kiệm 2 tháng"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "hoặc {annual} USD/năm (tiết kiệm 2 tháng)"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "Thuê năng lực tính toán"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "Thuê năng lực tính toán: {credits} credit mỗi tháng"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "Tháng nào cần thêm? Nạp thêm."
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "Gói credit chỉ thanh toán một lần. Credit trong gói không bao giờ hết hạn, và credit hằng tháng của bạn được dùng trước."
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} credit"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "Mua gói credit"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "Dùng khóa mô hình của riêng bạn · Hủy bất cứ lúc nào · Thanh toán an toàn qua Stripe"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "Ba cách dùng AI"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "Ứng dụng vẫn hoạt động khi không có AI. Khi muốn dùng agent, hãy chọn một trong các cách sau. Bạn có thể chuyển đổi bất cứ lúc nào."
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "Các cách dùng AI trong Kition Desktop và chi phí của từng cách"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "Lựa chọn"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "Bạn trả gì"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "Bạn cần gì"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "Năng lực tính toán theo tháng, và gói credit khi bạn cần thêm"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "Tài khoản Kition"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "Khóa nhà cung cấp của riêng bạn"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "Giá của nhà cung cấp, không trả gì cho Kition"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "Khóa từ OpenAI, Anthropic, DeepSeek, Kimi hoặc dịch vụ tương thích"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "Agent trên máy tính của bạn"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "Khoản bạn vốn đã trả cho agent đó, không trả gì cho Kition"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "Codex, Claude Code, Gemini hoặc Grok, đã cài đặt và đăng nhập"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "Thiết lập nhà cung cấp mô hình"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "Credit và mức sử dụng của bạn"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "Câu hỏi thường gặp"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "Ứng dụng desktop có thật sự miễn phí không?"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "Có. Kition Desktop và mọi kit trong đó đều miễn phí, không có gói tính năng trả phí. Chúng tôi tính phí AI trên đám mây, nếu bạn dùng. Với khóa của riêng mình, bạn trả cho nhà cung cấp, không trả cho chúng tôi."
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "Credit là gì?"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "Đó là đơn vị tính phí của Kition Cloud. Gói thuê cho bạn một lượng cố định mỗi tháng. Mỗi yêu cầu dùng bao nhiêu tùy thuộc vào mô hình và kích thước yêu cầu, nên một credit không tương ứng với một số lượt trò chuyện hay số ảnh cố định."
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "Điều gì xảy ra khi tôi hết credit?"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "Ứng dụng desktop vẫn hoạt động bình thường. Hãy nạp thêm bằng gói credit, hoặc chờ sang tháng tiếp theo của gói thuê. Bạn cũng có thể chuyển AI sang dùng khóa của riêng mình."
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "Tôi có cần thuê năng lực tính toán theo tháng không?"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "Không. Ứng dụng vẫn chạy khi không có AI trên đám mây, và bạn có thể dùng khóa của riêng mình. Bạn cũng có thể chỉ mua một gói credit: ${pack} cho {packCredits} credit. Khi thuê, giá mỗi credit thấp hơn."
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "Credit chưa dùng có được chuyển sang tháng sau không?"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "Credit hằng tháng thì không: mỗi tháng bắt đầu lại với đủ số lượng, kể cả khi thanh toán theo năm. Credit trong gói không bao giờ hết hạn."
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "Làm sao để hủy?"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "Trên trang Billing trong tài khoản của bạn, bất cứ lúc nào. Gói thuê có hiệu lực đến hết kỳ bạn đã trả và không được gia hạn. Credit bạn đã mua vẫn là của bạn."
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "Tôi có được hoàn tiền không?"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "Hãy viết tới support@kition.ai, kèm số biên nhận và vấn đề bạn gặp. Mọi yêu cầu đều có người đọc."
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "Tôi có cần khóa AI của riêng mình không?"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "Không. Bạn có thể dùng credit Kition Cloud, khóa của riêng mình, hoặc agent đã có trên máy tính. Yêu cầu AI có thể chứa nội dung từ tệp của bạn và được gửi tới dịch vụ bạn chọn."
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "Một nhóm phải trả bao nhiêu?"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "Kition One, không gian làm việc bạn tự lưu trữ, miễn phí cho tối đa {free} kết nối đồng thời, với đầy đủ tính năng. Mỗi kết nối vượt quá con số đó là {connection} mỗi năm. Số tài khoản không giới hạn. Sản phẩm đang cho truy cập sớm: hãy đăng ký tại one.kition.ai."
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "Kition SDK có giá thế nào?"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "Kition SDK miễn phí và không cần khóa, ở mọi hình thức: developer.kition.ai/pricing."
+  }
+}

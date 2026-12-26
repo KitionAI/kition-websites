@@ -1,0 +1,98 @@
+{
+  "seo.title": {
+    "source": "305ee76ec7d9",
+    "text": "Kition Desktop 다운로드"
+  },
+  "seo.description": {
+    "source": "b10b967b72af",
+    "text": "macOS(Apple silicon 및 Intel), Windows, Linux용 Kition Desktop을 무료로 다운로드하세요. 16개의 전문가용 kit과 에이전트를 데스크톱 앱 하나에 담았습니다. Kition Desktop {version}."
+  },
+  "seo.titleBefore": {
+    "source": "3fd20330a788",
+    "text": "Kition Desktop: 2026년 12월 첫 릴리스"
+  },
+  "seo.descriptionBefore": {
+    "source": "cd8270bdbbd7",
+    "text": "macOS, Windows, Linux용 무료 앱 Kition Desktop은 {month}에 첫 공개 릴리스됩니다. 오픈 소스이므로 지금 소스에서 빌드할 수 있습니다."
+  },
+  "header.title": {
+    "source": "305ee76ec7d9",
+    "text": "Kition Desktop 다운로드"
+  },
+  "header.subtitle": {
+    "source": "176f38fc9dc8",
+    "text": "AI를 위한 오픈 프로 스위트. 16개의 전문가용 kit과 에이전트를 macOS, Windows, Linux용 무료 데스크톱 앱 하나에 담았습니다."
+  },
+  "before": {
+    "source": "6458b4d1e804",
+    "text": "첫 공개 릴리스는 {month}에 나옵니다. Kition Desktop은 Apache-2.0 라이선스의 오픈 소스이므로, 그 전까지는 <a1>소스에서 빌드</a1>할 수 있습니다."
+  },
+  "languages": {
+    "source": "ae1cdac0adae",
+    "text": "Kition Desktop의 인터페이스는 다음 언어로 제공됩니다: {languages}."
+  },
+  "notYet": {
+    "source": "84d437c34bd5",
+    "text": "현재 앱 인터페이스는 영어로 제공됩니다. {language} 인터페이스는 아직 제공되지 않습니다."
+  },
+  "installers.title": {
+    "source": "ffdf38d9ed6a",
+    "text": "전체 설치 파일"
+  },
+  "installers.published": {
+    "source": "14a4c836f234",
+    "text": "Kition Desktop {version}, <date/> 게시. macOS, Windows, Linux 컴퓨터에서 실행됩니다. Kition Desktop은 베타 버전이며 Linux 지원은 실험적입니다. 모바일 버전은 없습니다."
+  },
+  "installers.systems.mac": {
+    "source": "ce24679c4e46",
+    "text": "macOS 13.3 이상, Apple silicon(M1 이상)"
+  },
+  "installers.systems.macIntel": {
+    "source": "90d2ccbf694a",
+    "text": "macOS 13.3 이상, Intel 프로세서"
+  },
+  "installers.systems.windows": {
+    "source": "c253d3080600",
+    "text": "Windows, x64"
+  },
+  "installers.systems.linux": {
+    "source": "d5d9b91b3bef",
+    "text": "Linux, x64"
+  },
+  "installers.whichMac": {
+    "source": "0b2507fcb0a7",
+    "text": "어떤 Mac인지 모르시겠나요? Apple 메뉴 › 이 Mac에 관하여에서 칩이 Apple M1 이상이면 Apple silicon이고, 프로세서가 Intel이면 Intel입니다. 업데이터 파일과 서명을 포함한 릴리스의 모든 파일은 <a1>GitHub</a1>에 있으며, 변경 사항은 <a2>변경 내역</a2>에서 볼 수 있습니다."
+  },
+  "after.title": {
+    "source": "4a30573b8025",
+    "text": "설치한 다음에는"
+  },
+  "after.steps.0": {
+    "source": "8872e36fc045",
+    "text": "새 워크스페이스, 내 폴더, 샘플 워크스페이스 중 하나로 시작합니다."
+  },
+  "after.steps.1": {
+    "source": "f350e540e443",
+    "text": "Kition Cloud, 자신의 제공업체 키, 컴퓨터에 이미 있는 에이전트 중에서 골라 쓰거나 AI 없이 작업합니다."
+  },
+  "after.steps.2": {
+    "source": "a38ead6ed8a8",
+    "text": "macOS에서는 ⌘K, Windows와 Linux에서는 Ctrl+K를 눌러 명령 팔레트를 엽니다."
+  },
+  "after.guide": {
+    "source": "da8640314e40",
+    "text": "도움이 필요하신가요? <a1>시작 가이드</a1>를 확인하세요."
+  },
+  "elsewhere.title": {
+    "source": "b3472f84f3eb",
+    "text": "데스크톱이 아닌 곳에서 쓰시나요?"
+  },
+  "elsewhere.agent": {
+    "source": "3c35b205f78c",
+    "text": "이미 Claude Code, Codex, Cursor, DeepSeek Harness를 쓰고 계신가요? 명령 두 개로 같은 kit을 쓸 수 있습니다: <a1>에이전트에서 쓰는 Kition</a1>."
+  },
+  "elsewhere.sdk": {
+    "source": "40969148d2cf",
+    "text": "제품을 만들고 계신가요? 오픈 소스 <a1>Kition SDK</a1>로 편집기를 임베드하거나 파일을 스크립트로 처리하세요."
+  }
+}

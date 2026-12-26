@@ -1,0 +1,13 @@
+{
+  "about": "Terms a translation never translates (docs/i18n.md). tests/i18n.test.ts checks every translated string: each term the English string has, the translation has too, written the same (`terms`, case-sensitive; `anyCase`, in any case, so German may capitalise its nouns); command ids (namespace.action) and the file formats of `formats` likewise.",
+  "terms": [
+    "Kition", "Kition Desktop", "Kition SDK", "Kition One", "Kition Cloud", "Kition Universe", "Kition Showcase",
+    "KHP", "MCP", "Kit Harness Protocol",
+    "Claude Code", "Codex", "Cursor", "DeepSeek Harness", "GitHub", "Stripe", "npm"
+  ],
+  "anyCase": ["kit"],
+  "formats": [
+    "docx", "xlsx", "xlsm", "pptx", "kslide", "kboard", "ktable", "kdoc", "ksheet", "kphoto", "kvector", "klayout", "kdesign", "kfilm", "kmotion", "kcad", "kscene",
+    "PDF", "PSD", "PSB", "SVG", "DXF", "IDML", "EPUB", "PNG", "JPEG", "MP4", "CSV", "JSONL", "HTML", "glTF", "FBX", "USD", "OBJ", "STL"
+  ]
+}

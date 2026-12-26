@@ -1,0 +1,62 @@
+{
+  "D6": {
+    "source": "7246958e32e9",
+    "text": "El modo headless es gratis y sin clave."
+  },
+  "D40": {
+    "source": "0cc5b0e3b5e0",
+    "text": "Apache-2.0: el Kition SDK y los 16 kits son de código abierto, en GitHub."
+  },
+  "D60": {
+    "source": "42a452aea30c",
+    "text": "Pide a tu agente que actualice una celda, mueva una capa o recorte un clip, y luego comprueba el resultado."
+  },
+  "D64": {
+    "source": "be9edb409d45",
+    "text": "Cada kit tiene un ejecutable nativo que abre, edita, renderiza y guarda sus archivos."
+  },
+  "D65": {
+    "source": "b4cf514edbf2",
+    "text": "Ejecútalo desde un script, en tu ordenador o en tus servidores."
+  },
+  "D66": {
+    "source": "e07ed0241ec8",
+    "text": "Tu agente usa el mismo motor con el que edita una persona, y puede pedirle una vista previa renderizada."
+  },
+  "D68": {
+    "source": "c83ce36bad1f",
+    "text": "Los kits comparten nombres de comando para las acciones comunes: en todos los kits, edit.undo deshace un cambio y file.inspect lee la estructura del archivo."
+  },
+  "D69": {
+    "source": "f56d0f32933a",
+    "text": "Cada comando que un agente puede llamar tiene una página de referencia pública, con sus parámetros."
+  },
+  "D70": {
+    "source": "c0642daed27d",
+    "text": "Cada ejemplo incluye los pasos con los que se creó y el archivo que guardó el kit. Algunos ejemplos tienen además una reproducción."
+  },
+  "D83": {
+    "source": "041ac06627c5",
+    "text": "Una skill de edición para cada uno de los {kits} kits, en los plugins de Claude Code y DeepSeek Harness."
+  },
+  "D86": {
+    "source": "7f745e69a56b",
+    "text": "Las mismas pocas herramientas en todos los kits: leer el documento, encontrar un comando, ejecutarlo y comprobar el resultado."
+  },
+  "D87": {
+    "source": "f6f7875d4a12",
+    "text": "Tu agente lee el propio documento, no una captura de pantalla: su texto, celdas, formas y capas, cada uno con un id que puede usar en la siguiente llamada."
+  },
+  "D88": {
+    "source": "5f7d8b10ec86",
+    "text": "Cada llamada se comprueba antes de ejecutarse. Una incorrecta no cambia nada, y la respuesta dice qué escribir en su lugar."
+  },
+  "D89": {
+    "source": "7f3da2e58436",
+    "text": "Si falla un paso de una ejecución, se deshacen los pasos anteriores, así que no te queda una edición a medias. La respuesta indica los pasos que no se pudieron deshacer."
+  },
+  "D90": {
+    "source": "c4866c8e3e4a",
+    "text": "El propio motor del kit recalcula, maqueta y renderiza el resultado. Después informa de lo que está mal, como un texto que se sale de su cuadro, y dónde."
+  }
+}

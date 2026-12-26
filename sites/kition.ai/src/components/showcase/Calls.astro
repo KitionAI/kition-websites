@@ -1,0 +1,8 @@
+---
+/** A sample's first commands, as the stage shows them before (or without) its replay. */
+interface Props {
+  calls: Array<[string, string]>
+}
+const { calls } = Astro.props
+---
+{calls.map(([cmd, hint]) => <li class="call"><b></b><code>{cmd}{hint ? <i>({hint})</i> : null}</code></li>)}

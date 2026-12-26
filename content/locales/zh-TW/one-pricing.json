@@ -1,0 +1,182 @@
+{
+  "seo.title": {
+    "source": "4e79237f28e4",
+    "text": "Kition One 價格 — 最多 10 個同時連線免費"
+  },
+  "seo.description": {
+    "source": "edec9d76a853",
+    "text": "10 個編輯分頁和 10 個即時唯讀分頁免費。每增加一個連線，每年 US$240。所有方案都包含全部功能，帳號數量不限。"
+  },
+  "seo.breadcrumb": {
+    "source": "dfe95783edfe",
+    "text": "價格"
+  },
+  "hero.label": {
+    "source": "1d3a19f11005",
+    "text": "Kition One · 價格"
+  },
+  "hero.title": {
+    "source": "40b931e82f5c",
+    "text": "最多 10 個同時連線免費"
+  },
+  "hero.lede": {
+    "source": "449799ad956d",
+    "text": "帳號數量不限。"
+  },
+  "plans": {
+    "source": "dfe8b2f0de26",
+    "text": "方案"
+  },
+  "calcTitle": {
+    "source": "00a673bc4491",
+    "text": "你需要付多少"
+  },
+  "included": {
+    "source": "6e0c3ff9be94",
+    "text": "每個方案都包含"
+  },
+  "compare.title": {
+    "source": "43760c13b4fd",
+    "text": "年度費用並排比較"
+  },
+  "compare.body": {
+    "source": "f84a3ba9dc86",
+    "text": "One 把雲端硬碟、辦公檔案、Wiki、留言與 AI 整合在一個產品裡，所以這裡拿它和團隊要達到同樣功能所需購買的工具組合比較：一套 Wiki 或工作區，加上一套辦公套件。"
+  },
+  "compare.caption": {
+    "source": "70f5f1f65b3c",
+    "text": "整套工具組合的年度定價，年繳"
+  },
+  "compare.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} 人"
+  },
+  "compare.asOf": {
+    "source": "f3285e24fa7e",
+    "text": "{asOf}，USD 未稅；Confluence Standard 依使用者級距銷售"
+  },
+  "faq.title": {
+    "source": "5af83621f419",
+    "text": "價格問題"
+  },
+  "faq.items.0.q": {
+    "source": "5e7c6c3cf205",
+    "text": "什麼算一個連線？"
+  },
+  "faq.items.0.a": {
+    "source": "63d1eff9bd01",
+    "text": "每個正在編輯檔案的瀏覽器分頁佔用一個連線，即使是同一個人開了好幾個分頁也一樣。即時唯讀分頁另有上限。關閉分頁就會釋出它的名額。"
+  },
+  "faq.items.1.q": {
+    "source": "2914f300a7e6",
+    "text": "AI Agent、閱讀者或閒置帳號算不算？"
+  },
+  "faq.items.1.a": {
+    "source": "e0211334715c",
+    "text": "免費額度涵蓋 10 位即時閱讀者。每個付費連線可再增加 10 位。例如，一位編輯者加上 100 位即時閱讀者，需要九個付費連線，每年 US$2,160。已儲存的預覽、閒置帳號、AI Agent 和一般 API 呼叫都不佔用這兩種額度。"
+  },
+  "faq.items.2.q": {
+    "source": "f96c0eaf3a57",
+    "text": "超過我們的連線數會怎樣？"
+  },
+  "faq.items.2.a": {
+    "source": "5b1b8137b7e2",
+    "text": "所有編輯名額都在使用中時，分頁可以即時跟隨變更並自動重試。若即時閱讀名額也已滿，則會顯示最後儲存的版本。已在編輯的人可以繼續工作。用量資料留在你的伺服器上。"
+  },
+  "faq.items.3.q": {
+    "source": "8d6dcf7c1757",
+    "text": "怎麼續約？"
+  },
+  "faq.items.3.a": {
+    "source": "66d3f0fc73ab",
+    "text": "一份授權是一年期、一定數量的同時連線。到期日之前，我們會依你屆時需要的數量寄送續約報價。若年度中需要更多連線，請為較大的數量新增一份授權。"
+  },
+  "faq.items.4.q": {
+    "source": "9141e22c1666",
+    "text": "可以用請款單付款嗎？"
+  },
+  "faq.items.4.a": {
+    "source": "996657166a5a",
+    "text": "可以。付費授權按年開立請款單。企業合約可以配合你的採購流程、採購單與付款條件。"
+  },
+  "faq.credits": {
+    "source": "d92529e7b145",
+    "text": "Kition Desktop 中的託管 AI 以點數計費；請見<a1>個人價格</a1>。"
+  },
+  "close.title": {
+    "source": "b711136d1954",
+    "text": "免費開始，需要時再擴充"
+  },
+  "close.text": {
+    "source": "118d62b57799",
+    "text": "從 10 個編輯分頁和 10 個即時唯讀分頁開始，帳號數量不限。"
+  },
+  "buy.licenceFor": {
+    "source": "1ce42411e8a2",
+    "text": "購買 {connections} 個連線的授權"
+  },
+  "buy.licence": {
+    "source": "5c5d2a0d3af8",
+    "text": "購買授權"
+  },
+  "buy.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "申請搶先體驗"
+  },
+  "calculator.editing": {
+    "source": "fd6ba304fb40",
+    "text": "尖峰時段同時開啟的編輯分頁數"
+  },
+  "calculator.connections": {
+    "source": "1e5fac867454",
+    "text": "個連線"
+  },
+  "calculator.range": {
+    "source": "5e2a24920295",
+    "text": "尖峰同時連線數"
+  },
+  "calculator.presets": {
+    "source": "20129bab9c22",
+    "text": "常見的連線數"
+  },
+  "calculator.preset": {
+    "source": "b63db49d745e",
+    "text": "{connections} 個連線"
+  },
+  "calculator.reading": {
+    "source": "a4b542ddfddf",
+    "text": "尖峰時段的即時唯讀分頁數"
+  },
+  "calculator.readers": {
+    "source": "d53dbffa8c04",
+    "text": "位即時閱讀者"
+  },
+  "calculator.note": {
+    "source": "1b67e3aa3cb5",
+    "text": "兩個尖峰值都要填。每個付費連線可增加一個編輯分頁和 10 個即時唯讀分頁。你不必分開付費，只要購買足以同時涵蓋兩者的連線數即可。"
+  },
+  "calculator.yearly": {
+    "source": "cf8af01cb1f9",
+    "text": "你的年度價格"
+  },
+  "calculator.invalid": {
+    "source": "c3c8a79c0401",
+    "text": "請輸入整數：編輯分頁 0 到 {maxEditing} 個，即時閱讀者 0 到 {maxReaders} 位。需要更多請聯絡業務。"
+  },
+  "calculator.free": {
+    "source": "3d59ef8eaf5b",
+    "text": "最多 {free} 個同時連線免費，包含所有功能。"
+  },
+  "calculator.breakdown": {
+    "source": "139613a996f3",
+    "text": "{connections} 個連線 − {free} 個免費 = {paid} 個付費 × 每年 {price}。"
+  },
+  "calculator.includes": {
+    "source": "512f36ffed2e",
+    "text": "包含可同時開啟的 {connections} 個編輯分頁和 {readers} 個即時唯讀分頁。"
+  },
+  "calculator.monthly": {
+    "source": "b6536356e9c9",
+    "text": "約每月 {price}，按年計費。"
+  }
+}

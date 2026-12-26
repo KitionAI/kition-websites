@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "Segurança do Kition One — guarde seus arquivos nos seus servidores"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Como o Kition One protege seus dados: auto-hospedado, sem telemetria, permissões herdadas, log de auditoria, backups agendados, login com OIDC e SAML, uma licença offline e o que ainda não temos."
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Como o Kition One protege seus dados: auto-hospedado, sem telemetria, permissões herdadas, log de auditoria, backups agendados, login com OIDC e SAML e o que ainda não temos."
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "Segurança"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One · Segurança"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "Guarde seus arquivos nos seus servidores"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "Veja onde o Kition One armazena os arquivos e como você controla o acesso. Confira os logs, os backups e os serviços que você conecta."
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "Propriedade dos dados"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "Onde ficam os dados"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "Arquivos, contas e logs ficam no seu banco de dados MySQL e nos seus discos."
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "O que sai do servidor"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "Nada, por padrão."
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "As solicitações de IA podem incluir conteúdo de arquivos e vão para o endpoint de modelo que você configurar."
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "Quem pode ler"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "Modelo de permissões"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "O acesso é concedido em um espaço e desce para todas as pastas e arquivos dele. Restrinja uma pasta para tirá-la dessa herança ou dê acesso a uma pessoa por tempo limitado."
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "Diagrama de permissões: uma organização contém espaços; um espaço dá acesso à sua equipe; pastas e arquivos herdam esse acesso, a menos que uma pasta seja restrita ou um acesso expire."
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "organização · administradores gerenciam pessoas, não conteúdo"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "Espaço Produto"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "Equipe de produto · pode editar"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "Planejamento"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "herda do espaço"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "herda · e Jonas também pode ver"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "Contratações"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "restrita · só gestores"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "Briefing da agência"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "Agência · pode ver até 30 de nov."
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "Concedido no espaço, herdado abaixo"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "Pasta restrita"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "Acesso com prazo de validade"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "Os controles, um a um"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "Identidade"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "As pessoas entram com o seu provedor de identidade via OIDC ou SAML 2.0, ou com e-mail e senha que você pode proteger com MFA."
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "Auditoria"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "Toda ação relevante para a segurança é gravada no log de auditoria, que uma função separada de auditor pode ler e exportar."
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "Backup e restauração"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "Os backups rodam todos os dias no horário que um administrador define, e qualquer um deles pode ser restaurado. Eles ficam no seu servidor até você copiá-los para outro lugar."
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "Criptografia"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "Os navegadores acessam o One por HTTPS, através do seu próprio proxy e certificados. Um MySQL em outra máquina é acessado por TLS verificado. O armazenamento usa a mesma criptografia que seus servidores já têm."
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "Licença"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "A licença é um arquivo assinado. O One a verifica offline e nunca precisa se conectar à Kition para continuar funcionando."
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "Integrações"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "Os administradores ativam webhooks e chaves de API no Admin. Uma chave age com o acesso da pessoa a quem pertence, então um script nunca vê mais do que essa pessoa pode ver; os detalhes dos webhooks nunca levam texto de documentos ou comentários."
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "Telemetria"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "O One não reporta uso, erros nem conteúdo a ninguém. Os pacotes de suporte são baixados pelo seu administrador e enviados só se ele quiser."
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members: crie uma conta com uma senha temporária e veja a lista de membros com funções e ações por pessoa."
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log: filtros, uma exportação JSONL e os registros mais recentes com seu autor e alvo."
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "Relate uma vulnerabilidade"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "Escreva para <email/>, o contato do nosso <a1>security.txt</a1>, em inglês ou chinês. Inclua a versão, os passos para reproduzir e como podemos falar com você."
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "O que ainda não temos"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "Sem rodeios"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}: ainda não disponível."
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "Como o One roda na sua infraestrutura, muitos dos controles sobre os quais um auditor pergunta (rede, discos, acesso físico) estão nas suas mãos. Teremos prazer em preencher o seu questionário de segurança."
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "Submeta o One à sua avaliação"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "Agende uma conversa com as pessoas que o constroem ou peça o questionário de segurança."
+  }
+}

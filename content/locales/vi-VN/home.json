@@ -1,0 +1,882 @@
+{
+  "seo.title": {
+    "source": "dd3db468bbb0",
+    "text": "Kition — Bộ công cụ chuyên nghiệp mở cho AI: {kits} kit, ứng dụng desktop miễn phí"
+  },
+  "seo.description": {
+    "source": "b3e439ed4a57",
+    "text": "{kits} trình soạn thảo chuyên nghiệp, mỗi loại tệp một trình. Bạn, agent AI và mã của bạn làm việc trên cùng một tệp, bằng cùng một bộ lệnh. Miễn phí cho macOS, Windows và Linux."
+  },
+  "seo.kitList": {
+    "source": "914d2bb77c5e",
+    "text": "Các kit của Kition"
+  },
+  "hero.withLead": {
+    "source": "9faea861308f",
+    "text": "cùng "
+  },
+  "hero.withAi": {
+    "source": "da8e5b3c13f6",
+    "text": "AI."
+  },
+  "hero.kit": {
+    "source": "1e456dd58da7",
+    "text": "kit {kit}"
+  },
+  "hero.tag": {
+    "source": "e65afc8d5040",
+    "text": "Bộ công cụ chuyên nghiệp mở cho AI."
+  },
+  "hero.lede": {
+    "source": "d90abd886363",
+    "text": "{kits} trình soạn thảo chuyên nghiệp, mỗi loại tệp một trình. Bạn, agent AI và mã của bạn làm việc trên cùng một tệp, với cùng engine và cùng bộ lệnh. <claim/>"
+  },
+  "hero.seeKits": {
+    "source": "707e78c32192",
+    "text": "Xem {kits} kit"
+  },
+  "hero.agentLabel": {
+    "source": "91e046b2c32a",
+    "text": "Cho Claude Code, Codex và Cursor"
+  },
+  "hero.agentNote": {
+    "source": "d617271f9f57",
+    "text": "Với Codex hoặc Cursor, hãy thay claude bằng codex hoặc cursor."
+  },
+  "hero.kitsList": {
+    "source": "3d5f2d0343aa",
+    "text": "{kits} kit của Kition"
+  },
+  "hero.beat": {
+    "source": "3fd70317c31d",
+    "text": "{kits} kit · một nhịp"
+  },
+  "doors.title": {
+    "source": "6d435da0cf60",
+    "text": "Ba cách bắt đầu"
+  },
+  "doors.desktopWho": {
+    "source": "143134f93925",
+    "text": "Cho bạn"
+  },
+  "doors.desktopLine": {
+    "source": "c0133a620988",
+    "text": "Ứng dụng desktop miễn phí: 16 kit chuyên nghiệp mà AI của bạn có thể điều khiển."
+  },
+  "doors.oneWho": {
+    "source": "7b11bd08f4db",
+    "text": "Cho nhóm"
+  },
+  "doors.oneLine": {
+    "source": "6a5f50319bc7",
+    "text": "Không gian làm việc nhóm do bạn tự triển khai. Miễn phí cho tối đa 10 kết nối đồng thời."
+  },
+  "doors.oneCta": {
+    "source": "a12eb9554510",
+    "text": "Xem Kition One"
+  },
+  "doors.devWho": {
+    "source": "6f79cf5c144a",
+    "text": "Cho nhà phát triển"
+  },
+  "doors.devLine": {
+    "source": "a29b0674a959",
+    "text": "Mã nguồn mở, cho 16 loại tệp chuyên nghiệp. Nhúng trình soạn thảo hoặc trình xem chỉ đọc, viết script, hoặc chạy không giao diện."
+  },
+  "doors.devCta": {
+    "source": "6d9c8bbdddce",
+    "text": "npm i · xem tài liệu"
+  },
+  "tape.stats.0": {
+    "source": "34689cfc63e7",
+    "text": "{kits} kit"
+  },
+  "tape.stats.1": {
+    "source": "3606e76531be",
+    "text": "1 giao thức"
+  },
+  "tape.stats.2": {
+    "source": "9b45bcbedaa0",
+    "text": "0 tài khoản"
+  },
+  "tape.stats.3": {
+    "source": "cbe376b194ba",
+    "text": "Ứng dụng desktop miễn phí"
+  },
+  "tape.stats.4": {
+    "source": "37929ef7f78d",
+    "text": "SDK mở"
+  },
+  "tape.agent.0": {
+    "source": "936008c7fe92",
+    "text": "Chỉnh sửa ảnh"
+  },
+  "tape.agent.1": {
+    "source": "0b6fb9482afe",
+    "text": "Tạo hoạt ảnh logo"
+  },
+  "tape.agent.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "Cắt và thêm tiêu đề"
+  },
+  "tape.agent.3": {
+    "source": "eea2745e2867",
+    "text": "Kiểm tra"
+  },
+  "tape.agent.4": {
+    "source": "1509f561f241",
+    "text": "Lưu"
+  },
+  "users.label": {
+    "source": "ab7ba08d7b0d",
+    "text": "(01) Một kit, ba người dùng"
+  },
+  "users.title": {
+    "source": "bc3c445cf457",
+    "text": "Một kit. <em>Ba người dùng.</em>"
+  },
+  "users.lede": {
+    "source": "05ddbb0f75c9",
+    "text": "Người dùng trình soạn thảo, agent AI và chương trình đều thay đổi tệp qua cùng một engine, bằng cùng một bộ lệnh. Dù ai chỉnh sửa, đó vẫn là cùng một tệp."
+  },
+  "users.cards.you.who": {
+    "source": "08b041935798",
+    "text": "Bạn"
+  },
+  "users.cards.you.title": {
+    "source": "cdb2a7b1781a",
+    "text": "Trong trình soạn thảo"
+  },
+  "users.cards.you.body": {
+    "source": "063adc827488",
+    "text": "Menu, thanh công cụ và phím tắt, như trong mọi trình soạn thảo chuyên nghiệp."
+  },
+  "users.cards.agent.who": {
+    "source": "a6a5e762d1a1",
+    "text": "Agent AI của bạn"
+  },
+  "users.cards.agent.title": {
+    "source": "0929fe37398b",
+    "text": "Bằng công cụ của kit"
+  },
+  "users.cards.agent.body": {
+    "source": "8e3b2b2a4d8a",
+    "text": "Nó đọc tài liệu, chạy lệnh và kiểm tra kết quả, trong Kition Desktop hoặc trong agent bạn đang dùng."
+  },
+  "users.cards.code.who": {
+    "source": "77ed10a2d34b",
+    "text": "Mã của bạn"
+  },
+  "users.cards.code.title": {
+    "source": "8796a8afc250",
+    "text": "Bằng Kition SDK"
+  },
+  "users.cards.code.body": {
+    "source": "8a0c4490a42c",
+    "text": "Một script hoặc sản phẩm của riêng bạn chạy một lệnh theo id, trong một trang web hoặc không cần cửa sổ nào."
+  },
+  "users.example": {
+    "source": "e83ced5fda07",
+    "text": "Một lệnh, ba cách: chèn ba hàng vào bảng tính."
+  },
+  "windows.label": {
+    "source": "cf41e19d841f",
+    "text": "Showcase · trực tiếp"
+  },
+  "windows.title": {
+    "source": "23303a00ffff",
+    "text": "Xem các kit <em>làm việc.</em>"
+  },
+  "windows.lede": {
+    "source": "3c4cab5409f2",
+    "text": "Mỗi cửa sổ là một lần phát lại thật các lệnh của chính kit, không phải video: con trỏ làm việc trên tài liệu trong khi các lệnh chạy qua."
+  },
+  "windows.all": {
+    "source": "9f96764a213f",
+    "text": "Mở toàn bộ Showcase →"
+  },
+  "windows.frame": {
+    "source": "7fd680dc0d60",
+    "text": "Phát lại trực tiếp: kit {kit} đang dựng một tài liệu"
+  },
+  "windows.more": {
+    "source": "b8156648dff9",
+    "text": "Xem tất cả mẫu {kit} →"
+  },
+  "fan.label": {
+    "source": "5cccafe0c08d",
+    "text": "(02) Các kit"
+  },
+  "fan.title": {
+    "source": "ce85cb4ec080",
+    "text": "{kits} công cụ chuyên nghiệp.<br/><span>Một</span> bộ."
+  },
+  "fan.lede": {
+    "source": "61675f7ca370",
+    "text": "Mỗi kit là một trình soạn thảo chuyên nghiệp thực thụ với engine riêng. Mở một kit, hoặc để AI của bạn mở năm kit. Doc, Sheet, Slide và PDF mở với thanh ribbon cổ điển; Photo, Film và các kit sáng tạo khác mở với menu."
+  },
+  "fan.dealt": {
+    "source": "5833fc66885b",
+    "text": "/ {kits} kit<br/>đã chia bài"
+  },
+  "fan.soon": {
+    "source": "cf0ee3547a4e",
+    "text": "Sắp có"
+  },
+  "compact.compact-kits": {
+    "source": "680a5714f46a",
+    "text": "Mọi kit, ngay trên máy tính của bạn. Miễn phí."
+  },
+  "compact.compact-agent": {
+    "source": "61b5d7a58310",
+    "text": "Để AI của bạn làm việc thật. Ngay trên máy."
+  },
+  "compact.compact-numbers": {
+    "source": "02d13922767c",
+    "text": "Không cần tài khoản. Miễn phí."
+  },
+  "compact.compact-sdk": {
+    "source": "11f7a72a3f88",
+    "text": "Dùng thử các kit trước khi nhúng."
+  },
+  "compact.compact-khp": {
+    "source": "151a82e21e61",
+    "text": "Mọi kit đều nói KHP. Nhận trọn bộ."
+  },
+  "compact.compact-pricing": {
+    "source": "1346dd0e4b2f",
+    "text": "Ứng dụng desktop miễn phí."
+  },
+  "compact.fallback": {
+    "source": "a8ff06e364a2",
+    "text": "Ứng dụng desktop miễn phí cho macOS, Windows và Linux."
+  },
+  "compact.labels.compact-kits": {
+    "source": "9ea848b63520",
+    "text": "kit"
+  },
+  "compact.labels.compact-agent": {
+    "source": "d4f0bc5a29de",
+    "text": "agent"
+  },
+  "compact.labels.compact-numbers": {
+    "source": "f3c7807d4750",
+    "text": "con số"
+  },
+  "compact.labels.compact-sdk": {
+    "source": "a9d0df1873a0",
+    "text": "sdk"
+  },
+  "compact.labels.compact-khp": {
+    "source": "2f44164ffb0f",
+    "text": "khp"
+  },
+  "compact.labels.compact-pricing": {
+    "source": "1e2ea6d9b72e",
+    "text": "bảng giá"
+  },
+  "compact.otherLabel": {
+    "source": "1f24f33ab2cb",
+    "text": "Tải cho {os}"
+  },
+  "compact.or": {
+    "source": "ccfbb4eba190",
+    "text": "hoặc <os/>"
+  },
+  "agent.label": {
+    "source": "07e2b52c1883",
+    "text": "(03) AI trò chuyện với Kition"
+  },
+  "agent.title": {
+    "source": "9a9e8936f81c",
+    "text": "Bạn yêu cầu.<br/>Nó <em>làm</em> việc."
+  },
+  "agent.lede": {
+    "source": "c13b6d8fa5e4",
+    "text": "Theo dõi một yêu cầu mẫu, từ chỉnh sửa ảnh sản phẩm đến xuất một video ra mắt ngắn."
+  },
+  "agent.chat": {
+    "source": "a52aa30511fd",
+    "text": "Ví dụ hội thoại với agent"
+  },
+  "agent.bar": {
+    "source": "b01ad83d93c3",
+    "text": "bản demo theo kịch bản · kition"
+  },
+  "agent.you": {
+    "source": "08b041935798",
+    "text": "Bạn"
+  },
+  "agent.agent": {
+    "source": "11b39c93777e",
+    "text": "Agent"
+  },
+  "agent.prompt": {
+    "source": "2325b6f34842",
+    "text": "Chỉnh sửa ảnh sản phẩm và biến nó thành một hoạt ảnh ra mắt dài 6 giây có logo."
+  },
+  "agent.steps": {
+    "source": "da5b0ae1eed1",
+    "text": "Các bước của agent"
+  },
+  "agent.stepNames.0": {
+    "source": "936008c7fe92",
+    "text": "Chỉnh sửa ảnh"
+  },
+  "agent.stepNames.1": {
+    "source": "0b6fb9482afe",
+    "text": "Tạo hoạt ảnh logo"
+  },
+  "agent.stepNames.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "Cắt và thêm tiêu đề"
+  },
+  "agent.stepNames.3": {
+    "source": "eea2745e2867",
+    "text": "Kiểm tra"
+  },
+  "agent.stepNames.4": {
+    "source": "a2207635cbc9",
+    "text": "Xuất MP4"
+  },
+  "agent.done": {
+    "source": "ed251864987c",
+    "text": "Xong."
+  },
+  "agent.output": {
+    "source": "d4a028c1e752",
+    "text": "Kết quả mẫu"
+  },
+  "agent.worksWith": {
+    "source": "f8496b6b2622",
+    "text": "Dùng được với → Claude Code · Codex · Cursor · các ứng dụng khách MCP cục bộ"
+  },
+  "modes.label": {
+    "source": "6a93d45962ec",
+    "text": "Bạn quyết định"
+  },
+  "modes.title": {
+    "source": "8c887d182c94",
+    "text": "Tệp của bạn. <em>Bạn quyết định.</em>"
+  },
+  "modes.lede": {
+    "source": "61bd88d081aa",
+    "text": "Để agent chỉnh sửa trực tiếp, hoặc trong một bản nháp mà chỉ bạn mới hợp nhất được."
+  },
+  "modes.cards.0.title": {
+    "source": "e8c85c78718b",
+    "text": "Chỉnh sửa trực tiếp"
+  },
+  "modes.cards.0.body": {
+    "source": "8052c201ea88",
+    "text": "Agent thay đổi tài liệu bạn đang mở, và bạn thấy từng chỉnh sửa ngay khi nó diễn ra."
+  },
+  "modes.cards.1.title": {
+    "source": "63b7757cf3a9",
+    "text": "Bản nháp trước"
+  },
+  "modes.cards.1.body": {
+    "source": "be3f73744c56",
+    "text": "Agent làm việc trong bản nháp, còn tài liệu giữ nguyên. So sánh hai bản, rồi hợp nhất hoặc hủy bỏ bản nháp."
+  },
+  "modes.cards.2.title": {
+    "source": "787c03400ee6",
+    "text": "Hoàn tác riêng"
+  },
+  "modes.cards.2.body": {
+    "source": "744ae8360c02",
+    "text": "Hoàn tác của bạn lấy lại chỉnh sửa của bạn; hoàn tác của agent lấy lại chỉnh sửa của nó. Sau mỗi lượt, bạn có thể so sánh những gì đã thay đổi hoặc hoàn tác cả lượt."
+  },
+  "headless.label": {
+    "source": "75d51b241f11",
+    "text": "(04) Không giao diện"
+  },
+  "headless.title": {
+    "source": "985c1cf1b448",
+    "text": "Cùng trình soạn thảo đó, <em>không cần cửa sổ.</em>"
+  },
+  "headless.cli": {
+    "source": "cd88e1f147cb",
+    "text": "Dòng lệnh <code>kition</code> tải các kit về và chạy chúng, như Docker tải và chạy image: <code>kition kit install</code> lấy một kit từ chỉ mục kit, và <code>kition serve</code>, <code>mcp</code> hoặc <code>gateway</code> chạy nó trên một thư mục, cho chương trình viết bằng bất kỳ ngôn ngữ nào, cho agent hoặc trình duyệt."
+  },
+  "headless.more": {
+    "source": "5fbc94a64bcd",
+    "text": "Chế độ không giao diện trên trang dành cho nhà phát triển"
+  },
+  "headless.cliMore": {
+    "source": "9c22a4e1a97d",
+    "text": "Dòng lệnh kition"
+  },
+  "headless.scriptExample": {
+    "source": "248b48141918",
+    "text": "Ví dụ script không giao diện"
+  },
+  "headless.cliExample": {
+    "source": "6b1bb81c8a43",
+    "text": "Ví dụ dòng lệnh kition"
+  },
+  "inAgent.label": {
+    "source": "fd31e0d41871",
+    "text": "(05) Trong agent của bạn"
+  },
+  "inAgent.title": {
+    "source": "53042a45cf11",
+    "text": "Đưa nó vào agent <em>bạn đang dùng.</em>"
+  },
+  "inAgent.lede": {
+    "source": "2543a8b5e636",
+    "text": "Cài lệnh kition một lần bằng npm install -g @kition/cli, rồi thêm nó vào agent của bạn. DeepSeek Harness dùng một plugin có sẵn lệnh riêng."
+  },
+  "inAgent.lines.claude": {
+    "source": "83be915bfa03",
+    "text": "Chạy lệnh trong thư mục dự án của bạn."
+  },
+  "inAgent.lines.codex": {
+    "source": "115424369f33",
+    "text": "Codex lưu máy chủ cho người dùng của bạn, trong ~/.codex/config.toml."
+  },
+  "inAgent.lines.cursor": {
+    "source": "d06f3d793aca",
+    "text": "Chạy lệnh trong thư mục dự án của bạn: nó thêm máy chủ vào .cursor/mcp.json."
+  },
+  "inAgent.lines.dsh": {
+    "source": "d2ff2aa5bbf1",
+    "text": "Plugin của nó, @kition/dsh-kits, mở trình soạn thảo của các kit ở thanh bên, hiển thị trực tiếp các chỉnh sửa của agent, và rà soát bản nháp của chúng sau mỗi lượt."
+  },
+  "inAgent.lines.any": {
+    "source": "3e4aaa49fcfb",
+    "text": "Một máy chủ stdio trên một thư mục làm việc: đăng ký lệnh này với ứng dụng khách của bạn."
+  },
+  "inAgent.anyName": {
+    "source": "cc9699bebf74",
+    "text": "Mọi ứng dụng khách MCP"
+  },
+  "inAgent.foot": {
+    "source": "68137f16b9d0",
+    "text": "Một máy chủ, <span>mọi kit.</span>"
+  },
+  "inAgent.setup": {
+    "source": "56aa1cf4e24f",
+    "text": "Thiết lập agent"
+  },
+  "inAgent.command": {
+    "source": "5461f20d5ab6",
+    "text": "Lệnh kition"
+  },
+  "numbers.label": {
+    "source": "ce3e140e1124",
+    "text": "(06) Tóm gọn"
+  },
+  "numbers.title": {
+    "source": "7600771b6e1e",
+    "text": "Hai con số."
+  },
+  "numbers.kits": {
+    "source": "9ea848b63520",
+    "text": "kit"
+  },
+  "numbers.kitsNote": {
+    "source": "acc20f4112bd",
+    "text": "Hoạt hình, phim, ảnh, trang chiếu, vector, 3D, bảng tính, tài liệu và nhiều hơn nữa"
+  },
+  "numbers.tools": {
+    "source": "5598149567a4",
+    "text": "bộ công cụ"
+  },
+  "why.label": {
+    "source": "913e56b2733e",
+    "text": "Vì sao hiệu quả"
+  },
+  "why.title": {
+    "source": "42ad87d18125",
+    "text": "Vì sao agent làm việc tốt <em>với Kition.</em>"
+  },
+  "why.points.D87": {
+    "source": "de6c11957f43",
+    "text": "Nó đọc chính tài liệu"
+  },
+  "why.points.D88": {
+    "source": "dd9f07783f0b",
+    "text": "Mỗi lệnh gọi đều được kiểm tra trước"
+  },
+  "why.points.D89": {
+    "source": "148404f4d088",
+    "text": "Lần chạy thất bại được hoàn tác"
+  },
+  "why.points.D90": {
+    "source": "c249726a278b",
+    "text": "Kit kiểm tra kết quả"
+  },
+  "why.more": {
+    "source": "efd6d147a694",
+    "text": "Đọc các nguyên tắc"
+  },
+  "learned.label": {
+    "source": "ef562529be8d",
+    "text": "(07) Sinh ra để được học"
+  },
+  "learned.title": {
+    "source": "b271f5b6c027",
+    "text": "Xây dựng để mô hình <em>học được.</em>"
+  },
+  "learned.lede": {
+    "source": "53ddbfd64003",
+    "text": "Mô hình dùng tốt một công cụ khi nó đã biết công cụ đó. Vì vậy các kit đều mở, và các lệnh tuân theo một chuẩn."
+  },
+  "learned.naming": {
+    "source": "34bab7647374",
+    "text": "Các thao tác chung có cùng tên. edit.undo và edit.redo có trong cả {kits} kit, edit.copy và edit.paste có trong {copies} kit."
+  },
+  "learned.points.D68.title": {
+    "source": "ea6272635ee8",
+    "text": "Một chuẩn đặt tên"
+  },
+  "learned.points.D68.more": {
+    "source": "e3a7834d1d4a",
+    "text": "Cách đặt tên lệnh"
+  },
+  "learned.points.D69.title": {
+    "source": "17f99b1834f1",
+    "text": "Toàn bộ danh mục đều công khai"
+  },
+  "learned.points.D69.more": {
+    "source": "64a0c611be35",
+    "text": "Tài liệu tham chiếu lệnh"
+  },
+  "learned.points.D70.title": {
+    "source": "0597e1de3a65",
+    "text": "Mẫu là danh sách lệnh"
+  },
+  "learned.points.D70.more": {
+    "source": "218b64e84b9d",
+    "text": "Xem các mẫu"
+  },
+  "learned.points.D83.title": {
+    "source": "bab9c0758975",
+    "text": "Có sẵn kỹ năng"
+  },
+  "learned.points.D83.more": {
+    "source": "d3bea48abd24",
+    "text": "Kỹ năng cho agent"
+  },
+  "learned.points.D40.title": {
+    "source": "67a0d2e0dab4",
+    "text": "Mã nguồn mở"
+  },
+  "learned.points.D40.more": {
+    "source": "a4c428d9d091",
+    "text": "KitionAI trên GitHub"
+  },
+  "learned.blueprint": {
+    "source": "f7bb1f73f927",
+    "text": "Đọc bản thiết kế"
+  },
+  "sdk.label": {
+    "source": "85d228617d86",
+    "text": "(08) Kition SDK"
+  },
+  "sdk.title": {
+    "source": "8df943dd2fcb",
+    "text": "Mọi sản phẩm đều có thể dùng <em>các kit của Kition.</em>"
+  },
+  "sdk.big": {
+    "source": "e6b79b014ec3",
+    "text": "Đưa một trình soạn thảo chuyên nghiệp vào ứng dụng của bạn chỉ với một lệnh gọi."
+  },
+  "sdk.points.0": {
+    "source": "9af6004dea88",
+    "text": "Mỗi kit là một gói độc lập: trình soạn thảo + engine WebAssembly."
+  },
+  "sdk.points.1": {
+    "source": "e21a1b60096f",
+    "text": "KitionEmbed.mount lấp đầy phần tử của bạn bằng trình soạn thảo trong một khung sandbox, nên nó không bao giờ xung đột với ứng dụng của bạn."
+  },
+  "sdk.points.2": {
+    "source": "1b797a0f937f",
+    "text": "Trang của bạn giữ tệp trong bộ lưu trữ riêng. Trình soạn thảo đọc tệp và ghi lại khi lưu."
+  },
+  "sdk.example": {
+    "source": "3c22db9689dc",
+    "text": "Ví dụ mã"
+  },
+  "khp.label": {
+    "source": "670547006aaf",
+    "text": "(09) Kition được xây dựng thế nào"
+  },
+  "khp.title": {
+    "source": "2de9f530da64",
+    "text": "Ba lớp. <em>Một giao thức mở.</em>"
+  },
+  "khp.lede": {
+    "source": "6b443f85a128",
+    "text": "KHP, Kit Harness Protocol, là giao thức mở để AI dùng phần mềm chuyên nghiệp. Hai lớp bên dưới cho biết agent có thể thay đổi những gì và tài liệu được lưu như thế nào."
+  },
+  "khp.layers.KHP": {
+    "source": "5413484d4e95",
+    "text": "Cách agent giao tiếp với kit: cùng công cụ, cùng kiểm tra và cùng bản nháp trên mọi kit."
+  },
+  "khp.layers.KCA": {
+    "source": "06b8763a134c",
+    "text": "Những gì nó đọc và thay đổi được: đối tượng và lệnh của từng kit, mỗi thứ chỉ có một tên."
+  },
+  "khp.layers.KDM": {
+    "source": "120aa472b0fb",
+    "text": "Cách tài liệu được lưu: đối tượng, thay đổi, hoàn tác và bản nháp."
+  },
+  "khp.foot": {
+    "source": "a6aba6c94eb1",
+    "text": "Mỗi kit là một <span>máy chủ MCP</span> tuân theo KHP."
+  },
+  "khp.more": {
+    "source": "b6beeeee9edc",
+    "text": "Xem ba lớp"
+  },
+  "finale.label": {
+    "source": "e6b6154bdfb8",
+    "text": "(10) Desktop"
+  },
+  "finale.pre": {
+    "source": "e4c13d58170f",
+    "text": "Kition Desktop: miễn phí cho macOS, Windows và Linux."
+  },
+  "finale.lead": {
+    "source": "d6eafe823591",
+    "text": "Tải"
+  },
+  "finale.word": {
+    "source": "052240923633",
+    "text": "miễn phí."
+  },
+  "finale.leadBefore": {
+    "source": "d40305874b18",
+    "text": "Ra mắt vào"
+  },
+  "finale.wordBefore": {
+    "source": "dcd02440197f",
+    "text": "tháng 12."
+  },
+  "finale.points.0": {
+    "source": "3fe3b9adfcae",
+    "text": "Chỉnh sửa tệp trên máy."
+  },
+  "finale.points.1": {
+    "source": "14c0beac3bff",
+    "text": "Không cần tài khoản để bắt đầu."
+  },
+  "finale.points.2": {
+    "source": "1981d6f6e5a3",
+    "text": "macOS, Windows và Linux."
+  },
+  "finale.other": {
+    "source": "6fcd5e006fec",
+    "text": "Tải cho <os/>"
+  },
+  "newsletter": {
+    "source": "f84ca2e7716b",
+    "text": "Bản tin"
+  },
+  "pricing.label": {
+    "source": "d980a503dc95",
+    "text": "(11) Bảng giá"
+  },
+  "pricing.title": {
+    "source": "438b9a16191c",
+    "text": "Miễn phí ở <em>những chỗ quan trọng.</em>"
+  },
+  "pricing.cards.0.label": {
+    "source": "9bd88f2485ac",
+    "text": "Desktop"
+  },
+  "pricing.cards.0.big": {
+    "source": "f411a1fb6275",
+    "text": "Miễn phí"
+  },
+  "pricing.cards.0.title": {
+    "source": "76454bd4e49a",
+    "text": "Kition Desktop."
+  },
+  "pricing.cards.0.body": {
+    "source": "a8ff06e364a2",
+    "text": "Ứng dụng desktop miễn phí cho macOS, Windows và Linux."
+  },
+  "pricing.cards.1.label": {
+    "source": "f6a98fef3820",
+    "text": "AI trên đám mây"
+  },
+  "pricing.cards.1.big": {
+    "source": "df3da632cd4b",
+    "text": "Từ ${rent}"
+  },
+  "pricing.cards.1.title": {
+    "source": "6d97f15decda",
+    "text": "Năng lực tính toán theo tháng."
+  },
+  "pricing.cards.1.body": {
+    "source": "3a7882642c83",
+    "text": "Chúng tôi chạy các mô hình, bạn thuê năng lực tính toán. Hoặc dùng khóa mô hình của riêng bạn và không trả gì cho chúng tôi."
+  },
+  "pricing.cards.2.label": {
+    "source": "1e1a1c078af2",
+    "text": "Nhóm"
+  },
+  "pricing.cards.2.big": {
+    "source": "85c1312a5f05",
+    "text": "{free} miễn phí"
+  },
+  "pricing.cards.2.title": {
+    "source": "d5f2353589ef",
+    "text": "Kition One."
+  },
+  "pricing.cards.2.body": {
+    "source": "5225fe79ba67",
+    "text": "Cùng chỉnh sửa trên máy chủ của bạn, bắt đầu miễn phí. Xem mọi mức giá →"
+  },
+  "universe.label": {
+    "source": "6f140a999ce3",
+    "text": "(12) Hệ sinh thái · Kition Universe"
+  },
+  "universe.title": {
+    "source": "b4593f63351c",
+    "text": "Khám phá <em>Kition Universe.</em>"
+  },
+  "universe.lede": {
+    "source": "2a8b6f425529",
+    "text": "Kition Universe là bản đồ của mọi thứ thuộc Kition: một bản đồ sao 3D của các kit Kition, xoay quanh một giao thức."
+  },
+  "universe.enter": {
+    "source": "ab4dd5525a3b",
+    "text": "Vào Universe"
+  },
+  "universe.stage": {
+    "source": "f8cb3ac0d344",
+    "text": "Khám phá Kition Universe"
+  },
+  "explore.label": {
+    "source": "0ac194fec24c",
+    "text": "(13) Khám phá"
+  },
+  "explore.title": {
+    "source": "1dfc32393f10",
+    "text": "Khám phá <em>Kition.</em>"
+  },
+  "explore.lede": {
+    "source": "f453f3c6141c",
+    "text": "Hoạt hình, hình ảnh và thiết kế, cùng tài liệu và bảng dữ liệu đứng sau chúng: Kỹ năng, ví dụ, hướng dẫn và so sánh."
+  },
+  "explore.hubs.use-cases.title": {
+    "source": "ff27a991e855",
+    "text": "Trường hợp sử dụng"
+  },
+  "explore.hubs.use-cases.body": {
+    "source": "7e76c1118a49",
+    "text": "Công việc hoạt hình, video, ảnh, vector, dàn trang và trang chiếu, rồi nghiên cứu, rà soát tài liệu và báo cáo."
+  },
+  "explore.hubs.skills.title": {
+    "source": "66d0f523a379",
+    "text": "Kỹ năng"
+  },
+  "explore.hubs.skills.body": {
+    "source": "0d0b2d77b5b1",
+    "text": "Mẫu mà AI của bạn chạy cùng các kit: mẫu bảng dữ liệu và bảng trắng miễn phí để bắt đầu."
+  },
+  "explore.hubs.features.title": {
+    "source": "5697d03daef4",
+    "text": "Tính năng"
+  },
+  "explore.hubs.features.body": {
+    "source": "f145e8a879bf",
+    "text": "Danh sách đầy đủ: các kit, Agent, các agent trên máy tính của bạn, mô hình của riêng bạn và MCP."
+  },
+  "explore.hubs.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "So sánh"
+  },
+  "explore.hubs.compare.body": {
+    "source": "3d3f9635269c",
+    "text": "Kition đặt cạnh Notion, Obsidian, Cursor, ChatGPT và các công cụ khác."
+  },
+  "explore.hubs.blueprint.title": {
+    "source": "696f52e5d179",
+    "text": "Bản thiết kế"
+  },
+  "explore.hubs.blueprint.body": {
+    "source": "5544e4c0b666",
+    "text": "Kition được thiết kế thế nào: nguyên tắc, kiến trúc, mô hình dữ liệu, lệnh và cộng tác."
+  },
+  "explore.hubs.docs.title": {
+    "source": "7af023c43013",
+    "text": "Tài liệu"
+  },
+  "explore.hubs.docs.body": {
+    "source": "ce5ec24a72e9",
+    "text": "Hướng dẫn chỉnh sửa tài liệu bằng AI, bảng dữ liệu AI, dàn trang và xuất thiết kế."
+  },
+  "faq.label": {
+    "source": "a4bee3a98d59",
+    "text": "(14) Câu hỏi thường gặp"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "Câu hỏi"
+  },
+  "faq.items.0.q": {
+    "source": "1f48799b1cd3",
+    "text": "Kition có miễn phí không?"
+  },
+  "faq.items.0.a": {
+    "source": "96c2b2b2f0a3",
+    "text": "Có. Ứng dụng desktop, cả mười sáu kit và Kition SDK đều miễn phí. Bạn chỉ trả tiền cho AI trên đám mây, nếu dùng, và cho Kition One khi vượt quá {free} kết nối đồng thời."
+  },
+  "faq.items.1.q": {
+    "source": "5ca032931229",
+    "text": "Kition chạy trên những nền tảng nào?"
+  },
+  "faq.items.1.a": {
+    "source": "96c7819b6652",
+    "text": "macOS, Windows và Linux (dạng AppImage; bản Linux đang thử nghiệm). Bạn có thể chỉnh sửa tệp trên máy mà không cần tài khoản. Khi bạn dùng AI từ xa, yêu cầu có thể kèm theo nội dung tệp."
+  },
+  "faq.items.2.q": {
+    "source": "b3edc18245ad",
+    "text": "Sản phẩm của tôi có dùng được các kit của Kition không?"
+  },
+  "faq.items.2.a": {
+    "source": "55903c961f85",
+    "text": "Có. Mỗi kit là một gói độc lập mà bất kỳ sản phẩm web nào cũng có thể nhúng bằng Kition SDK — miễn phí, không cần khóa. Đồng chỉnh sửa thời gian thực là một phần của Kition One, miễn phí cho tối đa {free} kết nối đồng thời."
+  },
+  "faq.items.3.q": {
+    "source": "f8e9a71f2c70",
+    "text": "Tôi có thể xem lại những gì agent thay đổi không?"
+  },
+  "faq.items.3.a": {
+    "source": "73f4515155d0",
+    "text": "Có. Chọn “Draft first” (bản nháp trước) và agent sẽ làm việc trong bản nháp, còn tệp của bạn giữ nguyên. So sánh hai bản, rồi hợp nhất hoặc hủy bỏ bản nháp. Chỉ bạn mới hợp nhất được."
+  },
+  "faq.items.4.q": {
+    "source": "39a0e09045ac",
+    "text": "Tôi có thể dùng các kit từ Claude Code, Codex hoặc Cursor không?"
+  },
+  "faq.items.4.a": {
+    "source": "979cc956390c",
+    "text": "Có. Cài lệnh kition (npm install -g @kition/cli) rồi chạy kition agent add với claude, codex hoặc cursor: agent của bạn có cùng mười sáu kit mà không cần ứng dụng. Kition Desktop cũng làm việc với các agent đã có trên máy tính của bạn: Codex, Claude Code, Gemini và Grok."
+  },
+  "faq.items.5.q": {
+    "source": "a26e1ed9ce27",
+    "text": "Kition có thu thập dữ liệu sử dụng không?"
+  },
+  "faq.items.5.a": {
+    "source": "85dbd4696bf6",
+    "text": "Không. Kition Desktop không thu thập và không gửi dữ liệu phân tích sử dụng nào, và không có cài đặt nào để bật chúng."
+  },
+  "faq.items.6.q": {
+    "source": "627b0997202a",
+    "text": "Kit Harness Protocol là gì?"
+  },
+  "faq.items.6.a": {
+    "source": "50675d342a7f",
+    "text": "KHP là giao thức mở để AI dùng phần mềm chuyên nghiệp: quan sát, hành động, thực thi, kiểm tra và khôi phục. Mỗi kit của Kition là một máy chủ MCP tuân theo giao thức này."
+  },
+  "sticky.title": {
+    "source": "6f662dbcf321",
+    "text": "Kition · bộ công cụ chuyên nghiệp mở cho AI"
+  }
+}

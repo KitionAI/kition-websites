@@ -1,0 +1,178 @@
+{
+  "seo.title": {
+    "source": "d1f96264a1b3",
+    "text": "使用场景：你的 AI Agent 能完成的真实工作，按 kit 分类 — Kition"
+  },
+  "seo.description": {
+    "source": "f32829f0aad4",
+    "text": "查看 Kition 在动态图形、视频剪辑、照片修饰、矢量作品、页面排版和幻灯片方面的完整工作流程，以及研究、文档审阅、数据提取和报告。"
+  },
+  "eyebrow": {
+    "source": "ff27a991e855",
+    "text": "使用场景"
+  },
+  "title": {
+    "source": "88066711220b",
+    "text": "你的 Agent 能从头到尾完成的真实工作。"
+  },
+  "lede": {
+    "source": "2405e392e8a3",
+    "text": "覆盖十六个 kit 的完整工作流程：动态图形、视频、照片、矢量、排版和幻灯片，以及研究、文档审阅、数据提取和报告。每一个都从真实文件出发，以一份由你审阅的结果收尾。"
+  },
+  "download": {
+    "source": "8bcac586edb6",
+    "text": "下载 Kition"
+  },
+  "inAgent": {
+    "source": "6e77ff221fb2",
+    "text": "在你的 Agent 中使用"
+  },
+  "scenarios": {
+    "source": "899db2a5d559",
+    "text": "阅读完整场景"
+  },
+  "realPill": {
+    "source": "50da7683b196",
+    "text": "真实工作流程"
+  },
+  "realTitle": {
+    "source": "df0b042a0e00",
+    "text": "从<span>结果</span>出发，而不是从空白提示词开始。"
+  },
+  "realLede": {
+    "source": "7f5baad5b0e8",
+    "text": "这里不按岗位许诺能做什么。每个使用场景都从真实输入开始，产出具体的成果，并把工作留成人可以检查、修正和再次运行的形式。"
+  },
+  "byKit": {
+    "source": "1f341ed459b8",
+    "text": "按 kit 分类的使用场景"
+  },
+  "kitTitle": {
+    "source": "44276e207ce2",
+    "text": "{kit} 使用场景"
+  },
+  "kitAll": {
+    "source": "e498e6f2383a",
+    "text": "全部 {kit} 使用场景"
+  },
+  "patternPill": {
+    "source": "1b0b8cd719ea",
+    "text": "可复用的模式"
+  },
+  "patternTitle": {
+    "source": "6de4048ad5db",
+    "text": "一种工作方式，应对截然不同的问题。"
+  },
+  "patternLede": {
+    "source": "094a82fa4014",
+    "text": "Kition 是 Agent 与日常工作对象之间的工作层，人们在这些对象中保存决策、数据、审批和可重复的流程。"
+  },
+  "pattern.0.title": {
+    "source": "24bd0c9d430f",
+    "text": "从熟悉的工作对象开始"
+  },
+  "pattern.0.body": {
+    "source": "677ef3602abb",
+    "text": "来源是一份文档、一张表格、一个附件或一个可见的工作流程——而不是藏在提示词里的上下文。"
+  },
+  "pattern.1.title": {
+    "source": "5e70927892a1",
+    "text": "让 Agent 在上下文中行动"
+  },
+  "pattern.1.body": {
+    "source": "1d58d6537e3b",
+    "text": "Agent 可以读取和更新你正在使用的同一批项目对象，包括网络研究和结构化记录。"
+  },
+  "pattern.2.title": {
+    "source": "a61333610647",
+    "text": "审阅真实的结果"
+  },
+  "pattern.2.body": {
+    "source": "869fcc5a048a",
+    "text": "在工作继续推进之前，检查 Agent 的草稿、生成的字段、来源附件、工具调用和工作流程运行。"
+  },
+  "pattern.3.title": {
+    "source": "1b7f151923a5",
+    "text": "把验证过的工作变成流程"
+  },
+  "pattern.3.body": {
+    "source": "d95659af3c72",
+    "text": "保留结构、提示词、参考资料和审批状态，让下一次运行从一个可用的系统开始，而不是从空白对话开始。"
+  },
+  "guideTitle": {
+    "source": "687665d8f1bc",
+    "text": "选择一份实用的入门指南"
+  },
+  "guideLede": {
+    "source": "106463e22c08",
+    "text": "一个 Kition 使用场景把真实输入和可检查的输出连接起来。先从一个有代表性的条目开始，弄清它的审阅要点后再扩展流程。更新于 <date/>。"
+  },
+  "caption": {
+    "source": "4305bfd14f44",
+    "text": "输入与可审阅的输出"
+  },
+  "headers.0": {
+    "source": "4bc74b21357c",
+    "text": "任务"
+  },
+  "headers.1": {
+    "source": "36ecb4f86691",
+    "text": "输入"
+  },
+  "headers.2": {
+    "source": "b2439bcb8dee",
+    "text": "输出"
+  },
+  "rows.0.0": {
+    "source": "c18296ad4fc0",
+    "text": "研究报告"
+  },
+  "rows.0.1": {
+    "source": "0360bbd64918",
+    "text": "一个问题和来源材料"
+  },
+  "rows.0.2": {
+    "source": "e0960e97d64c",
+    "text": "一份带引用的报告和证据表"
+  },
+  "rows.1.0": {
+    "source": "6d01bc65dfaf",
+    "text": "营销活动审阅"
+  },
+  "rows.1.1": {
+    "source": "9cb1ba171ead",
+    "text": "简报和候选图片"
+  },
+  "rows.1.2": {
+    "source": "f5e198e8be46",
+    "text": "一个已审批的素材队列"
+  },
+  "rows.2.0": {
+    "source": "5360d6b301ec",
+    "text": "项目交接"
+  },
+  "rows.2.1": {
+    "source": "3cf552fc4055",
+    "text": "可编辑的源文件和素材"
+  },
+  "rows.2.2": {
+    "source": "0c1f05009aa5",
+    "text": "一个检查过的交付包"
+  },
+  "links.0": {
+    "source": "5a4e9a26304c",
+    "text": "构建研究证据表"
+  },
+  "links.1": {
+    "source": "c8c7511418a6",
+    "text": "创建营销活动审阅队列"
+  },
+  "links.2": {
+    "source": "288d307ed3ee",
+    "text": "准备项目交接"
+  },
+  "see": {
+    "source": "0a0abbea53f2",
+    "text": "查看使用场景"
+  }
+}

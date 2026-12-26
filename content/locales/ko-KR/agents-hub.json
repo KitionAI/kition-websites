@@ -1,0 +1,162 @@
+{
+  "ui.setup": {
+    "source": "a044b6731216",
+    "text": "설정하기"
+  },
+  "ui.other": {
+    "source": "507b1b211009",
+    "text": "다른 방법"
+  },
+  "ui.pick": {
+    "source": "7cafea620a42",
+    "text": "에이전트 선택"
+  },
+  "ui.agents": {
+    "source": "279b44d2ab4b",
+    "text": "에이전트"
+  },
+  "ui.more": {
+    "source": "a044b6731216",
+    "text": "설정하기"
+  },
+  "ui.inDesktop": {
+    "source": "ea8cd3aa158e",
+    "text": "작업하는 모습을 보고 싶으신가요?"
+  },
+  "ui.inDesktopText": {
+    "source": "7c3a82dd2b04",
+    "text": "Kition Desktop은 무료이며, AI Chat에서 Codex, Claude Code, Gemini, Grok을 이미 쓰고 있는 요금제 그대로 실행합니다. 문서가 눈앞에서 바뀌고, 직접 편집할 수도 있습니다."
+  },
+  "ui.inDesktopLink": {
+    "source": "b0b7f470a74b",
+    "text": "Kition Desktop 받기"
+  },
+  "ui.forDevelopers": {
+    "source": "1b3515a8ff5b",
+    "text": "제품을 만들고 계신가요?"
+  },
+  "ui.forDevelopersText": {
+    "source": "22c4cb6adb56",
+    "text": "편집기 임베드, 서버에서의 스크립트, 전체 명령 레퍼런스는 개발자 사이트에 있습니다."
+  },
+  "ui.kition": {
+    "source": "5461f20d5ab6",
+    "text": "kition 명령"
+  },
+  "title": {
+    "source": "770d5f748160",
+    "text": "AI 에이전트를 위한 Kition: Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "description": {
+    "source": "8c290c1fc136",
+    "text": "지금 쓰는 에이전트가 각 kit 자체의 명령과 검사로 {kits}가지 전문 파일(docx, xlsx, pptx, PDF, PSD, SVG, DXF 등)을 열고, 편집하고, 검사하며, 병합할 수 있는 초안을 남깁니다. 무료, 키 불필요."
+  },
+  "eyebrow": {
+    "source": "279b44d2ab4b",
+    "text": "에이전트"
+  },
+  "h1": {
+    "source": "afe140878512",
+    "text": "에이전트에게 진짜 파일을"
+  },
+  "lede": {
+    "source": "fc3befdfd245",
+    "text": "kition을 한 번 설치하고 쓰는 에이전트에 추가하세요. 그러면 Word, Excel, PowerPoint, PDF, Photoshop 파일이 각 kit 자체 엔진을 거칩니다. 에이전트는 실제 명령으로 편집하고, kit에 작업 검사를 맡기며, 검토할 초안을 남길 수 있습니다."
+  },
+  "sections.0.heading": {
+    "source": "662a7d1be7fb",
+    "text": "에이전트가 할 수 있는 일"
+  },
+  "sections.0.list.0": {
+    "source": "9d96809ac7c7",
+    "text": "{kits}가지 파일 열기: 문서, 스프레드시트, 슬라이드, PDF, 이미지, 벡터, 레이아웃, 인터페이스 디자인, 영상, 모션, CAD, 3D 장면, 화이트보드, 노트, 테이블, 웹 페이지."
+  },
+  "sections.0.list.1": {
+    "source": "156cea1eaa99",
+    "text": "비슷해 보이는 파일을 새로 쓰는 것이 아니라 kit의 실제 명령으로 편집합니다. 명령 ID와 매개변수는 kit에서 나옵니다."
+  },
+  "sections.0.list.2": {
+    "source": "2376b71f69b9",
+    "text": "kit에 작업 검사(_check)를 맡기고, 보고된 문제를 오류 코드별로 깨끗해질 때까지 고칩니다."
+  },
+  "sections.0.list.3": {
+    "source": "15f7ce7cb14b",
+    "text": "초안에서 작업합니다. 비교 후 병합하거나 버릴 때까지 파일은 그대로입니다."
+  },
+  "sections.0.list.4": {
+    "source": "fec6fb9a7c90",
+    "text": "모든 에이전트를 위한 하나의 kit 저장소: 한 번 설치한 kit을 Claude Code, Codex, Cursor, DeepSeek Harness가 똑같이 씁니다."
+  },
+  "sections.1.heading": {
+    "source": "b5346eabec7e",
+    "text": "Kition Desktop 안에서"
+  },
+  "sections.1.paras.0": {
+    "source": "05a53a47ea27",
+    "text": "Kition Desktop은 컴퓨터에 이미 있는 에이전트와 함께 작동합니다. AI Chat에서 Kition의 에이전트 대신 Codex, Claude Code, Gemini, Grok을 선택하세요. 로그인과 모델은 각자의 것을 그대로 쓰고, kition을 설치하지 않아도 kit의 도구를 쓸 수 있습니다."
+  },
+  "sections.1.paras.1": {
+    "source": "2e3bc1e02b90",
+    "text": "‘Settings › Local agents’에서 설치된 에이전트를 확인하고, 기본 에이전트와 Kition 자체 에이전트의 문서 편집 방식(Edit directly 또는 Draft first)을 정할 수 있습니다. 컴퓨터에 설치된 에이전트는 항상 직접 편집합니다."
+  },
+  "sections.2.heading": {
+    "source": "9c870aa6e5e9",
+    "text": "작동 방식"
+  },
+  "sections.2.paras.0": {
+    "source": "1d50f4be1e72",
+    "text": "에이전트가 워크스페이스 폴더 하나를 대상으로 하는 MCP 서버인 kition mcp를 시작합니다. kition mcp는 각 kit의 헤드리스 엔진을 실행하고 kit의 도구를 에이전트에게 넘깁니다. 폴더 밖의 경로는 거부되며, Kition 앱을 실행할 필요가 없습니다."
+  },
+  "sections.2.paras.1": {
+    "source": "19fabbbcc6fb",
+    "text": "작업을 지켜보고 싶으신가요? kition gateway는 워크스페이스 파일을 브라우저에서 해당 kit 자체 편집기로 엽니다. 같은 폴더의 kition mcp가 여기에 중계하므로, 에이전트의 편집이 일어나는 즉시 편집기에 나타납니다."
+  },
+  "cards.claude-code.name": {
+    "source": "246ef8c1130d",
+    "text": "Claude Code"
+  },
+  "cards.claude-code.card": {
+    "source": "0c41dc5cf330",
+    "text": "프로젝트 폴더에서 실행하세요. Claude Code 플러그인도 있습니다."
+  },
+  "cards.codex.name": {
+    "source": "616efbe96852",
+    "text": "Codex"
+  },
+  "cards.codex.card": {
+    "source": "115424369f33",
+    "text": "Codex는 서버를 사용자 단위로 ~/.codex/config.toml에 저장합니다."
+  },
+  "cards.cursor.name": {
+    "source": "2c014f8f8986",
+    "text": "Cursor"
+  },
+  "cards.cursor.card": {
+    "source": "d06f3d793aca",
+    "text": "프로젝트 폴더에서 실행하세요. 서버가 .cursor/mcp.json에 추가됩니다."
+  },
+  "cards.deepseek-harness.name": {
+    "source": "e562a9c52c7a",
+    "text": "DeepSeek Harness"
+  },
+  "cards.deepseek-harness.card": {
+    "source": "826fc742dd6c",
+    "text": "플러그인 @kition/dsh-kits: 사이드바의 kit 편집기, 에이전트 편집의 실시간 표시, 매 턴 뒤의 검토 카드."
+  },
+  "cards.mcp.name": {
+    "source": "cc9699bebf74",
+    "text": "모든 MCP 클라이언트"
+  },
+  "cards.mcp.card": {
+    "source": "3e4aaa49fcfb",
+    "text": "워크스페이스 폴더 하나를 대상으로 하는 stdio 서버: 이 명령을 클라이언트에 등록하세요."
+  },
+  "cards.kition.name": {
+    "source": "5461f20d5ab6",
+    "text": "kition 명령"
+  },
+  "cards.kition.card": {
+    "source": "a3736526d273",
+    "text": "Docker가 이미지를 가져오듯 kit을 가져옵니다. 한 번 설치하면 모든 에이전트가 씁니다."
+  }
+}

@@ -1,0 +1,227 @@
+/* developer.kition.ai's AI entry points: Copy for AI, the agent setup on /agents, the docs search
+   palette, docs code blocks and pager. Class prefix .dva-. Used inside the .kl landing pages and on
+   the docs pages (Tailwind, no .kl), so every root sets its own tokens (the .kl values from
+   app/styles/landing.css) and rules start with `html body` to win over `.kl *` resets and `.kl a`
+   / `.kl button` without depending on stylesheet order. */
+
+:root {
+  --dva-paper: #07070c;
+  --dva-s1: #0d0d14;
+  --dva-s2: #12121b;
+  --dva-term: #0b0b12;
+  --dva-ink: #ededf2;
+  --dva-body: #b4b4c4;
+  --dva-mute: #8b8b9e;
+  --dva-line: rgba(255, 255, 255, .08);
+  --dva-line2: rgba(255, 255, 255, .14);
+  --dva-accent: #8b7cf0;
+  --dva-glow: rgba(139, 124, 240, .55);
+  --dva-ok: #7bdb9a;
+  --dva-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --dva-ease: cubic-bezier(.2, .9, .1, 1);
+}
+
+html body .dva-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- HUD label: small uppercase mono */
+html body .dva-hud { display: inline-flex; align-items: center; gap: 7px; font-family: var(--dva-mono); font-size: 11px; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: var(--dva-accent); white-space: nowrap; }
+html body .dva-hud-dim { color: var(--dva-mute); }
+html body .dva-pulse { width: 6px; height: 6px; border-radius: 50%; background: var(--dva-ok); box-shadow: 0 0 0 0 rgba(123, 219, 154, .6); }
+@media (prefers-reduced-motion: no-preference) {
+  html body .dva-pulse { animation: dva-pulse 2.4s var(--dva-ease) infinite; }
+}
+@keyframes dva-pulse { 0% { box-shadow: 0 0 0 0 rgba(123, 219, 154, .55); } 70%, 100% { box-shadow: 0 0 0 7px rgba(123, 219, 154, 0); } }
+
+/* ---------- Copy button */
+html body .dva-copy { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; margin: 0; border: 0; border-radius: 6px; background: rgba(255, 255, 255, .04); color: var(--dva-body); box-shadow: inset 0 0 0 1px var(--dva-line2); font-family: var(--dva-mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; transition: color .15s, background .15s, box-shadow .15s; }
+html body .dva-copy:hover { color: var(--dva-ink); background: rgba(255, 255, 255, .08); }
+html body .dva-copy:focus-visible { outline: 2px solid var(--dva-accent); outline-offset: 2px; }
+html body .dva-copy[data-status="copied"] { color: var(--dva-ok); box-shadow: inset 0 0 0 1px rgba(123, 219, 154, .45); }
+html body .dva-copy[data-status="error"] { color: #ffbd4c; }
+/* The copy icon, or the check once copied (lib/copy-buttons.ts sets data-status). */
+html body .dva-copy .dva-copy-done, html body .dva-copy[data-status="copied"] .dva-copy-idle { display: none; }
+html body .dva-copy[data-status="copied"] .dva-copy-done { display: inline; }
+
+/* ---------- Copy for AI (a <details> disclosure) */
+html body .dva-ai { position: relative; display: inline-block; z-index: 5; font-family: var(--sans, system-ui, sans-serif); }
+html body .dva-ai-trigger { list-style: none; display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 11px 0 12px; border-radius: 8px; cursor: pointer; user-select: none; background: linear-gradient(180deg, rgba(139, 124, 240, .16), rgba(139, 124, 240, .06)); color: var(--dva-ink); box-shadow: inset 0 0 0 1px rgba(139, 124, 240, .42); font-family: var(--dva-mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; transition: box-shadow .2s, background .2s; }
+html body .dva-ai-trigger::-webkit-details-marker { display: none; }
+html body .dva-ai-trigger::marker { content: ""; }
+html body .dva-ai-trigger svg { color: var(--dva-accent); }
+/* The sparkles, or the check once copied (lib/copy-for-ai.ts sets data-status). */
+html body .dva-ai .dva-ai-done, html body .dva-ai[data-status="copied"] .dva-ai-idle { display: none; }
+html body .dva-ai[data-status="copied"] .dva-ai-done { display: inline; }
+html body .dva-ai-trigger:hover, html body .dva-ai[open] > .dva-ai-trigger { box-shadow: inset 0 0 0 1px rgba(139, 124, 240, .7), 0 0 22px -6px var(--dva-glow); }
+html body .dva-ai-trigger:focus-visible { outline: 2px solid var(--dva-accent); outline-offset: 2px; }
+html body .dva-ai-chev { transition: transform .2s var(--dva-ease); color: var(--dva-mute) !important; }
+html body .dva-ai[open] .dva-ai-chev { transform: rotate(180deg); }
+html body .dva-menu { position: absolute; right: 0; top: calc(100% + 6px); width: min(310px, calc(100vw - 32px)); margin: 0; padding: 6px; list-style: none; border-radius: 12px; background: rgba(13, 13, 20, .97); box-shadow: inset 0 0 0 1px var(--dva-line2), 0 24px 60px -18px rgba(0, 0, 0, .8), 0 0 40px -20px var(--dva-glow); backdrop-filter: blur(12px); }
+html body .dva-ai.dva-ai-left .dva-menu, html body .dva-ai.dva-hero-ai .dva-menu { right: auto; left: 0; }
+html body .dva-menu li { margin: 0; padding: 0; }
+html body .dva-menu-item { display: flex; align-items: flex-start; gap: 10px; padding: 9px 10px; border-radius: 8px; color: var(--dva-body); text-decoration: none; outline: none; }
+html body .dva-menu-item svg { flex: none; margin-top: 2px; color: var(--dva-mute); }
+html body .dva-menu-item b { display: block; font-size: 13.5px; font-weight: 600; color: var(--dva-ink); letter-spacing: 0; text-transform: none; font-family: var(--sans, system-ui, sans-serif); }
+html body .dva-menu-item small { display: block; margin-top: 2px; font-family: var(--dva-mono); font-size: 10.5px; color: var(--dva-mute); overflow-wrap: anywhere; }
+html body .dva-menu-item:hover, html body .dva-menu-item:focus-visible { background: rgba(139, 124, 240, .12); box-shadow: inset 0 0 0 1px rgba(139, 124, 240, .3); }
+html body .dva-menu-item:hover svg, html body .dva-menu-item:focus-visible svg { color: var(--dva-accent); }
+html body .dva-menu-sep { height: 1px; margin: 5px 6px; background: var(--dva-line); }
+
+/* Way-in heroes: the menu after the lede */
+html body .dva-hero-ai { margin-top: 18px; }
+
+/* ---------- Terminal-like block */
+html body .dva-term { min-width: 0; border-radius: 12px; background: var(--dva-term); box-shadow: inset 0 0 0 1px var(--dva-line2); overflow: hidden; }
+html body .dva-term-bar { display: flex; align-items: center; gap: 10px; min-height: 38px; padding: 6px 8px 6px 12px; border-bottom: 1px solid var(--dva-line); background: rgba(255, 255, 255, .015); }
+html body .dva-dots { display: inline-flex; gap: 5px; }
+html body .dva-dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, .12); }
+html body .dva-term-where { flex: 1; min-width: 0; font-family: var(--dva-mono); font-size: 11px; letter-spacing: .04em; color: var(--dva-mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html body .dva-term-lang { font-family: var(--dva-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: rgba(139, 124, 240, .8); }
+html body .dva-term-code { margin: 0; padding: 14px 16px 16px; overflow-x: auto; font-family: var(--dva-mono); font-size: 12.5px; line-height: 1.7; color: #e9e9ee; white-space: pre; font-variant-ligatures: none; tab-size: 2; }
+html body .dva-term-code code { font: inherit; color: inherit; background: none; padding: 0; }
+
+/* ---------- /agents hero */
+.kl .pg-hero.dva-agents-hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 3.4vw, 56px); align-items: start; padding-top: clamp(32px, 4.4vw, 72px); }
+.kl .dva-agents-copy { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.kl .dva-agents-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.kl .pg-hero.dva-agents-hero h1 { font-size: clamp(44px, 5.2vw, 86px); max-width: 11ch; margin-top: 0; }
+.kl .dva-agents-hero .pg-lede { margin-top: 0; }
+.kl .dva-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; list-style: none; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.kl .dva-facts li { display: flex; flex-direction: column; gap: 6px; padding: 14px 14px 14px 0; }
+.kl .dva-facts li + li { padding-left: 14px; border-left: 1px solid var(--line); }
+.kl .dva-facts b { font-family: var(--display); font-weight: 900; font-variation-settings: "wght" 900, "wdth" 85; font-size: 34px; line-height: .9; letter-spacing: -.04em; color: var(--ink); }
+.kl .dva-facts span { font-size: 13px; color: var(--mute); line-height: 1.35; }
+.kl .dva-facts code { font-family: var(--mono); font-size: .92em; color: var(--body); white-space: nowrap; }
+/* Narrow screens: the setup comes right after the lede, the rest after it. */
+@media (max-width: 1080px) {
+  .kl .pg-hero.dva-agents-hero { display: flex; flex-direction: column; align-items: stretch; gap: 20px; }
+  .kl .dva-agents-copy { display: contents; }
+  .kl .dva-agents-hero > .dva-setup { order: 4; }
+  .kl .dva-agents-copy > :nth-child(n + 4) { order: 5; }
+}
+
+/* The setup panel */
+html body .dva-setup { position: relative; min-width: 0; padding: clamp(14px, 1.6vw, 22px); border-radius: 18px; background: radial-gradient(70% 60% at 100% 0%, rgba(139, 124, 240, .16), transparent 70%), linear-gradient(180deg, var(--dva-s2), var(--dva-s1)); box-shadow: inset 0 0 0 1px var(--dva-line2), 0 40px 90px -50px rgba(86, 69, 212, .7); }
+html body .dva-setup::before, html body .dva-setup::after { content: ""; position: absolute; width: 14px; height: 14px; pointer-events: none; border-color: rgba(139, 124, 240, .7); border-style: solid; }
+html body .dva-setup::before { top: -1px; left: -1px; border-width: 1px 0 0 1px; border-top-left-radius: 18px; }
+html body .dva-setup::after { bottom: -1px; right: -1px; border-width: 0 1px 1px 0; border-bottom-right-radius: 18px; }
+html body .dva-setup-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 2px 2px 14px; border-bottom: 1px dashed var(--dva-line2); }
+html body .dva-setup-steps { list-style: none; margin: 0; padding: 0; counter-reset: dva-step; display: grid; gap: 18px; margin-top: 16px; }
+html body .dva-setup-steps > li { counter-increment: dva-step; display: grid; gap: 10px; min-width: 0; }
+html body .dva-step-h { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 0; }
+html body .dva-step-h::before { content: "0" counter(dva-step); font-family: var(--dva-mono); font-size: 11px; color: var(--dva-accent); letter-spacing: .06em; }
+html body .dva-step-h b { font-size: 15.5px; font-weight: 800; color: var(--dva-ink); letter-spacing: -.01em; }
+html body .dva-step-h span { font-family: var(--dva-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--dva-mute); }
+html body .dva-note { margin: 0; font-size: 13px; line-height: 1.5; color: var(--dva-mute); max-width: 72ch; }
+
+/* Client tabs: a segmented row, soft glow on the active tab */
+html body .dva-tabs { display: flex; gap: 4px; padding: 4px; border-radius: 11px; background: rgba(0, 0, 0, .25); box-shadow: inset 0 0 0 1px var(--dva-line); overflow-x: auto; scrollbar-width: none; }
+html body .dva-tabs::-webkit-scrollbar { display: none; }
+html body .dva-tabs button { flex: none; height: 32px; padding: 0 12px; margin: 0; border: 0; border-radius: 8px; background: none; color: var(--dva-mute); font-family: var(--dva-mono); font-size: 11.5px; letter-spacing: .02em; cursor: pointer; transition: color .15s, background .15s, box-shadow .2s; }
+html body .dva-tabs button:hover { color: var(--dva-ink); }
+html body .dva-tabs button[aria-selected="true"] { color: var(--dva-ink); background: rgba(139, 124, 240, .14); box-shadow: inset 0 0 0 1px rgba(139, 124, 240, .55), 0 0 18px -4px var(--dva-glow); }
+html body .dva-tabs button:focus-visible { outline: 2px solid var(--dva-accent); outline-offset: 1px; }
+html body .dva-tabpanel { display: grid; gap: 10px; min-width: 0; }
+html body .dva-tabpanel[hidden] { display: none; }
+html body .dva-alt > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; font-family: var(--dva-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--dva-mute); }
+html body .dva-alt > summary::-webkit-details-marker { display: none; }
+html body .dva-alt > summary::before { content: "+"; display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--dva-line2); color: var(--dva-accent); }
+html body .dva-alt[open] > summary::before { content: "−"; }
+html body .dva-alt > summary:hover { color: var(--dva-ink); }
+html body .dva-alt > summary:focus-visible { outline: 2px solid var(--dva-accent); outline-offset: 2px; }
+html body .dva-alt > .dva-term { margin-top: 10px; }
+
+/* "For AI agents reading this page" */
+html body .dva-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 12px; border-radius: 10px; background: rgba(123, 219, 154, .04); box-shadow: inset 0 0 0 1px rgba(123, 219, 154, .18); }
+html body .dva-strip .dva-hud { color: var(--dva-ok); }
+html body .dva-strip ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+html body .dva-strip a { display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 6px; font-family: var(--dva-mono); font-size: 11.5px; color: var(--dva-body); text-decoration: none; box-shadow: inset 0 0 0 1px var(--dva-line2); transition: color .15s, box-shadow .15s; }
+html body .dva-strip a:hover, html body .dva-strip a:focus-visible { color: var(--dva-ink); box-shadow: inset 0 0 0 1px rgba(123, 219, 154, .5); }
+
+/* ---------- /agents sections */
+.kl .dva-handoff { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 3.4vw, 56px); align-items: start; }
+.kl .dva-handoff > * { min-width: 0; }
+.kl .dva-handoff.even { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 1080px) { .kl .dva-handoff, .kl .dva-handoff.even { grid-template-columns: minmax(0, 1fr); } }
+html body .dva-prompt { border-radius: 14px; background: var(--dva-term); box-shadow: inset 0 0 0 1px rgba(139, 124, 240, .35), 0 30px 80px -50px rgba(86, 69, 212, .8); overflow: hidden; }
+html body .dva-prompt .dva-term-bar { justify-content: space-between; }
+html body .dva-prompt-text { margin: 0; padding: 16px 18px 18px; max-height: 460px; overflow: auto; font-family: var(--dva-mono); font-size: 12.5px; line-height: 1.7; color: #dcdaff; white-space: pre-wrap; overflow-wrap: anywhere; }
+.kl .dva-choose { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: clamp(28px, 3.6vw, 52px); }
+.kl .dva-choose-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: clamp(16px, 1.8vw, 24px); border-radius: 14px; background: var(--s1); box-shadow: inset 0 0 0 1px var(--line2); }
+.kl .dva-choose-col:nth-child(2) { background: radial-gradient(90% 80% at 100% 0%, rgba(139, 124, 240, .14), transparent 65%), var(--s1); }
+.kl .dva-choose-col .dv-h4 code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
+.kl .dva-choose-col .code { font-size: 12px; }
+@media (max-width: 860px) { .kl .dva-choose { grid-template-columns: minmax(0, 1fr); } }
+.kl .dva-handoff .code { font-size: 12px; }
+
+/* ---------- Docs: search trigger */
+html body .dva-search-trigger { display: flex; align-items: center; gap: 8px; width: 100%; height: 36px; padding: 0 8px 0 11px; margin: 0; border: 0; border-radius: 9px; background: rgba(255, 255, 255, .03); color: var(--dva-mute); box-shadow: inset 0 0 0 1px var(--dva-line2); font: inherit; font-size: 13px; cursor: pointer; transition: color .15s, box-shadow .2s; }
+html body .dva-search-trigger span { flex: 1; text-align: left; }
+html body .dva-search-trigger:hover { color: var(--dva-ink); box-shadow: inset 0 0 0 1px rgba(139, 124, 240, .55), 0 0 18px -6px var(--dva-glow); }
+html body .dva-search-trigger:focus-visible { outline: 2px solid var(--dva-accent); outline-offset: 2px; }
+html body .dva-search-trigger.compact { width: auto; height: 32px; }
+html body .dva-search-trigger kbd, html body .dva-palette kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 5px; background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px var(--dva-line2), inset 0 -1px 0 rgba(255, 255, 255, .06); font-family: var(--dva-mono); font-size: 10.5px; color: var(--dva-body); }
+html body .dva-side-search { margin-bottom: 20px; }
+@media (min-width: 1024px) { html body .dva-only-narrow { display: none; } }
+html body .dva-side-current { box-shadow: inset 2px 0 0 var(--dva-accent); }
+
+/* ---------- Docs: the palette */
+html body .dva-palette-backdrop { position: fixed; inset: 0; z-index: 1000; display: flex; justify-content: center; align-items: flex-start; padding: min(14vh, 120px) 16px 16px; background: rgba(4, 4, 8, .66); backdrop-filter: blur(6px); }
+html body .dva-palette { width: min(640px, 100%); max-height: min(560px, calc(100vh - 32px)); display: flex; flex-direction: column; border-radius: 16px; background: rgba(13, 13, 20, .98); color: var(--dva-ink); box-shadow: inset 0 0 0 1px var(--dva-line2), 0 40px 120px -30px rgba(0, 0, 0, .9), 0 0 60px -24px var(--dva-glow); overflow: hidden; font-family: var(--sans, system-ui, sans-serif); }
+@media (prefers-reduced-motion: no-preference) {
+  html body .dva-palette { animation: dva-in .18s var(--dva-ease); }
+}
+@keyframes dva-in { from { opacity: 0; transform: translateY(-6px) scale(.99); } to { opacity: 1; transform: none; } }
+html body .dva-palette-field { display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 54px; border-bottom: 1px solid var(--dva-line); color: var(--dva-accent); }
+html body .dva-palette-field input { flex: 1; min-width: 0; height: 100%; margin: 0; padding: 0; border: 0; outline: none; background: none; color: var(--dva-ink); font: inherit; font-size: 15.5px; }
+html body .dva-palette-field input::placeholder { color: var(--dva-mute); }
+html body .dva-esc { cursor: pointer; }
+html body .dva-palette-group { margin: 0; padding: 10px 16px 4px; font-family: var(--dva-mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--dva-mute); }
+html body .dva-palette-list { flex: 1; min-height: 0; overflow-y: auto; margin: 0; padding: 4px 8px 8px; list-style: none; }
+html body .dva-option { display: flex; align-items: center; gap: 12px; padding: 9px 10px; border-radius: 9px; cursor: pointer; color: var(--dva-body); }
+html body .dva-option svg { flex: none; color: var(--dva-mute); }
+html body .dva-option[aria-selected="true"] { background: rgba(139, 124, 240, .14); box-shadow: inset 0 0 0 1px rgba(139, 124, 240, .42); }
+html body .dva-option[aria-selected="true"] svg { color: var(--dva-accent); }
+html body .dva-option-main { flex: 1; min-width: 0; display: grid; gap: 2px; }
+html body .dva-option-title { font-size: 14px; font-weight: 600; color: var(--dva-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html body .dva-option-text { font-size: 12.5px; color: var(--dva-mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html body .dva-option-text:empty { display: none; }
+html body .dva-option-kind { flex: none; font-family: var(--dva-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--dva-mute); }
+html body .dva-palette-empty { margin: 0; padding: 18px 18px 22px; font-size: 13.5px; color: var(--dva-mute); }
+html body .dva-palette-foot { display: flex; gap: 16px; padding: 9px 14px; border-top: 1px solid var(--dva-line); font-family: var(--dva-mono); font-size: 10.5px; letter-spacing: .04em; color: var(--dva-mute); }
+html body .dva-palette-foot span { display: inline-flex; align-items: center; gap: 5px; }
+@media (max-width: 640px) { html body .dva-palette-foot { display: none; } html body .dva-palette-backdrop { padding-top: 12px; } }
+
+/* ---------- Docs: code blocks, tools row, source link, pager */
+html body .dva-codeblock { margin-top: 20px; border-radius: 12px; background: var(--dva-term); box-shadow: inset 0 0 0 1px var(--dva-line2); overflow: hidden; }
+html body .dva-codeblock-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; height: 36px; padding: 0 6px 0 14px; border-bottom: 1px solid var(--dva-line); background: rgba(255, 255, 255, .015); }
+html body .dva-codeblock-lang { font-family: var(--dva-mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: rgba(139, 124, 240, .85); }
+html body .dva-codeblock pre { margin: 0; padding: 14px 16px 16px; overflow-x: auto; font-family: var(--dva-mono); font-size: 12.5px; line-height: 1.7; color: #e9e9ee; font-variant-ligatures: none; }
+html body .dva-codeblock pre code { display: block; padding: 0; border-radius: 0; background: none; color: inherit; font-size: 1em; overflow-wrap: normal; white-space: pre; }
+html body .dva-doc-tools { display: flex; align-items: center; gap: 8px; }
+html body .dva-source { display: inline-flex; align-items: center; gap: 5px; font-family: var(--dva-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--dva-accent); text-decoration: none; }
+html body .dva-source:hover { color: var(--dva-ink); }
+html body .dva-pager { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; margin-top: 40px; }
+html body .dva-pager-card { display: flex; align-items: center; gap: 14px; min-width: 0; padding: 16px 18px; border-radius: 14px; color: var(--dva-mute); text-decoration: none; background: var(--dva-s1); box-shadow: inset 0 0 0 1px var(--dva-line2); transition: box-shadow .2s, color .2s; }
+html body .dva-pager-card.next { justify-content: space-between; text-align: right; grid-column: 2; }
+html body .dva-pager-card:hover, html body .dva-pager-card:focus-visible { color: var(--dva-accent); box-shadow: inset 0 0 0 1px rgba(139, 124, 240, .6), 0 0 26px -10px var(--dva-glow); }
+html body .dva-pager-label { display: block; font-family: var(--dva-mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--dva-mute); }
+html body .dva-pager-title { display: block; margin-top: 4px; font-size: 16px; font-weight: 700; color: var(--dva-ink); }
+html body .dva-pager-text { display: block; margin-top: 4px; font-size: 13px; line-height: 1.45; color: var(--dva-mute); }
+@media (max-width: 640px) {
+  html body .dva-pager { grid-template-columns: minmax(0, 1fr); }
+  html body .dva-pager-card.next { grid-column: 1; }
+  html body .dva-pager > span[aria-hidden] { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body [class*="dva-"], html body [class*="dva-"]::before, html body [class*="dva-"]::after { transition: none !important; animation: none !important; }
+}
+
+/* Narrow docs pages: the tools row wraps under the breadcrumb, at the left. */
+@media (max-width: 700px) {
+  html body .dva-doc-tools .dva-menu { right: auto; left: 0; }
+}
+
+/* The docs sidebar's tree (DocsNavTree.tsx): no browser marker on a section's <summary>. */
+html body .dva-tree-summary::-webkit-details-marker { display: none; }
+html body .dva-tree-summary::marker { content: ''; }

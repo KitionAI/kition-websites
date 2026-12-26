@@ -1,0 +1,21 @@
+---
+// A docs guide (/docs/<slug>): every page of the synced SDK docs of one segment but the overview,
+// which is /docs; also the roots of the docs groups (/docs/standards, /docs/platform). A group's other
+// pages are docs/[group]/[...slug].astro's.
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { DEV_DOCS } from '@kition-websites/content/kits/dev-docs'
+import DevLayout from '../../layouts/DevLayout.astro'
+import Docs from '../../components/pages/Docs'
+// /docs/<version> is that older docs version's overview.
+import { DOCS_VERSIONS, isOtherDocsVersion } from '@kition-websites/content/kits/dev-docs-versions'
+
+export function getStaticPaths() {
+  return [
+    ...DEV_DOCS.filter((p) => p.slug !== 'overview' && !p.slug.includes('/')).map((p) => ({ params: { slug: p.slug } })),
+    ...DOCS_VERSIONS.filter((v) => isOtherDocsVersion(v.id)).map((v) => ({ params: { slug: v.id } })),
+  ]
+}
+
+const { slug } = Astro.params
+---
+<RoutePage layout={DevLayout} page={Docs} route={{ pathname: `/docs/${slug}`, params: { slug } }} />

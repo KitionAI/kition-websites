@@ -1,0 +1,244 @@
+/* Kition design tokens — copied from kition/ui/src/app/styles.css
+ * Do not edit HSL values without syncing both sides.
+ *
+ * Token format: --name: H S% L% (Tailwind/shadcn convention). Consume via
+ * `hsl(var(--brand))` in raw CSS, or via Tailwind utilities like
+ * `bg-brand text-brand-foreground` (registered in the @theme block below).
+ *
+ * Theme switching: light is default at :root; `html[data-theme="dark"]`
+ * (set by theme-init.ts) flips the dark overrides. The `.dark` class is kept
+ * as an alias for any legacy consumer.
+ * Phase 1 Notion-purple brand: #5645d4 (light) / #8a76ff (dark).
+ */
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 10%;
+  --primary: 247 63% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 30 12% 96%;
+  --secondary-foreground: 40 7% 23%;
+  --muted: 30 12% 96%;
+  --muted-foreground: 42 3% 46%;
+  --accent: 260 33% 95%;
+  --accent-foreground: 0 0% 10%;
+  --destructive: 2 72% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 34 11% 89%;
+  --hairline-strong: 34 11% 78%;
+  --hairline-soft: 34 11% 93%;
+  --input: 34 11% 86%;
+  --ring: 247 63% 55%;
+  --brand: 247 63% 55%;
+  --brand-foreground: 0 0% 100%;
+  --brand-active: 247 54% 45%;
+  --subtle-foreground: 42 3% 46%;
+  --radius: 0.5rem;
+  --sidebar-background: 0 0% 100%;
+  --sidebar-foreground: 42 3% 46%;
+  --sidebar-accent: 30 12% 96%;
+  --sidebar-active: 247 63% 55%;
+  --surface-soft: 30 14% 97%;
+  --surface-strong: 0 0% 100%;
+  --shadow-color: 220 40% 8%;
+  --shadow-soft: 0 1px 2px hsl(var(--shadow-color) / 0.05), 0 10px 30px hsl(var(--shadow-color) / 0.04);
+  --shadow-elevated: 0 18px 46px hsl(var(--shadow-color) / 0.12);
+  --shadow-floating: 0 10px 30px hsl(var(--shadow-color) / 0.12), 0 2px 8px hsl(var(--shadow-color) / 0.06);
+  --shadow-toolbar: 0 12px 36px hsl(var(--shadow-color) / 0.18), 0 2px 10px hsl(var(--shadow-color) / 0.08);
+  --success: 145 63% 36%;
+  --success-border: 145 42% 82%;
+  --success-background: 145 56% 94%;
+  --success-foreground: 145 63% 28%;
+  --warning: 28 100% 43%;
+  --warning-border: 28 68% 82%;
+  --warning-background: 28 100% 95%;
+  --warning-foreground: 28 100% 28%;
+  --destructive-border: 2 42% 82%;
+  --destructive-background: 2 72% 96%;
+  --tint-peach: 26 100% 92%;
+  --tint-rose: 335 78% 93%;
+  --tint-mint: 138 52% 90%;
+  --tint-lavender: 257 51% 92%;
+  --tint-sky: 207 71% 92%;
+  --tint-yellow: 49 95% 92%;
+  --tint-yellow-bold: 48 83% 81%;
+  --tint-cream: 49 53% 94%;
+  --tint-gray: 30 8% 93%;
+  --code-bg: 30 12% 96%;
+  --code-border: 34 11% 89%;
+  --code-text: 0 0% 10%;
+  --code-keyword: 333 68% 45%;
+  --code-string: 145 63% 28%;
+  --code-comment: 42 3% 46%;
+  --code-number: 28 100% 43%;
+
+  /* Editorial palette — used by web/app and web/admin chrome (sidebar,
+     panels, nav items, typography, dashboard surfaces). Resolved as
+     concrete colors so `var(--color-canvas)` etc. work everywhere.
+
+     Cursor-style neutral retune: warm beige (hue 30-42) replaced with pure
+     neutral grays; --color-ink-primary is now ink-black for CTAs. The muted
+     purple brand survives only as --color-accent (links / selected states). */
+  --color-canvas: hsl(0 0% 100%);
+  --color-canvas-soft: hsl(40 14% 97%);
+  --color-surface-card: hsl(0 0% 100%);
+  --color-surface-strong: hsl(40 8% 96%);
+  --color-ink: hsl(0 0% 10%);
+  --color-ink-primary: hsl(247 63% 55%);
+  --color-ink-primary-active: hsl(247 54% 45%);
+  --color-on-primary: hsl(0 0% 100%);
+  --color-accent: hsl(247 63% 55%);
+  --color-accent-active: hsl(247 54% 45%);
+  --color-muted: hsl(42 3% 46%);
+  --color-hairline: hsl(34 11% 89%);
+  --color-hairline-strong: hsl(34 11% 78%);
+  --color-hairline-soft: hsl(34 11% 93%);
+  --color-status-success: hsl(145 63% 36%);
+  --color-status-error: hsl(2 72% 47%);
+  --color-grad-sky: hsl(207 71% 92%);
+  --color-grad-lavender: hsl(257 51% 92%);
+
+  /* Cursor-style refinements: faint hairlines, soft pill tints. */
+  --color-hairline-faint: hsl(34 11% 93%);
+  --color-mint-soft-bg: hsl(145 30% 94%);
+  --color-mint-soft-text: hsl(145 63% 28%);
+  --color-amber-soft-bg: hsl(45 90% 94%);
+  --color-amber-soft-text: hsl(28 80% 32%);
+  --color-rose-soft-bg: hsl(2 70% 96%);
+  --color-rose-soft-text: hsl(2 72% 38%);
+  --color-sky-soft-bg: hsl(207 60% 95%);
+  --color-sky-soft-text: hsl(212 70% 38%);
+  --shadow-card-faint: 0 1px 0 hsl(34 11% 92%);
+
+  --radius-card: 10px;
+  --radius-input: 6px;
+  --radius-button: 6px;
+  --radius-pill: 9999px;
+  --radius-orb: 24px;
+
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, "Helvetica Neue", sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, "Helvetica Neue", sans-serif;
+  --font-code: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace;
+}
+
+html[data-theme="dark"], .dark {
+  --background: 222 18% 7%;
+  --foreground: 210 14% 94%;
+  --card: 222 16% 11%;
+  --card-foreground: 210 14% 94%;
+  --popover: 222 14% 14%;
+  --popover-foreground: 210 14% 94%;
+  --primary: 248 78% 72%;
+  --primary-foreground: 222 22% 8%;
+  --secondary: 222 12% 15%;
+  --secondary-foreground: 210 18% 90%;
+  --muted: 222 12% 15%;
+  --muted-foreground: 215 10% 70%;
+  --accent: 248 30% 22%;
+  --accent-foreground: 248 80% 84%;
+  --destructive: 0 70% 68%;
+  --destructive-foreground: 0 0% 100%;
+  --destructive-border: 0 34% 30%;
+  --destructive-background: 0 40% 14%;
+  --border: 222 12% 20%;
+  --hairline-strong: 222 12% 30%;
+  --hairline-soft: 222 12% 16%;
+  --input: 222 12% 22%;
+  --ring: 248 80% 70%;
+  --brand: 248 78% 72%;
+  --brand-foreground: 222 22% 8%;
+  --brand-active: 248 70% 62%;
+  --subtle-foreground: 215 8% 56%;
+  --sidebar-background: 222 20% 8%;
+  --sidebar-foreground: 215 10% 72%;
+  --sidebar-accent: 222 14% 14%;
+  --sidebar-active: 248 78% 72%;
+  --surface-soft: 222 16% 9%;
+  --surface-strong: 222 14% 14%;
+  --shadow-color: 222 60% 1%;
+  --shadow-inset-highlight: inset 0 1px 0 hsl(0 0% 100% / 0.05);
+  --shadow-soft: var(--shadow-inset-highlight), 0 1px 2px hsl(var(--shadow-color) / 0.4), 0 18px 48px hsl(var(--shadow-color) / 0.32);
+  --shadow-elevated: var(--shadow-inset-highlight), 0 26px 72px hsl(var(--shadow-color) / 0.48);
+  --shadow-floating: var(--shadow-inset-highlight), 0 18px 50px hsl(var(--shadow-color) / 0.5), 0 2px 10px hsl(var(--shadow-color) / 0.32);
+  --shadow-toolbar: var(--shadow-inset-highlight), 0 20px 58px hsl(var(--shadow-color) / 0.52), 0 2px 10px hsl(var(--shadow-color) / 0.36);
+  --success: 145 55% 62%;
+  --success-border: 145 28% 28%;
+  --success-background: 145 30% 14%;
+  --success-foreground: 145 70% 82%;
+  --warning: 28 80% 64%;
+  --warning-border: 28 34% 30%;
+  --warning-background: 28 40% 14%;
+  --warning-foreground: 28 80% 82%;
+  --tint-peach: 26 32% 18%;
+  --tint-rose: 333 24% 20%;
+  --tint-mint: 134 22% 17%;
+  --tint-lavender: 258 22% 22%;
+  --tint-sky: 210 30% 20%;
+  --tint-yellow: 48 26% 18%;
+  --tint-yellow-bold: 47 36% 26%;
+  --tint-cream: 45 12% 16%;
+  --tint-gray: 30 4% 16%;
+  --code-bg: 222 14% 12%;
+  --code-border: 222 12% 18%;
+  --code-text: 210 14% 90%;
+  --code-keyword: 286 70% 78%;
+  --code-string: 95 50% 72%;
+  --code-comment: 215 10% 48%;
+  --code-number: 25 80% 70%;
+
+  /* Editorial palette — dark mode counterparts. Blue-tinted navy to mirror
+     kition.ai's dark hero/panels (deep navy + purple accent). */
+  --color-canvas: hsl(222 40% 7%);
+  --color-canvas-soft: hsl(222 34% 10%);
+  --color-surface-card: hsl(222 28% 13%);
+  --color-surface-soft: hsl(222 34% 10%);
+  --color-surface-strong: hsl(222 22% 18%);
+  --color-ink: hsl(0 0% 96%);
+  --color-ink-primary: hsl(248 78% 72%);
+  --color-ink-primary-active: hsl(248 70% 64%);
+  --color-on-primary: hsl(0 0% 9%);
+  --color-accent: hsl(248 70% 74%);
+  --color-accent-active: hsl(248 70% 64%);
+  --color-muted: hsl(220 12% 66%);
+  --color-body: hsl(0 0% 82%);
+  --color-body-strong: hsl(0 0% 96%);
+  --color-muted-soft: hsl(220 10% 60%);
+  --color-hairline: hsl(222 18% 22%);
+  --color-hairline-strong: hsl(222 16% 32%);
+  --color-hairline-soft: hsl(222 20% 15%);
+  --color-status-success: hsl(145 55% 62%);
+  --color-status-error: hsl(0 70% 68%);
+  --color-grad-sky: hsl(210 30% 20%);
+  --color-grad-lavender: hsl(258 22% 22%);
+
+  --color-hairline-faint: hsl(222 18% 18%);
+  --color-mint-soft-bg: hsl(145 30% 16%);
+  --color-mint-soft-text: hsl(145 55% 70%);
+  --color-amber-soft-bg: hsl(28 35% 18%);
+  --color-amber-soft-text: hsl(28 80% 72%);
+  --color-rose-soft-bg: hsl(2 35% 18%);
+  --color-rose-soft-text: hsl(0 70% 72%);
+  --color-sky-soft-bg: hsl(212 35% 18%);
+  --color-sky-soft-text: hsl(210 70% 72%);
+  --shadow-card-faint: 0 1px 0 hsl(222 12% 18%);
+}
+
+/* Tailwind v4 `@theme` bridge lives in tokens-tw4.css so this file stays
+   framework-neutral (importable by both Tailwind v3 landing and v4 app).
+   v4 consumers must import tokens-tw4.css AFTER this file. */
+
+/* Convenience hex resolutions for theme.ts mirror */
+:root {
+  --brand-hex: #5645d4;
+  --brand-active-hex: #4534b3;
+  --ink-hex: #1a1a1a;
+}
+html[data-theme="dark"], .dark {
+  --brand-hex: #8a76ff;
+  --brand-active-hex: #6e57f5;
+  --ink-hex: #ffffff;
+}

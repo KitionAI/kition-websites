@@ -1,0 +1,46 @@
+{
+  "asOf": {
+    "source": "5061e77e507d",
+    "text": "2026 年 11 月"
+  },
+  "connections.note": {
+    "source": "0f7c956b1408",
+    "text": "Kition One 依同時連線數計價，其他產品則按人數計價。為了比較，我們估計每四位團隊成員對應一個同時連線。{examples}。前 {free} 個同時連線免費，之後每個連線每年 {price}。這些範例假設即時閱讀都在內含的額度之內。"
+  },
+  "connections.example": {
+    "source": "2d125af55513",
+    "text": "{people} 人相當於 {connections} 個連線"
+  },
+  "connections.separator": {
+    "source": "0a07f6594619",
+    "text": "、"
+  },
+  "stacks": {
+    "source": "e56594f1ab0e",
+    "text": "Google Workspace 和 Lark 另外還包含電子郵件、聊天與視訊會議，One 沒有這些；One 的價格涵蓋軟體本身，伺服器則由你自己營運。"
+  },
+  "sources.notion": {
+    "source": "870c1dfe33d3",
+    "text": "Notion 價格"
+  },
+  "sources.lark": {
+    "source": "807c435dbfef",
+    "text": "Lark 方案"
+  },
+  "sources.larkPrivate": {
+    "source": "d5cca25f28da",
+    "text": "Lark 的自行架設說明"
+  },
+  "sources.confluence": {
+    "source": "fb7164441801",
+    "text": "Confluence 價格"
+  },
+  "sources.confluenceDc": {
+    "source": "fafd38a7dc36",
+    "text": "Atlassian Data Center 終止支援"
+  },
+  "sources.google": {
+    "source": "f60035782938",
+    "text": "Google Workspace 價格"
+  }
+}

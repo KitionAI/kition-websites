@@ -1,0 +1,202 @@
+{
+  "groups.app": {
+    "source": "89dd748442c1",
+    "text": "Applications"
+  },
+  "groups.kind": {
+    "source": "49038244dfcf",
+    "text": "Types de fichiers"
+  },
+  "kinds.note": {
+    "source": "d8da2c49df39",
+    "text": "Note"
+  },
+  "kinds.doc": {
+    "source": "49f4e57c2625",
+    "text": "Doc"
+  },
+  "kinds.sheet": {
+    "source": "54bf0ebbfb3e",
+    "text": "Sheet"
+  },
+  "kinds.slide": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "kinds.pdf": {
+    "source": "1d393b0081b6",
+    "text": "PDF"
+  },
+  "kinds.table": {
+    "source": "16d1c9050a0b",
+    "text": "Table"
+  },
+  "kinds.board": {
+    "source": "4816cbfd74aa",
+    "text": "Board"
+  },
+  "kinds.photo": {
+    "source": "d84eebada93e",
+    "text": "Photo"
+  },
+  "kinds.vector": {
+    "source": "a56ad3f24408",
+    "text": "Vector"
+  },
+  "kinds.layout": {
+    "source": "a511909161e1",
+    "text": "Layout"
+  },
+  "kinds.film": {
+    "source": "113af97940c3",
+    "text": "Film"
+  },
+  "kinds.motion": {
+    "source": "8ca344247c18",
+    "text": "Motion"
+  },
+  "kinds.cad": {
+    "source": "b2c48022f83b",
+    "text": "CAD"
+  },
+  "kinds.html": {
+    "source": "07239dbd2a1a",
+    "text": "HTML"
+  },
+  "kinds.design": {
+    "source": "0072e6b93494",
+    "text": "Design"
+  },
+  "kinds.scene": {
+    "source": "477e5af2fd7e",
+    "text": "Scene"
+  },
+  "modules.docs.name": {
+    "source": "7af023c43013",
+    "text": "Docs"
+  },
+  "modules.docs.line": {
+    "source": "1fc3c6f75ccc",
+    "text": "Tous les fichiers, dans des dossiers partagés par l’équipe"
+  },
+  "modules.docs.lede": {
+    "source": "ec98042fd7e1",
+    "text": "Docs, c’est là que vivent les fichiers de l’équipe : espaces personnels et d’équipe, dossiers, permissions et liens de partage. Fichiers Word, Excel et PowerPoint, PDF, notes, fichiers de design, de vidéo et de CAO cohabitent, et chacun s’ouvre dans son propre éditeur, dans un nouvel onglet du navigateur."
+  },
+  "modules.docs.caption": {
+    "source": "3bdfcc2bb1b0",
+    "text": "L’espace Product dans Docs : les dossiers avec leurs permissions et leurs liens de téléversement, un filtre par type de fichier, et les fichiers."
+  },
+  "modules.wiki.name": {
+    "source": "63ec69fde300",
+    "text": "Wiki"
+  },
+  "modules.wiki.line": {
+    "source": "e50f91f39c11",
+    "text": "Le savoir de l’équipe, en arborescence"
+  },
+  "modules.wiki.lede": {
+    "source": "46fff65e96be",
+    "text": "Des bases de connaissances pour les manuels, les procédures d’exploitation et les décisions : un accueil de couvertures, une arborescence de sections et de pages, des modèles pour les pages que vous écrivez encore et encore, et des réponses tirées de vos pages, chaque source citée."
+  },
+  "modules.wiki.caption": {
+    "source": "c1e8a861bf26",
+    "text": "La base de connaissances Team handbook : son arborescence de pages, avec Welcome.md comme page d’entrée, ouverte dans l’éditeur note."
+  },
+  "modules.inbox.name": {
+    "source": "94835ea2fcf7",
+    "text": "Inbox"
+  },
+  "modules.inbox.line": {
+    "source": "816aae5cd0e2",
+    "text": "Des commentaires sur le travail, et une boîte de réception pour ce qui vous attend"
+  },
+  "modules.inbox.lede": {
+    "source": "47e65f0f1a8d",
+    "text": "Commentez une sélection dans une note, un document, une feuille de calcul ou une diapositive, ou le fichier entier. Mentionnez un collègue avec @ : la mention arrive dans sa boîte de réception, et dans sa messagerie via votre propre serveur de messagerie."
+  },
+  "modules.inbox.caption": {
+    "source": "38295bed562e",
+    "text": "La boîte de réception : les mentions dans les commentaires, regroupées par fichier, avec la possibilité de les recevoir aussi par e-mail."
+  },
+  "modules.ai.name": {
+    "source": "11fb682be0a0",
+    "text": "IA"
+  },
+  "modules.ai.line": {
+    "source": "f7540ab42043",
+    "text": "Des agents qui travaillent dans vos fichiers"
+  },
+  "modules.ai.lede": {
+    "source": "fcf26f19bb80",
+    "text": "Utilisez votre propre modèle : un fournisseur hébergé avec votre clé, ou un point de terminaison dans votre réseau. Un agent travaille sur le fichier qu’une personne a ouvert, avec les accès de cette personne, et écrit dans un brouillon qu’une personne compare et fusionne."
+  },
+  "modules.ai.caption": {
+    "source": "e1200863197b",
+    "text": "L’assistant IA a modifié Release notes 2.4.md dans un brouillon ; une personne le fusionne ou l’abandonne."
+  },
+  "modules.sheets.name": {
+    "source": "10e78b267d72",
+    "text": "Sheets"
+  },
+  "modules.sheets.line": {
+    "source": "dc1c7dfa2886",
+    "text": "Des feuilles de calcul qui restent en .xlsx"
+  },
+  "modules.sheets.lede": {
+    "source": "19f1538e0cb9",
+    "text": "Budgets, suivis et modèles s’ouvrent comme les fichiers Excel qu’ils sont : formules, mise en forme et graphiques intacts. Créez-en un avec New dans Docs ou téléversez un classeur ; il s’ouvre dans son propre onglet du navigateur, où votre équipe y travaille ensemble."
+  },
+  "modules.sheets.caption": {
+    "source": "cc07269829f0",
+    "text": "Launch budget.xlsx ouvert dans l’éditeur sheet : les coûts marketing par responsable de juillet à septembre, avec les totaux."
+  },
+  "modules.slides.name": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "modules.slides.line": {
+    "source": "9e8227c750c3",
+    "text": "Des présentations PowerPoint dans le navigateur"
+  },
+  "modules.slides.lede": {
+    "source": "418ce2833088",
+    "text": "Ouvrez des présentations PowerPoint dans le navigateur et travaillez-y en équipe, à plusieurs en même temps dans la même présentation. Créez-en une avec New dans Docs ou téléversez un .pptx ; elle s’ouvre dans son propre onglet du navigateur."
+  },
+  "modules.slides.caption": {
+    "source": "005f7d6eb29b",
+    "text": "Customer kickoff.kslide ouvert dans l’éditeur slide : ses quatre diapositives dans la barre latérale, la diapositive de titre sur le canevas et un volet de notes en dessous."
+  },
+  "modules.bases.name": {
+    "source": "363bc61a6dd3",
+    "text": "Bases"
+  },
+  "modules.bases.line": {
+    "source": "64ad81bd0219",
+    "text": "Des tables avec des types et des vues"
+  },
+  "modules.bases.lede": {
+    "source": "46b822193516",
+    "text": "Suivez les affaires, les contenus et les demandes dans des fichiers de table qui savent ce qu’est une date, une personne ou une étape, et affichez les mêmes enregistrements en grille, en tableau kanban, en galerie ou en calendrier. Créez-en un avec New dans Docs ; il s’ouvre dans son propre onglet du navigateur."
+  },
+  "modules.bases.caption": {
+    "source": "c73ef3b1c777",
+    "text": "Feature requests.ktable ouvert dans l’éditeur table : douze demandes dans une grille, avec statut, responsable, priorité, version, échéance et notes, et une vue tableau By status à un clic."
+  },
+  "modules.whiteboards.name": {
+    "source": "a3835ac2814f",
+    "text": "Whiteboards"
+  },
+  "modules.whiteboards.line": {
+    "source": "8d44f8deba77",
+    "text": "Un canevas infini relié à vos fichiers"
+  },
+  "modules.whiteboards.lede": {
+    "source": "d47b3f503c71",
+    "text": "Planifiez, animez des rétrospectives et dessinez des systèmes sur un tableau blanc placé dans le même dossier que les documents dont il parle, avec des cartes qui les ouvrent. Créez-en un avec New dans Docs ; il s’ouvre dans son propre onglet du navigateur."
+  },
+  "modules.whiteboards.caption": {
+    "source": "59597721b270",
+    "text": "Sprint planning.kboard ouvert dans l’éditeur board : des colonnes de cartes, les outils de dessin et une mini-carte."
+  }
+}

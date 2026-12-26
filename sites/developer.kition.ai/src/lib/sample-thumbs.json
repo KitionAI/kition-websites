@@ -1,0 +1,766 @@
+{
+  "sheet/break-even-analysis": {
+    "width": 640,
+    "height": 266
+  },
+  "sheet/bug-triage-validation": {
+    "width": 640,
+    "height": 240
+  },
+  "sheet/cafe-chain-quarterly-rollup": {
+    "width": 640,
+    "height": 220
+  },
+  "sheet/cash-flow-forecast": {
+    "width": 640,
+    "height": 390
+  },
+  "sheet/class-timetable": {
+    "width": 640,
+    "height": 247
+  },
+  "sheet/department-expense-subtotals": {
+    "width": 592,
+    "height": 444
+  },
+  "sheet/depreciation-schedule": {
+    "width": 640,
+    "height": 235
+  },
+  "sheet/dynamic-array-registrations": {
+    "width": 640,
+    "height": 405
+  },
+  "sheet/exam-score-statistics": {
+    "width": 640,
+    "height": 354
+  },
+  "sheet/filtered-sales-orders": {
+    "width": 640,
+    "height": 357
+  },
+  "sheet/household-budget": {
+    "width": 640,
+    "height": 266
+  },
+  "sheet/investment-growth": {
+    "width": 640,
+    "height": 317
+  },
+  "sheet/invoice-due-date-calendar": {
+    "width": 640,
+    "height": 254
+  },
+  "sheet/loan-amortization": {
+    "width": 640,
+    "height": 308
+  },
+  "sheet/market-share-doughnut": {
+    "width": 640,
+    "height": 240
+  },
+  "sheet/monthly-habit-tracker": {
+    "width": 640,
+    "height": 243
+  },
+  "sheet/mortgage-comparison": {
+    "width": 640,
+    "height": 333
+  },
+  "sheet/mortgage-rate-sensitivity": {
+    "width": 640,
+    "height": 218
+  },
+  "sheet/number-format-gallery": {
+    "width": 640,
+    "height": 217
+  },
+  "sheet/orders-pivot-summary": {
+    "width": 640,
+    "height": 202
+  },
+  "sheet/payroll-register": {
+    "width": 640,
+    "height": 245
+  },
+  "sheet/print-shop-invoice": {
+    "width": 640,
+    "height": 429
+  },
+  "sheet/profit-bridge-waterfall": {
+    "width": 640,
+    "height": 264
+  },
+  "sheet/project-appraisal-npv-irr": {
+    "width": 640,
+    "height": 377
+  },
+  "sheet/regional-sales-heat-map": {
+    "width": 640,
+    "height": 318
+  },
+  "sheet/renovation-estimate": {
+    "width": 640,
+    "height": 512
+  },
+  "sheet/revenue-margin-combo": {
+    "width": 640,
+    "height": 256
+  },
+  "sheet/sales-commission-calculator": {
+    "width": 640,
+    "height": 217
+  },
+  "sheet/signup-trend-forecast": {
+    "width": 640,
+    "height": 389
+  },
+  "sheet/sumifs-regional-sales": {
+    "width": 640,
+    "height": 427
+  },
+  "sheet/support-kpi-scorecard": {
+    "width": 640,
+    "height": 297
+  },
+  "sheet/survey-likert-stacked-bar": {
+    "width": 640,
+    "height": 558
+  },
+  "sheet/swim-club-attendance": {
+    "width": 640,
+    "height": 324
+  },
+  "sheet/team-skills-matrix": {
+    "width": 640,
+    "height": 339
+  },
+  "sheet/text-cleanup-functions": {
+    "width": 640,
+    "height": 253
+  },
+  "sheet/travel-expense-report": {
+    "width": 640,
+    "height": 238
+  },
+  "sheet/warehouse-inventory-table": {
+    "width": 640,
+    "height": 340
+  },
+  "sheet/website-relaunch-gantt": {
+    "width": 640,
+    "height": 256
+  },
+  "sheet/weekly-meal-planner": {
+    "width": 640,
+    "height": 368
+  },
+  "sheet/weekly-timesheet": {
+    "width": 640,
+    "height": 290
+  },
+  "sheet/xlookup-order-form": {
+    "width": 640,
+    "height": 311
+  },
+  "slide/all-hands-sections": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/alphabet-history-lecture": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/annual-report-highlights": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/before-after-solution": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/big-sur-poster": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/budget-variance-table": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/cafe-menu-kiosk-loop": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/company-org-chart": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/competitive-landscape-matrix": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/conference-agenda": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/customer-journey-map": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/geography-pop-quiz": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/history-of-writing-timeline": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/kpi-dashboard-sparklines": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/layout-gallery": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/market-share-doughnut": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/okr-progress-dashboard": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/paper-plane-motion-path": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/planet-tour-morph": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/plant-cell-diagram": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/pricing-plan-comparison": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/product-launch-keynote": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/product-roadmap-timeline": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/project-status-report": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/quarterly-review": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/revenue-mix-stacked-column": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/sales-funnel-stages": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/seed-pitch-slides": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/spanish-vocabulary-cards": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/speaker-introduction": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/statistics-lecture-4x3": {
+    "width": 640,
+    "height": 480
+  },
+  "slide/strategy-pyramid": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/studio-portfolio-grid": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/study-habits-bullet-build": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/survey-results-likert": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/swot-analysis-grid": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/thank-you-closing": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/traction-growth-line": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/unit-economics-waterfall": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/water-cycle-lesson": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/webinar-promo": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/why-we-win-radar": {
+    "width": 640,
+    "height": 360
+  },
+  "slide/workshop-schedule": {
+    "width": 640,
+    "height": 360
+  },
+  "doc/academic-cv": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/algebra-worksheet": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/charity-impact-report": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/conference-speaker-profile": {
+    "width": 453,
+    "height": 640
+  },
+  "doc/council-public-notice": {
+    "width": 453,
+    "height": 640
+  },
+  "doc/draft-watermark-policy": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/equipment-hire-agreement": {
+    "width": 453,
+    "height": 640
+  },
+  "doc/event-invitation-letter": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/formal-business-letter": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/hybrid-working-policy": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/incident-review-record": {
+    "width": 453,
+    "height": 640
+  },
+  "doc/job-cover-letter": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/kelp-research-paper": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/magazine-feature": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/manuscript-line-numbers": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/meeting-minutes": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/modern-resume": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/mutual-nda": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/neighbourhood-newsletter": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/pendulum-lab-report": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/phonics-poem-card": {
+    "width": 453,
+    "height": 640
+  },
+  "doc/poetry-chapbook-page": {
+    "width": 396,
+    "height": 612
+  },
+  "doc/press-release": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/product-spec-sheet": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/programme-status-report": {
+    "width": 640,
+    "height": 495
+  },
+  "doc/project-kickoff-memo": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/project-proposal": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/quarterly-business-report": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/recipe-card": {
+    "width": 504,
+    "height": 360
+  },
+  "doc/registration-form": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/residential-lease-agreement": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/service-invoice": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/site-inspection-checklist": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/thesis-front-matter": {
+    "width": 495,
+    "height": 640
+  },
+  "doc/trifold-travel-brochure": {
+    "width": 640,
+    "height": 495
+  },
+  "doc/two-column-resume": {
+    "width": 495,
+    "height": 640
+  },
+  "photo/app-icon-grid": {
+    "width": 640,
+    "height": 480
+  },
+  "photo/autumn-sale-poster": {
+    "width": 640,
+    "height": 427
+  },
+  "photo/bistro-menu": {
+    "width": 453,
+    "height": 640
+  },
+  "photo/black-friday-web-banner": {
+    "width": 640,
+    "height": 200
+  },
+  "photo/black-white-red-filter": {
+    "width": 640,
+    "height": 469
+  },
+  "photo/blend-modes-sampler": {
+    "width": 640,
+    "height": 480
+  },
+  "photo/book-launch-rich-text": {
+    "width": 640,
+    "height": 480
+  },
+  "photo/brushed-gold-anniversary-badge": {
+    "width": 640,
+    "height": 640
+  },
+  "photo/business-card-front": {
+    "width": 640,
+    "height": 366
+  },
+  "photo/button-states-component-sheet": {
+    "width": 640,
+    "height": 421
+  },
+  "photo/cafe-loyalty-card": {
+    "width": 640,
+    "height": 366
+  },
+  "photo/certificate-of-achievement": {
+    "width": 640,
+    "height": 453
+  },
+  "photo/cinematic-color-grade": {
+    "width": 640,
+    "height": 360
+  },
+  "photo/code-snippet-share-card": {
+    "width": 640,
+    "height": 457
+  },
+  "photo/coffee-roaster-arc-badge": {
+    "width": 640,
+    "height": 640
+  },
+  "photo/concert-poster": {
+    "width": 457,
+    "height": 640
+  },
+  "photo/conference-ticket": {
+    "width": 640,
+    "height": 256
+  },
+  "photo/dark-mode-settings-screen": {
+    "width": 296,
+    "height": 640
+  },
+  "photo/die-cut-sticker-sheet": {
+    "width": 640,
+    "height": 480
+  },
+  "photo/double-exposure-portrait": {
+    "width": 503,
+    "height": 640
+  },
+  "photo/duotone-gradient-map-poster": {
+    "width": 469,
+    "height": 640
+  },
+  "photo/fabric-colorway-variants": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/film-festival-poster": {
+    "width": 457,
+    "height": 640
+  },
+  "photo/filter-strip-comparison": {
+    "width": 640,
+    "height": 395
+  },
+  "photo/fire-title-flames": {
+    "width": 640,
+    "height": 360
+  },
+  "photo/four-seasons-tree-prints": {
+    "width": 640,
+    "height": 360
+  },
+  "photo/geometric-pattern-wrap": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/glassmorphism-weather-widget": {
+    "width": 640,
+    "height": 480
+  },
+  "photo/instagram-quote-post": {
+    "width": 640,
+    "height": 640
+  },
+  "photo/instagram-story-plant-market": {
+    "width": 360,
+    "height": 640
+  },
+  "photo/isometric-city-block": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/kids-birthday-card": {
+    "width": 457,
+    "height": 640
+  },
+  "photo/levels-curves-before-after": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/linkedin-profile-banner": {
+    "width": 640,
+    "height": 160
+  },
+  "photo/long-shadow-flat-icons": {
+    "width": 640,
+    "height": 283
+  },
+  "photo/lora-type-specimen": {
+    "width": 640,
+    "height": 480
+  },
+  "photo/lunar-new-year-card": {
+    "width": 457,
+    "height": 640
+  },
+  "photo/magazine-feature-spread": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/material-texture-swatches": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/mobile-app-login-screen": {
+    "width": 296,
+    "height": 640
+  },
+  "photo/moonlit-night-vignette": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/mountain-sunset-illustration": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/neon-noodle-bar-sign": {
+    "width": 640,
+    "height": 411
+  },
+  "photo/night-walk-poem-card": {
+    "width": 480,
+    "height": 640
+  },
+  "photo/novel-book-cover": {
+    "width": 427,
+    "height": 640
+  },
+  "photo/painted-lavender-postcard": {
+    "width": 640,
+    "height": 427
+  },
+  "photo/photo-filter-warm-cool": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/podcast-cover-art": {
+    "width": 640,
+    "height": 640
+  },
+  "photo/pop-art-posterize-quad": {
+    "width": 640,
+    "height": 640
+  },
+  "photo/real-estate-flyer": {
+    "width": 492,
+    "height": 640
+  },
+  "photo/recipe-card-fractions": {
+    "width": 640,
+    "height": 480
+  },
+  "photo/retro-80s-extruded-title": {
+    "width": 640,
+    "height": 411
+  },
+  "photo/saas-pricing-table": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/sales-analytics-dashboard": {
+    "width": 640,
+    "height": 400
+  },
+  "photo/summer-sale-wave-banner": {
+    "width": 640,
+    "height": 256
+  },
+  "photo/swiss-lecture-poster": {
+    "width": 457,
+    "height": 640
+  },
+  "photo/variable-font-axes-poster": {
+    "width": 480,
+    "height": 640
+  },
+  "photo/wedding-invitation": {
+    "width": 457,
+    "height": 640
+  },
+  "photo/wood-grain-type-clipping": {
+    "width": 640,
+    "height": 360
+  },
+  "photo/youtube-thumbnail": {
+    "width": 640,
+    "height": 360
+  },
+  "note/daily-journal-entry": {
+    "width": 495,
+    "height": 640
+  },
+  "note/lakeside-camping-checklist": {
+    "width": 495,
+    "height": 640
+  },
+  "note/mechanics-revision-formulas": {
+    "width": 495,
+    "height": 640
+  },
+  "note/new-starter-wiki-page": {
+    "width": 495,
+    "height": 640
+  },
+  "note/parcel-tracking-api-reference": {
+    "width": 495,
+    "height": 640
+  },
+  "note/reading-list-tracker": {
+    "width": 640,
+    "height": 596
+  },
+  "note/release-plan-review": {
+    "width": 640,
+    "height": 565
+  },
+  "note/sourdough-starter-guide": {
+    "width": 495,
+    "height": 640
+  },
+  "note/spanish-study-notes": {
+    "width": 495,
+    "height": 640
+  },
+  "note/tidewater-project-readme": {
+    "width": 495,
+    "height": 640
+  },
+  "note/weekly-team-sync": {
+    "width": 495,
+    "height": 640
+  }
+}

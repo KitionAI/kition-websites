@@ -1,0 +1,43 @@
+---
+import path from 'node:path'
+import type { GetStaticPaths } from 'astro'
+import { ogBuildCard } from '@kition-websites/seo/og-build.mjs'
+import Sample from '../../../components/showcase/pages/Sample.astro'
+import ShowcaseLayout from '../../../layouts/ShowcaseLayout.astro'
+import { showcase } from '../../../lib/showcase/showcase'
+import { sampleDescription, sampleLd, sampleTitle } from '../../../lib/showcase/text.mjs'
+
+export const getStaticPaths = (async () => (await showcase()).samples.map((s) => ({ params: { kit: s.kit, slug: s.slug } }))) satisfies GetStaticPaths
+
+const data = await showcase()
+const { u } = data
+const kit = data.kitById[Astro.params.kit]
+const own = kit.own
+const at = own.findIndex((x) => x.slug === Astro.params.slug)
+const s = own[at]
+const url = u.abs(s.path)
+const image = { url: u.abs(s.thumbUrl), width: s.thumbSize[0], height: s.thumbSize[1], alt: s.alt }
+const head = { title: sampleTitle(s, kit.title), description: sampleDescription(s) }
+// Its share card (1200×630, made by the build: packages/seo/src/og-build.mjs): the sample's title,
+// summary and kit beside the picture the kit rendered. `astro dev` shares the thumbnail.
+const card = import.meta.env.DEV ? image : ogBuildCard({
+  path: `/og/showcase/${s.kit}/${s.slug}.jpg`,
+  alt: `${s.title}: a ${kit.title} sample in the Kition Showcase, with the picture the kit rendered`,
+  card: { site: 'Showcase', eyebrow: `${kit.title} sample · ${s.ext}`, eyebrowColor: kit.color, headline: s.title, size: 'm', sub: s.summary, facts: [`Built by **${s.commands.toLocaleString('en-US')} commands**`], visual: { type: 'picture', name: kit.title, color: kit.color, caption: s.documentName } },
+  picture: path.join(s.raw.dir, 'thumb.png'),
+  origin: new URL(url).origin,
+})
+const jsonLd = sampleLd({
+  crumbs: [['Showcase', u.abs(u.home)], [kit.title, u.abs(kit.path)], [s.title, url]],
+  sample: {
+    title: s.title, summary: s.summary, tags: s.tags, category: s.category, since: s.since, url, image,
+    preview: s.previewUrl && u.abs(s.previewUrl), format: s.format, ext: s.ext, kitTitle: `${kit.title}`, kitUrl: u.abs(kit.path),
+    document: s.documentUrl && u.abs(s.documentUrl), documentName: s.documentName,
+  },
+})
+const prev = own[(at - 1 + own.length) % own.length]
+const next = own[(at + 1) % own.length]
+---
+<ShowcaseLayout seo={{ ...head, canonical: url, image: card, type: 'article', jsonLd }} page="sample" stage={Boolean(s.replayUrl)}>
+  <Sample data={data} s={s} prev={prev} next={next} related={data.relatedOf(s)} />
+</ShowcaseLayout>

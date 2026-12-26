@@ -1,0 +1,18 @@
+{
+  "office": {
+    "source": "9e380d9991e6",
+    "text": "Văn phòng"
+  },
+  "design": {
+    "source": "0072e6b93494",
+    "text": "Thiết kế"
+  },
+  "media": {
+    "source": "d357175cfe89",
+    "text": "Đa phương tiện"
+  },
+  "engineering": {
+    "source": "729bb48d0f86",
+    "text": "Kỹ thuật"
+  }
+}

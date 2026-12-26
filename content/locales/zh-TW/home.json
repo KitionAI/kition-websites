@@ -1,0 +1,882 @@
+{
+  "seo.title": {
+    "source": "dd3db468bbb0",
+    "text": "Kition — 為 AI 打造的開放式專業套件：{kits} 個 kit，免費桌面應用程式"
+  },
+  "seo.description": {
+    "source": "b3e439ed4a57",
+    "text": "{kits} 個專業編輯器，每種檔案一個。你、你的 AI Agent 和你的程式碼用同一套指令處理同一個檔案。macOS、Windows 與 Linux 免費使用。"
+  },
+  "seo.kitList": {
+    "source": "914d2bb77c5e",
+    "text": "Kition 的 kit"
+  },
+  "hero.withLead": {
+    "source": "9faea861308f",
+    "text": "用 "
+  },
+  "hero.withAi": {
+    "source": "da8e5b3c13f6",
+    "text": "AI。"
+  },
+  "hero.kit": {
+    "source": "1e456dd58da7",
+    "text": "{kit} kit"
+  },
+  "hero.tag": {
+    "source": "e65afc8d5040",
+    "text": "為 AI 打造的開放式專業套件。"
+  },
+  "hero.lede": {
+    "source": "d90abd886363",
+    "text": "{kits} 個專業編輯器，每種檔案一個。你、你的 AI Agent 和你的程式碼處理同一個檔案，用同一個引擎、同一套指令。<claim/>"
+  },
+  "hero.seeKits": {
+    "source": "707e78c32192",
+    "text": "看看這 {kits} 個 kit"
+  },
+  "hero.agentLabel": {
+    "source": "91e046b2c32a",
+    "text": "適用 Claude Code、Codex 與 Cursor"
+  },
+  "hero.agentNote": {
+    "source": "d617271f9f57",
+    "text": "若用 Codex 或 Cursor，把 claude 換成 codex 或 cursor 即可。"
+  },
+  "hero.kitsList": {
+    "source": "3d5f2d0343aa",
+    "text": "{kits} 個 Kition kit"
+  },
+  "hero.beat": {
+    "source": "3fd70317c31d",
+    "text": "{kits} 個 kit · 同一個節拍"
+  },
+  "doors.title": {
+    "source": "6d435da0cf60",
+    "text": "三種用法"
+  },
+  "doors.desktopWho": {
+    "source": "143134f93925",
+    "text": "給你自己"
+  },
+  "doors.desktopLine": {
+    "source": "c0133a620988",
+    "text": "免費桌面應用程式：16 個專業 kit，讓你的 AI 操作。"
+  },
+  "doors.oneWho": {
+    "source": "7b11bd08f4db",
+    "text": "給團隊"
+  },
+  "doors.oneLine": {
+    "source": "6a5f50319bc7",
+    "text": "自行架設的團隊工作區。最多 10 個同時連線免費。"
+  },
+  "doors.oneCta": {
+    "source": "a12eb9554510",
+    "text": "看看 Kition One"
+  },
+  "doors.devWho": {
+    "source": "6f79cf5c144a",
+    "text": "給開發者"
+  },
+  "doors.devLine": {
+    "source": "a29b0674a959",
+    "text": "開源，支援 16 種專業檔案類型。嵌入編輯器或唯讀檢視器、寫指令碼，或以 Headless 模式執行。"
+  },
+  "doors.devCta": {
+    "source": "6d9c8bbdddce",
+    "text": "npm i · 查看說明文件"
+  },
+  "tape.stats.0": {
+    "source": "34689cfc63e7",
+    "text": "{kits} 個 kit"
+  },
+  "tape.stats.1": {
+    "source": "3606e76531be",
+    "text": "1 個協定"
+  },
+  "tape.stats.2": {
+    "source": "9b45bcbedaa0",
+    "text": "0 個帳號"
+  },
+  "tape.stats.3": {
+    "source": "cbe376b194ba",
+    "text": "免費桌面版"
+  },
+  "tape.stats.4": {
+    "source": "37929ef7f78d",
+    "text": "開放 SDK"
+  },
+  "tape.agent.0": {
+    "source": "936008c7fe92",
+    "text": "修飾相片"
+  },
+  "tape.agent.1": {
+    "source": "0b6fb9482afe",
+    "text": "標誌動畫"
+  },
+  "tape.agent.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "剪輯加標題"
+  },
+  "tape.agent.3": {
+    "source": "eea2745e2867",
+    "text": "驗證"
+  },
+  "tape.agent.4": {
+    "source": "1509f561f241",
+    "text": "儲存"
+  },
+  "users.label": {
+    "source": "ab7ba08d7b0d",
+    "text": "(01) 一個 kit，三種使用者"
+  },
+  "users.title": {
+    "source": "bc3c445cf457",
+    "text": "一個 kit，<em>三種使用者。</em>"
+  },
+  "users.lede": {
+    "source": "05ddbb0f75c9",
+    "text": "編輯器裡的人、AI Agent 和程式，都透過同一個引擎、用同一套指令修改檔案。不論是誰改的，都是同一個檔案。"
+  },
+  "users.cards.you.who": {
+    "source": "08b041935798",
+    "text": "你"
+  },
+  "users.cards.you.title": {
+    "source": "cdb2a7b1781a",
+    "text": "在編輯器裡"
+  },
+  "users.cards.you.body": {
+    "source": "063adc827488",
+    "text": "選單、工具列與快速鍵，和其他專業編輯器一樣。"
+  },
+  "users.cards.agent.who": {
+    "source": "a6a5e762d1a1",
+    "text": "你的 AI Agent"
+  },
+  "users.cards.agent.title": {
+    "source": "0929fe37398b",
+    "text": "使用 kit 的工具"
+  },
+  "users.cards.agent.body": {
+    "source": "8e3b2b2a4d8a",
+    "text": "它會讀取文件、執行指令並檢查結果，可以在 Kition Desktop 裡，也可以在你已經在用的 Agent 裡。"
+  },
+  "users.cards.code.who": {
+    "source": "77ed10a2d34b",
+    "text": "你的程式碼"
+  },
+  "users.cards.code.title": {
+    "source": "8796a8afc250",
+    "text": "使用 Kition SDK"
+  },
+  "users.cards.code.body": {
+    "source": "8a0c4490a42c",
+    "text": "指令碼或你自己的產品依 id 執行指令，可以在網頁裡，也可以不開視窗。"
+  },
+  "users.example": {
+    "source": "e83ced5fda07",
+    "text": "同一個指令，三種做法：在試算表裡插入三列。"
+  },
+  "windows.label": {
+    "source": "cf41e19d841f",
+    "text": "作品展示 · 即時"
+  },
+  "windows.title": {
+    "source": "23303a00ffff",
+    "text": "看 kit <em>動手做。</em>"
+  },
+  "windows.lede": {
+    "source": "3c4cab5409f2",
+    "text": "每個視窗都是 kit 自身指令的真實重播，不是影片：指令一行行捲動，游標同時在文件上工作。"
+  },
+  "windows.all": {
+    "source": "9f96764a213f",
+    "text": "開啟完整的作品展示 →"
+  },
+  "windows.frame": {
+    "source": "7fd680dc0d60",
+    "text": "即時重播：{kit} kit 正在建立一份文件"
+  },
+  "windows.more": {
+    "source": "b8156648dff9",
+    "text": "查看所有 {kit} 範例 →"
+  },
+  "fan.label": {
+    "source": "5cccafe0c08d",
+    "text": "(02) 這些 kit"
+  },
+  "fan.title": {
+    "source": "ce85cb4ec080",
+    "text": "{kits} 個專業工具。<br/><span>一套</span>就夠。"
+  },
+  "fan.lede": {
+    "source": "61675f7ca370",
+    "text": "每個 kit 都是擁有自己引擎的真正專業編輯器。你可以開一個，也可以讓 AI 一次開五個。Doc、Sheet、Slide 和 PDF 使用傳統功能區介面；Photo、Film 及其他創作類 kit 則使用選單。"
+  },
+  "fan.dealt": {
+    "source": "5833fc66885b",
+    "text": "/ {kits} 個 kit<br/>已發牌"
+  },
+  "fan.soon": {
+    "source": "cf0ee3547a4e",
+    "text": "即將推出"
+  },
+  "compact.compact-kits": {
+    "source": "680a5714f46a",
+    "text": "每個 kit 都在你的桌面上。免費。"
+  },
+  "compact.compact-agent": {
+    "source": "61b5d7a58310",
+    "text": "讓 AI 在本機做真正的工作。"
+  },
+  "compact.compact-numbers": {
+    "source": "02d13922767c",
+    "text": "免帳號。免費。"
+  },
+  "compact.compact-sdk": {
+    "source": "11f7a72a3f88",
+    "text": "嵌入之前，先試用這些 kit。"
+  },
+  "compact.compact-khp": {
+    "source": "151a82e21e61",
+    "text": "每個 kit 都支援 KHP。全部帶走。"
+  },
+  "compact.compact-pricing": {
+    "source": "1346dd0e4b2f",
+    "text": "桌面應用程式免費。"
+  },
+  "compact.fallback": {
+    "source": "a8ff06e364a2",
+    "text": "免費桌面應用程式，支援 macOS、Windows 與 Linux。"
+  },
+  "compact.labels.compact-kits": {
+    "source": "9ea848b63520",
+    "text": "kit"
+  },
+  "compact.labels.compact-agent": {
+    "source": "d4f0bc5a29de",
+    "text": "Agent"
+  },
+  "compact.labels.compact-numbers": {
+    "source": "f3c7807d4750",
+    "text": "數字"
+  },
+  "compact.labels.compact-sdk": {
+    "source": "a9d0df1873a0",
+    "text": "SDK"
+  },
+  "compact.labels.compact-khp": {
+    "source": "2f44164ffb0f",
+    "text": "KHP"
+  },
+  "compact.labels.compact-pricing": {
+    "source": "1e2ea6d9b72e",
+    "text": "價格"
+  },
+  "compact.otherLabel": {
+    "source": "1f24f33ab2cb",
+    "text": "下載 {os} 版"
+  },
+  "compact.or": {
+    "source": "ccfbb4eba190",
+    "text": "或 <os/>"
+  },
+  "agent.label": {
+    "source": "07e2b52c1883",
+    "text": "(03) AI 與 Kition 對話"
+  },
+  "agent.title": {
+    "source": "9a9e8936f81c",
+    "text": "你開口。<br/>它<em>動手</em>做。"
+  },
+  "agent.lede": {
+    "source": "c13b6d8fa5e4",
+    "text": "跟著一則範例請求，從修飾產品照一路做到匯出一支上市短片。"
+  },
+  "agent.chat": {
+    "source": "a52aa30511fd",
+    "text": "Agent 對話範例"
+  },
+  "agent.bar": {
+    "source": "b01ad83d93c3",
+    "text": "腳本示範 · kition"
+  },
+  "agent.you": {
+    "source": "08b041935798",
+    "text": "你"
+  },
+  "agent.agent": {
+    "source": "11b39c93777e",
+    "text": "Agent"
+  },
+  "agent.prompt": {
+    "source": "2325b6f34842",
+    "text": "幫產品照修圖，再做成一支 6 秒、帶有標誌的上市動畫。"
+  },
+  "agent.steps": {
+    "source": "da5b0ae1eed1",
+    "text": "Agent 步驟"
+  },
+  "agent.stepNames.0": {
+    "source": "936008c7fe92",
+    "text": "修飾相片"
+  },
+  "agent.stepNames.1": {
+    "source": "0b6fb9482afe",
+    "text": "標誌動畫"
+  },
+  "agent.stepNames.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "剪輯加標題"
+  },
+  "agent.stepNames.3": {
+    "source": "eea2745e2867",
+    "text": "驗證"
+  },
+  "agent.stepNames.4": {
+    "source": "a2207635cbc9",
+    "text": "匯出 MP4"
+  },
+  "agent.done": {
+    "source": "ed251864987c",
+    "text": "完成。"
+  },
+  "agent.output": {
+    "source": "d4a028c1e752",
+    "text": "輸出範例"
+  },
+  "agent.worksWith": {
+    "source": "f8496b6b2622",
+    "text": "支援 → Claude Code · Codex · Cursor · 本機 MCP 用戶端"
+  },
+  "modes.label": {
+    "source": "6a93d45962ec",
+    "text": "由你決定"
+  },
+  "modes.title": {
+    "source": "8c887d182c94",
+    "text": "你的檔案，<em>你說了算。</em>"
+  },
+  "modes.lede": {
+    "source": "61bd88d081aa",
+    "text": "讓 Agent 直接編輯，或先改在草稿裡，只有你能合併。"
+  },
+  "modes.cards.0.title": {
+    "source": "e8c85c78718b",
+    "text": "直接編輯"
+  },
+  "modes.cards.0.body": {
+    "source": "8052c201ea88",
+    "text": "Agent 修改你開啟的文件，每一處變更你都能當場看到。"
+  },
+  "modes.cards.1.title": {
+    "source": "63b7757cf3a9",
+    "text": "先出草稿"
+  },
+  "modes.cards.1.body": {
+    "source": "be3f73744c56",
+    "text": "Agent 在草稿裡工作，文件維持原樣。比對兩者，再合併或捨棄草稿。"
+  },
+  "modes.cards.2.title": {
+    "source": "787c03400ee6",
+    "text": "各自復原"
+  },
+  "modes.cards.2.body": {
+    "source": "744ae8360c02",
+    "text": "你復原的是自己的編輯，Agent 復原的是它自己的。每一輪結束後，你可以比對改了什麼，也可以復原這一輪。"
+  },
+  "headless.label": {
+    "source": "75d51b241f11",
+    "text": "(04) Headless"
+  },
+  "headless.title": {
+    "source": "985c1cf1b448",
+    "text": "同一個編輯器，<em>不需要視窗。</em>"
+  },
+  "headless.cli": {
+    "source": "cd88e1f147cb",
+    "text": "<code>kition</code> 命令列會拉取並執行 kit，就像 Docker 拉取並執行映像檔：<code>kition kit install</code> 從 kit 索引取得 kit，<code>kition serve</code>、<code>mcp</code> 或 <code>gateway</code> 則在一個資料夾上執行它，供任何語言的程式、Agent 或瀏覽器使用。"
+  },
+  "headless.more": {
+    "source": "5fbc94a64bcd",
+    "text": "開發者網站上的 Headless 說明"
+  },
+  "headless.cliMore": {
+    "source": "9c22a4e1a97d",
+    "text": "kition 命令列"
+  },
+  "headless.scriptExample": {
+    "source": "248b48141918",
+    "text": "Headless 指令碼範例"
+  },
+  "headless.cliExample": {
+    "source": "6b1bb81c8a43",
+    "text": "kition 命令列範例"
+  },
+  "inAgent.label": {
+    "source": "fd31e0d41871",
+    "text": "(05) 在你的 Agent 裡"
+  },
+  "inAgent.title": {
+    "source": "53042a45cf11",
+    "text": "放進你<em>正在用的 Agent。</em>"
+  },
+  "inAgent.lede": {
+    "source": "2543a8b5e636",
+    "text": "用 npm install -g @kition/cli 安裝一次 kition 指令，再把它加到你的 Agent。DeepSeek Harness 則使用一個自帶指令的外掛。"
+  },
+  "inAgent.lines.claude": {
+    "source": "83be915bfa03",
+    "text": "在你的專案資料夾中執行。"
+  },
+  "inAgent.lines.codex": {
+    "source": "115424369f33",
+    "text": "Codex 會把伺服器存在你的使用者設定中，位於 ~/.codex/config.toml。"
+  },
+  "inAgent.lines.cursor": {
+    "source": "d06f3d793aca",
+    "text": "在你的專案資料夾中執行：它會把伺服器加到 .cursor/mcp.json。"
+  },
+  "inAgent.lines.dsh": {
+    "source": "d2ff2aa5bbf1",
+    "text": "它的外掛 @kition/dsh-kits 會在側欄開啟 kit 的編輯器、即時顯示其 Agent 的編輯，並在每一輪結束後審閱它們的草稿。"
+  },
+  "inAgent.lines.any": {
+    "source": "3e4aaa49fcfb",
+    "text": "在單一工作區資料夾上執行的 stdio 伺服器：在你的用戶端中註冊這個指令即可。"
+  },
+  "inAgent.anyName": {
+    "source": "cc9699bebf74",
+    "text": "任何 MCP 用戶端"
+  },
+  "inAgent.foot": {
+    "source": "68137f16b9d0",
+    "text": "一個伺服器，<span>所有 kit。</span>"
+  },
+  "inAgent.setup": {
+    "source": "56aa1cf4e24f",
+    "text": "Agent 設定"
+  },
+  "inAgent.command": {
+    "source": "5461f20d5ab6",
+    "text": "kition 指令"
+  },
+  "numbers.label": {
+    "source": "ce3e140e1124",
+    "text": "(06) 重點全在這裡"
+  },
+  "numbers.title": {
+    "source": "7600771b6e1e",
+    "text": "兩個數字。"
+  },
+  "numbers.kits": {
+    "source": "9ea848b63520",
+    "text": "個 kit"
+  },
+  "numbers.kitsNote": {
+    "source": "acc20f4112bd",
+    "text": "動畫、影片、相片、簡報、向量、3D、試算表、文件等"
+  },
+  "numbers.tools": {
+    "source": "5598149567a4",
+    "text": "套工具"
+  },
+  "why.label": {
+    "source": "913e56b2733e",
+    "text": "為什麼好用"
+  },
+  "why.title": {
+    "source": "42ad87d18125",
+    "text": "為什麼 Agent <em>用 Kition 更得心應手。</em>"
+  },
+  "why.points.D87": {
+    "source": "de6c11957f43",
+    "text": "它讀的是文件本身"
+  },
+  "why.points.D88": {
+    "source": "dd9f07783f0b",
+    "text": "每次呼叫都先檢查"
+  },
+  "why.points.D89": {
+    "source": "148404f4d088",
+    "text": "失敗的執行會復原"
+  },
+  "why.points.D90": {
+    "source": "c249726a278b",
+    "text": "kit 會檢查結果"
+  },
+  "why.more": {
+    "source": "efd6d147a694",
+    "text": "閱讀這些原則"
+  },
+  "learned.label": {
+    "source": "ef562529be8d",
+    "text": "(07) 為學習而生"
+  },
+  "learned.title": {
+    "source": "b271f5b6c027",
+    "text": "生來就讓模型<em>學得會。</em>"
+  },
+  "learned.lede": {
+    "source": "53ddbfd64003",
+    "text": "模型已經熟悉的工具，才用得好。所以這些 kit 是開放的，指令也遵循同一套標準。"
+  },
+  "learned.naming": {
+    "source": "34bab7647374",
+    "text": "共用的動作名稱都一樣。edit.undo 與 edit.redo 存在於全部 {kits} 個 kit，edit.copy 與 edit.paste 存在於其中 {copies} 個。"
+  },
+  "learned.points.D68.title": {
+    "source": "ea6272635ee8",
+    "text": "同一套命名標準"
+  },
+  "learned.points.D68.more": {
+    "source": "e3a7834d1d4a",
+    "text": "指令如何命名"
+  },
+  "learned.points.D69.title": {
+    "source": "17f99b1834f1",
+    "text": "完整目錄全部公開"
+  },
+  "learned.points.D69.more": {
+    "source": "64a0c611be35",
+    "text": "指令參考"
+  },
+  "learned.points.D70.title": {
+    "source": "0597e1de3a65",
+    "text": "範例就是指令清單"
+  },
+  "learned.points.D70.more": {
+    "source": "218b64e84b9d",
+    "text": "查看範例"
+  },
+  "learned.points.D83.title": {
+    "source": "bab9c0758975",
+    "text": "內附 Skills"
+  },
+  "learned.points.D83.more": {
+    "source": "d3bea48abd24",
+    "text": "Agent Skills"
+  },
+  "learned.points.D40.title": {
+    "source": "67a0d2e0dab4",
+    "text": "開源"
+  },
+  "learned.points.D40.more": {
+    "source": "a4c428d9d091",
+    "text": "GitHub 上的 KitionAI"
+  },
+  "learned.blueprint": {
+    "source": "f7bb1f73f927",
+    "text": "閱讀藍圖"
+  },
+  "sdk.label": {
+    "source": "85d228617d86",
+    "text": "(08) Kition SDK"
+  },
+  "sdk.title": {
+    "source": "8df943dd2fcb",
+    "text": "任何產品都能使用 <em>Kition 的 kit。</em>"
+  },
+  "sdk.big": {
+    "source": "e6b79b014ec3",
+    "text": "一次呼叫，就把專業編輯器放進你的應用程式。"
+  },
+  "sdk.points.0": {
+    "source": "9af6004dea88",
+    "text": "每個 kit 都是獨立完整的套件：編輯器 + WebAssembly 引擎。"
+  },
+  "sdk.points.1": {
+    "source": "e21a1b60096f",
+    "text": "KitionEmbed.mount 會在沙箱框架中把編輯器填入你的元素，因此永遠不會和你的應用程式互相干擾。"
+  },
+  "sdk.points.2": {
+    "source": "1b797a0f937f",
+    "text": "檔案保存在你網頁自己的儲存空間中。編輯器讀取它，儲存時再寫回去。"
+  },
+  "sdk.example": {
+    "source": "3c22db9689dc",
+    "text": "程式碼範例"
+  },
+  "khp.label": {
+    "source": "670547006aaf",
+    "text": "(09) Kition 的構成"
+  },
+  "khp.title": {
+    "source": "2de9f530da64",
+    "text": "三層架構，<em>一個開放協定。</em>"
+  },
+  "khp.lede": {
+    "source": "6b443f85a128",
+    "text": "KHP（Kit Harness Protocol）是讓 AI 使用專業軟體的開放協定。它底下的兩層說明 Agent 能改什麼，以及文件如何儲存。"
+  },
+  "khp.layers.KHP": {
+    "source": "5413484d4e95",
+    "text": "Agent 如何與 kit 溝通：每個 kit 都是同樣的工具、檢查與草稿。"
+  },
+  "khp.layers.KCA": {
+    "source": "06b8763a134c",
+    "text": "它能讀什麼、改什麼：每個 kit 的物件與指令，一樣東西只有一個名稱。"
+  },
+  "khp.layers.KDM": {
+    "source": "120aa472b0fb",
+    "text": "文件如何儲存：物件、變更、復原與草稿。"
+  },
+  "khp.foot": {
+    "source": "a6aba6c94eb1",
+    "text": "每個 kit 都是遵循 KHP 的 <span>MCP 伺服器</span>。"
+  },
+  "khp.more": {
+    "source": "b6beeeee9edc",
+    "text": "看看這三層"
+  },
+  "finale.label": {
+    "source": "e6b6154bdfb8",
+    "text": "(10) 桌面版"
+  },
+  "finale.pre": {
+    "source": "e4c13d58170f",
+    "text": "Kition Desktop：免費，支援 macOS、Windows 與 Linux。"
+  },
+  "finale.lead": {
+    "source": "d6eafe823591",
+    "text": "下載"
+  },
+  "finale.word": {
+    "source": "052240923633",
+    "text": "免費。"
+  },
+  "finale.leadBefore": {
+    "source": "d40305874b18",
+    "text": "推出時間"
+  },
+  "finale.wordBefore": {
+    "source": "dcd02440197f",
+    "text": "12 月。"
+  },
+  "finale.points.0": {
+    "source": "3fe3b9adfcae",
+    "text": "編輯本機檔案。"
+  },
+  "finale.points.1": {
+    "source": "14c0beac3bff",
+    "text": "不需帳號即可開始。"
+  },
+  "finale.points.2": {
+    "source": "1981d6f6e5a3",
+    "text": "macOS、Windows 與 Linux。"
+  },
+  "finale.other": {
+    "source": "6fcd5e006fec",
+    "text": "下載 <os/> 版"
+  },
+  "newsletter": {
+    "source": "f84ca2e7716b",
+    "text": "電子報"
+  },
+  "pricing.label": {
+    "source": "d980a503dc95",
+    "text": "(11) 價格"
+  },
+  "pricing.title": {
+    "source": "438b9a16191c",
+    "text": "該免費的，<em>都免費。</em>"
+  },
+  "pricing.cards.0.label": {
+    "source": "9bd88f2485ac",
+    "text": "桌面版"
+  },
+  "pricing.cards.0.big": {
+    "source": "f411a1fb6275",
+    "text": "免費"
+  },
+  "pricing.cards.0.title": {
+    "source": "76454bd4e49a",
+    "text": "Kition Desktop。"
+  },
+  "pricing.cards.0.body": {
+    "source": "a8ff06e364a2",
+    "text": "免費桌面應用程式，支援 macOS、Windows 與 Linux。"
+  },
+  "pricing.cards.1.label": {
+    "source": "f6a98fef3820",
+    "text": "託管 AI"
+  },
+  "pricing.cards.1.big": {
+    "source": "df3da632cd4b",
+    "text": "${rent} 起"
+  },
+  "pricing.cards.1.title": {
+    "source": "6d97f15decda",
+    "text": "按月租用算力。"
+  },
+  "pricing.cards.1.body": {
+    "source": "3a7882642c83",
+    "text": "模型由我們執行，你按月租用算力。使用自己的模型金鑰，就不必付錢給我們。"
+  },
+  "pricing.cards.2.label": {
+    "source": "1e1a1c078af2",
+    "text": "團隊"
+  },
+  "pricing.cards.2.big": {
+    "source": "85c1312a5f05",
+    "text": "{free} 個免費"
+  },
+  "pricing.cards.2.title": {
+    "source": "d5f2353589ef",
+    "text": "Kition One。"
+  },
+  "pricing.cards.2.body": {
+    "source": "5225fe79ba67",
+    "text": "在自己的伺服器上一起編輯，免費起步。查看所有價格 →"
+  },
+  "universe.label": {
+    "source": "6f140a999ce3",
+    "text": "(12) 家族 · Kition Universe"
+  },
+  "universe.title": {
+    "source": "b4593f63351c",
+    "text": "探索 Kition <em>Universe。</em>"
+  },
+  "universe.lede": {
+    "source": "2a8b6f425529",
+    "text": "Kition Universe 是 Kition 一切的地圖：一張以 Kition kit 為星、環繞同一個協定的 3D 星圖。"
+  },
+  "universe.enter": {
+    "source": "ab4dd5525a3b",
+    "text": "進入 Universe"
+  },
+  "universe.stage": {
+    "source": "f8cb3ac0d344",
+    "text": "探索 Kition Universe"
+  },
+  "explore.label": {
+    "source": "0ac194fec24c",
+    "text": "(13) 探索"
+  },
+  "explore.title": {
+    "source": "1dfc32393f10",
+    "text": "探索 <em>Kition。</em>"
+  },
+  "explore.lede": {
+    "source": "f453f3c6141c",
+    "text": "動畫、圖像與設計，以及背後的文件和表格：Skills、範例、指南與比較。"
+  },
+  "explore.hubs.use-cases.title": {
+    "source": "ff27a991e855",
+    "text": "使用案例"
+  },
+  "explore.hubs.use-cases.body": {
+    "source": "7e76c1118a49",
+    "text": "動畫、影片、相片、向量、排版與簡報工作，還有研究、文件審閱與報告。"
+  },
+  "explore.hubs.skills.title": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "explore.hubs.skills.body": {
+    "source": "0d0b2d77b5b1",
+    "text": "讓你的 AI 搭配 kit 執行的範本：免費的表格入門範本與白板。"
+  },
+  "explore.hubs.features.title": {
+    "source": "5697d03daef4",
+    "text": "功能"
+  },
+  "explore.hubs.features.body": {
+    "source": "f145e8a879bf",
+    "text": "完整清單：各個 kit、Agent、你電腦上的 Agent、使用自己的模型，以及 MCP。"
+  },
+  "explore.hubs.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "比較"
+  },
+  "explore.hubs.compare.body": {
+    "source": "3d3f9635269c",
+    "text": "Kition 與 Notion、Obsidian、Cursor、ChatGPT 等工具的對照。"
+  },
+  "explore.hubs.blueprint.title": {
+    "source": "696f52e5d179",
+    "text": "藍圖"
+  },
+  "explore.hubs.blueprint.body": {
+    "source": "5544e4c0b666",
+    "text": "Kition 的設計方式：原則、架構、資料模型、指令與協作。"
+  },
+  "explore.hubs.docs.title": {
+    "source": "7af023c43013",
+    "text": "說明文件"
+  },
+  "explore.hubs.docs.body": {
+    "source": "ce5ec24a72e9",
+    "text": "AI 文件編輯、AI 表格、版面與設計匯出的指南。"
+  },
+  "faq.label": {
+    "source": "a4bee3a98d59",
+    "text": "(14) 常見問題"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "常見問題"
+  },
+  "faq.items.0.q": {
+    "source": "1f48799b1cd3",
+    "text": "Kition 免費嗎？"
+  },
+  "faq.items.0.a": {
+    "source": "96c2b2b2f0a3",
+    "text": "是的。桌面應用程式、全部十六個 kit 與 Kition SDK 都免費。只有兩種情況需要付費：使用託管 AI，以及 Kition One 超出 {free} 個同時連線。"
+  },
+  "faq.items.1.q": {
+    "source": "5ca032931229",
+    "text": "Kition 支援哪些平台？"
+  },
+  "faq.items.1.a": {
+    "source": "96c7819b6652",
+    "text": "macOS、Windows 與 Linux（AppImage 格式；Linux 版本仍屬實驗性質）。不需要帳號就能在本機編輯檔案。使用遠端 AI 時，請求可能包含檔案內容。"
+  },
+  "faq.items.2.q": {
+    "source": "b3edc18245ad",
+    "text": "我的產品可以使用 Kition 的 kit 嗎？"
+  },
+  "faq.items.2.a": {
+    "source": "55903c961f85",
+    "text": "可以。每個 kit 都是獨立完整的套件，任何網頁產品都能透過 Kition SDK 嵌入，免費且不需要金鑰。即時共同編輯屬於 Kition One，最多 {free} 個同時連線免費。"
+  },
+  "faq.items.3.q": {
+    "source": "f8e9a71f2c70",
+    "text": "Agent 的變更我可以先審閱嗎？"
+  },
+  "faq.items.3.a": {
+    "source": "73f4515155d0",
+    "text": "可以。選擇「先出草稿」（Draft first），Agent 就會在草稿裡工作，你的檔案維持原樣。比對兩者，再合併或捨棄草稿。只有你能合併。"
+  },
+  "faq.items.4.q": {
+    "source": "39a0e09045ac",
+    "text": "可以在 Claude Code、Codex 或 Cursor 中使用這些 kit 嗎？"
+  },
+  "faq.items.4.a": {
+    "source": "979cc956390c",
+    "text": "可以。安裝 kition 指令（npm install -g @kition/cli），再執行 kition agent add claude、codex 或 cursor：你的 Agent 不必安裝應用程式，就能使用同樣的十六個 kit。Kition Desktop 也能搭配你電腦上已有的 Agent：Codex、Claude Code、Gemini 與 Grok。"
+  },
+  "faq.items.5.q": {
+    "source": "a26e1ed9ce27",
+    "text": "Kition 會收集使用資料嗎？"
+  },
+  "faq.items.5.a": {
+    "source": "85dbd4696bf6",
+    "text": "不會。Kition Desktop 不收集、也不傳送任何使用分析資料，也沒有任何可以開啟這類功能的設定。"
+  },
+  "faq.items.6.q": {
+    "source": "627b0997202a",
+    "text": "Kit Harness Protocol 是什麼？"
+  },
+  "faq.items.6.a": {
+    "source": "50675d342a7f",
+    "text": "KHP 是讓 AI 使用專業軟體的開放協定：observe、act、execute、verify 與 recover。每個 Kition kit 都是遵循它的 MCP 伺服器。"
+  },
+  "sticky.title": {
+    "source": "6f662dbcf321",
+    "text": "Kition · 為 AI 打造的開放式專業套件"
+  }
+}

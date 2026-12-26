@@ -1,0 +1,182 @@
+{
+  "seo.title": {
+    "source": "4e79237f28e4",
+    "text": "Kition One 价格 — 最多 10 个并发连接免费"
+  },
+  "seo.description": {
+    "source": "edec9d76a853",
+    "text": "10 个编辑标签页和 10 个实时只读标签页免费。每增加一个连接每年 $240。所有方案都包含全部功能，账号数量不限。"
+  },
+  "seo.breadcrumb": {
+    "source": "dfe95783edfe",
+    "text": "价格"
+  },
+  "hero.label": {
+    "source": "1d3a19f11005",
+    "text": "Kition One · 价格"
+  },
+  "hero.title": {
+    "source": "40b931e82f5c",
+    "text": "最多 10 个并发连接免费"
+  },
+  "hero.lede": {
+    "source": "449799ad956d",
+    "text": "账号数量不限。"
+  },
+  "plans": {
+    "source": "dfe8b2f0de26",
+    "text": "方案"
+  },
+  "calcTitle": {
+    "source": "00a673bc4491",
+    "text": "你需要支付多少"
+  },
+  "included": {
+    "source": "6e0c3ff9be94",
+    "text": "每个方案都包含"
+  },
+  "compare.title": {
+    "source": "43760c13b4fd",
+    "text": "年度费用，并排对比"
+  },
+  "compare.body": {
+    "source": "f84a3ba9dc86",
+    "text": "One 把网盘、办公文件、Wiki、评论和 AI 集于一个产品，因此这里拿它与团队为获得同样能力而购买的工具组合比价：一个 Wiki 或工作区，加一套办公套件。"
+  },
+  "compare.caption": {
+    "source": "70f5f1f65b3c",
+    "text": "整套工具组合的年度标价，按年计费"
+  },
+  "compare.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} 人"
+  },
+  "compare.asOf": {
+    "source": "f3285e24fa7e",
+    "text": "{asOf}，USD，不含税；Confluence Standard 按用户档位销售"
+  },
+  "faq.title": {
+    "source": "5af83621f419",
+    "text": "价格问题"
+  },
+  "faq.items.0.q": {
+    "source": "5e7c6c3cf205",
+    "text": "什么算一个连接？"
+  },
+  "faq.items.0.a": {
+    "source": "63d1eff9bd01",
+    "text": "每个正在编辑文件的浏览器标签页占用一个连接，即使是同一个人打开多个标签页。实时只读标签页有单独的上限。关闭标签页即释放其名额。"
+  },
+  "faq.items.1.q": {
+    "source": "2914f300a7e6",
+    "text": "AI Agent、阅读者或闲置账号算不算？"
+  },
+  "faq.items.1.a": {
+    "source": "e0211334715c",
+    "text": "免费额度包含 10 个实时阅读者。每个付费连接再增加 10 个。例如，一位编辑者加 100 位实时阅读者，需要九个付费连接，每年 $2,160。已保存的预览、闲置账号、AI Agent 和普通 API 调用都不占用任何一项额度。"
+  },
+  "faq.items.2.q": {
+    "source": "f96c0eaf3a57",
+    "text": "超出连接数会怎样？"
+  },
+  "faq.items.2.a": {
+    "source": "5b1b8137b7e2",
+    "text": "所有编辑名额都被占用时，标签页可以实时跟随修改并自动重试。如果实时阅读名额也已满，则显示最后保存的版本。已有的编辑者可以继续工作。用量数据保留在你的服务器上。"
+  },
+  "faq.items.3.q": {
+    "source": "8d6dcf7c1757",
+    "text": "如何续订？"
+  },
+  "faq.items.3.a": {
+    "source": "66d3f0fc73ab",
+    "text": "许可证是一年内一定数量的并发连接。到期日之前，我们会按你届时需要的数量发送续订报价。如果年内需要更多连接，就添加一份更大数量的许可证。"
+  },
+  "faq.items.4.q": {
+    "source": "9141e22c1666",
+    "text": "可以按账单付款吗？"
+  },
+  "faq.items.4.a": {
+    "source": "996657166a5a",
+    "text": "可以。付费许可证按年出具账单（invoice）计费。企业合同可以遵循你的采购流程、采购订单和付款条款。"
+  },
+  "faq.credits": {
+    "source": "d92529e7b145",
+    "text": "Kition Desktop 中的托管 AI 按积分计费；见<a1>个人价格</a1>。"
+  },
+  "close.title": {
+    "source": "b711136d1954",
+    "text": "免费起步，按需扩展"
+  },
+  "close.text": {
+    "source": "118d62b57799",
+    "text": "起步即有 10 个编辑标签页和 10 个实时只读标签页，账号数量不限。"
+  },
+  "buy.licenceFor": {
+    "source": "1ce42411e8a2",
+    "text": "购买 {connections} 个连接的许可证"
+  },
+  "buy.licence": {
+    "source": "5c5d2a0d3af8",
+    "text": "购买许可证"
+  },
+  "buy.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "申请抢先体验"
+  },
+  "calculator.editing": {
+    "source": "fd6ba304fb40",
+    "text": "最繁忙时同时打开的编辑标签页"
+  },
+  "calculator.connections": {
+    "source": "1e5fac867454",
+    "text": "个连接"
+  },
+  "calculator.range": {
+    "source": "5e2a24920295",
+    "text": "并发连接峰值"
+  },
+  "calculator.presets": {
+    "source": "20129bab9c22",
+    "text": "常见的连接数"
+  },
+  "calculator.preset": {
+    "source": "b63db49d745e",
+    "text": "{connections} 个连接"
+  },
+  "calculator.reading": {
+    "source": "a4b542ddfddf",
+    "text": "最繁忙时的实时只读标签页"
+  },
+  "calculator.readers": {
+    "source": "d53dbffa8c04",
+    "text": "个实时阅读者"
+  },
+  "calculator.note": {
+    "source": "1b67e3aa3cb5",
+    "text": "填写两项峰值。每个付费连接增加一个编辑标签页和 10 个实时只读标签页。你只需按同时满足两项峰值所需的连接数付费，不会重复计费。"
+  },
+  "calculator.yearly": {
+    "source": "cf8af01cb1f9",
+    "text": "你的年度价格"
+  },
+  "calculator.invalid": {
+    "source": "c3c8a79c0401",
+    "text": "请输入整数：编辑标签页 0 到 {maxEditing}，实时阅读者 0 到 {maxReaders}。需要更多请联系销售。"
+  },
+  "calculator.free": {
+    "source": "3d59ef8eaf5b",
+    "text": "最多 {free} 个并发连接免费，包含全部功能。"
+  },
+  "calculator.breakdown": {
+    "source": "139613a996f3",
+    "text": "{connections} 个连接 − {free} 个免费 = {paid} 个付费 × 每年 {price}。"
+  },
+  "calculator.includes": {
+    "source": "512f36ffed2e",
+    "text": "可同时使用 {connections} 个编辑标签页和 {readers} 个实时只读标签页。"
+  },
+  "calculator.monthly": {
+    "source": "b6536356e9c9",
+    "text": "约合每月 {price}，按年计费。"
+  }
+}

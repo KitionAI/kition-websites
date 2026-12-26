@@ -1,0 +1,16 @@
+---
+// One agent skill's page (/skills/<name>): its build step reads the skill's SKILL.md and which of
+// the command pages it links to the reference has (the component's loader).
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { AGENT_SKILLS } from '@kition-websites/content/kits/agent-skills'
+import DevLayout from '../../layouts/DevLayout.astro'
+import Skill, { loader } from '../../components/pages/Skill'
+
+export function getStaticPaths() {
+  return AGENT_SKILLS.map((s) => ({ params: { name: s.name } }))
+}
+
+const { name } = Astro.params
+const data = await loader({ params: { name } })
+---
+<RoutePage layout={DevLayout} page={Skill} route={{ pathname: `/skills/${name}`, params: { name }, data }} />

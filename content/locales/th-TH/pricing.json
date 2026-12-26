@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "ราคา — แอปเดสก์ท็อปฟรี เช่าพลังประมวลผลรายเดือน"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "Kition Desktop ใช้ฟรี ส่วน AI แบบโฮสต์ใช้พลังประมวลผลที่คุณเช่าเป็นรายเดือน เริ่มต้น ${rent} ได้ {rentCredits} เครดิต หรือใช้คีย์โมเดลของคุณเอง"
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "แอปเดสก์ท็อปใช้ฟรี เช่าพลังประมวลผลเมื่อคุณต้องการ"
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "ทุก kit ทำงานใน Kition Desktop ซึ่งใช้ฟรี ส่วน AI แบบโฮสต์ คุณเช่าพลังประมวลผลเป็นรายเดือน"
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "คุณต้องการทำอะไร"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "ผลิตภัณฑ์ทั้งหมดของ Kition เหมาะกับใคร และราคาเท่าไร"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "คุณต้องการ"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "ใช้"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "ราคา"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "แก้ไขไฟล์บนคอมพิวเตอร์ของคุณ จะใช้ AI หรือไม่ก็ได้"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "ฟรี"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "ให้ Claude Code, Codex หรือ Cursor ใช้ kit"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "คำสั่ง kition"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "ฟรี"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "รันเอเจนต์บนโมเดลของเรา โดยไม่ต้องมีคีย์ของคุณเอง"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "เครดิต Kition Cloud"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "เริ่มต้น ${rent} ต่อเดือน"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "แก้ไขร่วมกันเป็นทีมบนเซิร์ฟเวอร์ของคุณเอง"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One (เปิดให้ใช้ก่อน)"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "ฟรีสูงสุด {free} การเชื่อมต่อพร้อมกัน จากนั้นการเชื่อมต่อที่เพิ่มแต่ละรายการ {connection} ต่อปี"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "ใส่เอดิเตอร์ไว้ในผลิตภัณฑ์ของคุณเอง"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "ฟรี ไม่ต้องใช้คีย์"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "แอปเดสก์ท็อปฉบับสมบูรณ์พร้อมทุก kit ใช้ฟรี ไม่มีแพ็กเกจฟีเจอร์แบบเสียเงิน"
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "ฟรี"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "ฟรีตลอดไป"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "ดาวน์โหลด"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "ทุก kit ในแอปเดสก์ท็อป สำหรับ macOS, Windows และ Linux"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "แก้ไขไฟล์ในเครื่องของคุณเอง"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "ใช้คีย์โมเดลของคุณเองได้ ผู้ให้บริการอาจมีค่าใช้จ่าย"
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "ไม่มีแพ็กเกจฟีเจอร์แบบเสียเงิน: ซอฟต์แวร์ใช้ฟรี"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "AI แบบโฮสต์"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "เรารันโมเดลให้บน Kition Cloud คุณเช่าพลังประมวลผลเป็นรายเดือน คิดเป็นเครดิต"
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "เริ่ม ${rent}"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "ต่อเดือน ได้ {rentCredits} เครดิต"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "เลือกแบบเช่า"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "ได้เครดิตจำนวนแน่นอนทุกเดือน ในราคาต่อเครดิตที่ต่ำที่สุด"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "ไม่ต้องมีคีย์ผู้ให้บริการหรือตั้งค่าโมเดล"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "คิดค่าบริการตามโมเดล ขนาดคำขอ และภาพที่สร้าง"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "เดือนไหนต้องใช้มากขึ้น เติมด้วยแพ็กเครดิตได้"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "บัญชีของคุณแสดงว่าแต่ละคำขอใช้ไปเท่าไร"
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "เช่าพลังประมวลผลรายเดือน"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "รับเครดิตจำนวนแน่นอนทุกเดือนในราคาแน่นอน ยกเลิกได้ทุกเมื่อ"
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "รอบการเรียกเก็บเงิน"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "รายเดือน"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "รายปี"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "ประหยัด 2 เดือน"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "เช่าพลังประมวลผล: {credits} เครดิตต่อเดือน"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "${perMonth}/เดือน เรียกเก็บรายปี — ประหยัด 2 เดือน"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "หรือ ${annual}/ปี (ประหยัด 2 เดือน)"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "เช่าพลังประมวลผล"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "เช่าพลังประมวลผล: {credits} เครดิตต่อเดือน"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "เดือนไหนต้องใช้มากขึ้น เติมได้"
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "แพ็กเครดิตจ่ายครั้งเดียว เครดิตไม่มีวันหมดอายุ และระบบจะใช้เครดิตรายเดือนของคุณก่อน"
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} เครดิต"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "ซื้อแพ็กเครดิต"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "ใช้คีย์โมเดลของคุณเองได้ · ยกเลิกได้ทุกเมื่อ · ชำระเงินอย่างปลอดภัยผ่าน Stripe"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "สามวิธีในการใช้ AI"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "แอปใช้งานได้โดยไม่ต้องมี AI เมื่อต้องการเอเจนต์ ให้เลือกหนึ่งในวิธีเหล่านี้ เปลี่ยนได้ทุกเมื่อ"
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "วิธีใช้ AI ใน Kition Desktop และค่าใช้จ่ายของแต่ละวิธี"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "ตัวเลือก"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "สิ่งที่คุณจ่าย"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "สิ่งที่ต้องมี"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "พลังประมวลผลรายเดือน และแพ็กเครดิตเมื่อต้องการเพิ่ม"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "บัญชี Kition"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "คีย์ผู้ให้บริการของคุณเอง"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "จ่ายตามอัตราของผู้ให้บริการของคุณ ไม่ต้องจ่ายให้ Kition"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "คีย์จาก OpenAI, Anthropic, DeepSeek, Kimi หรือบริการที่เข้ากันได้"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "เอเจนต์บนคอมพิวเตอร์ของคุณ"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "จ่ายเท่าที่คุณจ่ายให้เอเจนต์นั้นอยู่แล้ว ไม่ต้องจ่ายให้ Kition"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "Codex, Claude Code, Gemini หรือ Grok ที่ติดตั้งและลงชื่อเข้าใช้แล้ว"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "การตั้งค่าผู้ให้บริการโมเดล"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "เครดิตและการใช้งานของคุณ"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "คำถามที่พบบ่อย"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "แอปเดสก์ท็อปฟรีจริงไหม"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "จริง Kition Desktop และทุก kit ในแอปใช้ฟรี ไม่มีแพ็กเกจฟีเจอร์แบบเสียเงิน เราคิดค่าบริการเฉพาะ AI แบบโฮสต์เมื่อคุณใช้ ถ้าใช้คีย์ของคุณเอง คุณจ่ายให้ผู้ให้บริการของคุณ ไม่ใช่เรา"
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "เครดิตคืออะไร"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "คือหน่วยที่ Kition Cloud ใช้คิดค่าบริการ การเช่าให้เครดิตจำนวนแน่นอนแก่คุณทุกเดือน จำนวนที่แต่ละคำขอใช้ขึ้นอยู่กับโมเดลและขนาดคำขอ เครดิตจึงไม่ใช่จำนวนแชตหรือภาพที่แน่นอน"
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "ถ้าเครดิตหมดจะเป็นอย่างไร"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "แอปเดสก์ท็อปยังใช้งานได้ตามปกติ เติมด้วยแพ็กเครดิต หรือรอเดือนถัดไปของการเช่า คุณยังสลับ AI ไปใช้คีย์ของคุณเองได้ด้วย"
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "ต้องเช่าพลังประมวลผลรายเดือนไหม"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "ไม่ต้อง แอปใช้งานได้โดยไม่มี AI แบบโฮสต์ และคุณใช้คีย์ของคุณเองได้ หรือจะซื้อเฉพาะแพ็กเครดิตก็ได้: ${pack} ได้ {packCredits} เครดิต ส่วนการเช่ามีราคาต่อเครดิตถูกกว่า"
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "เครดิตที่ใช้ไม่หมดยกไปเดือนถัดไปไหม"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "เครดิตรายเดือนไม่ยกไป ทุกเดือนเริ่มใหม่ด้วยจำนวนเต็ม แม้จ่ายเป็นรายปี ส่วนเครดิตจากแพ็กไม่มีวันหมดอายุ"
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "ยกเลิกอย่างไร"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "ยกเลิกได้ทุกเมื่อในหน้า Billing ของบัญชีคุณ การเช่าจะใช้ได้จนสิ้นสุดช่วงที่จ่ายไว้และไม่ต่ออายุ เครดิตที่คุณซื้อยังเป็นของคุณ"
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "ขอคืนเงินได้ไหม"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "เขียนถึง support@kition.ai พร้อมหมายเลขใบเสร็จและปัญหาที่เกิดขึ้น ทุกคำขอมีคนอ่านจริง"
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "ต้องมีคีย์ AI ของตัวเองไหม"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "ไม่ต้อง คุณใช้เครดิต Kition Cloud คีย์ของคุณเอง หรือเอเจนต์ที่มีอยู่บนคอมพิวเตอร์ของคุณก็ได้ คำขอ AI อาจมีเนื้อหาจากไฟล์ของคุณ และส่งไปยังบริการที่คุณเลือก"
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "ทีมต้องจ่ายเท่าไร"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "Kition One เวิร์กสเปซที่คุณโฮสต์เอง ใช้ฟรีสูงสุด {free} การเชื่อมต่อพร้อมกัน พร้อมทุกฟีเจอร์ การเชื่อมต่อที่เกินจากนั้นรายการละ {connection} ต่อปี จำนวนบัญชีไม่จำกัด ขณะนี้เปิดให้ใช้ก่อน: ขอใช้ได้ที่ one.kition.ai"
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "Kition SDK คิดราคาอย่างไร"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "Kition SDK ใช้ฟรีและไม่ต้องใช้คีย์ ในทุกรูปแบบ: developer.kition.ai/pricing"
+  }
+}

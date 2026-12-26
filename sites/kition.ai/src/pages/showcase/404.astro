@@ -1,0 +1,18 @@
+---
+// Unknown addresses under /showcase: the static host answers them with this page (404.html) and
+// status 404. No canonical, not indexed.
+import NotFound from '../../components/showcase/pages/NotFound.astro'
+import ShowcaseLayout from '../../layouts/ShowcaseLayout.astro'
+import { showcase } from '../../lib/showcase/showcase'
+
+const data = await showcase()
+const seo = {
+  title: 'Page not found | Kition Showcase',
+  description: "This page is not in the Kition Showcase. Every sample is listed on the showcase's front page.",
+  robots: 'noindex, follow',
+  image: data.assets.homeOg,
+}
+---
+<ShowcaseLayout seo={seo} page="404">
+  <NotFound data={data} />
+</ShowcaseLayout>

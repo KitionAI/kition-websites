@@ -1,0 +1,202 @@
+{
+  "groups.app": {
+    "source": "89dd748442c1",
+    "text": "앱"
+  },
+  "groups.kind": {
+    "source": "49038244dfcf",
+    "text": "파일 종류"
+  },
+  "kinds.note": {
+    "source": "d8da2c49df39",
+    "text": "Note"
+  },
+  "kinds.doc": {
+    "source": "49f4e57c2625",
+    "text": "Doc"
+  },
+  "kinds.sheet": {
+    "source": "54bf0ebbfb3e",
+    "text": "Sheet"
+  },
+  "kinds.slide": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "kinds.pdf": {
+    "source": "1d393b0081b6",
+    "text": "PDF"
+  },
+  "kinds.table": {
+    "source": "16d1c9050a0b",
+    "text": "Table"
+  },
+  "kinds.board": {
+    "source": "4816cbfd74aa",
+    "text": "Board"
+  },
+  "kinds.photo": {
+    "source": "d84eebada93e",
+    "text": "Photo"
+  },
+  "kinds.vector": {
+    "source": "a56ad3f24408",
+    "text": "Vector"
+  },
+  "kinds.layout": {
+    "source": "a511909161e1",
+    "text": "Layout"
+  },
+  "kinds.film": {
+    "source": "113af97940c3",
+    "text": "Film"
+  },
+  "kinds.motion": {
+    "source": "8ca344247c18",
+    "text": "Motion"
+  },
+  "kinds.cad": {
+    "source": "b2c48022f83b",
+    "text": "CAD"
+  },
+  "kinds.html": {
+    "source": "07239dbd2a1a",
+    "text": "HTML"
+  },
+  "kinds.design": {
+    "source": "0072e6b93494",
+    "text": "Design"
+  },
+  "kinds.scene": {
+    "source": "477e5af2fd7e",
+    "text": "Scene"
+  },
+  "modules.docs.name": {
+    "source": "7af023c43013",
+    "text": "Docs"
+  },
+  "modules.docs.line": {
+    "source": "1fc3c6f75ccc",
+    "text": "팀이 공유하는 폴더 속 모든 파일"
+  },
+  "modules.docs.lede": {
+    "source": "ec98042fd7e1",
+    "text": "Docs는 팀의 파일이 모이는 곳입니다. 개인 스페이스와 팀 스페이스, 폴더, 권한, 공유 링크가 있습니다. Word, Excel, PowerPoint 파일, PDF, 노트, 디자인, 영상, CAD 파일이 나란히 놓이고, 각각 새 브라우저 탭에서 자체 편집기로 열립니다."
+  },
+  "modules.docs.caption": {
+    "source": "3bdfcc2bb1b0",
+    "text": "Docs의 Product 스페이스: 권한과 업로드 링크가 있는 폴더, 파일 종류별 필터, 그리고 파일들."
+  },
+  "modules.wiki.name": {
+    "source": "63ec69fde300",
+    "text": "Wiki"
+  },
+  "modules.wiki.line": {
+    "source": "e50f91f39c11",
+    "text": "트리로 정리한 팀 지식"
+  },
+  "modules.wiki.lede": {
+    "source": "46fff65e96be",
+    "text": "핸드북, 런북, 의사결정을 위한 지식 베이스: 표지가 모인 홈, 섹션과 페이지의 트리, 반복해서 쓰는 페이지를 위한 템플릿, 그리고 각 출처를 표시하며 페이지를 바탕으로 한 답변."
+  },
+  "modules.wiki.caption": {
+    "source": "c1e8a861bf26",
+    "text": "Team handbook 지식 베이스: 페이지 트리와, 노트 편집기에서 열린 시작 페이지 Welcome.md."
+  },
+  "modules.inbox.name": {
+    "source": "94835ea2fcf7",
+    "text": "Inbox"
+  },
+  "modules.inbox.line": {
+    "source": "816aae5cd0e2",
+    "text": "작업에 대한 댓글, 그리고 내 확인이 필요한 것을 모은 받은편지함"
+  },
+  "modules.inbox.lede": {
+    "source": "47e65f0f1a8d",
+    "text": "노트, 문서, 시트, 슬라이드의 선택 영역이나 파일 전체에 댓글을 다세요. @로 팀원을 멘션하면 그 사람의 받은편지함에, 그리고 자체 메일 서버를 통해 이메일로도 전달됩니다."
+  },
+  "modules.inbox.caption": {
+    "source": "38295bed562e",
+    "text": "받은편지함: 파일별로 묶인 댓글 속 멘션, 그리고 이메일로도 받는 옵션."
+  },
+  "modules.ai.name": {
+    "source": "11fb682be0a0",
+    "text": "AI"
+  },
+  "modules.ai.line": {
+    "source": "f7540ab42043",
+    "text": "파일 안에서 일하는 에이전트"
+  },
+  "modules.ai.lede": {
+    "source": "fcf26f19bb80",
+    "text": "자체 모델을 쓰세요. 자체 키를 쓰는 호스팅 제공업체도, 사내 네트워크 안의 엔드포인트도 됩니다. 에이전트는 사람이 열어 둔 파일에서 그 사람의 액세스 권한으로 작업하며, 사람이 비교하고 병합하는 초안에 씁니다."
+  },
+  "modules.ai.caption": {
+    "source": "e1200863197b",
+    "text": "AI 어시스턴트가 Release notes 2.4.md를 초안에서 편집했습니다. 사람이 이를 병합하거나 버립니다."
+  },
+  "modules.sheets.name": {
+    "source": "10e78b267d72",
+    "text": "Sheets"
+  },
+  "modules.sheets.line": {
+    "source": "dc1c7dfa2886",
+    "text": ".xlsx 그대로 유지되는 스프레드시트"
+  },
+  "modules.sheets.lede": {
+    "source": "19f1538e0cb9",
+    "text": "예산, 트래커, 모델이 원래 모습 그대로 Excel 파일로 열립니다. 수식, 서식, 차트가 온전합니다. Docs의 New로 만들거나 통합 문서를 업로드하세요. 별도 브라우저 탭에서 열리며, 팀이 함께 작업합니다."
+  },
+  "modules.sheets.caption": {
+    "source": "cc07269829f0",
+    "text": "시트 편집기에서 열린 Launch budget.xlsx: 7월부터 9월까지 담당자별 마케팅 비용과 합계."
+  },
+  "modules.slides.name": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "modules.slides.line": {
+    "source": "9e8227c750c3",
+    "text": "브라우저 속 PowerPoint 덱"
+  },
+  "modules.slides.lede": {
+    "source": "418ce2833088",
+    "text": "PowerPoint 덱을 브라우저에서 열고 팀과 함께 작업하세요. 여러 사람이 같은 덱에서 동시에 작업합니다. Docs의 New로 만들거나 .pptx를 업로드하세요. 별도 브라우저 탭에서 열립니다."
+  },
+  "modules.slides.caption": {
+    "source": "005f7d6eb29b",
+    "text": "슬라이드 편집기에서 열린 Customer kickoff.kslide: 사이드바의 슬라이드 4장, 캔버스의 제목 슬라이드, 그 아래의 노트 창."
+  },
+  "modules.bases.name": {
+    "source": "363bc61a6dd3",
+    "text": "Bases"
+  },
+  "modules.bases.line": {
+    "source": "64ad81bd0219",
+    "text": "타입과 보기를 갖춘 테이블"
+  },
+  "modules.bases.lede": {
+    "source": "46b822193516",
+    "text": "날짜, 사람, 단계가 무엇인지 아는 테이블 파일로 거래, 콘텐츠, 요청을 추적하고, 같은 레코드를 그리드, 칸반 보드, 갤러리, 캘린더로 보세요. Docs의 New로 만드세요. 별도 브라우저 탭에서 열립니다."
+  },
+  "modules.bases.caption": {
+    "source": "c73ef3b1c777",
+    "text": "테이블 편집기에서 열린 Feature requests.ktable: 상태, 담당자, 우선순위, 릴리스, 마감일, 메모가 있는 그리드의 요청 12건, 그리고 클릭 한 번으로 열리는 By status 보드 보기."
+  },
+  "modules.whiteboards.name": {
+    "source": "a3835ac2814f",
+    "text": "Whiteboards"
+  },
+  "modules.whiteboards.line": {
+    "source": "8d44f8deba77",
+    "text": "파일과 연결된 무한 캔버스"
+  },
+  "modules.whiteboards.lede": {
+    "source": "d47b3f503c71",
+    "text": "다루는 문서와 같은 폴더에 있는 보드에서 계획을 세우고, 회고를 진행하고, 시스템을 그리세요. 카드로 그 문서들을 열 수 있습니다. Docs의 New로 만드세요. 별도 브라우저 탭에서 열립니다."
+  },
+  "modules.whiteboards.caption": {
+    "source": "59597721b270",
+    "text": "보드 편집기에서 열린 Sprint planning.kboard: 카드 열, 그리기 도구, 미니맵."
+  }
+}

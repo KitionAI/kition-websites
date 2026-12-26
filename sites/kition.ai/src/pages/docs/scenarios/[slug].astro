@@ -1,0 +1,12 @@
+---
+import { SCENARIO_SLUGS } from '@kition-websites/content/docs/scenario-docs'
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../../layouts/AiLayout.astro'
+import ScenariosRoute from '../../../components/pages/docs/Scenarios'
+
+export function getStaticPaths() {
+  return SCENARIO_SLUGS.map((slug) => ({ params: { slug } }))
+}
+const slug = Astro.params.slug as string
+---
+<RoutePage layout={AiLayout} page={ScenariosRoute} route={{ pathname: `/docs/scenarios/${slug}`, params: { slug } }} />

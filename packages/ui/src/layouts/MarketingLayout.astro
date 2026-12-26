@@ -1,0 +1,22 @@
+---
+/**
+ * The pages of every site: the shared shell (SiteShell: head, header, the page in <main>, footer,
+ * cookie banner, analytics after consent) with app.css, the sites' stylesheet. A page's own scripts
+ * go in the `scripts` slot, at the end of the body.
+ */
+import '../styles/app.css'
+import SiteShell from './SiteShell.astro'
+
+interface Props {
+  /** `<html lang>`: the page's locale. */
+  lang?: string
+  /** The page's hreflang set, for the language switch and the language banner. */
+  alternates?: Array<{ hrefLang: string; href: string }>
+}
+const { lang = 'en', alternates } = Astro.props
+---
+<SiteShell lang={lang} alternates={alternates}>
+  <slot name="head" slot="head" />
+  <slot />
+  <slot name="scripts" slot="scripts" />
+</SiteShell>

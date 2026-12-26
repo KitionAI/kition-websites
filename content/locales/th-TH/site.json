@@ -1,0 +1,294 @@
+{
+  "meta.siteName": {
+    "source": "884085c6c214",
+    "text": "Kition"
+  },
+  "meta.description": {
+    "source": "51ce78b8df6a",
+    "text": "Kition คือชุดเครื่องมือมืออาชีพแบบเปิดสำหรับ AI: kit มืออาชีพ 16 ตัวและเอเจนต์ในแอปเดสก์ท็อปฟรีแอปเดียว สำหรับ macOS, Windows และ Linux"
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "ราคา"
+  },
+  "nav.download": {
+    "source": "1f5dc651678a",
+    "text": "ดาวน์โหลดฟรี"
+  },
+  "nav.login": {
+    "source": "bfd402b2f6f3",
+    "text": "เข้าสู่ระบบ"
+  },
+  "nav.console": {
+    "source": "29a40861bafe",
+    "text": "คอนโซล"
+  },
+  "common.learnMore": {
+    "source": "1445799c033a",
+    "text": "ดูเพิ่มเติม"
+  },
+  "common.readMore": {
+    "source": "83b794145c0c",
+    "text": "อ่านต่อ"
+  },
+  "common.backToFeatures": {
+    "source": "a402a7770e6e",
+    "text": "กลับไปที่ฟีเจอร์ทั้งหมด"
+  },
+  "common.perMonth": {
+    "source": "eec5d08bc9b2",
+    "text": "/เดือน"
+  },
+  "common.perYear": {
+    "source": "a2d5f1bcdaab",
+    "text": "/ปี"
+  },
+  "common.yes": {
+    "source": "85a39ab345d6",
+    "text": "ใช่"
+  },
+  "common.no": {
+    "source": "1ea442a134b2",
+    "text": "ไม่"
+  },
+  "common.partial": {
+    "source": "a4d50fb85403",
+    "text": "บางส่วน"
+  },
+  "hero.ctaPrimary": {
+    "source": "8bcac586edb6",
+    "text": "ดาวน์โหลด Kition"
+  },
+  "footer.tagline": {
+    "source": "e65afc8d5040",
+    "text": "ชุดเครื่องมือมืออาชีพแบบเปิดสำหรับ AI"
+  },
+  "footer.kits": {
+    "source": "1cd93608deb9",
+    "text": "kit"
+  },
+  "footer.product": {
+    "source": "fb9ef894175c",
+    "text": "ผลิตภัณฑ์"
+  },
+  "footer.resources": {
+    "source": "e89b30aa1dc3",
+    "text": "แหล่งข้อมูล"
+  },
+  "footer.company": {
+    "source": "de4743c87973",
+    "text": "บริษัท"
+  },
+  "footer.legal": {
+    "source": "4787eaf7c938",
+    "text": "กฎหมาย"
+  },
+  "footer.rights": {
+    "source": "a87a59e2b90c",
+    "text": "© 2026 Kition สงวนลิขสิทธิ์"
+  },
+  "footer.cookieSettings": {
+    "source": "df9b9219f0e5",
+    "text": "การตั้งค่าคุกกี้"
+  },
+  "footer.links.khp": {
+    "source": "042b9cf7e029",
+    "text": "KHP"
+  },
+  "footer.links.features": {
+    "source": "5697d03daef4",
+    "text": "ฟีเจอร์"
+  },
+  "footer.links.pricing": {
+    "source": "dfe95783edfe",
+    "text": "ราคา"
+  },
+  "footer.links.download": {
+    "source": "d6eafe823591",
+    "text": "ดาวน์โหลด"
+  },
+  "footer.links.changelog": {
+    "source": "ead07c84baac",
+    "text": "บันทึกการเปลี่ยนแปลง"
+  },
+  "footer.links.docs": {
+    "source": "7af023c43013",
+    "text": "เอกสาร"
+  },
+  "footer.links.templates": {
+    "source": "66d0f523a379",
+    "text": "สกิล"
+  },
+  "footer.links.compare": {
+    "source": "e888155d8c7d",
+    "text": "เปรียบเทียบ"
+  },
+  "footer.links.useCases": {
+    "source": "ff27a991e855",
+    "text": "กรณีการใช้งาน"
+  },
+  "footer.links.about": {
+    "source": "4efca0d10c5f",
+    "text": "เกี่ยวกับเรา"
+  },
+  "footer.links.contact": {
+    "source": "2b5c3d26721a",
+    "text": "ติดต่อ"
+  },
+  "footer.links.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "ความปลอดภัย"
+  },
+  "footer.links.privacy": {
+    "source": "54a57c3147c4",
+    "text": "ความเป็นส่วนตัว"
+  },
+  "footer.links.terms": {
+    "source": "ede548996483",
+    "text": "ข้อกำหนด"
+  },
+  "notFound.code": {
+    "source": "6b3c238ebcf1",
+    "text": "404"
+  },
+  "notFound.title": {
+    "source": "a469ab4ca4e5",
+    "text": "ไม่พบหน้านี้"
+  },
+  "notFound.desc": {
+    "source": "168574d5fdc5",
+    "text": "ลิงก์อาจถูกย้ายหรือลบไปแล้ว"
+  },
+  "notFound.cta": {
+    "source": "76c5505ff2e2",
+    "text": "กลับหน้าแรก"
+  },
+  "pageLabels.features": {
+    "source": "5697d03daef4",
+    "text": "ฟีเจอร์"
+  },
+  "pageLabels.pricing": {
+    "source": "dfe95783edfe",
+    "text": "ราคา"
+  },
+  "pageLabels.download": {
+    "source": "d6eafe823591",
+    "text": "ดาวน์โหลด"
+  },
+  "pageLabels.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "ทำไมต้อง Kition"
+  },
+  "pageLabels.about": {
+    "source": "5c2a889b814a",
+    "text": "เกี่ยวกับ Kition"
+  },
+  "pageLabels.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "ความปลอดภัย"
+  },
+  "pageLabels.privacy": {
+    "source": "ba445cff3898",
+    "text": "นโยบายความเป็นส่วนตัว"
+  },
+  "pageLabels.terms": {
+    "source": "e69e06144877",
+    "text": "ข้อกำหนดการให้บริการ"
+  },
+  "pageLabels.contact": {
+    "source": "47aaf31b83d6",
+    "text": "ติดต่อเรา"
+  },
+  "pageLabels.changelog": {
+    "source": "ead07c84baac",
+    "text": "บันทึกการเปลี่ยนแปลง"
+  },
+  "pageLabels.blog": {
+    "source": "8c6bc099534a",
+    "text": "บล็อก"
+  },
+  "pageLabels.docs": {
+    "source": "7af023c43013",
+    "text": "เอกสาร"
+  },
+  "pageLabels.templates": {
+    "source": "66d0f523a379",
+    "text": "สกิล"
+  },
+  "pageLabels.examples": {
+    "source": "e68ee04dff59",
+    "text": "ตัวอย่าง"
+  },
+  "pageLabels.useCases": {
+    "source": "ff27a991e855",
+    "text": "กรณีการใช้งาน"
+  },
+  "pageLabels.compare": {
+    "source": "e888155d8c7d",
+    "text": "เปรียบเทียบ"
+  },
+  "pageLabels.login": {
+    "source": "bfd402b2f6f3",
+    "text": "เข้าสู่ระบบ"
+  },
+  "oneShots.home": {
+    "source": "a2cb9853e3bd",
+    "text": "หน้าแรกของ Kition One: ช่องค้นหา ปุ่มสร้างโน้ต เอกสาร ชีต สไลด์ ตาราง และบอร์ดใหม่ ไฟล์ที่เปิดล่าสุด รายการ “รอคุณอยู่” ที่มีการกล่าวถึง 4 รายการ และวิกิคู่มือทีมอยู่ด้านล่าง"
+  },
+  "oneShots.docs-list": {
+    "source": "99e437760282",
+    "text": "Docs ของ Kition One: พื้นที่ Product ของทีม มีโฟลเดอร์ Design, Research และ Roadmap ตัวกรองสำหรับไฟล์แต่ละประเภท และไฟล์ต่างประเภทเรียงกัน ได้แก่ เอกสาร Word ตาราง บอร์ด ชุดสไลด์ โน้ต หน้า HTML ไฟล์ PDF และสเปรดชีต"
+  },
+  "oneShots.doc-following": {
+    "source": "f31d549423a7",
+    "text": "Q3 launch plan.docx เปิดอยู่ในตัวแก้ไขเอกสารของ Kition One สำหรับผู้ติดตาม: แถบด้านบนแสดง “กำลังติดตาม Priya Raman” พร้อมปุ่มแก้ไข ความคิดเห็น และแชร์ หน้าเอกสารเป็นแบบดูอย่างเดียว มีสรุป เป้าหมาย ไทม์ไลน์ และความเสี่ยง และมีวลีหนึ่งที่ติดความคิดเห็นไว้"
+  },
+  "oneShots.sheet": {
+    "source": "461a090600e5",
+    "text": "Launch budget.xlsx เปิดอยู่ในตัวแก้ไขชีตของ Kition One ในแท็บของตัวเอง: ริบบอนที่มีหน้าแรก แทรก สูตร และข้อมูล แถบสูตร และตารางค่าใช้จ่ายการตลาดแยกตามผู้รับผิดชอบตั้งแต่กรกฎาคมถึงกันยายน พร้อมยอดรวม"
+  },
+  "oneShots.slide": {
+    "source": "6023d9a39a96",
+    "text": "Customer kickoff.kslide เปิดอยู่ในตัวแก้ไขสไลด์ของ Kition One: ริบบอนที่มีหน้าแรก แทรก ออกแบบ การเปลี่ยนภาพ และภาพเคลื่อนไหว สไลด์ 4 แผ่นในแถบด้านข้าง สไลด์ชื่อเรื่อง Customer kickoff บนพื้นที่ทำงาน และบานหน้าต่างบันทึกย่อด้านล่าง"
+  },
+  "oneShots.board": {
+    "source": "7b7e9e70ccb0",
+    "text": "Sprint planning.kboard เปิดอยู่ในตัวแก้ไขบอร์ดของ Kition One: แถบเครื่องมือวาด คอลัมน์ To do, In progress และ Done ที่มีการ์ดหลากสี แผงสไตล์ และแผนที่ย่อ"
+  },
+  "oneShots.wiki-page": {
+    "source": "f4849805453f",
+    "text": "ฐานความรู้ของ Kition One ชื่อ Team handbook: แผนผังสารบัญที่มี Welcome.md เป็นหน้าแรก ส่วน Onboarding และ Policies และหน้า Welcome ที่เปิดอยู่ในตัวแก้ไขโน้ต พร้อมตารางว่าเรื่องไหนควรถามใคร"
+  },
+  "oneShots.inbox": {
+    "source": "388dfcbd5866",
+    "text": "Inbox ของ Kition One: การกล่าวถึงในความคิดเห็น 4 รายการ จัดกลุ่มตามไฟล์ แต่ละรายการบอกว่าใครกล่าวถึงคุณ เมื่อไร และเขียนอะไร พร้อมตัวเลือกแสดงเฉพาะที่ยังไม่อ่าน ทำเครื่องหมายว่าอ่านทั้งหมดแล้ว และสวิตช์ส่งอีเมลถึงฉันด้วย"
+  },
+  "oneShots.ai-draft": {
+    "source": "4258e21e872c",
+    "text": "ผู้ช่วย AI ใน Release notes 2.4.md บน Kition One: แบนเนอร์แจ้งว่าผู้ช่วยแก้ไขเอกสารไว้ในฉบับร่าง พร้อมปุ่มผสานและทิ้ง แผงด้านข้างแสดงช่องคำขอ คำตอบของผู้ช่วย วิธีเชื่อมต่อเอเจนต์ของคุณเอง และบันทึกการทำงาน"
+  },
+  "oneShots.sharing": {
+    "source": "27d1f5a3dfa6",
+    "text": "สิทธิ์เข้าถึงไฟล์นี้ใน Kition One: ผู้ที่ได้รับสิทธิ์โดยตรงใน Board update draft.docx และบทบาทของแต่ละคน (ดูได้ แก้ไขได้ จัดการได้) สวิตช์สำหรับจำกัดการเข้าถึงไฟล์ และสิทธิ์ที่สืบทอดมาจากระดับบน"
+  },
+  "oneShots.table": {
+    "source": "5f0bff363b75",
+    "text": "Feature requests.ktable เปิดอยู่ในตัวแก้ไขตารางของ Kition One: มุมมองกริด All ข้างมุมมอง By status คำขอฟีเจอร์ 12 รายการพร้อมแท็กสีสำหรับสถานะ ผู้รับผิดชอบ ลำดับความสำคัญ และรุ่นที่จะออก วันครบกำหนด จำนวนคำขอ และบันทึก พร้อมผลรวมจำนวนคำขอที่ด้านล่าง"
+  },
+  "oneShots.admin-members": {
+    "source": "0fa18f180238",
+    "text": "ผู้ดูแลระบบ › สมาชิก ใน Kition One: แบบฟอร์มสร้างบัญชีที่มีชื่อ อีเมล รหัสผ่านชั่วคราว และบทบาท และรายชื่อสมาชิก 6 คน พร้อมบทบาท สถานะการใช้งาน วันที่เข้าร่วม และการดำเนินการเพื่อปิดใช้บัญชี รีเซ็ตรหัสผ่าน ตั้งค่าการลงชื่อเข้าใช้ครั้งเดียว (SSO) หรือมอบหน้าที่ผู้ดูแลระบบ"
+  },
+  "oneShots.admin-audit": {
+    "source": "f86ef46dfdaf",
+    "text": "ผู้ดูแลระบบ › บันทึกการตรวจสอบ ใน Kition One: การส่งออกบันทึกการตรวจสอบเป็น JSONL ตัวกรองตามการดำเนินการ ผู้กระทำ เป้าหมาย และเวลา และรายการล่าสุด ได้แก่ การเรียก AI และการเรียกใช้เครื่องมือ AI โดย Maya Lindqvist บน Release notes 2.4.md แต่ละรายการมีเวลา การดำเนินการ ผู้กระทำ และ ID ของเป้าหมาย"
+  },
+  "oneShots.admin-backups": {
+    "source": "a0ebc68a6572",
+    "text": "การสำรองข้อมูลตามกำหนดเวลาในหน้าผู้ดูแลระบบของ Kition One: สำรองข้อมูลทุกวันเวลา 02:00 UTC เก็บไว้ 14 ชุด พร้อมวันที่ของการสำรองครั้งถัดไป ปุ่มบันทึกกำหนดเวลาและสำรองข้อมูลเดี๋ยวนี้ และส่วนต้นของประวัติการสำรองข้อมูลที่บันทึกไว้ด้านล่าง"
+  },
+  "oneShots.admin-licence": {
+    "source": "7917cf78cba8",
+    "text": "ผู้ดูแลระบบ › ไลเซนส์ ใน Kition One: จำนวนการเชื่อมต่อพร้อมกันที่ใช้อยู่เทียบกับขีดจำกัด ใช้ฟรีได้สูงสุด 10 การเชื่อมต่อโดยไม่ต้องมีไลเซนส์ และแบบฟอร์มเพิ่มไลเซนส์เพื่อใช้มากกว่านั้น"
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "nav.product": {
+    "source": "fb9ef894175c",
+    "text": "Продукты"
+  },
+  "nav.desktopText": {
+    "source": "9b29f4cfc1e6",
+    "text": "Бесплатное приложение, с ИИ или без него"
+  },
+  "nav.inAgent": {
+    "source": "8b70d4370e13",
+    "text": "В вашем агенте"
+  },
+  "nav.inAgentText": {
+    "source": "60563e9addf8",
+    "text": "Для Claude Code, Codex, Cursor и других. Бесплатно"
+  },
+  "nav.oneText": {
+    "source": "18b85bab8e59",
+    "text": "Рабочее пространство команды на вашем сервере. Бесплатно до {free} одновременных подключений"
+  },
+  "nav.sdkText": {
+    "source": "a98e9872a77e",
+    "text": "Для разработчиков: редакторы в вашем продукте. Бесплатно, без ключа"
+  },
+  "nav.showcase": {
+    "source": "9a15dc9c62db",
+    "text": "Showcase"
+  },
+  "nav.showcaseText": {
+    "source": "81093f918156",
+    "text": "Настоящие файлы, созданные в каждом из {kits} kit"
+  },
+  "nav.useCases": {
+    "source": "ff27a991e855",
+    "text": "Сценарии"
+  },
+  "nav.useCasesText": {
+    "source": "ea65851936d0",
+    "text": "Как задача решается от начала до конца, по kit"
+  },
+  "nav.skills": {
+    "source": "66d0f523a379",
+    "text": "Навыки"
+  },
+  "nav.skillsText": {
+    "source": "17a284e1a970",
+    "text": "Шаблоны, которые ваш ИИ выполняет с помощью kit"
+  },
+  "nav.compare": {
+    "source": "e888155d8c7d",
+    "text": "Сравнение"
+  },
+  "nav.compareText": {
+    "source": "79f815b417e2",
+    "text": "Kition рядом с Notion, Obsidian и другими"
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Цены"
+  },
+  "nav.universe": {
+    "source": "7572e44117a8",
+    "text": "Universe"
+  },
+  "nav.docs": {
+    "source": "7af023c43013",
+    "text": "Документация"
+  },
+  "nav.guides": {
+    "source": "ebae211ee75f",
+    "text": "Руководства"
+  },
+  "nav.guidesText": {
+    "source": "6f429c338153",
+    "text": "Как работать в Kition Desktop и его kit"
+  },
+  "nav.devDocs": {
+    "source": "68cfb8137789",
+    "text": "Для разработчиков"
+  },
+  "nav.devDocsText": {
+    "source": "fccf6cb1f066",
+    "text": "Kition SDK, KHP и все команды"
+  },
+  "nav.changelog": {
+    "source": "ead07c84baac",
+    "text": "Список изменений"
+  },
+  "nav.changelogText": {
+    "source": "7199156681a2",
+    "text": "Что изменилось в каждой версии"
+  },
+  "nav.primary": {
+    "source": "efe10c80ec8a",
+    "text": "Основное меню"
+  },
+  "nav.mobile": {
+    "source": "cbaad3cf4a65",
+    "text": "Мобильное меню"
+  },
+  "nav.openMenu": {
+    "source": "b40b3713b43d",
+    "text": "Открыть меню"
+  },
+  "nav.closeMenu": {
+    "source": "6ccd5c785604",
+    "text": "Закрыть меню"
+  },
+  "nav.backToMain": {
+    "source": "373b4f468602",
+    "text": "Kition, назад на kition.ai"
+  },
+  "nav.githubStars": {
+    "source": "d77bc625547a",
+    "text": "Kition на GitHub, звёзд: {stars}"
+  },
+  "one.product": {
+    "source": "fb9ef894175c",
+    "text": "Продукт"
+  },
+  "one.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Безопасность"
+  },
+  "one.selfHosting": {
+    "source": "b817cbd4d6df",
+    "text": "Размещение на своём сервере"
+  },
+  "one.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Цены"
+  },
+  "one.deployFree": {
+    "source": "a008afc0c47e",
+    "text": "Развернуть бесплатно"
+  },
+  "one.earlyAccess": {
+    "source": "321217e9e556",
+    "text": "Ранний доступ"
+  },
+  "doors.desktop": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "doors.one": {
+    "source": "5f2030b9037c",
+    "text": "Kition One для команд"
+  },
+  "doors.developers": {
+    "source": "319ff94cda39",
+    "text": "Kition для разработчиков"
+  },
+  "footer.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "Почему Kition"
+  },
+  "footer.blueprint": {
+    "source": "696f52e5d179",
+    "text": "Устройство"
+  },
+  "language.label": {
+    "source": "a4fe65264ef7",
+    "text": "Язык"
+  },
+  "language.current": {
+    "source": "c09c83fed7aa",
+    "text": "Язык: {language}"
+  },
+  "language.offer": {
+    "source": "d069fa1270a3",
+    "text": "Эта страница доступна и на английском."
+  },
+  "language.offerLink": {
+    "source": "340d82826f0d",
+    "text": "Открыть на английском"
+  },
+  "language.dismiss": {
+    "source": "7d9eb7acb13e",
+    "text": "Закрыть"
+  },
+  "cookies.title": {
+    "source": "a57cb2590dbc",
+    "text": "Cookie и аналитика"
+  },
+  "cookies.text": {
+    "source": "98f335baf5d8",
+    "text": "Мы хотели бы использовать Google Analytics и cookie посетителя Kition, чтобы понимать, как используется сайт. Они загружаются, только если вы согласитесь. При отказе остаётся лишь хранилище, необходимое для работы сайта."
+  },
+  "cookies.textCompact": {
+    "source": "97e9cfe5de71",
+    "text": "Можно ли нам использовать Google Analytics и cookie посетителя Kition, чтобы видеть, как используется сайт? Они загружаются, только если вы согласитесь."
+  },
+  "cookies.privacy": {
+    "source": "ba445cff3898",
+    "text": "Политика конфиденциальности"
+  },
+  "cookies.accept": {
+    "source": "b9dae63cc251",
+    "text": "Разрешить аналитику"
+  },
+  "cookies.decline": {
+    "source": "a2d285b35287",
+    "text": "Отказаться"
+  },
+  "download.free": {
+    "source": "1f5dc651678a",
+    "text": "Скачать бесплатно"
+  },
+  "download.headerButton": {
+    "source": "1f5dc651678a",
+    "text": "Скачать бесплатно"
+  },
+  "download.getDesktop": {
+    "source": "b0b7f470a74b",
+    "text": "Скачать Kition Desktop"
+  },
+  "download.forOs": {
+    "source": "1f24f33ab2cb",
+    "text": "Скачать для {os}"
+  },
+  "download.yourPlatform": {
+    "source": "627a9e7130cd",
+    "text": "вашей платформы"
+  },
+  "download.allDownloads": {
+    "source": "c32efbf1f24a",
+    "text": "Все загрузки"
+  },
+  "download.buildFromSource": {
+    "source": "2f6a2e837148",
+    "text": "Собрать из исходного кода"
+  },
+  "download.firstRelease": {
+    "source": "8d29ba13877c",
+    "text": "Первый выпуск: {month}"
+  },
+  "download.noAccount": {
+    "source": "0d59f7d9458c",
+    "text": "без аккаунта"
+  },
+  "download.meta": {
+    "source": "c945a6a46329",
+    "text": "Бесплатно · macOS, Windows и Linux · {note}"
+  },
+  "download.platforms": {
+    "source": "65aae3f13428",
+    "text": "Бесплатно · macOS, Windows и Linux"
+  },
+  "download.alsoFor": {
+    "source": "3bf23d72cfe3",
+    "text": "Также для <os/> →"
+  },
+  "download.orOther": {
+    "source": "ccfbb4eba190",
+    "text": "или <os/>"
+  },
+  "download.downloadForOther": {
+    "source": "1f24f33ab2cb",
+    "text": "Скачать для {os}"
+  },
+  "download.viewOnGithub": {
+    "source": "20672423d716",
+    "text": "Открыть на GitHub"
+  },
+  "closing.title": {
+    "source": "5c54e7b034ad",
+    "text": "Мы готовы. <em>Дело за вами.</em>"
+  },
+  "closing.yourselfEyebrow": {
+    "source": "18ccb2637f4c",
+    "text": "Работайте сами"
+  },
+  "closing.yourselfText": {
+    "source": "0889449073eb",
+    "text": "Шестнадцать kit и ИИ-агент в одном бесплатном приложении для macOS, Windows и Linux."
+  },
+  "closing.agentEyebrow": {
+    "source": "8b70d4370e13",
+    "text": "В вашем агенте"
+  },
+  "closing.agentTitle": {
+    "source": "e1676a285eca",
+    "text": "Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "closing.agentText": {
+    "source": "36194161e8ea",
+    "text": "Две команды дают kit агенту, которым вы уже пользуетесь: он открывает, редактирует и проверяет файлы docx, xlsx, pptx, PDF и PSD и оставляет черновики, которые вы объединяете."
+  },
+  "closing.agentCta": {
+    "source": "d9b036b2566e",
+    "text": "Подключить агента"
+  },
+  "closing.productEyebrow": {
+    "source": "7f8ea31cff89",
+    "text": "В вашем продукте"
+  },
+  "closing.productTitle": {
+    "source": "8c92ed87ac71",
+    "text": "Kition SDK"
+  },
+  "closing.productText": {
+    "source": "e17845eba6a9",
+    "text": "Встройте редакторы в своё приложение, обрабатывайте те же файлы скриптами на сервере или создайте агента на инструментах kit. Открытый исходный код, бесплатно, без ключа."
+  },
+  "closing.seeFirst": {
+    "source": "64c1720f062a",
+    "text": "Сначала посмотрите, что делают kit: <a1>Showcase</a1>"
+  },
+  "pricingFor.label": {
+    "source": "c0e537f4a15b",
+    "text": "Цены для"
+  },
+  "pricingFor.personal": {
+    "source": "845f9286400f",
+    "text": "Личное"
+  },
+  "pricingFor.teams": {
+    "source": "eb3273125d14",
+    "text": "Команды · Kition One"
+  },
+  "pricingFor.developers": {
+    "source": "fc799da2088d",
+    "text": "Разработчики"
+  }
+}

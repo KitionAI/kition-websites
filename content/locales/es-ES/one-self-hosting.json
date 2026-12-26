@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "Kition One autoalojado — requisitos, instalación y operación"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "Ejecuta Kition One en tus propios servidores Linux: requisitos, instalación con Docker Compose o con el script de instalación, la arquitectura, las copias de seguridad y el dimensionamiento para 20, 50 y 200 personas."
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "Ejecuta Kition One en tus propios servidores Linux: requisitos, instalación con Docker Compose, la arquitectura, las copias de seguridad y el dimensionamiento para 20, 50 y 200 personas."
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "Autoalojamiento"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One · Autoalojamiento"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "Ejecútalo en tus propios servidores"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "Para la mayoría de los equipos basta un servidor Linux con Docker; MySQL funciona junto a One en el mismo archivo Compose."
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "Requisitos"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "Lo mínimo para un equipo de hasta 20 personas. One funciona en contenedores; no necesitas Node, Rust ni ningún SDK en el servidor."
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "Requisitos del servidor"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 o ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "Servidor"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "Linux con Docker y Docker Compose 2.29 o posterior; nada más que instalar"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "4 núcleos o más, {arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "Memoria"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "8 GB o más"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "Disco"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "50 GB para el sistema, más espacio para tus archivos y copias de seguridad"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "Base de datos"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0: la ejecuta el archivo Compose, o usa la tuya con TLS verificado"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "Almacenamiento de archivos"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "El disco del servidor o un bucket compatible con S3 (AWS S3, MinIO, Ceph, Cloudflare R2)"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "Red"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "Dos nombres de host (la app y sus editores de kits) detrás de tu proxy HTTPS, con certificados que gestionas tú"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "Instalación"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "Apunta dos nombres de host al servidor"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "Uno para la app y otro para los editores de kits, que se ejecutan en su propio origen."
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "Ejecuta la instalación"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "Con Docker Compose o con el script de instalación, que escribe por ti los ajustes y los secretos."
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "Con Docker Compose."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "Abre <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "Crea la organización y el primer propietario, y después invita a tu equipo."
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "Las imágenes de contenedor y el script de instalación todavía no están publicados; salen con el lanzamiento."
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "Las imágenes de contenedor todavía no están publicadas; salen con el lanzamiento."
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "Script de instalación"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "Arquitectura"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "Todo funciona dentro de tu red. Los editores de kits se cargan desde su propio nombre de host, así que el editor de un archivo está aislado del resto de la app."
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "Arquitectura: los navegadores llegan a la app de One y al origen de los paquetes de kits por HTTPS. En tu servidor, la app de One gestiona las cuentas, los espacios, los permisos y la edición en directo. Los datos están en MySQL y en disco o en almacenamiento de objetos. Las llamadas a la IA van solo a un endpoint de modelo que eliges tú."
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "Personas"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "Tu servidor"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "Tus datos"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "Navegador"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "cualquier navegador moderno"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "Tu proveedor de identidad"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC o SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "App de One"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "cuentas · espacios · auditoría · edición en directo"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "Origen de los paquetes de kits"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "editores, origen separado"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "metadatos · auditoría"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "Disco o almacenamiento de objetos"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "contenido de los archivos · versiones"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "Endpoint de modelo"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "opcional · a tu elección"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "Operación"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "Copias de seguridad"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "Fija en Admin la hora diaria y cuántas copias conservar. One hace sus propias copias y guarda un historial de cada ejecución; saca las copias del servidor con tus propias herramientas."
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "Actualizar y volver atrás"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "El script de instalación hace una copia de seguridad y luego pasa a la imagen nueva. Si no está en buen estado en diez minutos, se restauran la versión anterior y la copia previa a la actualización."
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "Comprobaciones de estado"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "Apunta tu monitorización al endpoint de estado o consúltalo en la página Operations."
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "Paquete de soporte"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "Con un clic se descarga un archivo de diagnóstico con las versiones y observaciones de estado, sin el contenido de los archivos. Tu administrador decide si lo envía."
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "Copias de seguridad programadas en Admin: la hora diaria en UTC, cuántas copias conservar y Back up now; debajo sigue el historial registrado."
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "Dimensionamiento"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "Puntos de partida según el tamaño del equipo"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "Equipo"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "Memoria"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "Disco"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "Base de datos"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} personas"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "MySQL en el mismo host"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "En el mismo host o un MySQL aparte"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "Un MySQL aparte, con sus propias copias de seguridad"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "El disco depende sobre todo de tus archivos: los archivos de diseño, vídeo y CAD son grandes, y las versiones y las copias de seguridad se suman. Vigila las cuotas de espacio en la consola de administración y amplía el almacenamiento antes de que se llene."
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "Planifica la instalación con nosotros"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "Cuéntanos cómo es tu entorno y te ayudaremos a planificar la instalación."
+  }
+}

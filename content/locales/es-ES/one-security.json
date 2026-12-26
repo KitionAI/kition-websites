@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "Seguridad de Kition One — tus archivos, en tus servidores"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Cómo protege Kition One tus datos: autoalojado, sin telemetría, permisos heredados, registro de auditoría, copias de seguridad programadas, inicio de sesión con OIDC y SAML, una licencia sin conexión y lo que todavía no tenemos."
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Cómo protege Kition One tus datos: autoalojado, sin telemetría, permisos heredados, registro de auditoría, copias de seguridad programadas, inicio de sesión con OIDC y SAML, y lo que todavía no tenemos."
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "Seguridad"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One · Seguridad"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "Tus archivos, en tus servidores"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "Mira dónde guarda Kition One los archivos y cómo controlas el acceso. Revisa los registros, las copias de seguridad y los servicios que conectas."
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "Propiedad de los datos"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "Dónde están los datos"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "Los archivos, las cuentas y los registros están en tu base de datos MySQL y en tus discos."
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "Qué sale del servidor"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "Nada, por defecto."
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "Las peticiones de IA pueden incluir contenido de los archivos y se envían al endpoint de modelo que configures."
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "Quién puede leerlos"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "Modelo de permisos"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "El acceso se concede en un espacio y baja a todas sus carpetas y archivos. Restringe una carpeta para sacarla de esa herencia, o da acceso a una persona durante un tiempo limitado."
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "Diagrama de permisos: una organización contiene espacios; un espacio da acceso a su equipo; las carpetas y los archivos lo heredan, salvo que una carpeta esté restringida o un permiso caduque."
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "organización · los administradores gestionan personas, no contenido"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "Espacio Producto"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "Equipo de producto · puede editar"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "Planificación"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "hereda del espacio"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "hereda · y además Jonas puede verlo"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "Contratación"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "restringida · solo responsables"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "Brief de la agencia"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "Agencia · puede verlo hasta el 30 nov"
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "Concedido en el espacio, heredado hacia abajo"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "Carpeta restringida"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "Permiso con caducidad"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "Los controles, uno a uno"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "Identidad"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "Las personas inician sesión con tu proveedor de identidad mediante OIDC o SAML 2.0, o con un correo electrónico y una contraseña que puedes proteger con MFA."
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "Auditoría"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "Cada acción relevante para la seguridad se escribe en el registro de auditoría, que una función de auditor independiente puede leer y exportar."
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "Copia de seguridad y restauración"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "Las copias de seguridad se hacen cada día a la hora que fija un administrador, y cualquiera de ellas se puede restaurar. Se quedan en tu servidor hasta que las copies a otro sitio."
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "Cifrado"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "Los navegadores llegan a One por HTTPS, a través de tu propio proxy y tus certificados. A un MySQL en otra máquina se llega con TLS verificado. El almacenamiento está cifrado igual que ya lo están tus servidores."
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "Licencia"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "La licencia es un archivo firmado. One la comprueba sin conexión y nunca necesita conectarse a Kition para seguir funcionando."
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "Integraciones"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "Los administradores activan los webhooks y las claves de API en Admin. Una clave actúa con el acceso propio de la persona a la que pertenece, así que un script nunca ve más que ella; los detalles de los webhooks nunca llevan texto de documentos ni de comentarios."
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "Telemetría"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "One no informa a nadie del uso, los errores ni el contenido. Los paquetes de soporte los descarga tu administrador y solo se envían si así lo decide."
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members: crea una cuenta con una contraseña temporal, y la lista de miembros con sus roles y acciones por persona."
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log: filtros, una exportación a JSONL y los registros más recientes con su autor y el elemento afectado."
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "Informa de una vulnerabilidad"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "Escribe a <email/>, el contacto de nuestro <a1>security.txt</a1>, en inglés o en chino. Incluye la versión, los pasos para reproducirla y cómo podemos contactarte."
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "Lo que todavía no tenemos"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "Dicho claramente"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}: todavía no disponible."
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "Como One funciona en tu infraestructura, muchos de los controles por los que pregunta un auditor (red, discos, acceso físico) son tuyos. Rellenaremos con gusto tu cuestionario de seguridad."
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "Somete One a tu revisión"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "Reserva una llamada con quienes lo desarrollan o pide el cuestionario de seguridad."
+  }
+}

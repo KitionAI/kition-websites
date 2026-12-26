@@ -1,0 +1,62 @@
+{
+  "D6": {
+    "source": "7246958e32e9",
+    "text": "Le mode sans interface est gratuit, sans clé."
+  },
+  "D40": {
+    "source": "0cc5b0e3b5e0",
+    "text": "Apache-2.0 : le Kition SDK et les 16 kits sont open source, sur GitHub."
+  },
+  "D60": {
+    "source": "42a452aea30c",
+    "text": "Demandez à votre agent de modifier une cellule, de déplacer un calque ou de raccourcir un clip, puis vérifiez le résultat."
+  },
+  "D64": {
+    "source": "be9edb409d45",
+    "text": "Chaque kit a un exécutable natif qui ouvre, modifie, rend et enregistre ses fichiers."
+  },
+  "D65": {
+    "source": "b4cf514edbf2",
+    "text": "Lancez-le depuis un script, sur votre machine ou sur vos serveurs."
+  },
+  "D66": {
+    "source": "e07ed0241ec8",
+    "text": "Votre agent utilise le même moteur que celui avec lequel une personne édite, et peut lui demander un aperçu du rendu."
+  },
+  "D68": {
+    "source": "c83ce36bad1f",
+    "text": "Les kits partagent les noms de commandes des actions courantes : dans chaque kit, edit.undo annule une modification et file.inspect lit la structure du fichier."
+  },
+  "D69": {
+    "source": "f56d0f32933a",
+    "text": "Chaque commande qu’un agent peut appeler a une page de référence publique, avec ses paramètres."
+  },
+  "D70": {
+    "source": "c0642daed27d",
+    "text": "Chaque exemple comprend les étapes qui ont servi à le construire et le fichier enregistré par le kit. Certains exemples peuvent aussi être rejoués."
+  },
+  "D83": {
+    "source": "041ac06627c5",
+    "text": "Une skill d’édition pour chacun des {kits} kits, dans les plugins Claude Code et DeepSeek Harness."
+  },
+  "D86": {
+    "source": "7f745e69a56b",
+    "text": "Les mêmes quelques outils dans chaque kit : lire le document, trouver une commande, l’exécuter, vérifier le résultat."
+  },
+  "D87": {
+    "source": "f6f7875d4a12",
+    "text": "Votre agent lit le document lui-même, pas une capture d’écran : son texte, ses cellules, ses formes et ses calques, chacun avec un identifiant utilisable dans l’appel suivant."
+  },
+  "D88": {
+    "source": "5f7d8b10ec86",
+    "text": "Chaque appel est vérifié avant de s’exécuter. Un appel erroné ne change rien, et la réponse indique quoi écrire à la place."
+  },
+  "D89": {
+    "source": "7f3da2e58436",
+    "text": "Quand une étape d’une exécution échoue, les étapes précédentes sont annulées : il ne reste pas de modification à moitié faite. La réponse nomme les étapes qui n’ont pas pu l’être."
+  },
+  "D90": {
+    "source": "c4866c8e3e4a",
+    "text": "Le moteur du kit recalcule, met en page et effectue le rendu du résultat. Il signale ensuite ce qui ne va pas, comme un texte qui déborde de son cadre, et où."
+  }
+}

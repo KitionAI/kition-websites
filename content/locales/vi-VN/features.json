@@ -1,0 +1,134 @@
+{
+  "seo.title": {
+    "source": "dae44f920632",
+    "text": "Tính năng — 16 kit chuyên nghiệp và một AI agent, trong một ứng dụng miễn phí"
+  },
+  "seo.description": {
+    "source": "4e997e106611",
+    "text": "Mười sáu kit cho tài liệu, bảng tính, trang chiếu, PDF, hình ảnh, đồ họa vector, dàn trang, thiết kế giao diện, video, chuyển động, CAD và 3D, cùng một agent chỉnh sửa chúng bằng lệnh thật. Miễn phí cho macOS, Windows và Linux. Kition Desktop {version}."
+  },
+  "eyebrow": {
+    "source": "9859710b0de9",
+    "text": "Tính năng · Kition Desktop {version}"
+  },
+  "title": {
+    "source": "816ce48739c4",
+    "text": "Mười sáu kit. Một agent."
+  },
+  "lede": {
+    "source": "8543d981e3fb",
+    "text": "Mỗi kit là một trình soạn thảo chuyên nghiệp cho một loại tệp. Bạn và agent làm việc trên cùng một tệp, bằng cùng một bộ lệnh."
+  },
+  "kitsTitle": {
+    "source": "de2f8ef67b84",
+    "text": "Các kit"
+  },
+  "showcase": {
+    "source": "b7545a065f87",
+    "text": "Xem mỗi kit tạo ra gì trong Showcase"
+  },
+  "agentTitle": {
+    "source": "750a4ad2a8e3",
+    "text": "Agent"
+  },
+  "agentPoints.0.title": {
+    "source": "dcb2de7368ca",
+    "text": "Chỉnh sửa đúng chỗ"
+  },
+  "agentPoints.0.body": {
+    "source": "d4648b42223b",
+    "text": "Yêu cầu agent sửa một công thức, chỉnh tiêu đề trang chiếu hay di chuyển một layer. Nó tìm đúng đối tượng và chỉnh sửa bằng chính engine của kit."
+  },
+  "agentPoints.1.title": {
+    "source": "77bb8510bc11",
+    "text": "Tự kiểm tra kết quả"
+  },
+  "agentPoints.1.body": {
+    "source": "d46cb90a8b1c",
+    "text": "Agent có thể yêu cầu kit kiểm tra tệp đã chỉnh sửa và dùng kết quả để sửa lỗi."
+  },
+  "agentPoints.2.title": {
+    "source": "f3153b440c85",
+    "text": "Chỉnh sửa trực tiếp, hoặc bản nháp trước"
+  },
+  "agentPoints.2.body": {
+    "source": "1e6886a2ccdd",
+    "text": "Mặc định, agent chỉnh sửa tài liệu đang mở và bạn có thể hoàn tác chỉnh sửa của nó. Chọn “Draft first” (bản nháp trước) để so sánh, rồi hợp nhất hoặc hủy bỏ."
+  },
+  "agentPoints.3.title": {
+    "source": "288d36fe6e99",
+    "text": "Danh sách những gì đã thay đổi"
+  },
+  "agentPoints.3.body": {
+    "source": "176fc280bf9a",
+    "text": "Mỗi lượt kết thúc bằng các tài liệu đã thay đổi. Đi tới một thay đổi, so sánh trước và sau, hoặc hoàn tác cả lượt."
+  },
+  "agentPoints.4.title": {
+    "source": "65dbdc6a480a",
+    "text": "Mô hình của bạn hoặc của chúng tôi"
+  },
+  "agentPoints.4.body": {
+    "source": "714dbab2c52b",
+    "text": "Dùng credit Kition Cloud hoặc kết nối nhà cung cấp của riêng bạn. Nhà cung cấp có thể tính phí theo mức sử dụng."
+  },
+  "agentPoints.5.title": {
+    "source": "3e14b1a10bb3",
+    "text": "Agent trên máy tính của bạn"
+  },
+  "agentPoints.5.body": {
+    "source": "2200e3e6eeef",
+    "text": "Dùng Codex, Claude Code, Gemini hoặc Grok trong ứng dụng thay cho agent của Kition. Mỗi agent giữ cách đăng nhập và mô hình riêng."
+  },
+  "filesTitle": {
+    "source": "a2b8baaa846d",
+    "text": "Tệp của bạn"
+  },
+  "filesPoints.0.title": {
+    "source": "a9e66c967abf",
+    "text": "Trong thư mục của bạn"
+  },
+  "filesPoints.0.body": {
+    "source": "6059ef422467",
+    "text": "Tệp nằm trong thư mục bạn chọn, ở đúng định dạng của chúng. Bạn có thể chỉnh sửa mà không cần tài khoản."
+  },
+  "filesPoints.1.title": {
+    "source": "a6df11e706c5",
+    "text": "Lịch sử phiên bản"
+  },
+  "filesPoints.1.body": {
+    "source": "9eea196989cf",
+    "text": "Kition giữ lại một phiên bản khi bạn lưu và sau khi agent chỉnh sửa. So sánh với tài liệu hiện tại, hoặc khôi phục lại."
+  },
+  "filesPoints.2.title": {
+    "source": "355f79f29d7d",
+    "text": "Bình luận"
+  },
+  "filesPoints.2.body": {
+    "source": "1dda15f53747",
+    "text": "Bình luận trên tài liệu, trả lời và đánh dấu đã giải quyết. Trong hầu hết các kit, agent của bạn có thể đọc và trả lời bình luận."
+  },
+  "elsewhereTitle": {
+    "source": "e37f34cb5a72",
+    "text": "Có cả trong agent của bạn"
+  },
+  "elsewhereAgent": {
+    "source": "90c851bfa54c",
+    "text": "Các kit này cũng hoạt động trong Claude Code, Codex, Cursor và DeepSeek Harness: cài lệnh <code>kition</code> một lần và thêm vào agent của bạn. Không cần chạy ứng dụng Kition nào."
+  },
+  "elsewhereAgentCta": {
+    "source": "d9b036b2566e",
+    "text": "Thiết lập agent của bạn"
+  },
+  "elsewhereSdk": {
+    "source": "2d97e33a79bf",
+    "text": "Đang xây dựng sản phẩm? Nhúng các trình soạn thảo, xử lý cùng các tệp đó bằng script trên máy chủ, hoặc xây dựng một agent dựa trên công cụ của kit với Kition SDK mã nguồn mở."
+  },
+  "moreTitle": {
+    "source": "dac837e8a1c5",
+    "text": "Trong ứng dụng"
+  },
+  "guides": {
+    "source": "7183ba736668",
+    "text": "Hướng dẫn cho mọi kit và mọi thiết lập"
+  }
+}

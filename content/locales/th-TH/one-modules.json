@@ -1,0 +1,202 @@
+{
+  "groups.app": {
+    "source": "89dd748442c1",
+    "text": "แอป"
+  },
+  "groups.kind": {
+    "source": "49038244dfcf",
+    "text": "ประเภทไฟล์"
+  },
+  "kinds.note": {
+    "source": "d8da2c49df39",
+    "text": "Note"
+  },
+  "kinds.doc": {
+    "source": "49f4e57c2625",
+    "text": "Doc"
+  },
+  "kinds.sheet": {
+    "source": "54bf0ebbfb3e",
+    "text": "Sheet"
+  },
+  "kinds.slide": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "kinds.pdf": {
+    "source": "1d393b0081b6",
+    "text": "PDF"
+  },
+  "kinds.table": {
+    "source": "16d1c9050a0b",
+    "text": "Table"
+  },
+  "kinds.board": {
+    "source": "4816cbfd74aa",
+    "text": "Board"
+  },
+  "kinds.photo": {
+    "source": "d84eebada93e",
+    "text": "Photo"
+  },
+  "kinds.vector": {
+    "source": "a56ad3f24408",
+    "text": "Vector"
+  },
+  "kinds.layout": {
+    "source": "a511909161e1",
+    "text": "Layout"
+  },
+  "kinds.film": {
+    "source": "113af97940c3",
+    "text": "Film"
+  },
+  "kinds.motion": {
+    "source": "8ca344247c18",
+    "text": "Motion"
+  },
+  "kinds.cad": {
+    "source": "b2c48022f83b",
+    "text": "CAD"
+  },
+  "kinds.html": {
+    "source": "07239dbd2a1a",
+    "text": "HTML"
+  },
+  "kinds.design": {
+    "source": "0072e6b93494",
+    "text": "Design"
+  },
+  "kinds.scene": {
+    "source": "477e5af2fd7e",
+    "text": "Scene"
+  },
+  "modules.docs.name": {
+    "source": "7af023c43013",
+    "text": "Docs"
+  },
+  "modules.docs.line": {
+    "source": "1fc3c6f75ccc",
+    "text": "ทุกไฟล์ ในโฟลเดอร์ที่ทีมแชร์ร่วมกัน"
+  },
+  "modules.docs.lede": {
+    "source": "ec98042fd7e1",
+    "text": "Docs คือที่เก็บไฟล์ของทีม: พื้นที่ส่วนตัวและพื้นที่ทีม โฟลเดอร์ สิทธิ์ และลิงก์แชร์ ไฟล์ Word, Excel และ PowerPoint, PDF, โน้ต ไฟล์งานออกแบบ วิดีโอ และ CAD อยู่เคียงข้างกัน และแต่ละไฟล์เปิดในเอดิเตอร์ของตัวเอง ในแท็บเบราว์เซอร์ใหม่"
+  },
+  "modules.docs.caption": {
+    "source": "3bdfcc2bb1b0",
+    "text": "พื้นที่ Product ใน Docs: โฟลเดอร์พร้อมสิทธิ์และลิงก์อัปโหลด ตัวกรองสำหรับไฟล์แต่ละประเภท และไฟล์ต่าง ๆ"
+  },
+  "modules.wiki.name": {
+    "source": "63ec69fde300",
+    "text": "Wiki"
+  },
+  "modules.wiki.line": {
+    "source": "e50f91f39c11",
+    "text": "ความรู้ของทีมในโครงสร้างต้นไม้"
+  },
+  "modules.wiki.lede": {
+    "source": "46fff65e96be",
+    "text": "ฐานความรู้สำหรับคู่มือ ขั้นตอนการปฏิบัติงาน และการตัดสินใจ: หน้าแรกที่เรียงหน้าปก โครงสร้างต้นไม้ของหมวดและหน้า เทมเพลตสำหรับหน้าที่คุณเขียนซ้ำแล้วซ้ำอีก และคำตอบจากหน้าของคุณพร้อมอ้างอิงแหล่งที่มาทุกแหล่ง"
+  },
+  "modules.wiki.caption": {
+    "source": "c1e8a861bf26",
+    "text": "ฐานความรู้ Team handbook: โครงสร้างต้นไม้ของหน้า โดยมี Welcome.md เป็นหน้าแรก เปิดอยู่ในเอดิเตอร์ note"
+  },
+  "modules.inbox.name": {
+    "source": "94835ea2fcf7",
+    "text": "Inbox"
+  },
+  "modules.inbox.line": {
+    "source": "816aae5cd0e2",
+    "text": "ความคิดเห็นบนงาน และกล่องข้อความสำหรับสิ่งที่รอคุณอยู่"
+  },
+  "modules.inbox.lede": {
+    "source": "47e65f0f1a8d",
+    "text": "แสดงความคิดเห็นบนส่วนที่เลือกในโน้ต เอกสาร ชีต หรือสไลด์ หรือบนทั้งไฟล์ กล่าวถึงเพื่อนร่วมทีมด้วย @ แล้วข้อความจะไปถึงกล่องข้อความของเขา และถึงอีเมลของเขาผ่านเมลเซิร์ฟเวอร์ของคุณเอง"
+  },
+  "modules.inbox.caption": {
+    "source": "38295bed562e",
+    "text": "กล่องข้อความ: การกล่าวถึงในความคิดเห็น จัดกลุ่มตามไฟล์ที่อยู่ พร้อมตัวเลือกให้รับทางอีเมลด้วย"
+  },
+  "modules.ai.name": {
+    "source": "11fb682be0a0",
+    "text": "AI"
+  },
+  "modules.ai.line": {
+    "source": "f7540ab42043",
+    "text": "เอเจนต์ที่ทำงานในไฟล์ของคุณ"
+  },
+  "modules.ai.lede": {
+    "source": "fcf26f19bb80",
+    "text": "ใช้โมเดลของคุณเอง: ผู้ให้บริการแบบโฮสต์ด้วยคีย์ของคุณ หรือเอนด์พอยต์ภายในเครือข่ายของคุณ เอเจนต์ทำงานกับไฟล์ที่ผู้ใช้เปิดอยู่ ด้วยสิทธิ์ของผู้ใช้คนนั้น และเขียนลงในฉบับร่างที่คนเป็นผู้เปรียบเทียบและผสานรวม"
+  },
+  "modules.ai.caption": {
+    "source": "e1200863197b",
+    "text": "ผู้ช่วย AI แก้ไข Release notes 2.4.md ในฉบับร่าง แล้วคนเป็นผู้ผสานรวมหรือทิ้งไป"
+  },
+  "modules.sheets.name": {
+    "source": "10e78b267d72",
+    "text": "Sheets"
+  },
+  "modules.sheets.line": {
+    "source": "dc1c7dfa2886",
+    "text": "สเปรดชีตที่ยังคงเป็น .xlsx"
+  },
+  "modules.sheets.lede": {
+    "source": "19f1538e0cb9",
+    "text": "งบประมาณ ตารางติดตามงาน และโมเดลทางการเงินเปิดเป็นไฟล์ Excel ตามที่เป็นอยู่: สูตร การจัดรูปแบบ และแผนภูมิครบถ้วน สร้างใหม่ด้วย New ใน Docs หรืออัปโหลดเวิร์กบุ๊ก ไฟล์จะเปิดในแท็บเบราว์เซอร์ของตัวเอง ซึ่งทีมของคุณทำงานร่วมกันได้"
+  },
+  "modules.sheets.caption": {
+    "source": "cc07269829f0",
+    "text": "Launch budget.xlsx เปิดอยู่ในเอดิเตอร์ sheet: ค่าใช้จ่ายการตลาดแยกตามผู้รับผิดชอบ ตั้งแต่กรกฎาคมถึงกันยายน พร้อมยอดรวม"
+  },
+  "modules.slides.name": {
+    "source": "a0ffe3818444",
+    "text": "Slides"
+  },
+  "modules.slides.line": {
+    "source": "9e8227c750c3",
+    "text": "งานนำเสนอ PowerPoint ในเบราว์เซอร์"
+  },
+  "modules.slides.lede": {
+    "source": "418ce2833088",
+    "text": "เปิดงานนำเสนอ PowerPoint ในเบราว์เซอร์และทำงานร่วมกับทีม หลายคนอยู่ในงานนำเสนอเดียวกันได้พร้อมกัน สร้างใหม่ด้วย New ใน Docs หรืออัปโหลด .pptx ไฟล์จะเปิดในแท็บเบราว์เซอร์ของตัวเอง"
+  },
+  "modules.slides.caption": {
+    "source": "005f7d6eb29b",
+    "text": "Customer kickoff.kslide เปิดอยู่ในเอดิเตอร์ slide: สไลด์ทั้งสี่ในแถบด้านข้าง สไลด์ชื่อเรื่องบนแคนวาส และแผงโน้ตด้านล่าง"
+  },
+  "modules.bases.name": {
+    "source": "363bc61a6dd3",
+    "text": "Bases"
+  },
+  "modules.bases.line": {
+    "source": "64ad81bd0219",
+    "text": "ตารางที่มีชนิดข้อมูลและมุมมอง"
+  },
+  "modules.bases.lede": {
+    "source": "46b822193516",
+    "text": "ติดตามดีล เนื้อหา และคำขอในไฟล์ตารางที่รู้ว่าอะไรคือวันที่ คน หรือขั้นตอน และดูระเบียนชุดเดียวกันเป็นกริด กระดานคัมบัง แกลเลอรี หรือปฏิทิน สร้างใหม่ด้วย New ใน Docs ไฟล์จะเปิดในแท็บเบราว์เซอร์ของตัวเอง"
+  },
+  "modules.bases.caption": {
+    "source": "c73ef3b1c777",
+    "text": "Feature requests.ktable เปิดอยู่ในเอดิเตอร์ table: คำขอสิบสองรายการในกริด พร้อมสถานะ ผู้รับผิดชอบ ลำดับความสำคัญ รีลีส วันครบกำหนด และหมายเหตุ และสลับไปมุมมองกระดาน By status ได้ในคลิกเดียว"
+  },
+  "modules.whiteboards.name": {
+    "source": "a3835ac2814f",
+    "text": "Whiteboards"
+  },
+  "modules.whiteboards.line": {
+    "source": "8d44f8deba77",
+    "text": "แคนวาสไร้ขอบเขตที่ลิงก์กับไฟล์ของคุณ"
+  },
+  "modules.whiteboards.lede": {
+    "source": "d47b3f503c71",
+    "text": "วางแผน ทำ retro และวาดระบบบนกระดานที่อยู่ในโฟลเดอร์เดียวกับเอกสารที่เกี่ยวข้อง พร้อมการ์ดที่เปิดเอกสารเหล่านั้นได้ สร้างใหม่ด้วย New ใน Docs ไฟล์จะเปิดในแท็บเบราว์เซอร์ของตัวเอง"
+  },
+  "modules.whiteboards.caption": {
+    "source": "59597721b270",
+    "text": "Sprint planning.kboard เปิดอยู่ในเอดิเตอร์ board: คอลัมน์ของการ์ด เครื่องมือวาด และมินิแมป"
+  }
+}

@@ -1,0 +1,18 @@
+---
+/** The page for an address the showcase does not have, with the way back to every sample. */
+import KitRow from '../KitRow.astro'
+import type { Showcase } from '../../../lib/showcase/showcase'
+import { fmt } from '../../../lib/showcase/text.mjs'
+
+interface Props {
+  data: Showcase
+}
+const { data } = Astro.props
+---
+<div class="wrap">
+<div class="empty nf"><p class="label">404 &middot; not found</p>
+<h1 class="d">Nothing <span class="em">here.</span></h1>
+<p>This page is not in the showcase. The sample may have moved; every sample is listed on the showcase's front page, by kit.</p>
+<div class="try"><a class="btn btn-primary btn-sm" href={data.u.home}>All {fmt(data.totals.samples)} samples <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost btn-sm" href="https://kition.ai/">kition.ai</a></div></div>
+</div>
+<KitRow data={data} allCurrent={false} />

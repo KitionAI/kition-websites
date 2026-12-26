@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "Kition One 安全 — 把文件存放在你的服务器上"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Kition One 如何保护你的数据：自托管、无遥测、权限继承、审计日志、定时备份、OIDC 和 SAML 登录、离线许可证，以及我们尚未具备的能力。"
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Kition One 如何保护你的数据：自托管、无遥测、权限继承、审计日志、定时备份、OIDC 和 SAML 登录，以及我们尚未具备的能力。"
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "安全"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One · 安全"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "把文件存放在你的服务器上"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "了解 Kition One 把文件存放在哪里，以及你如何控制访问。审查日志、备份和你所连接的服务。"
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "数据归属"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "数据存放在哪里"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "文件、账号和日志存放在你的 MySQL 数据库和你的磁盘上。"
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "哪些数据会离开服务器"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "默认情况下，没有任何数据。"
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "AI 请求可能包含文件内容，并发送到你配置的模型端点。"
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "谁能读取"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "权限模型"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "访问权限在空间上授予，并向下传递到其中的每个文件夹和文件。把某个文件夹设为受限，即可将其排除在传递之外；也可以为某个人授予限时访问权限。"
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "权限示意图：一个组织拥有多个空间；空间向其团队授予访问权限；文件夹和文件继承该权限，除非文件夹被设为受限或授权已过期。"
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "组织 · 管理员管理人员，不管理内容"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "产品空间"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "产品团队 · 可编辑"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "规划"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "继承自空间"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "继承 · 另加 Jonas 可查看"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "招聘"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "受限 · 仅限经理"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "代理商简报"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "代理商 · 可查看至 11 月 30 日"
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "在空间上授予，向下继承"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "受限文件夹"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "有期限的授权"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "安全控制逐项说明"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "身份"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "用户通过 OIDC 或 SAML 2.0 使用你的身份提供方登录，或使用可受 MFA 保护的邮箱和密码登录。"
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "审计"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "每项与安全相关的操作都会写入审计日志，拥有独立审计员职责的人员可以读取和导出该日志。"
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "备份与恢复"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "备份每天在管理员设定的时间运行，任何一份都可以恢复。在你把它们复制到别处之前，备份一直保留在你的服务器上。"
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "加密"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "浏览器经由你自己的代理和证书，以 HTTPS 访问 One。连接另一台机器上的 MySQL 时使用经过验证的 TLS。存储的加密方式与你服务器现有的一致。"
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "许可证"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "许可证是一个签名文件。One 离线校验它，无需连接 Kition 即可持续运行。"
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "集成"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "管理员在 Admin 中启用 Webhook 和 API 密钥。密钥以其所属用户本人的访问权限执行，因此脚本看到的永远不会超出该用户能看到的；Webhook 详情从不携带文档或评论文本。"
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "遥测"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "One 不向任何人报告用量、错误或内容。支持包由你的管理员下载，只有在其决定发送时才会发出。"
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members：用临时密码创建账号，以及带角色和逐人操作的成员列表。"
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log：筛选器、JSONL 导出，以及带执行者和对象的最新记录。"
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "报告漏洞"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "请发送邮件至 <email/>，即我们 <a1>security.txt</a1> 中的联系方式，可用英文或中文。请附上版本、复现步骤以及我们联系你的方式。"
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "我们尚未具备的"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "如实说明"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}：暂不提供。"
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "由于 One 运行在你的基础设施上，审计员问到的许多控制措施（网络、磁盘、物理访问）都由你负责。我们很乐意填写你的安全问卷。"
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "让 One 接受你的审查"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "与开发它的人预约通话，或索取安全问卷。"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "feature": {
+    "source": "3d377ae910dc",
+    "text": "기능"
+  },
+  "yes": {
+    "source": "85a39ab345d6",
+    "text": "예"
+  },
+  "no": {
+    "source": "1ea442a134b2",
+    "text": "아니요"
+  },
+  "partial": {
+    "source": "a4d50fb85403",
+    "text": "일부"
+  },
+  "asOf": {
+    "source": "cf9190d4b140",
+    "text": "{asOf} 기준, 공개 페이지 참고:"
+  }
+}

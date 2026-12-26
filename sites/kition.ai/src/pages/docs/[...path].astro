@@ -1,0 +1,19 @@
+---
+// Every docs guide (content/docs/guides) at /docs/<path>; the articles and the scenarios have their
+// own pages.
+import { prerenderableDocPages } from '@kition-websites/content/docs/guides'
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../layouts/AiLayout.astro'
+import DocsScript from '@kition-websites/ui/chrome/DocsScript.astro'
+import DocPageRoute from '../../components/pages/docs/Page'
+
+export function getStaticPaths() {
+  return prerenderableDocPages()
+    .filter((p) => !/^(articles|scenarios)(\/|$)/.test(p.path))
+    .map((p) => ({ params: { path: p.path } }))
+}
+const path = Astro.params.path as string
+---
+<RoutePage layout={AiLayout} page={DocPageRoute} route={{ pathname: `/docs/${path}`, params: { '*': path } }}>
+  <DocsScript slot="scripts" />
+</RoutePage>

@@ -1,0 +1,18 @@
+---
+// Unknown addresses in a language directory (/ja-JP/…): the site's Worker answers them with this
+// page and status 404 (content/site/edge.yaml `notFound`), in the directory's language, with a link
+// to that language's home page. Built for each language the home page is in (docs/i18n.md).
+import { copyOrEnglish } from '@kition-websites/content/locales/copy'
+import { DEFAULT_LOCALE } from '@kition-websites/content/locales/locales'
+import { pageLocales } from '@kition-websites/content/locales/pages'
+import NotFound from '@kition-websites/ui/pages/NotFound.astro'
+import OneLayout from '../../layouts/OneLayout.astro'
+
+export const getStaticPaths = () => (pageLocales('one', '/') ?? []).filter((l) => l !== DEFAULT_LOCALE).map((locale) => ({ params: { locale } }))
+
+const locale = Astro.params.locale as string
+const t = copyOrEnglish('site', locale)
+---
+<OneLayout seo={{ title: t.notFound.title, description: t.notFound.desc, noindex: true, canonical: null }}>
+  <NotFound locale={locale} />
+</OneLayout>

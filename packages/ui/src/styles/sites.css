@@ -1,0 +1,71 @@
+/* Shared marketing blocks for one.kition.ai and developer.kition.ai (ProductFrame, CodeTabs, CopyCommand,
+   ComparisonTable, CtaPair, Faq). Scoped under .kl like styles/landing.css, reusing its custom
+   properties (--line, --s1, --mono, …) so these blocks stay visually part of the same landing
+   system wherever they are used. */
+
+.kl .pf { background: var(--s1); border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line2), 0 30px 80px -40px rgba(86,69,212,.5); overflow: hidden; }
+.kl .pf-bar { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--s2); border-bottom: 1px solid var(--line); }
+.kl .pf-dots { display: inline-flex; gap: 6px; flex: none; }
+.kl .pf-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line2); display: block; }
+.kl .pf-browser .pf-dots i:nth-child(1) { background: #ff6b5e; }
+.kl .pf-browser .pf-dots i:nth-child(2) { background: #ffbd4c; }
+.kl .pf-browser .pf-dots i:nth-child(3) { background: #28c940; }
+.kl .pf-title, .kl .pf-url { font-family: var(--mono); font-size: 12px; color: var(--mute); text-align: center; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kl .pf-browser .pf-url { background: var(--term); border-radius: 6px; padding: 4px 10px; margin: 0 auto; }
+.kl .pf-body { position: relative; }
+
+.kl .code-tabs { background: var(--term); border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line2), 0 30px 80px -40px rgba(86,69,212,.5); overflow: hidden; }
+.kl .code-tabs-head { display: flex; align-items: center; gap: 2px; padding: 6px; border-bottom: 1px solid var(--line); }
+.kl .code-tabs-list { display: flex; align-items: center; gap: 2px; overflow-x: auto; min-width: 0; }
+.kl .code-tabs-list button { font-family: var(--mono); font-size: 12px; color: var(--mute); padding: 7px 12px; border-radius: 8px; white-space: nowrap; }
+.kl .code-tabs-list button.active { background: var(--s1); color: var(--ink); }
+.kl .code-tabs-list button:hover { color: var(--ink); }
+.kl .code-tabs-copy { margin-left: auto; flex: none; color: var(--accent) !important; font-family: var(--mono); font-size: 12px; padding: 7px 12px; }
+.kl .code-tabs .code { border-radius: 0; box-shadow: none; }
+
+.kl .copy-command { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; background: var(--term); border-radius: 10px; box-shadow: inset 0 0 0 1px var(--line2); padding: 12px 10px 12px 16px; font-family: var(--mono); font-size: 14px; }
+.kl .copy-command code { flex: 1; overflow-x: auto; white-space: nowrap; color: #e9e9ee; }
+.kl .copy-command button { flex: none; height: 32px; padding: 0 14px; border-radius: 7px; font-size: 12px; font-weight: 700; background: var(--s2); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line2); }
+.kl .copy-command button:hover { background: var(--s1); }
+.kl .copy-command-note { width: 100%; margin-top: 8px; font-family: var(--sans); font-size: 12px; color: var(--mute); }
+
+.kl .comparison { overflow-x: auto; }
+.kl .comparison table { width: 100%; border-collapse: collapse; min-width: 560px; }
+.kl .comparison caption { text-align: left; font-weight: 800; font-size: 18px; margin-bottom: 14px; color: var(--ink); }
+.kl .comparison th, .kl .comparison td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; font-size: 14px; }
+.kl .comparison thead th { color: var(--mute); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+.kl .comparison tbody th { font-weight: 700; white-space: nowrap; }
+.kl .comparison td { color: var(--body); }
+.kl .comparison td[data-value="yes"] { color: #7bdb9a; font-weight: 700; }
+.kl .comparison td[data-value="no"] { color: var(--mute); }
+.kl .comparison td[data-value="partial"] { color: #ffc46b; font-weight: 700; }
+.kl .comparison-note { margin-top: 14px; font-size: 12px; color: var(--mute); }
+.kl .comparison-note a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+
+.kl .cta-pair { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+
+.kl .faq-list details { border-bottom: 1px solid var(--line); padding: clamp(16px, 2vw, 22px) 0; }
+.kl .faq-list details:first-child { border-top: 1px solid var(--line); }
+.kl .faq-list summary { cursor: pointer; font-size: clamp(16px, 1.4vw, 19px); font-weight: 700; letter-spacing: -.01em; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.kl .faq-list summary::-webkit-details-marker { display: none; }
+.kl .faq-list summary::after { content: "+"; flex: none; color: var(--mute); font-weight: 400; transition: transform .2s var(--ease); }
+.kl .faq-list details[open] summary::after { content: "–"; }
+.kl .faq-list details p { margin-top: 10px; color: var(--body); max-width: 68ch; }
+
+.kl .contact-form { display: flex; flex-direction: column; gap: 16px; max-width: 480px; }
+.kl .contact-field { display: flex; flex-direction: column; gap: 6px; }
+.kl .contact-field label { font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--mute); }
+.kl .contact-field input, .kl .contact-field textarea { background: var(--s1); color: var(--ink); border-radius: 8px; box-shadow: inset 0 0 0 1px var(--line2); padding: 12px 14px; font: inherit; font-size: 15px; resize: vertical; }
+.kl .contact-field input:focus, .kl .contact-field textarea:focus { outline: none; box-shadow: inset 0 0 0 1px var(--accent); }
+.kl .contact-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.kl .contact-form-error { color: #ff8a7a; font-size: 14px; }
+.kl .contact-form-success { background: var(--s1); border-radius: 12px; box-shadow: inset 0 0 0 1px var(--line2); padding: clamp(18px, 2vw, 28px); max-width: 480px; }
+
+/* Hero titles: no one-word last line ("…with no / UI"). */
+.kl .pg-hero h1 { text-wrap: balance; }
+
+/* developer.kition.ai /url: the only section, so it carries the page's bottom space; inline links read as links. */
+.kl .url-note { padding-bottom: clamp(64px, 8vw, 128px); }
+.kl .url-note .url-cta { margin-top: clamp(20px, 2.4vw, 32px); }
+.kl .url-link { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.kl .url-link:hover { color: #fff; }

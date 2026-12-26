@@ -1,0 +1,46 @@
+{
+  "asOf": {
+    "source": "5061e77e507d",
+    "text": "tháng 11 năm 2026"
+  },
+  "connections.note": {
+    "source": "0f7c956b1408",
+    "text": "Kition One tính giá theo kết nối đồng thời, các sản phẩm khác tính theo người. Để so sánh, chúng tôi ước tính một kết nối đồng thời cho mỗi bốn thành viên trong nhóm. {examples}. {free} kết nối đồng thời đầu tiên là miễn phí, sau đó {price} mỗi kết nối mỗi năm. Các ví dụ này giả định việc đọc trực tiếp nằm trong hạn mức đi kèm."
+  },
+  "connections.example": {
+    "source": "2d125af55513",
+    "text": "{people} người tương ứng {connections} kết nối"
+  },
+  "connections.separator": {
+    "source": "0a07f6594619",
+    "text": ", "
+  },
+  "stacks": {
+    "source": "e56594f1ab0e",
+    "text": "Google Workspace và Lark còn có email, chat và họp video, những thứ One không có; giá của One bao gồm phần mềm, còn bạn vận hành máy chủ chạy nó."
+  },
+  "sources.notion": {
+    "source": "870c1dfe33d3",
+    "text": "Bảng giá Notion"
+  },
+  "sources.lark": {
+    "source": "807c435dbfef",
+    "text": "Các gói Lark"
+  },
+  "sources.larkPrivate": {
+    "source": "d5cca25f28da",
+    "text": "Lark: triển khai riêng"
+  },
+  "sources.confluence": {
+    "source": "fb7164441801",
+    "text": "Bảng giá Confluence"
+  },
+  "sources.confluenceDc": {
+    "source": "fafd38a7dc36",
+    "text": "Atlassian Data Center ngừng hỗ trợ"
+  },
+  "sources.google": {
+    "source": "f60035782938",
+    "text": "Bảng giá Google Workspace"
+  }
+}

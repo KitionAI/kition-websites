@@ -1,0 +1,177 @@
+---
+/**
+ * The site footer: the mark and the community links, the front doors of every Kition site, and on
+ * kition.ai (its pages and its showcase's) the kits, product, resources, company and legal columns.
+ * The other sites link out to kition.ai's privacy policy and terms. "Cookie settings" opens the
+ * consent banner again.
+ */
+import { copyOrEnglish } from '@kition-websites/content/locales/copy'
+import { SITE_LINKS } from '@kition-websites/content/site/site-links'
+import { KITS, kitPath } from '@kition-websites/content/kits/kits'
+import kitionMark from '../assets/kition-logo.svg?url'
+import { frontDoors } from '../lib/site-nav'
+import { localizedAddress } from '../i18n/server'
+import { SITE, siteHref } from '../site'
+
+interface Props {
+  /** The page's language (docs/i18n.md): the footer speaks it; its links go to pages in it where they exist. */
+  lang?: string
+}
+const { lang = 'en' } = Astro.props
+
+interface FooterItem {
+  label: string
+  /** A page of this site. */
+  to?: string
+  /** An external URL, opened in a new tab. */
+  href?: string
+  /** An absolute URL to another Kition site or page, opened in the same tab. */
+  cross?: string
+}
+
+const t = copyOrEnglish('site', lang)
+const c = copyOrEnglish('chrome', lang)
+const L = t.footer.links
+const path = (canonicalPath: string) => localizedAddress(lang, canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`)
+const linkClass = 'text-sm text-white/60 transition hover:text-ink'
+
+const socials = [
+  { label: 'GitHub', href: SITE_LINKS.githubOrg },
+  { label: 'Discussions', href: SITE_LINKS.githubDiscussions },
+  { label: 'Discord', href: SITE_LINKS.discord },
+  { label: 'Reddit', href: SITE_LINKS.reddit },
+  { label: 'X', href: SITE_LINKS.x },
+]
+
+const kitionDoors: FooterItem[] = frontDoors(c).map((d) => ({ label: d.label, cross: localizedAddress(lang, d.href) }))
+
+const product: FooterItem[] = [
+  { label: L.khp, to: path('/khp') },
+  { label: L.pricing, to: path('/pricing') },
+  { label: L.download, to: path('/download') },
+  { label: L.changelog, to: path('/changelog') },
+  { label: L.features, to: path('/features') },
+  { label: c.footer.whyKition, to: path('/why-kition') },
+]
+
+const resources: FooterItem[] = [
+  { label: L.docs, to: path('/docs') },
+  { label: t.pageLabels.blog, to: path('/blog') },
+  { label: c.footer.blueprint, to: path('/blueprint') },
+  { label: L.templates, to: path('/skills') },
+  { label: L.useCases, to: path('/use-cases') },
+  { label: L.compare, to: path('/compare') },
+]
+
+const company: FooterItem[] = [
+  { label: L.about, to: path('/about') },
+  { label: L.contact, to: path('/contact') },
+  { label: L.security, to: path('/security') },
+]
+
+// Privacy and terms live on kition.ai; the other sites link out to them.
+const legal: FooterItem[] =
+  SITE === 'ai'
+    ? [
+        { label: L.privacy, to: path('/privacy') },
+        { label: L.terms, to: path('/terms') },
+      ]
+    : [
+        { label: L.privacy, cross: siteHref('ai', '/privacy') },
+        { label: L.terms, cross: siteHref('ai', '/terms') },
+      ]
+
+/** How a footer item renders: its href, and whether it opens in a new tab. */
+const itemLink = (item: FooterItem) => {
+  if (item.cross) return { href: item.cross, external: false }
+  if (item.href) return { href: item.href, external: true }
+  return { href: item.to ?? '/', external: false }
+}
+const columns = (title: string, items: FooterItem[]) => ({ title, items })
+const aiColumns = [columns(t.footer.product, product), columns(t.footer.resources, resources)]
+---
+<footer class="border-t border-hairline-soft bg-canvas">
+  <div
+    class={`container-content ${
+      SITE === 'ai'
+        ? 'grid grid-cols-2 gap-x-8 gap-y-10 py-14 md:grid-cols-4 lg:grid-cols-[1.3fr_1fr_1.3fr_1.3fr_1fr_1fr]'
+        : 'grid grid-cols-2 gap-x-8 gap-y-10 py-14 md:grid-cols-3'
+    }`}
+  >
+    <div class={SITE === 'ai' ? 'col-span-2 md:col-span-4 lg:col-span-1' : 'col-span-2 md:col-span-3'}>
+      <a href={path('/')} class="flex items-center gap-2" translate="no">
+        <img src={kitionMark} alt="" width="32" height="32" class="h-8 w-8" />
+        <span class="text-h5 text-ink">Kition</span>
+      </a>
+      <p class="mt-3 text-sm text-white/60">{t.footer.tagline}</p>
+      <div class="mt-4 flex flex-wrap gap-4">
+        {socials.map((s) => <a href={s.href} target="_blank" rel="noreferrer" class={linkClass}>{s.label}</a>)}
+      </div>
+    </div>
+
+    <div>
+      <h3 class="text-sm font-semibold text-ink">Kition</h3>
+      <ul class="mt-3 space-y-2">
+        {kitionDoors.map((item) => <li><a href={itemLink(item).href} class={linkClass}>{item.label}</a></li>)}
+      </ul>
+    </div>
+
+    {SITE === 'ai' && (
+      <>
+        <div class="col-span-2 lg:col-span-1">
+          <h3 class="text-sm font-semibold text-ink">
+            <a href={localizedAddress(lang, SITE_LINKS.showcase)} class="transition hover:text-white/80">{t.footer.kits}</a>
+          </h3>
+          <ul class="mt-3 grid w-fit grid-cols-2 gap-x-16 gap-y-2">
+            {KITS.map((kit) => <li><a href={kitPath(kit.id)} class={linkClass}>{kit.id}</a></li>)}
+          </ul>
+        </div>
+        {aiColumns.map((column) => (
+          <div>
+            <h3 class="text-sm font-semibold text-ink">{column.title}</h3>
+            <ul class="mt-3 space-y-2">
+              {column.items.map((item) => <li><a href={itemLink(item).href} class={linkClass}>{item.label}</a></li>)}
+            </ul>
+          </div>
+        ))}
+        <div class="space-y-10">
+          {[columns(t.footer.company, company), columns(t.footer.legal, legal)].map((column) => (
+            <div>
+              <h3 class="text-sm font-semibold text-ink">{column.title}</h3>
+              <ul class="mt-3 space-y-2">
+                {column.items.map((item) => <li><a href={itemLink(item).href} class={linkClass}>{item.label}</a></li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </>
+    )}
+
+    {SITE !== 'ai' && (
+      <div>
+        <h3 class="text-sm font-semibold text-ink">{t.footer.legal}</h3>
+        <ul class="mt-3 space-y-2">
+          {legal.map((item) => {
+            const link = itemLink(item)
+            return <li><a href={link.href} class={linkClass} target={link.external ? '_blank' : undefined} rel={link.external ? 'noopener' : undefined}>{item.label}</a></li>
+          })}
+        </ul>
+      </div>
+    )}
+  </div>
+  <div class="border-t border-hairline-soft">
+    <div class="container-content flex flex-wrap items-center justify-between gap-3 py-6 text-xs text-white/60">
+      <span>{t.footer.rights}</span>
+      <button type="button" class="transition hover:text-ink" data-cookie-settings>{t.footer.cookieSettings}</button>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll('[data-cookie-settings]')
+  if (buttons.length) {
+    void import('../lib/consent').then(({ openConsentSettings }) => {
+      for (const button of buttons) button.addEventListener('click', openConsentSettings)
+    })
+  }
+</script>

@@ -1,0 +1,23 @@
+---
+// One kit command's page (/docs/kits/<kit>/commands/<id>): every command of every kit's catalogue,
+// those an agent runs and the editor commands Kition keeps from agents (marked so on the page). The
+// command data is read once for the whole build (content/kits/dev-commands-data.ts imports every kit's file); each
+// page gets only its kit and command id as parameters, and its build step looks up that command and
+// its neighbours (the component's loader).
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { PUBLISHED_COMMAND_KITS } from '@kition-websites/content/kits/dev-commands'
+import { kitCommands, kitEditorCommands } from '@kition-websites/content/kits/dev-commands-data'
+import DevLayout from '../../../../../layouts/DevLayout.astro'
+import ReferenceCommand, { loader } from '../../../../../components/pages/ReferenceCommand'
+
+export function getStaticPaths() {
+  return PUBLISHED_COMMAND_KITS.flatMap((k) => [...kitCommands(k.kit), ...kitEditorCommands(k.kit)].map((c) => ({ params: { kit: k.kit, command: c.id } })))
+}
+
+const { kit, command } = Astro.params
+---
+<RoutePage
+  layout={DevLayout}
+  page={ReferenceCommand}
+  route={{ pathname: `/docs/kits/${kit}/commands/${encodeURIComponent(command)}`, params: { kit, command }, data: loader({ params: { kit, command } }) }}
+/>

@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "Kition One на своих серверах — требования, установка и эксплуатация"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "Запускайте Kition One на собственных серверах Linux: требования, установка через Docker Compose или скрипт установки, архитектура, резервное копирование и ресурсы для 20, 50 и 200 человек."
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "Запускайте Kition One на собственных серверах Linux: требования, установка через Docker Compose, архитектура, резервное копирование и ресурсы для 20, 50 и 200 человек."
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "Самостоятельное размещение"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One · Самостоятельное размещение"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "Запускайте One на собственных серверах"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "Большинству команд хватает одного сервера Linux с Docker; MySQL работает рядом с One в том же файле Compose."
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "Требования"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "Минимум для команды до 20 человек. One работает в контейнерах; Node, Rust или какой-либо SDK на сервере не нужны."
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "Требования к серверу"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 или ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "Сервер"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "Linux с Docker и Docker Compose 2.29 или новее; больше ничего устанавливать не нужно"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "Процессор"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "4 ядра или больше, {arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "Память"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "8 ГБ или больше"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "Диск"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "50 ГБ для системы плюс место для ваших файлов и резервных копий"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "База данных"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0: её запускает файл Compose, или используйте свою через TLS с проверкой сертификата"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "Хранилище файлов"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "Диск сервера или S3-совместимый бакет (AWS S3, MinIO, Ceph, Cloudflare R2)"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "Сеть"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "Два имени хоста (приложение и его редакторы kit) за вашим HTTPS-прокси, с сертификатами, которыми управляете вы"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "Установка"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "Направьте два имени хоста на сервер"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "Одно для приложения, другое для редакторов kit, которые работают на собственном источнике (origin)."
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "Запустите установку"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "Через Docker Compose или скрипт установки, который сам запишет параметры и секреты."
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "Через Docker Compose."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "Откройте <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "Создайте организацию и первого владельца, затем пригласите команду."
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "Образы контейнеров и скрипт установки ещё не опубликованы; они появятся в день выхода продукта."
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "Образы контейнеров ещё не опубликованы; они появятся в день выхода продукта."
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "Скрипт установки"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "Архитектура"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "Всё работает внутри вашей сети. Редакторы kit загружаются со своего имени хоста, поэтому редактор файла изолирован от остального приложения."
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "Архитектура: браузеры обращаются к приложению One и к источнику пакетов kit по HTTPS. На вашем сервере приложение One хранит учётные записи, пространства, права доступа и обеспечивает редактирование в реальном времени. Данные находятся в MySQL и на диске или в объектном хранилище. Запросы к ИИ уходят только на выбранный вами эндпоинт модели."
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "Люди"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "Ваш сервер"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "Ваши данные"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "Браузер"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "любой современный браузер"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "Ваш провайдер удостоверений"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC или SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "Приложение One"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "учётные записи · пространства · аудит · редактирование в реальном времени"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "Источник пакетов kit"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "редакторы, отдельный источник"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "метаданные · аудит"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "Диск или объектное хранилище"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "содержимое файлов · версии"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "Эндпоинт модели"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "по желанию · на ваш выбор"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "Эксплуатация"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "Резервное копирование"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "Задайте ежедневное время и число хранимых копий в разделе Admin. One сам делает резервные копии и ведёт историю каждого запуска; копируйте резервные копии с сервера своими средствами."
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "Обновление и откат"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "Скрипт установки делает резервную копию, затем переходит на новый образ. Если в течение десяти минут новая версия не становится работоспособной, возвращаются прежняя версия и резервная копия, сделанная перед обновлением."
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "Проверки работоспособности"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "Подключите свой мониторинг к эндпоинту состояния или смотрите его на странице Operations."
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "Пакет для поддержки"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "Один щелчок — и скачивается диагностический файл с версиями и данными о работоспособности, без содержимого файлов. Отправлять ли его, решает ваш администратор."
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "Резервное копирование по расписанию в Admin: ежедневное время в UTC, число хранимых копий и кнопка Back up now; ниже — история запусков."
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "Ресурсы"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "Отправные точки по размеру команды"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "Команда"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "Процессор"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "Память"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "Диск"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "База данных"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} человек"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "MySQL на том же хосте"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "На том же хосте или отдельный MySQL"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "Отдельный MySQL со своими резервными копиями"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "Объём диска больше всего зависит от ваших файлов: файлы дизайна, видео и CAD большие, а версии и резервные копии добавляют к ним ещё. Следите за квотами пространств в консоли администратора и наращивайте хранилище до того, как оно заполнится."
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "Спланируйте установку вместе с нами"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "Расскажите о своей среде, и мы поможем спланировать установку."
+  }
+}

@@ -1,0 +1,15 @@
+---
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import CopyCommandScript from '@kition-websites/ui/chrome/CopyCommandScript.astro'
+import { AGENT_SLUGS } from '@kition-websites/content/pages/agents'
+import AiLayout from '../../layouts/AiLayout.astro'
+import Agents from '../../components/pages/Agents'
+
+export function getStaticPaths() {
+  return AGENT_SLUGS.filter((slug) => slug !== '').map((slug) => ({ params: { slug } }))
+}
+const { slug } = Astro.params
+---
+<RoutePage layout={AiLayout} page={Agents} route={{ pathname: `/agents/${slug}` }}>
+  <CopyCommandScript slot="scripts" />
+</RoutePage>

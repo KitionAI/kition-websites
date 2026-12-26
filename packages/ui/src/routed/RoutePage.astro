@@ -1,0 +1,27 @@
+---
+/**
+ * A page made of one ported page component: the site's layout with the head the component states
+ * (its <Seo>), and the component with its route. The page's scripts go in the `scripts` slot.
+ *
+ *   <RoutePage layout={AiLayout} page={About} route={{ pathname: '/about' }} />
+ *
+ * `layout` is the site's layout (src/layouts/), an Astro component that takes `seo` and has a
+ * default slot and a `scripts` slot.
+ */
+import type { ComponentType } from 'react'
+import type { SeoProps } from '@kition-websites/seo/seo-props'
+import { Routed, type Route } from './router'
+import { pageSeo } from './page-seo'
+
+interface Props {
+  layout: (props: { seo: SeoProps }) => unknown
+  page: ComponentType<any>
+  route: Route
+}
+const { layout: Layout, page, route } = Astro.props
+const seo = pageSeo(page, route)
+---
+<Layout seo={seo}>
+  <Routed page={page} route={route} />
+  <slot name="scripts" slot="scripts" />
+</Layout>

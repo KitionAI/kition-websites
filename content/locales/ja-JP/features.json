@@ -1,0 +1,134 @@
+{
+  "seo.title": {
+    "source": "dae44f920632",
+    "text": "機能 — 16 のプロ向け kit と AI エージェントを、無料のアプリ 1 つに"
+  },
+  "seo.description": {
+    "source": "4e997e106611",
+    "text": "文書、表計算、スライド、PDF、画像、ベクター、レイアウト、インターフェースデザイン、動画、モーション、CAD、3D のための 16 の kit と、実際のコマンドでそれらを編集するエージェント。macOS、Windows、Linux 向けに無料。Kition Desktop {version}。"
+  },
+  "eyebrow": {
+    "source": "9859710b0de9",
+    "text": "機能・Kition Desktop {version}"
+  },
+  "title": {
+    "source": "816ce48739c4",
+    "text": "16 の kit。エージェントは 1 つ。"
+  },
+  "lede": {
+    "source": "8543d981e3fb",
+    "text": "各 kit は、1 種類のファイルのためのプロ向けエディターです。あなたとエージェントが、同じファイルを同じコマンドで扱います。"
+  },
+  "kitsTitle": {
+    "source": "de2f8ef67b84",
+    "text": "kit"
+  },
+  "showcase": {
+    "source": "b7545a065f87",
+    "text": "各 kit で作れるものを Showcase で見る"
+  },
+  "agentTitle": {
+    "source": "750a4ad2a8e3",
+    "text": "エージェント"
+  },
+  "agentPoints.0.title": {
+    "source": "dcb2de7368ca",
+    "text": "狙いを定めた編集"
+  },
+  "agentPoints.0.body": {
+    "source": "d4648b42223b",
+    "text": "数式の修正、スライドのタイトルの調整、レイヤーの移動をエージェントに頼めます。エージェントは対象のオブジェクトを見つけ、kit 自身のエンジンで編集します。"
+  },
+  "agentPoints.1.title": {
+    "source": "77bb8510bc11",
+    "text": "自分の作業を確かめる"
+  },
+  "agentPoints.1.body": {
+    "source": "d46cb90a8b1c",
+    "text": "エージェントは編集したファイルのチェックを kit に頼み、その結果を使って問題を直せます。"
+  },
+  "agentPoints.2.title": {
+    "source": "f3153b440c85",
+    "text": "直接編集か、まず下書きか"
+  },
+  "agentPoints.2.body": {
+    "source": "1e6886a2ccdd",
+    "text": "既定では、エージェントは開いているドキュメントを編集し、あなたはその編集を取り消せます。「Draft first」（まず下書き）を選ぶと、変更を比べてからマージするか破棄できます。"
+  },
+  "agentPoints.3.title": {
+    "source": "288d36fe6e99",
+    "text": "変更点の一覧"
+  },
+  "agentPoints.3.body": {
+    "source": "176fc280bf9a",
+    "text": "各ターンの最後に、変更されたドキュメントが並びます。変更箇所に移動する、前後を比べる、ターンごと取り消す、のどれもできます。"
+  },
+  "agentPoints.4.title": {
+    "source": "65dbdc6a480a",
+    "text": "自分のモデルでも、こちらのモデルでも"
+  },
+  "agentPoints.4.body": {
+    "source": "714dbab2c52b",
+    "text": "Kition Cloud のクレジットを使うか、自分のプロバイダーを接続できます。プロバイダーの利用料金がかかる場合があります。"
+  },
+  "agentPoints.5.title": {
+    "source": "3e14b1a10bb3",
+    "text": "コンピューター上のエージェント"
+  },
+  "agentPoints.5.body": {
+    "source": "2200e3e6eeef",
+    "text": "Kition のエージェントの代わりに、Codex、Claude Code、Gemini、Grok をアプリの中で使えます。サインインとモデルは、それぞれ自身のものを使います。"
+  },
+  "filesTitle": {
+    "source": "a2b8baaa846d",
+    "text": "あなたのファイル"
+  },
+  "filesPoints.0.title": {
+    "source": "a9e66c967abf",
+    "text": "あなたのフォルダーに"
+  },
+  "filesPoints.0.body": {
+    "source": "6059ef422467",
+    "text": "ファイルは、選んだフォルダーに元の形式のまま残ります。アカウントがなくても編集できます。"
+  },
+  "filesPoints.1.title": {
+    "source": "a6df11e706c5",
+    "text": "バージョン履歴"
+  },
+  "filesPoints.1.body": {
+    "source": "9eea196989cf",
+    "text": "保存したときと、エージェントが編集した後に、Kition がバージョンを残します。現在のドキュメントと比べたり、復元したりできます。"
+  },
+  "filesPoints.2.title": {
+    "source": "355f79f29d7d",
+    "text": "コメント"
+  },
+  "filesPoints.2.body": {
+    "source": "1dda15f53747",
+    "text": "ドキュメントにコメントし、返信し、解決済みにできます。ほとんどの kit では、エージェントもコメントを読んで返信できます。"
+  },
+  "elsewhereTitle": {
+    "source": "e37f34cb5a72",
+    "text": "あなたのエージェントでも"
+  },
+  "elsewhereAgent": {
+    "source": "90c851bfa54c",
+    "text": "同じ kit が Claude Code、Codex、Cursor、DeepSeek Harness で動きます。<code>kition</code> コマンドを一度インストールして、エージェントに追加するだけ。Kition のアプリを起動しておく必要はありません。"
+  },
+  "elsewhereAgentCta": {
+    "source": "d9b036b2566e",
+    "text": "エージェントを設定する"
+  },
+  "elsewhereSdk": {
+    "source": "2d97e33a79bf",
+    "text": "プロダクトを作っていますか？ オープンソースの Kition SDK で、エディターの埋め込み、同じファイルのサーバーでのスクリプト処理、kit のツールを使ったエージェント作りができます。"
+  },
+  "moreTitle": {
+    "source": "dac837e8a1c5",
+    "text": "アプリの中に"
+  },
+  "guides": {
+    "source": "7183ba736668",
+    "text": "すべての kit と設定のガイド"
+  }
+}

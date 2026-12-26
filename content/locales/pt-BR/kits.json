@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "Escreva."
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "Notas e escrita"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "Notas em Markdown que salvam exatamente o que você escreveu, mudando só o que você edita, com comentários guardados ao lado do arquivo e exportação para HTML ou PDF."
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "Organize."
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "Bancos de dados e visualizações"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "Documentos de tabela com campos tipados, campos de IA e várias visualizações, que importam arquivos CSV, TSV e do Excel com inferência de tipos e exportam CSV ou Markdown."
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "Esboce."
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "Quadro branco infinito"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "Um quadro branco infinito com formas, texto, conectores, traços à mão livre, imagens, frames e cartões que apontam para outros arquivos do espaço de trabalho, exportado como PNG, SVG ou PDF."
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "Redija."
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "Documentos"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": "Um processador de texto que abre e salva arquivos .docx, abre páginas .html para leitura e exporta PDF e PNGs das páginas."
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "Calcule."
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "Edição de planilhas"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": "Uma planilha que abre e salva arquivos .xlsx e .xlsm, abre .xls, .xlsb, .ods, .csv e outras pastas de trabalho para leitura, e exporta uma planilha como PDF, CSV, página web ou PNG."
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "Apresente."
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "Edição de slides"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "Um editor de slides que abre arquivos .pptx do PowerPoint e .kslide, salva de volta no mesmo formato e exporta PDF, PNG, JPEG, vídeo MP4 e um roteiro em texto."
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "Anote."
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "Leia, anote e preencha PDFs"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "Lê, anota e edita arquivos PDF, salva em .pdf e exporta um documento do Word, uma página web, texto ou páginas como imagens PNG e JPEG."
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "Publique."
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "Páginas web"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": "Um editor de páginas web com pré-visualização ao vivo que abre e salva arquivos .html e .htm e exporta vídeo MP4."
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "Retoque."
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "Edição e retoque de fotos"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "Edição de imagens em camadas que abre e salva arquivos PSD, PSB e .kphoto, e exporta cópias achatadas em PNG, JPEG, TIFF e WebP e vídeo MP4."
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "Ilustre."
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "Ilustração vetorial"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": "Ilustração vetorial que abre e salva arquivos .svg e .kvector, lê AI e EPS, e exporta SVG, PDF, AI, EPS, DXF, PNG e outros formatos de imagem."
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "Diagrame."
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "Diagramação e artes para redes sociais"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": "Diagramação de páginas que abre arquivos .klayout e IDML, salva .klayout e exporta PDF, PNG, JPEG, HTML, IDML e EPUB."
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "Prototipe."
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "Design de interfaces"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": "Design de interfaces e prototipagem que abre e salva arquivos .kdesign, lê arquivos .fig e do Sketch, e exporta SVG, PNG, JPEG, WebP, PDF, .fig e vídeo MP4."
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "Edite."
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "Edição de vídeo"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "Edição de vídeo em projetos .kfilm, iniciados a partir de clipes MP4, MOV ou WebM, que exporta MP4, MOV, MXF e GIF, áudio, quadros estáticos e timelines para outros editores."
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "Anime."
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "Motion graphics e efeitos"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": "Motion graphics e efeitos visuais em projetos .kmotion, exportados como MP4, WebM, GIF ou Lottie, ou como quadros e áudio."
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "Projete."
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "Desenho CAD 2D"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "Desenho técnico 2D que abre e salva arquivos DXF e exporta PDF, SVG e PNG."
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "Modele."
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "Modelagem, animação e renderização 3D"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": "Modelagem, animação e renderização 3D em cenas .kscene, com exportação de modelos glTF, FBX, USD, OBJ e STL, renders em PNG e animação em MP4."
+  }
+}

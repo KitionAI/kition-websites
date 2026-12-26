@@ -1,0 +1,14 @@
+---
+// /zh-CN/docs, the Chinese overview of the
+// latest version, once it has one.
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { DEV_DOCS_ZH_LOCALE, getDevDocZh } from '@kition-websites/content/kits/dev-docs-zh'
+import DevLayout from '../../../layouts/DevLayout.astro'
+import Docs from '../../../components/pages/Docs'
+
+export function getStaticPaths() {
+  return getDevDocZh('overview') ? [{ params: { locale: DEV_DOCS_ZH_LOCALE } }] : []
+}
+const { locale } = Astro.params
+---
+<RoutePage layout={DevLayout} page={Docs} route={{ pathname: `/${locale}/docs` }} />

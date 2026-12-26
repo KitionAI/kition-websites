@@ -1,0 +1,17 @@
+---
+/**
+ * The commands strip (home and kit pages): sample `h`'s first commands; while its replay plays, the
+ * page script shows the commands of the beat on the stage instead.
+ */
+import Calls from './Calls.astro'
+import { fmt, plural } from '../../lib/showcase/text.mjs'
+
+interface Props {
+  kit: { id: string; color: string }
+  h: { calls: Array<[string, string]>; commands: number; ms: number }
+}
+const { kit, h } = Astro.props
+const rest = h.commands - h.calls.length
+const restLabel = rest > 0 ? `+ ${plural(rest, 'more step')} · ${fmt(h.ms)} ms` : `${fmt(h.ms)} ms`
+---
+<div class="strip" id="strip" style={`--c:${kit.color}`} role="group" aria-label="The sample's commands"><span class="strip-h label"><span id="run-label">build &middot; <b>{kit.id}</b> kit</span><span class="strip-n" id="strip-n">{restLabel}</span></span><ol class="calls" id="calls"><Calls calls={h.calls} /></ol></div>

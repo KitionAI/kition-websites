@@ -1,0 +1,14 @@
+---
+// A kit's command list in another language (/zh-CN/docs/kits/<kit>).
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { PUBLISHED_COMMAND_KITS } from '@kition-websites/content/kits/dev-commands'
+import { DEV_DOCS_REFERENCE_LOCALES } from '@kition-websites/content/kits/dev-docs-zh'
+import DevLayout from '../../../../../layouts/DevLayout.astro'
+import ReferenceKit, { loader } from '../../../../../components/pages/ReferenceKit'
+
+export function getStaticPaths() {
+  return DEV_DOCS_REFERENCE_LOCALES.flatMap((locale) => PUBLISHED_COMMAND_KITS.map((k) => ({ params: { locale, kit: k.kit } })))
+}
+const { locale, kit } = Astro.params
+---
+<RoutePage layout={DevLayout} page={ReferenceKit} route={{ pathname: `/${locale}/docs/kits/${kit}`, params: { kit }, data: loader({ params: { kit } }) }} />

@@ -1,0 +1,162 @@
+{
+  "ui.setup": {
+    "source": "a044b6731216",
+    "text": "Kurun"
+  },
+  "ui.other": {
+    "source": "507b1b211009",
+    "text": "Diğer yollar"
+  },
+  "ui.pick": {
+    "source": "7cafea620a42",
+    "text": "Ajanınızı seçin"
+  },
+  "ui.agents": {
+    "source": "279b44d2ab4b",
+    "text": "Ajanlar"
+  },
+  "ui.more": {
+    "source": "a044b6731216",
+    "text": "Kurun"
+  },
+  "ui.inDesktop": {
+    "source": "ea8cd3aa158e",
+    "text": "Çalışırken izlemek ister misiniz?"
+  },
+  "ui.inDesktopText": {
+    "source": "7c3a82dd2b04",
+    "text": "Kition Desktop ücretsizdir ve Codex, Claude Code, Gemini veya Grok’u kendi AI Chat bölümünde, zaten sahip olduğunuz planla çalıştırır. Belge gözünüzün önünde değişir, siz de düzenleyebilirsiniz."
+  },
+  "ui.inDesktopLink": {
+    "source": "b0b7f470a74b",
+    "text": "Kition Desktop’ı edinin"
+  },
+  "ui.forDevelopers": {
+    "source": "1b3515a8ff5b",
+    "text": "Bir ürün mü geliştiriyorsunuz?"
+  },
+  "ui.forDevelopersText": {
+    "source": "22c4cb6adb56",
+    "text": "Düzenleyicileri gömme, sunucuda betikler ve komutların tam başvuru belgesi geliştirici sitesinde."
+  },
+  "ui.kition": {
+    "source": "5461f20d5ab6",
+    "text": "kition komutu"
+  },
+  "title": {
+    "source": "770d5f748160",
+    "text": "Yapay zekâ ajanınız için Kition: Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "description": {
+    "source": "8c290c1fc136",
+    "text": "Zaten kullandığınız ajan, {kits} türde profesyonel dosyayı (docx, xlsx, pptx, PDF, PSD, SVG, DXF ve daha fazlası) her kitin kendi komutları ve kontrolleriyle açsın, düzenlesin, kontrol etsin ve birleştireceğiniz taslaklar bıraksın. Ücretsiz, anahtar gerekmez."
+  },
+  "eyebrow": {
+    "source": "279b44d2ab4b",
+    "text": "Ajanlar"
+  },
+  "h1": {
+    "source": "afe140878512",
+    "text": "Ajanınıza gerçek dosyalar verin"
+  },
+  "lede": {
+    "source": "fc3befdfd245",
+    "text": "kition'ı bir kez kurun ve kullandığınız ajana ekleyin. Word, Excel, PowerPoint, PDF ve Photoshop dosyaları artık her kitin kendi motorundan geçer: ajan gerçek komutlarla düzenler, işini kite kontrol ettirir ve incelemeniz için bir taslak bırakabilir."
+  },
+  "sections.0.heading": {
+    "source": "662a7d1be7fb",
+    "text": "Ajanınız neler yapabilir"
+  },
+  "sections.0.list.0": {
+    "source": "9d96809ac7c7",
+    "text": "{kits} türde dosya açar: belgeler, hesap tabloları, slaytlar, PDF, görseller, vektörler, sayfa düzenleri, arayüz tasarımları, video, hareketli grafik, CAD, 3D sahneler, beyaz tahtalar, notlar, tablolar ve web sayfaları."
+  },
+  "sections.0.list.1": {
+    "source": "156cea1eaa99",
+    "text": "Benzer görünen bir dosya yazarak değil, kitin gerçek komutlarıyla düzenler: komut kimlikleri ve parametreleri kitten gelir."
+  },
+  "sections.0.list.2": {
+    "source": "2376b71f69b9",
+    "text": "İşini kite kontrol ettirir (_check) ve bildirilen sorunları hata koduna göre, hiçbiri kalmayana kadar düzeltir."
+  },
+  "sections.0.list.3": {
+    "source": "15f7ce7cb14b",
+    "text": "Bir taslakta çalışır: siz karşılaştırıp birleştirene ya da atana kadar dosya olduğu gibi kalır."
+  },
+  "sections.0.list.4": {
+    "source": "fec6fb9a7c90",
+    "text": "Her ajan için tek kit deposu: bir kez kurulan bir kit; Claude Code, Codex, Cursor ve DeepSeek Harness'a aynı şekilde hizmet verir."
+  },
+  "sections.1.heading": {
+    "source": "b5346eabec7e",
+    "text": "Kition Desktop'ın içinde"
+  },
+  "sections.1.paras.0": {
+    "source": "05a53a47ea27",
+    "text": "Kition Desktop, bilgisayarınızda zaten bulunan ajanlarla çalışır. AI Chat'te Kition'ın kendi ajanı yerine Codex, Claude Code, Gemini ya da Grok seçin. Her biri kendi oturumunu ve modelini korur ve kition kurulmadan kitlerin araçlarına sahip olur."
+  },
+  "sections.1.paras.1": {
+    "source": "2e3bc1e02b90",
+    "text": "“Settings › Local agents” hangilerinin kurulu olduğunu gösterir, varsayılanı belirler ve Kition’ın kendi ajanının bir belgeyi nasıl düzenleyeceğini ayarlar: “Edit directly” (doğrudan) ya da “Draft first” (önce taslak). Bilgisayarınızdaki ajanlar her zaman doğrudan düzenler."
+  },
+  "sections.2.heading": {
+    "source": "9c870aa6e5e9",
+    "text": "Nasıl çalışır"
+  },
+  "sections.2.paras.0": {
+    "source": "1d50f4be1e72",
+    "text": "Ajanınız, tek bir çalışma alanı klasörü üzerinde çalışan bir MCP sunucusu olan kition mcp'yi başlatır. Bu sunucu her kitin arayüzsüz motorunu çalıştırır ve kitin araçlarını ajana verir. Klasör dışındaki yollar reddedilir ve hiçbir Kition uygulamasının çalışması gerekmez."
+  },
+  "sections.2.paras.1": {
+    "source": "19fabbbcc6fb",
+    "text": "İzlemek mi istiyorsunuz? kition gateway, bir çalışma alanı dosyasını tarayıcınızda kendi kitinin düzenleyicisinde açar; aynı klasördeki bir kition mcp ona aktarım yapar, böylece ajanın her düzenlemesi gerçekleştiği anda düzenleyicide görünür."
+  },
+  "cards.claude-code.name": {
+    "source": "246ef8c1130d",
+    "text": "Claude Code"
+  },
+  "cards.claude-code.card": {
+    "source": "0c41dc5cf330",
+    "text": "Proje klasörünüzde çalıştırın; bir Claude Code eklentisi de var."
+  },
+  "cards.codex.name": {
+    "source": "616efbe96852",
+    "text": "Codex"
+  },
+  "cards.codex.card": {
+    "source": "115424369f33",
+    "text": "Codex, sunucuyu kullanıcınız için ~/.codex/config.toml dosyasında tutar."
+  },
+  "cards.cursor.name": {
+    "source": "2c014f8f8986",
+    "text": "Cursor"
+  },
+  "cards.cursor.card": {
+    "source": "d06f3d793aca",
+    "text": "Proje klasörünüzde çalıştırın: sunucuyu .cursor/mcp.json dosyasına ekler."
+  },
+  "cards.deepseek-harness.name": {
+    "source": "e562a9c52c7a",
+    "text": "DeepSeek Harness"
+  },
+  "cards.deepseek-harness.card": {
+    "source": "826fc742dd6c",
+    "text": "Eklentisi @kition/dsh-kits: kit düzenleyicileri kenar çubuğunda, ajanın düzenlemeleri canlı, her turdan sonra bir inceleme kartı."
+  },
+  "cards.mcp.name": {
+    "source": "cc9699bebf74",
+    "text": "Herhangi bir MCP istemcisi"
+  },
+  "cards.mcp.card": {
+    "source": "3e4aaa49fcfb",
+    "text": "Tek bir çalışma alanı klasörü üzerinde bir stdio sunucusu: bu komutu istemcinize kaydedin."
+  },
+  "cards.kition.name": {
+    "source": "5461f20d5ab6",
+    "text": "kition komutu"
+  },
+  "cards.kition.card": {
+    "source": "a3736526d273",
+    "text": "Kitleri Docker'ın imajları çektiği gibi çekin: bir kez kurun, her ajan kullansın."
+  }
+}

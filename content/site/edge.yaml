@@ -1,0 +1,230 @@
+# What each host's Cloudflare Worker does besides serving its site's build: the paths it passes to
+# the origin server, the permanent redirects, and the headers of a few paths. packages/edge runs these
+# rules; deploy/cloudflare/prepare.mjs builds each Worker's rules from this file (and kition.ai's
+# build adds the redirects its 404 page used to make in the browser). docs/deploy.md says how a host
+# is moved to its Worker.
+#
+# Path patterns: `/x` is that path only; `/x/*` is every path below /x (not /x itself).
+# Redirect kinds, each tried in this order:
+#   exact    the path, with or without one trailing slash, goes to the target
+#   tree     the path and every path below it go to the target
+#   pattern  `:name` matches one path segment (`[a-z]+` for a `kit`); an optional trailing slash
+#   dropPrefix  the path without the prefix (`/` when nothing is left), through `tree`
+#   move     the path and every path below it keep the rest of the path and the query
+#   retired  a page that no longer exists: a `from` ending in / covers the path and below; a
+#            locale prefix (/zh-CN) is kept for a target on this host and dropped for an absolute one
+#   whenMissing  the target only when the build has no such file
+# Redirects are 301 (the console's move to kition.ai is a 302: `consoleOn`).
+
+# Every host passes these to the origin server unchanged (the same URL; cookies and bodies as they
+# are; nothing cached). The admin console's path is not here: the Worker variable ORIGIN_PATHS
+# adds paths (comma-separated, the same patterns) at deploy time.
+origin:
+  - /api
+  - /api/*
+  - /mxdp
+  - /mxdp/*
+  - /forms
+  - /forms/*
+  - /healthz
+  - /__manifest
+  - POST /newsletter/unsubscribe
+
+# Every host: the earlier site's addresses.
+redirects:
+  tree:
+    /help: /docs
+  # English is at the root path; there is no /en/ directory (docs/i18n.md).
+  dropPrefix:
+    - /zh
+    - /en
+    - /en-US
+  exact:
+    /manifest.webmanifest: /site.webmanifest
+    /security.txt: /.well-known/security.txt
+    /docs/providers/china-models-setup: /docs/providers/common-models-setup
+  whenMissing:
+    /llms-full.txt: /llms.txt
+
+# The pages that state the version of Kition Desktop, in every language and as Markdown: the Worker
+# puts the latest published release's in place of the one the build was made at, so a release needs no
+# new copy and no deploy (packages/edge/src/latest.ts). The guides name the version they were checked
+# against, which stays.
+latestDesktop:
+  - /version.json
+
+hosts:
+  kition.ai:
+    site: ai
+    dist: sites/kition.ai/dist
+    latestDesktop:
+      - /download
+      - /features
+      - /llms.txt
+      - /llms-full.txt
+    # The console and sign-in API live on the origin.
+    origin:
+      - /app
+      - /app/*
+    # Interim, until the origin serves its console under its own asset prefix (docs/deploy.md): the
+    # console's shell (/app, from the origin) loads the origin build's hashed /assets/* files, and
+    # React Router in it asks for <page>.data when it moves to a page with data. A GET or HEAD of
+    # one of these that this build does not have goes to the origin unchanged, and its answer (a
+    # 404 too) is returned as it is. A file this build has is always this build's. Remove this
+    # list when the console has its own prefix. This build's own files are under /site/assets/, so
+    # only the console's files reach the Worker here.
+    originWhenMissing:
+      - /assets/*
+      - '*.data'
+    redirects:
+      exact:
+        /sdk: https://developer.kition.ai/
+        /kits: https://kition.ai/showcase
+        # An article the earlier site renamed. Every other article's address under the docs
+        # (/docs/articles/<slug> and its .md) goes to the Blog through the list kition.ai's build
+        # makes from the articles (sites/kition.ai/.edge/not-found-redirects.json, which
+        # deploy/cloudflare/prepare.mjs adds to the rules).
+        /docs/articles/local-rag-pdf: /blog/pdf-retrieval-pipeline
+      pattern:
+        /kits/:kit: https://kition.ai/showcase/:kit/info
+      move:
+        /templates: /skills
+      retired:
+        /image-templates/: https://kition.ai/showcase/photo/info
+        /features/image-generation: https://kition.ai/showcase/photo/info
+        /docs/images/: https://kition.ai/showcase/photo/info
+        /ai-design: https://kition.ai/showcase/design/info
+        /ai-office: https://kition.ai/
+        /ai-workspace: https://kition.ai/
+        /ai-table: https://kition.ai/showcase/table/info
+        /ai-layout: https://kition.ai/showcase/layout/info
+        /ai-docs: https://kition.ai/showcase/note/info
+        /docs/design/: https://kition.ai/showcase/design/info
+        /docs/agent/browser-tool: /docs/agent/web-research
+        /docs/workflows/: /docs/what-is-kition
+        /docs/email/: /docs/what-is-kition
+        /docs/create-first-vault: /docs/open-workspace
+        /docs/backup-and-sync: /docs/back-up-a-workspace
+        /docs/vault-not-syncing: /docs/open-workspace
+        /docs/editor/command-palette: /docs/kits/command-palette
+        /docs/agent/hooks-intro: /docs/agent/agent-permissions
+        /docs/recipes/cli-usage: https://developer.kition.ai/docs/headless
+        /docs/recipes/headless-mode: https://developer.kition.ai/docs/headless
+        /docs/recipes/enterprise-team-vault: https://one.kition.ai/
+        /features/workflows: /features
+        /roadmap: /changelog
+        /skills/workflows/: /skills
+        /examples/content-idea-to-publishing-queue-example: /skills
+        /examples/normalize-contact-details-workflow-example: /skills
+        /use-cases/content-idea-to-publishing-queue: /use-cases
+        /use-cases/normalize-email-domain-and-phone-number: /use-cases
+        /use-cases/email-operations: /use-cases
+        /examples/email-inbox-sync-table-example: /skills
+    # A section's home page has its Markdown copy inside the section (packages/seo SECTIONS).
+    markdown:
+      /showcase: /showcase/index.md
+    # The page an unknown address answers with, by the longest prefix that matches.
+    notFound:
+      /: /__spa-fallback.html
+      /showcase/: /showcase/404.html
+      # A language directory's 404 page, in its language (docs/i18n.md). A language with no home
+      # page on this host has no such page: the site's own 404 page answers there.
+      /zh-CN/: /zh-CN/404.html
+      /zh-TW/: /zh-TW/404.html
+      /ja-JP/: /ja-JP/404.html
+      /ko-KR/: /ko-KR/404.html
+      /de-DE/: /de-DE/404.html
+      /fr-FR/: /fr-FR/404.html
+      /es-ES/: /es-ES/404.html
+      /pt-BR/: /pt-BR/404.html
+      /ru-RU/: /ru-RU/404.html
+      /vi-VN/: /vi-VN/404.html
+      /th-TH/: /th-TH/404.html
+      /tr-TR/: /tr-TR/404.html
+    # Files Cloudflare serves without the Worker (hashed or never changing), with their headers.
+    # This build's hashed files are under /site/assets/ (sites/kition.ai/astro.config.mjs), apart
+    # from the console's /assets/* that originWhenMissing passes to the origin.
+    direct:
+      /site/assets/*:
+        Cache-Control: public, max-age=31536000, immutable
+      /showcase/assets/*:
+        Cache-Control: public, max-age=31536000, immutable
+      /showcase/fonts/*:
+        Cache-Control: public, max-age=31536000, immutable
+    # Files the Worker serves that keep their name when they change (the showcase's samples: their
+    # thumbnails, previews, documents, showcase.yaml and replays): `public, max-age=0,
+    # must-revalidate`, as the showcase's own Cloudflare Worker served them, instead of a day. Its
+    # hashed assets and fonts stay immutable (`direct`): with them the stages' pictures
+    # (`/showcase/assets/poster.<hash>.webp`) and the replays the pages play, each under its
+    # content's hash (`/showcase/assets/replay/<hash>/`); a sample's own `replay/` keeps its address.
+    revalidate:
+      - /showcase/
+    # Headers of the pages the Worker serves, by prefix (after the cache rules).
+    headers:
+      /showcase/embed/:
+        Content-Security-Policy: frame-ancestors 'self'
+        X-Frame-Options: SAMEORIGIN
+
+  one.kition.ai:
+    site: one
+    dist: sites/one.kition.ai/dist
+    # Kition One's install script and the files it downloads, from the One release.
+    origin:
+      - /install.sh
+      - /install.sh.json
+      - /install/*
+    # Sign-in and the console live only on kition.ai.
+    consoleOn: https://kition.ai
+    redirects:
+      exact:
+        /product/drive: /product/docs
+      # The Blog is kition.ai's (owner 2026-12-04).
+      move:
+        /blog: https://kition.ai/blog
+    notFound:
+      /: /__spa-fallback.html
+      # A language directory's 404 page, in its language (docs/i18n.md); see kition.ai's.
+      /zh-CN/: /zh-CN/404.html
+      /zh-TW/: /zh-TW/404.html
+      /ja-JP/: /ja-JP/404.html
+      /ko-KR/: /ko-KR/404.html
+      /de-DE/: /de-DE/404.html
+      /fr-FR/: /fr-FR/404.html
+      /es-ES/: /es-ES/404.html
+      /pt-BR/: /pt-BR/404.html
+      /ru-RU/: /ru-RU/404.html
+      /vi-VN/: /vi-VN/404.html
+      /th-TH/: /th-TH/404.html
+      /tr-TR/: /tr-TR/404.html
+    direct:
+      /assets/*:
+        Cache-Control: public, max-age=31536000, immutable
+
+  developer.kition.ai:
+    site: dev
+    dist: sites/developer.kition.ai/dist
+    consoleOn: https://kition.ai
+    redirects:
+      # The agent skills' SKILL.md files, served byte for byte at /skills/<name>/SKILL.md, link a kit
+      # command as /kits/<kit>/commands/<id>/ (the address the kits' own documentation gives it); on
+      # this site a command's page is under /docs/kits.
+      pattern:
+        /kits/:kit/commands/:id: /docs/kits/:kit/commands/:id
+      # The Blog is kition.ai's (owner 2026-12-04).
+      move:
+        /blog: https://kition.ai/blog
+    # A command a kit no longer has (renamed or removed in a release) has no page; its address goes
+    # to its kit's command list with a 301, where the build has that list.
+    # The site keeps the latest docs version and the one before; a guide of an older version goes to
+    # the latest version's, where the build has it.
+    missingPattern:
+      /docs/kits/:kit/commands/:id: /docs/kits/:kit
+      /docs/:version: /docs
+      /docs/:version/:guide: /docs/:guide
+      /zh-CN/docs/:version: /zh-CN/docs
+      /zh-CN/docs/:version/:guide: /zh-CN/docs/:guide
+    notFound:
+      /: /__spa-fallback.html
+    direct:
+      /assets/*:
+        Cache-Control: public, max-age=31536000, immutable

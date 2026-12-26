@@ -1,0 +1,13 @@
+---
+/** /security in a language (pages/security.astro, pages/[locale]/security.astro; docs/i18n.md). */
+import OneLayout from '../../layouts/OneLayout.astro'
+import Security, { seo } from '../pages/Security'
+
+interface Props {
+  locale: string
+}
+const { locale } = Astro.props
+---
+<OneLayout seo={seo(locale)}>
+  <Security locale={locale} />
+</OneLayout>

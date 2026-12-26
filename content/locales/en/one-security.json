@@ -1,0 +1,97 @@
+{
+  "seo": {
+    "title": "Kition One security — store your files on your servers",
+    "description": "How Kition One protects your data: self-hosted, no telemetry, inherited permissions, audit log, scheduled backups, OIDC and SAML sign-in, an offline licence, and what we do not have yet.",
+    "descriptionWithoutLicence": "How Kition One protects your data: self-hosted, no telemetry, inherited permissions, audit log, scheduled backups, OIDC and SAML sign-in, and what we do not have yet.",
+    "breadcrumb": "Security"
+  },
+  "hero": {
+    "label": "Kition One · Security",
+    "title": "Store your files on your servers",
+    "lede": "See where Kition One stores files and how you control access. Review logging, backups and the services you connect."
+  },
+  "data": {
+    "title": "Data ownership",
+    "where": {
+      "title": "Where data lives",
+      "text": "Files, accounts and logs sit in your MySQL database and on your disks."
+    },
+    "leaves": {
+      "title": "What leaves the server",
+      "text": "Nothing, by default.",
+      "ai": "AI requests can include file content and go to the model endpoint you configure."
+    },
+    "who": {
+      "title": "Who can read it"
+    }
+  },
+  "perm": {
+    "title": "Permissions model",
+    "body": "Access is granted on a space and flows down to every folder and file in it. Restrict a folder to take it out of the flow, or grant one person access for a limited time.",
+    "diagram": "Permissions diagram: an organisation holds spaces; a space grants its team access; folders and files inherit it unless a folder is restricted or a grant expires.",
+    "rows": {
+      "org": { "name": "Northwind", "note": "organisation · admins manage people, not content" },
+      "space": { "name": "Product space", "note": "Product team · can edit" },
+      "folder": { "name": "Planning", "note": "inherits from the space" },
+      "file": { "name": "Q4 plan.docx", "note": "inherits · plus Jonas can view" },
+      "restricted": { "name": "Hiring", "note": "restricted · managers only" },
+      "expiring": { "name": "Agency brief", "note": "Agency · can view until 30 Nov" }
+    },
+    "legend": {
+      "inherited": "Granted on the space, inherited below",
+      "restricted": "Restricted folder",
+      "expiring": "Expiring grant"
+    }
+  },
+  "topics": {
+    "title": "Controls, one by one",
+    "items": {
+      "identity": {
+        "title": "Identity",
+        "text": "People sign in with your identity provider over OIDC or SAML 2.0, or with an email and password you can protect with MFA."
+      },
+      "audit": {
+        "title": "Audit",
+        "text": "Every security-relevant action is written to the audit log, which a separate auditor duty can read and export."
+      },
+      "backup": {
+        "title": "Backup and restore",
+        "text": "Backups run every day at a time an admin sets, and any of them can be restored. They stay on your server until you copy them elsewhere."
+      },
+      "encryption": {
+        "title": "Encryption",
+        "text": "Browsers reach One over HTTPS, through your own proxy and certificates. A MySQL on another machine is reached over verified TLS. Storage is encrypted the way your servers already are."
+      },
+      "licence": {
+        "title": "Licence",
+        "text": "The licence is a signed file. One checks it offline and never needs to reach Kition to keep working."
+      },
+      "integrations": {
+        "title": "Integrations",
+        "text": "Administrators turn on webhooks and API keys in Admin. A key acts with its person’s own access, so a script never sees more than they can; webhook details never carry document or comment text."
+      },
+      "telemetry": {
+        "title": "Telemetry",
+        "text": "One does not report usage, errors or content to anyone. Support bundles are downloaded by your admin and sent only if they choose to."
+      }
+    },
+    "shots": {
+      "identity": "Admin › Members: create an account with a temporary password, and the member list with roles and per-person actions.",
+      "audit": "Admin › Audit log: filters, a JSONL export, and the newest records with their actor and target."
+    }
+  },
+  "report": {
+    "title": "Report a vulnerability",
+    "text": "Write to <email/>, the contact in our <a1>security.txt</a1>, in English or Chinese. Please include the version, the steps to reproduce, and how we can reach you."
+  },
+  "notYet": {
+    "title": "What we don’t have yet",
+    "plainly": "Stated plainly",
+    "notAvailable": "{claim}: not available yet.",
+    "small": "Because One runs on your infrastructure, many controls an auditor asks about (network, disks, physical access) are yours. We are glad to fill in your security questionnaire."
+  },
+  "close": {
+    "title": "Put One through your review",
+    "text": "Book a call with the people who build it, or ask for the security questionnaire."
+  }
+}

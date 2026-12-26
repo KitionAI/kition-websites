@@ -1,0 +1,326 @@
+{
+  "nav.product": {
+    "source": "fb9ef894175c",
+    "text": "제품"
+  },
+  "nav.desktopText": {
+    "source": "9b29f4cfc1e6",
+    "text": "AI를 쓰든 안 쓰든 무료인 앱"
+  },
+  "nav.inAgent": {
+    "source": "8b70d4370e13",
+    "text": "내 에이전트에서"
+  },
+  "nav.inAgentText": {
+    "source": "60563e9addf8",
+    "text": "Claude Code, Codex, Cursor 등에서 사용. 무료"
+  },
+  "nav.oneText": {
+    "source": "18b85bab8e59",
+    "text": "자체 서버에서 운영하는 팀 워크스페이스. 동시 연결 {free}개까지 무료"
+  },
+  "nav.sdkText": {
+    "source": "a98e9872a77e",
+    "text": "개발자용: 내 제품에 편집기 넣기. 무료, 키 불필요"
+  },
+  "nav.showcase": {
+    "source": "9a15dc9c62db",
+    "text": "쇼케이스"
+  },
+  "nav.showcaseText": {
+    "source": "81093f918156",
+    "text": "{kits}개 kit 각각으로 만든 실제 파일"
+  },
+  "nav.useCases": {
+    "source": "ff27a991e855",
+    "text": "활용 사례"
+  },
+  "nav.useCasesText": {
+    "source": "ea65851936d0",
+    "text": "작업이 처음부터 끝까지 어떻게 진행되는지, kit별로"
+  },
+  "nav.skills": {
+    "source": "66d0f523a379",
+    "text": "스킬"
+  },
+  "nav.skillsText": {
+    "source": "17a284e1a970",
+    "text": "AI가 kit으로 실행하는 템플릿"
+  },
+  "nav.compare": {
+    "source": "e888155d8c7d",
+    "text": "비교"
+  },
+  "nav.compareText": {
+    "source": "79f815b417e2",
+    "text": "Notion, Obsidian 등과 Kition 비교"
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "요금"
+  },
+  "nav.universe": {
+    "source": "7572e44117a8",
+    "text": "Universe"
+  },
+  "nav.docs": {
+    "source": "7af023c43013",
+    "text": "문서"
+  },
+  "nav.guides": {
+    "source": "ebae211ee75f",
+    "text": "사용 가이드"
+  },
+  "nav.guidesText": {
+    "source": "6f429c338153",
+    "text": "Kition Desktop과 각 kit 사용법"
+  },
+  "nav.devDocs": {
+    "source": "68cfb8137789",
+    "text": "개발자 문서"
+  },
+  "nav.devDocsText": {
+    "source": "fccf6cb1f066",
+    "text": "Kition SDK, KHP, 모든 명령"
+  },
+  "nav.changelog": {
+    "source": "ead07c84baac",
+    "text": "변경 내역"
+  },
+  "nav.changelogText": {
+    "source": "7199156681a2",
+    "text": "릴리스마다 달라진 점"
+  },
+  "nav.primary": {
+    "source": "efe10c80ec8a",
+    "text": "주 메뉴"
+  },
+  "nav.mobile": {
+    "source": "cbaad3cf4a65",
+    "text": "모바일"
+  },
+  "nav.openMenu": {
+    "source": "b40b3713b43d",
+    "text": "메뉴 열기"
+  },
+  "nav.closeMenu": {
+    "source": "6ccd5c785604",
+    "text": "메뉴 닫기"
+  },
+  "nav.backToMain": {
+    "source": "373b4f468602",
+    "text": "Kition, kition.ai로 돌아가기"
+  },
+  "nav.githubStars": {
+    "source": "d77bc625547a",
+    "text": "GitHub의 Kition, 스타 {stars}개"
+  },
+  "one.product": {
+    "source": "fb9ef894175c",
+    "text": "제품"
+  },
+  "one.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "보안"
+  },
+  "one.selfHosting": {
+    "source": "b817cbd4d6df",
+    "text": "셀프 호스팅"
+  },
+  "one.pricing": {
+    "source": "dfe95783edfe",
+    "text": "요금"
+  },
+  "one.deployFree": {
+    "source": "a008afc0c47e",
+    "text": "무료로 배포"
+  },
+  "one.earlyAccess": {
+    "source": "321217e9e556",
+    "text": "얼리 액세스"
+  },
+  "doors.desktop": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "doors.one": {
+    "source": "5f2030b9037c",
+    "text": "팀을 위한 Kition One"
+  },
+  "doors.developers": {
+    "source": "319ff94cda39",
+    "text": "개발자를 위한 Kition"
+  },
+  "footer.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "왜 Kition인가"
+  },
+  "footer.blueprint": {
+    "source": "696f52e5d179",
+    "text": "블루프린트"
+  },
+  "language.label": {
+    "source": "a4fe65264ef7",
+    "text": "언어"
+  },
+  "language.current": {
+    "source": "c09c83fed7aa",
+    "text": "언어: {language}"
+  },
+  "language.offer": {
+    "source": "d069fa1270a3",
+    "text": "이 페이지는 한국어로도 볼 수 있습니다."
+  },
+  "language.offerLink": {
+    "source": "340d82826f0d",
+    "text": "한국어로 보기"
+  },
+  "language.dismiss": {
+    "source": "7d9eb7acb13e",
+    "text": "닫기"
+  },
+  "cookies.title": {
+    "source": "a57cb2590dbc",
+    "text": "쿠키와 분석"
+  },
+  "cookies.text": {
+    "source": "98f335baf5d8",
+    "text": "사이트 이용 방식을 파악하기 위해 Google Analytics와 Kition 방문자 쿠키를 사용하고자 합니다. 동의하신 경우에만 로드됩니다. 거부하시면 사이트 작동에 필요한 저장소만 유지됩니다."
+  },
+  "cookies.textCompact": {
+    "source": "97e9cfe5de71",
+    "text": "사이트 이용 방식을 파악하기 위해 Google Analytics와 Kition 방문자 쿠키를 사용해도 될까요? 동의하신 경우에만 로드됩니다."
+  },
+  "cookies.privacy": {
+    "source": "ba445cff3898",
+    "text": "개인정보 처리방침"
+  },
+  "cookies.accept": {
+    "source": "b9dae63cc251",
+    "text": "분석 허용"
+  },
+  "cookies.decline": {
+    "source": "a2d285b35287",
+    "text": "거부"
+  },
+  "download.free": {
+    "source": "1f5dc651678a",
+    "text": "무료 다운로드"
+  },
+  "download.headerButton": {
+    "source": "1f5dc651678a",
+    "text": "무료 다운로드"
+  },
+  "download.getDesktop": {
+    "source": "b0b7f470a74b",
+    "text": "Kition Desktop 받기"
+  },
+  "download.forOs": {
+    "source": "1f24f33ab2cb",
+    "text": "{os}용 다운로드"
+  },
+  "download.yourPlatform": {
+    "source": "627a9e7130cd",
+    "text": "사용 중인 플랫폼"
+  },
+  "download.allDownloads": {
+    "source": "c32efbf1f24a",
+    "text": "모든 다운로드 보기"
+  },
+  "download.buildFromSource": {
+    "source": "2f6a2e837148",
+    "text": "소스에서 빌드"
+  },
+  "download.firstRelease": {
+    "source": "8d29ba13877c",
+    "text": "첫 릴리스: {month}"
+  },
+  "download.noAccount": {
+    "source": "0d59f7d9458c",
+    "text": "계정 불필요"
+  },
+  "download.meta": {
+    "source": "c945a6a46329",
+    "text": "무료 · macOS, Windows, Linux · {note}"
+  },
+  "download.platforms": {
+    "source": "65aae3f13428",
+    "text": "무료 · macOS, Windows, Linux"
+  },
+  "download.alsoFor": {
+    "source": "3bf23d72cfe3",
+    "text": "<os/>용도 있습니다 →"
+  },
+  "download.orOther": {
+    "source": "ccfbb4eba190",
+    "text": "또는 <os/>"
+  },
+  "download.downloadForOther": {
+    "source": "1f24f33ab2cb",
+    "text": "{os}용 다운로드"
+  },
+  "download.viewOnGithub": {
+    "source": "20672423d716",
+    "text": "GitHub에서 보기"
+  },
+  "closing.title": {
+    "source": "5c54e7b034ad",
+    "text": "준비되셨다면, <em>언제든지.</em>"
+  },
+  "closing.yourselfEyebrow": {
+    "source": "18ccb2637f4c",
+    "text": "직접 쓰기"
+  },
+  "closing.yourselfText": {
+    "source": "0889449073eb",
+    "text": "16개 kit과 AI 에이전트를 macOS, Windows, Linux용 무료 앱 하나에."
+  },
+  "closing.agentEyebrow": {
+    "source": "8b70d4370e13",
+    "text": "내 에이전트에서"
+  },
+  "closing.agentTitle": {
+    "source": "e1676a285eca",
+    "text": "Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "closing.agentText": {
+    "source": "36194161e8ea",
+    "text": "명령 두 개면 지금 쓰는 에이전트에 kit이 생깁니다. docx, xlsx, pptx, PDF, PSD 파일을 열고 편집하고 검사하며, 병합할 수 있는 초안을 남깁니다."
+  },
+  "closing.agentCta": {
+    "source": "d9b036b2566e",
+    "text": "에이전트 설정하기"
+  },
+  "closing.productEyebrow": {
+    "source": "7f8ea31cff89",
+    "text": "내 제품에서"
+  },
+  "closing.productTitle": {
+    "source": "8c92ed87ac71",
+    "text": "Kition SDK"
+  },
+  "closing.productText": {
+    "source": "e17845eba6a9",
+    "text": "편집기를 앱에 임베드하고, 같은 파일을 서버에서 스크립트로 처리하거나, kit 도구로 에이전트를 만드세요. 오픈 소스, 무료, 키 불필요."
+  },
+  "closing.seeFirst": {
+    "source": "64c1720f062a",
+    "text": "kit으로 만든 결과물부터 보세요: <a1>쇼케이스</a1>"
+  },
+  "pricingFor.label": {
+    "source": "c0e537f4a15b",
+    "text": "대상별 요금"
+  },
+  "pricingFor.personal": {
+    "source": "845f9286400f",
+    "text": "개인"
+  },
+  "pricingFor.teams": {
+    "source": "eb3273125d14",
+    "text": "팀 · Kition One"
+  },
+  "pricingFor.developers": {
+    "source": "fc799da2088d",
+    "text": "개발자"
+  }
+}

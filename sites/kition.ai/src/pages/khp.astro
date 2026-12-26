@@ -1,0 +1,9 @@
+---
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../layouts/AiLayout.astro'
+import RevealScript from '../components/RevealScript.astro'
+import Khp from '../components/pages/Khp'
+---
+<RoutePage layout={AiLayout} page={Khp} route={{ pathname: '/khp' }}>
+  <RevealScript slot="scripts" />
+</RoutePage>

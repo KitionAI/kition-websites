@@ -1,0 +1,17 @@
+---
+// A docs guide of another SDK version in
+// another language, /zh-CN/docs/<version>/<slug>.
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { DEV_DOCS_ZH_LOCALE, DEV_DOCS_ZH_VERSIONS } from '@kition-websites/content/kits/dev-docs-zh'
+import { isOtherDocsVersion } from '@kition-websites/content/kits/dev-docs-versions'
+import DevLayout from '../../../../layouts/DevLayout.astro'
+import Docs from '../../../../components/pages/Docs'
+
+export function getStaticPaths() {
+  return DEV_DOCS_ZH_VERSIONS.filter(([v]) => isOtherDocsVersion(v)).flatMap(([version, pages]) =>
+    pages.filter((p) => p.slug !== 'overview').map((p) => ({ params: { locale: DEV_DOCS_ZH_LOCALE, version, slug: p.slug } })),
+  )
+}
+const { locale, version, slug } = Astro.params
+---
+<RoutePage layout={DevLayout} page={Docs} route={{ pathname: `/${locale}/docs/${version}/${slug}`, params: { version, slug } }} />

@@ -1,0 +1,14 @@
+---
+// The kit command reference in another language (/zh-CN/docs/kits).
+// The same component as /docs/kits; its words follow the address, the commands stay English.
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { DEV_DOCS_REFERENCE_LOCALES } from '@kition-websites/content/kits/dev-docs-zh'
+import DevLayout from '../../../../layouts/DevLayout.astro'
+import Reference from '../../../../components/pages/Reference'
+
+export function getStaticPaths() {
+  return DEV_DOCS_REFERENCE_LOCALES.map((locale) => ({ params: { locale } }))
+}
+const { locale } = Astro.params
+---
+<RoutePage layout={DevLayout} page={Reference} route={{ pathname: `/${locale}/docs/kits` }} />

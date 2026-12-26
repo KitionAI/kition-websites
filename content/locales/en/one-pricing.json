@@ -1,0 +1,73 @@
+{
+  "seo": {
+    "title": "Kition One pricing — free for up to 10 concurrent connections",
+    "description": "10 editing and 10 live read-only tabs are free. Each additional connection costs $240 per year. All plans include every feature and unlimited accounts.",
+    "breadcrumb": "Pricing"
+  },
+  "hero": {
+    "label": "Kition One · Pricing",
+    "title": "Free for up to 10 concurrent connections",
+    "lede": "Accounts are unlimited."
+  },
+  "plans": "Plans",
+  "calcTitle": "What you would pay",
+  "included": "In every plan",
+  "compare": {
+    "title": "Yearly cost, side by side",
+    "body": "One is a drive, office files, a wiki, comments and AI in one product, so it is priced here against the stack a team buys to get the same: a wiki or workspace plus an office suite.",
+    "caption": "List price per year for the whole stack, annual billing",
+    "people": "{people} people",
+    "asOf": "{asOf}, USD before tax; Confluence Standard is sold in user bands"
+  },
+  "faq": {
+    "title": "Pricing questions",
+    "items": [
+      {
+        "q": "What counts as a connection?",
+        "a": "Each browser tab editing a file uses one connection, even when the same person opens several tabs. Live read-only tabs have a separate limit. Closing a tab frees its slot."
+      },
+      {
+        "q": "Do AI agents, readers or idle accounts count?",
+        "a": "The free allowance covers 10 live readers. Each paid connection adds 10 more. For example, one editor and 100 live readers need nine paid connections at $2,160 per year. Saved previews, idle accounts, AI agents and ordinary API calls use neither allowance."
+      },
+      {
+        "q": "What happens past our connections?",
+        "a": "When all editing slots are busy, a tab can follow changes live and retry automatically. If the live reader slots are also full, it shows the last saved version. Existing editors can keep working. Usage stays on your server."
+      },
+      {
+        "q": "How do renewals work?",
+        "a": "A licence is a number of concurrent connections for a year. Before the end date we send a renewal quote for the number you need then. If you need more connections during the year, add a licence for the larger number."
+      },
+      {
+        "q": "Can we pay by invoice?",
+        "a": "Yes. Paid licences are billed yearly with an invoice. Enterprise contracts can follow your procurement process, purchase orders and payment terms."
+      }
+    ],
+    "credits": "Hosted AI in Kition Desktop is billed in credits; see <a1>personal pricing</a1>."
+  },
+  "close": {
+    "title": "Start free, grow when you need to",
+    "text": "Start with 10 editing tabs and 10 live read-only tabs, with unlimited accounts."
+  },
+  "buy": {
+    "licenceFor": "Buy a licence for {connections} connections",
+    "licence": "Buy a licence",
+    "earlyAccess": "Request early access"
+  },
+  "calculator": {
+    "editing": "Editor tabs open at the same time, at your busiest",
+    "connections": "connections",
+    "range": "Peak concurrent connections",
+    "presets": "Common numbers of connections",
+    "preset": "{connections} connections",
+    "reading": "Live read-only tabs at your busiest",
+    "readers": "live readers",
+    "note": "Enter both peaks. Each paid connection adds one editing tab and 10 live read-only tabs. You pay once for enough capacity to cover both.",
+    "yearly": "Your yearly price",
+    "invalid": "Use whole numbers from 0 to {maxEditing} editing tabs and 0 to {maxReaders} live readers. Contact sales for more.",
+    "free": "Free for up to {free} concurrent connections, with every feature.",
+    "breakdown": "{connections} connections − {free} free = {paid} paid × {price} per year.",
+    "includes": "Includes {connections} editing tabs and {readers} live read-only tabs at once.",
+    "monthly": "About {price} a month, billed yearly."
+  }
+}

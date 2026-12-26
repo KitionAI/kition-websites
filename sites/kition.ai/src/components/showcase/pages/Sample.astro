@@ -1,0 +1,57 @@
+---
+/**
+ * One sample: its picture (with its animated preview or the replay of its build), what it is and
+ * its files, the steps that build it, the checks every build makes, and related samples.
+ */
+import Card from '../Card.astro'
+import Code from '../Code.astro'
+import Crumbs from '../Crumbs.astro'
+import NextStep from '../NextStep.astro'
+import SampleView from '../SampleView.astro'
+import type { Showcase } from '../../../lib/showcase/showcase'
+import { PLAIN_LINE } from '../../../lib/showcase/showcase-data.mjs'
+import { fmt, kb, plural, playgroundUrl, yamlHtml } from '../../../lib/showcase/text.mjs'
+
+type Sample = Showcase['samples'][number]
+interface Props {
+  data: Showcase
+  s: Sample
+  prev: Sample
+  next: Sample
+  related: Sample[]
+}
+const { data, s, prev, next, related } = Astro.props
+const { u } = data
+const kit = data.kitById[s.kit]
+const style = `--c:${kit.color}`
+const ext = s.ext.slice(1).toUpperCase()
+const lines = s.steps.split('\n').length
+const play = playgroundUrl(s)
+// The checks a build makes: every expected value, the kit's diagnostics, and the saved document reopened.
+const values: Array<[string, string]> = []
+for (const e of s.expected as Array<{ actual?: string; values?: Record<string, unknown> }>) {
+  for (const [k, v] of Object.entries(e.values || {})) {
+    let text = JSON.stringify(v)
+    if (text.length > 160) text = `${text.slice(0, 157)}…`
+    values.push([`${e.actual || 'inspect'}.${k}`, text])
+  }
+}
+const checkCount = values.length + 2
+---
+<article class="wrap detail" id="detail">
+<Crumbs items={[['Showcase', u.home], [kit.title, kit.path], [s.title, null]]} />
+<header class="dhead" style={style}><div class="meta"><span class="kchip">{s.kit}</span><span class="cat">{s.category}</span>{s.featured ? <span>&middot; featured</span> : null}</div>
+<h1 class="d" id="dtitle">{s.title}</h1><p class="sum">{s.summary}</p></header>
+<div class="dgrid">{s.replayUrl ? <div class="vcol" style={style}><div class="vbar" id="vbar"></div><SampleView s={s} style={style} /><div class="vdock" id="vdock"></div></div> : <SampleView s={s} style={style} />}
+<aside class="spec" id="spec" style={style} aria-label="About this sample"><dl><div><dt class="label">Contents</dt><dd>{s.stats}</dd></div><div><dt class="label">Features</dt><dd class="pills">{s.features.map((f: string) => <span class="pill">{f}</span>)}</dd></div><div><dt class="label">Tags</dt><dd class="pills">{s.tags.map((t: string) => <a class="pill" href={`${u.home}?tag=${encodeURIComponent(t)}`} rel="nofollow" data-tag={t}>{t}</a>)}</dd></div><div><dt class="label">Built by</dt><dd><code>{s.built.repo}</code><br><b>{plural(s.built.commands, 'step')}</b> in {fmt(s.built.ms)} ms</dd></div><div><dt class="label">Format</dt><dd><b>{ext}</b> &middot; <code>{s.documentName}</code> &middot; {kb(s.documentBytes)}</dd></div></dl><div id="dl"><a class="btn btn-primary btn-glow dl" href={s.documentUrl} download><span>Download {ext}</span><span class="arr" aria-hidden="true">&darr;</span></a><p class="dl-meta">{s.documentName} &middot; {kb(s.documentBytes)} &middot; opens in <a class="em" href="/download">Kition Desktop, free</a></p>{play ? <Fragment><a class="btn btn-ghost dl dl-play" href={play}><span>Open in Playground</span><span class="arr" aria-hidden="true">&rarr;</span></a><p class="dl-meta">Edit it in the real {kit.title} editor in your browser, on developer.kition.ai</p></Fragment> : null}<a class="btn btn-ghost dl dl-play dl-yaml" href={s.yamlUrl} download="showcase.yaml"><span>Download steps (YAML)</span><span class="arr" aria-hidden="true">&darr;</span></a><p class="dl-meta">showcase.yaml &middot; {kb(s.yamlBytes)} &middot; the kit commands that build this sample, and its checks</p></div></aside></div>
+{s.description ? <p class="desc"><Code text={s.description} ticks /></p> : null}
+{s.previewUrl ? <p class="desc preview-note">Animated sample: <a class="em" href={s.previewUrl}>watch the preview</a> (WebP animation).</p> : null}
+<section class="sec" aria-labelledby="steps-h"><div class="sec-head"><h2 class="d" id="steps-h">Steps</h2><span class="label">{plural(s.built.commands, 'step')}{s.prelude ? <Fragment> &middot; after the <code>{s.prelude}</code> prelude</Fragment> : null}</span></div>
+<p class="sum">These steps record the original build. Command names and parameters can change. Before reusing them, check the <a href={`https://developer.kition.ai/docs/kits/${kit.id}`}>current {kit.title} command reference</a>.</p>
+<div class="code" style={style}><div class="code-bar"><i></i><i></i><i></i><span class="tab">showcase.yaml</span><span class="lines">{plural(lines, 'line')}</span><button type="button" class="copy" id="copy">Copy</button></div>
+<pre tabindex="0" aria-label="The sample's steps" data-steps={s.stepLines ? JSON.stringify(s.stepLines) : undefined}><code set:html={yamlHtml(s.steps, s.stepsCut ? { plainOver: PLAIN_LINE } : undefined)} /></pre></div></section>
+<section class="sec" aria-labelledby="checks-h"><div class="sec-head"><h2 class="d" id="checks-h">Checks</h2><span class="label">{plural(checkCount, 'check')} on every build</span></div><ul class="checks">{values.map(([name, text]) => <li><span><code>{name}</code> = <code class="v">{text}</code></span></li>)}<li><span>Diagnostics: {s.diagnostics.length ? s.diagnostics.map((c: string, i: number) => <Fragment>{i ? ', ' : null}<code>{c}</code></Fragment>) : "none, the kit's own check finds nothing wrong"}</span></li><li><span>The saved document opens again, and its thumbnail matches <code>thumb.png</code> within the render tolerance</span></li></ul></section>
+{related.length ? <section class="sec" aria-labelledby="rel-h"><div class="sec-head"><h2 class="d" id="rel-h">Related</h2><span class="label">More {kit.title} samples</span></div><div class="grid rel">{related.map((x) => <Card s={x} kit={kit} />)}</div></section> : null}
+<NextStep kitTitle={kit.title} />
+<nav class="nav2" aria-label={`More ${kit.title} samples`}><a href={prev.path} style={style} rel="prev"><span class="label">&larr; Previous</span><b>{prev.title}</b></a><a class="nx" href={next.path} style={style} rel="next"><span class="label">Next &rarr;</span><b>{next.title}</b></a></nav>
+</article>

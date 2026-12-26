@@ -1,0 +1,182 @@
+{
+  "seo.title": {
+    "source": "4e79237f28e4",
+    "text": "Bảng giá Kition One — miễn phí cho tối đa 10 kết nối đồng thời"
+  },
+  "seo.description": {
+    "source": "edec9d76a853",
+    "text": "10 tab chỉnh sửa và 10 tab chỉ đọc trực tiếp là miễn phí. Mỗi kết nối thêm có giá 240 USD mỗi năm. Mọi gói đều có đủ tính năng và không giới hạn tài khoản."
+  },
+  "seo.breadcrumb": {
+    "source": "dfe95783edfe",
+    "text": "Bảng giá"
+  },
+  "hero.label": {
+    "source": "1d3a19f11005",
+    "text": "Kition One · Bảng giá"
+  },
+  "hero.title": {
+    "source": "40b931e82f5c",
+    "text": "Miễn phí cho tối đa 10 kết nối đồng thời"
+  },
+  "hero.lede": {
+    "source": "449799ad956d",
+    "text": "Không giới hạn tài khoản."
+  },
+  "plans": {
+    "source": "dfe8b2f0de26",
+    "text": "Các gói"
+  },
+  "calcTitle": {
+    "source": "00a673bc4491",
+    "text": "Số tiền bạn sẽ trả"
+  },
+  "included": {
+    "source": "6e0c3ff9be94",
+    "text": "Có trong mọi gói"
+  },
+  "compare.title": {
+    "source": "43760c13b4fd",
+    "text": "Chi phí hằng năm, đặt cạnh nhau"
+  },
+  "compare.body": {
+    "source": "f84a3ba9dc86",
+    "text": "One gồm kho tệp, tệp văn phòng, wiki, bình luận và AI trong một sản phẩm, nên ở đây nó được so giá với bộ công cụ mà một nhóm phải mua để có điều tương tự: một wiki hoặc không gian làm việc cộng một bộ ứng dụng văn phòng."
+  },
+  "compare.caption": {
+    "source": "70f5f1f65b3c",
+    "text": "Giá niêm yết mỗi năm cho cả bộ công cụ, thanh toán theo năm"
+  },
+  "compare.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} người"
+  },
+  "compare.asOf": {
+    "source": "f3285e24fa7e",
+    "text": "Giá tại thời điểm {asOf}, USD trước thuế; Confluence Standard được bán theo các mức số người dùng"
+  },
+  "faq.title": {
+    "source": "5af83621f419",
+    "text": "Câu hỏi về giá"
+  },
+  "faq.items.0.q": {
+    "source": "5e7c6c3cf205",
+    "text": "Thế nào được tính là một kết nối?"
+  },
+  "faq.items.0.a": {
+    "source": "63d1eff9bd01",
+    "text": "Mỗi tab trình duyệt đang chỉnh sửa một tệp dùng một kết nối, kể cả khi cùng một người mở nhiều tab. Tab chỉ đọc trực tiếp có giới hạn riêng. Đóng tab sẽ giải phóng chỗ của nó."
+  },
+  "faq.items.1.q": {
+    "source": "2914f300a7e6",
+    "text": "Tác tử AI, người đọc hay tài khoản không hoạt động có được tính không?"
+  },
+  "faq.items.1.a": {
+    "source": "e0211334715c",
+    "text": "Hạn mức miễn phí gồm 10 người đọc trực tiếp. Mỗi kết nối trả phí cho thêm 10 người nữa. Ví dụ, một người chỉnh sửa và 100 người đọc trực tiếp cần chín kết nối trả phí, tổng 2.160 USD mỗi năm. Bản xem trước đã lưu, tài khoản không hoạt động, tác tử AI và các lệnh gọi API thông thường không tính vào hạn mức nào trong hai hạn mức trên."
+  },
+  "faq.items.2.q": {
+    "source": "f96c0eaf3a57",
+    "text": "Điều gì xảy ra khi vượt quá số kết nối?"
+  },
+  "faq.items.2.a": {
+    "source": "5b1b8137b7e2",
+    "text": "Khi mọi chỗ chỉnh sửa đều đang bận, một tab có thể theo dõi thay đổi trực tiếp và tự động thử lại. Nếu chỗ cho người đọc trực tiếp cũng đã hết, tab đó hiển thị phiên bản đã lưu gần nhất. Những người đang chỉnh sửa vẫn tiếp tục làm việc. Dữ liệu sử dụng nằm lại trên máy chủ của bạn."
+  },
+  "faq.items.3.q": {
+    "source": "8d6dcf7c1757",
+    "text": "Gia hạn hoạt động thế nào?"
+  },
+  "faq.items.3.a": {
+    "source": "66d3f0fc73ab",
+    "text": "Một giấy phép là một số lượng kết nối đồng thời trong một năm. Trước ngày hết hạn, chúng tôi gửi báo giá gia hạn cho số lượng bạn cần lúc đó. Nếu cần thêm kết nối trong năm, hãy mua thêm giấy phép cho số lượng lớn hơn."
+  },
+  "faq.items.4.q": {
+    "source": "9141e22c1666",
+    "text": "Chúng tôi có thể thanh toán theo hóa đơn không?"
+  },
+  "faq.items.4.a": {
+    "source": "996657166a5a",
+    "text": "Có. Giấy phép trả phí được tính tiền hằng năm kèm hóa đơn. Hợp đồng doanh nghiệp có thể theo quy trình mua sắm, đơn đặt hàng và điều khoản thanh toán của bạn."
+  },
+  "faq.credits": {
+    "source": "d92529e7b145",
+    "text": "AI do Kition cung cấp trong Kition Desktop được tính phí bằng credit; xem <a1>bảng giá cá nhân</a1>."
+  },
+  "close.title": {
+    "source": "b711136d1954",
+    "text": "Bắt đầu miễn phí, mở rộng khi cần"
+  },
+  "close.text": {
+    "source": "118d62b57799",
+    "text": "Bắt đầu với 10 tab chỉnh sửa và 10 tab chỉ đọc trực tiếp, không giới hạn tài khoản."
+  },
+  "buy.licenceFor": {
+    "source": "1ce42411e8a2",
+    "text": "Mua giấy phép cho {connections} kết nối"
+  },
+  "buy.licence": {
+    "source": "5c5d2a0d3af8",
+    "text": "Mua giấy phép"
+  },
+  "buy.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "Đăng ký dùng sớm"
+  },
+  "calculator.editing": {
+    "source": "fd6ba304fb40",
+    "text": "Số tab chỉnh sửa mở cùng lúc, vào lúc cao điểm nhất"
+  },
+  "calculator.connections": {
+    "source": "1e5fac867454",
+    "text": "kết nối"
+  },
+  "calculator.range": {
+    "source": "5e2a24920295",
+    "text": "Số kết nối đồng thời cao điểm"
+  },
+  "calculator.presets": {
+    "source": "20129bab9c22",
+    "text": "Các mức kết nối phổ biến"
+  },
+  "calculator.preset": {
+    "source": "b63db49d745e",
+    "text": "{connections} kết nối"
+  },
+  "calculator.reading": {
+    "source": "a4b542ddfddf",
+    "text": "Số tab chỉ đọc trực tiếp vào lúc cao điểm nhất"
+  },
+  "calculator.readers": {
+    "source": "d53dbffa8c04",
+    "text": "người đọc trực tiếp"
+  },
+  "calculator.note": {
+    "source": "1b67e3aa3cb5",
+    "text": "Nhập cả hai mức cao điểm. Mỗi kết nối trả phí cho bạn thêm một tab chỉnh sửa và 10 tab chỉ đọc trực tiếp. Bạn chỉ cần mua đủ số kết nối để đáp ứng cả hai."
+  },
+  "calculator.yearly": {
+    "source": "cf8af01cb1f9",
+    "text": "Giá hằng năm của bạn"
+  },
+  "calculator.invalid": {
+    "source": "c3c8a79c0401",
+    "text": "Dùng số nguyên từ 0 đến {maxEditing} tab chỉnh sửa và từ 0 đến {maxReaders} người đọc trực tiếp. Liên hệ bộ phận kinh doanh nếu cần nhiều hơn."
+  },
+  "calculator.free": {
+    "source": "3d59ef8eaf5b",
+    "text": "Miễn phí cho tối đa {free} kết nối đồng thời, đủ mọi tính năng."
+  },
+  "calculator.breakdown": {
+    "source": "139613a996f3",
+    "text": "{connections} kết nối − {free} miễn phí = {paid} trả phí × {price} mỗi năm."
+  },
+  "calculator.includes": {
+    "source": "512f36ffed2e",
+    "text": "Bao gồm {connections} tab chỉnh sửa và {readers} tab chỉ đọc trực tiếp cùng lúc."
+  },
+  "calculator.monthly": {
+    "source": "b6536356e9c9",
+    "text": "Khoảng {price} mỗi tháng, thanh toán theo năm."
+  }
+}

@@ -1,0 +1,18 @@
+---
+import Home from '../../components/showcase/pages/Home.astro'
+import ShowcaseLayout from '../../layouts/ShowcaseLayout.astro'
+import { showcase } from '../../lib/showcase/showcase'
+import { homeDescription, homeLd, homeTitle } from '../../lib/showcase/text.mjs'
+
+const data = await showcase()
+const { u, kits, totals } = data
+const url = u.abs(u.home)
+const head = { title: homeTitle(totals), description: homeDescription(totals) }
+const seo = { ...head, canonical: url, image: data.assets.homeOg, jsonLd: homeLd({ url, ...head, kits: kits.map((k) => ({ title: k.title, url: u.abs(k.path) })) }) }
+// Old `#/<kit>` and `#/<kit>/<slug>` links move to the pages that replaced them.
+const redirect = `(function(m,k){if(m&&k.indexOf(m[1])>=0)location.replace(${JSON.stringify(u.prefix)}+"/"+m[1]+(m[2]?"/"+m[2]:""))})(location.hash.match(/^#\\/?([a-z]+)(?:\\/([a-z0-9-]+))?\\/?$/),${JSON.stringify(kits.map((k) => k.id))})`
+---
+<ShowcaseLayout seo={seo} page="home" stage={kits.some((k) => k.hero.replay)}>
+  <script is:inline slot="head" set:html={redirect} />
+  <Home data={data} />
+</ShowcaseLayout>

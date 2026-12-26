@@ -1,0 +1,15 @@
+---
+// A kit's command list (/docs/kits/<kit>): the page's build step reads the kit's commands without
+// their schemas (the component's loader).
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { PUBLISHED_COMMAND_KITS } from '@kition-websites/content/kits/dev-commands'
+import DevLayout from '../../../../layouts/DevLayout.astro'
+import ReferenceKit, { loader } from '../../../../components/pages/ReferenceKit'
+
+export function getStaticPaths() {
+  return PUBLISHED_COMMAND_KITS.map((k) => ({ params: { kit: k.kit } }))
+}
+
+const { kit } = Astro.params
+---
+<RoutePage layout={DevLayout} page={ReferenceKit} route={{ pathname: `/docs/kits/${kit}`, params: { kit }, data: loader({ params: { kit } }) }} />

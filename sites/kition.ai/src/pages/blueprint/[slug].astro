@@ -1,0 +1,9 @@
+---
+import { BLUEPRINT_PAGES } from '@kition-websites/content/blueprint/blueprint'
+import BlueprintPage from '../../components/BlueprintPage.astro'
+
+export function getStaticPaths() {
+  return BLUEPRINT_PAGES.filter((p) => p.slug).map((p) => ({ params: { slug: p.slug } }))
+}
+---
+<BlueprintPage pathname={`/blueprint/${Astro.params.slug}`} />

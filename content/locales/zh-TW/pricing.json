@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "價格 — 桌面應用程式免費，算力按月租用"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "Kition Desktop 免費。使用託管 AI 時按月租用算力，${rent} 起，含 {rentCredits} 點。也可以使用你自己的模型金鑰。"
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "桌面應用程式免費。需要算力時，再按月租用。"
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "每個 kit 都在免費的 Kition Desktop 裡執行。使用託管 AI 時，按月租用算力。"
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "你想做什麼？"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "Kition 的每項產品、適合誰、多少錢"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "你想"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "使用"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "價格"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "在自己的電腦上編輯檔案，用不用 AI 都可以"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "免費"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "讓 Claude Code、Codex 或 Cursor 使用這些 kit"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "kition 指令"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "免費"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "用我們的模型執行 Agent，不必準備自己的金鑰"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "Kition Cloud 點數"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "每月 ${rent} 起"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "團隊一起編輯，架設在自己的伺服器上"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One（搶先體驗）"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "最多 {free} 個同時連線免費，超出後每個連線每年 {connection}"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "把編輯器放進你自己的產品"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "免費，不需要金鑰"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "包含所有 kit 的完整桌面應用程式。免費，沒有付費功能分級。"
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "免費"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "永久免費"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "下載"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "桌面應用程式內含所有 kit，支援 macOS、Windows 與 Linux"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "在你的裝置上直接編輯本機檔案"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "使用你自己的模型金鑰。服務供應商可能另行收費。"
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "沒有付費功能分級：軟體本身免費"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "託管 AI"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "模型由我們在 Kition Cloud 上執行。你按月租用算力，以點數計量。"
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "${rent} 起"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "每月，含 {rentCredits} 點"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "選擇月租方案"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "每月固定點數，每一點的價格最低"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "不需要供應商金鑰，也不必設定模型"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "依模型、請求大小與產生的圖片計費"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "某個月不夠用？用點數包加值"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "你的帳號會列出每次請求用了多少。"
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "按月租用算力"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "每月固定點數、固定價格。隨時可以取消。"
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "計費週期"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "月繳"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "年繳"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "省下 2 個月費用"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "租用算力：每月 {credits} 點"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "每月 ${perMonth}，按年計費 — 省下 2 個月費用"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "或每年 ${annual}（省下 2 個月費用）"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "租用算力"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "租用算力：每月 {credits} 點"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "某個月不夠用？再加值。"
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "點數包一次付清，點數永不過期。每月的點數會先用掉。"
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} 點"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "購買點數包"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "可使用自己的模型金鑰 · 隨時取消 · 透過 Stripe 安全結帳"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "使用 AI 的三種方式"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "不用 AI，應用程式也能正常使用。需要 Agent 時，從下面選一種，隨時可以更換。"
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "在 Kition Desktop 中使用 AI 的方式，以及各自的費用"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "選項"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "你要付什麼"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "你需要什麼"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "按月租用算力，不夠時用點數包加值"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "一個 Kition 帳號"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "你自己的供應商金鑰"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "依供應商的費率付給供應商，不必付給 Kition"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "OpenAI、Anthropic、DeepSeek、Kimi 或相容服務的金鑰"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "你電腦上的 Agent"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "你原本就在付的費用，不必付給 Kition"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "已安裝並登入的 Codex、Claude Code、Gemini 或 Grok"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "模型供應商設定"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "你的點數與用量"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "常見問題"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "桌面應用程式真的免費嗎？"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "是的。Kition Desktop 和其中每個 kit 都免費，沒有付費功能分級。只有使用託管 AI 時我們才收費。使用自己的金鑰時，費用付給供應商，不是付給我們。"
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "點數是什麼？"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "點數是 Kition Cloud 的計費單位。租用算力後，每月會得到固定的點數。一次請求用多少，取決於模型與請求大小，所以一點並不對應固定的對話次數或圖片張數。"
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "點數用完會怎樣？"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "桌面應用程式照常運作。你可以用點數包加值，或等到月租的下一個月。也可以把 AI 切換到你自己的金鑰。"
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "一定要按月租用算力嗎？"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "不用。沒有託管 AI，應用程式也能用；你也可以使用自己的金鑰。還可以只買一個點數包：${pack} 含 {packCredits} 點。月租的每點價格更低。"
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "沒用完的點數會累積到下個月嗎？"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "每月的點數不會累積：每個月都重新從全額開始，按年付費也一樣。點數包裡的點數永不過期。"
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "如何取消？"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "隨時可以在帳戶的 Billing 頁面取消。月租會用到已付週期結束，之後不再續約。你買過的點數仍然是你的。"
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "可以退款嗎？"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "請寫信到 support@kition.ai，附上收據編號並說明發生了什麼問題。每一封都由真人處理。"
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "我需要自己的 AI 金鑰嗎？"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "不需要。你可以使用 Kition Cloud 點數、自己的金鑰，或電腦上已有的 Agent。AI 請求可能包含你檔案中的內容，並會送往你選擇的服務。"
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "團隊要付多少錢？"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "Kition One 是由你自行架設的工作區，最多 {free} 個同時連線免費，包含所有功能。超出後每個連線每年 {connection}。帳號數量不限。目前為搶先體驗階段：請到 one.kition.ai 申請。"
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "Kition SDK 怎麼收費？"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "Kition SDK 免費，也不需要金鑰，所有形式都一樣：developer.kition.ai/pricing。"
+  }
+}

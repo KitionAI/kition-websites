@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "Kition One’ı kendiniz barındırın — gereksinimler, kurulum ve operasyon"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "Kition One'ı kendi Linux sunucularınızda çalıştırın: gereksinimler, Docker Compose veya kurulum betiğiyle kurulum, mimari, yedekler ve 20, 50 ve 200 kişi için boyutlandırma."
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "Kition One'ı kendi Linux sunucularınızda çalıştırın: gereksinimler, Docker Compose ile kurulum, mimari, yedekler ve 20, 50 ve 200 kişi için boyutlandırma."
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "Kendi sunucunuzda barındırma"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One · Kendi sunucunuzda barındırma"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "Kendi sunucularınızda çalıştırın"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "Çoğu ekip için Docker yüklü tek bir Linux sunucusu yeterlidir; MySQL, aynı Compose dosyasında One'ın yanında çalışır."
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "Gereksinimler"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "20 kişiye kadar bir ekip için asgari gereksinimler. One konteynerlerde çalışır; sunucuda Node, Rust veya herhangi bir SDK gerekmez."
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "Sunucu gereksinimleri"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 veya ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "Sunucu"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "Docker ve Docker Compose 2.29 veya üzeri yüklü Linux; başka bir şey kurmanız gerekmez"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "4 veya daha fazla çekirdek, {arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "Bellek"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "8 GB veya daha fazla"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "Disk"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "Sistem için 50 GB, artı dosyalarınız ve yedekleriniz için yer"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "Veritabanı"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0: Compose dosyası çalıştırır ya da doğrulanmış TLS üzerinden kendi veritabanınızı kullanın"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "Dosya depolama"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "Sunucunun diski ya da S3 uyumlu bir bucket (AWS S3, MinIO, Ceph, Cloudflare R2)"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "Ağ"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "HTTPS proxy'nizin arkasında, sertifikalarını sizin yönettiğiniz iki ana makine adı (uygulama ve kit düzenleyicileri)"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "Kurulum"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "İki ana makine adını sunucuya yönlendirin"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "Biri uygulama için, biri de kendi kaynağında (origin) çalışan kit düzenleyicileri için."
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "Kurulumu çalıştırın"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "Docker Compose ile ya da ayarları ve gizli anahtarları sizin için yazan kurulum betiğiyle."
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "Docker Compose ile."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "<code>/setup</code> sayfasını açın"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "Kuruluşu ve ilk sahibi oluşturun, ardından ekibinizi davet edin."
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "Konteyner imajları ve kurulum betiği henüz yayımlanmadı; lansmanda çıkacaklar."
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "Konteyner imajları henüz yayımlanmadı; lansmanda çıkacaklar."
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "Kurulum betiği"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "Mimari"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "Her şey ağınızın içinde çalışır. Kit düzenleyicileri kendi ana makine adından yüklenir; böylece bir dosyanın düzenleyicisi uygulamanın geri kalanından yalıtılır."
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "Mimari: tarayıcılar One uygulamasına ve kit paketleri kaynağına HTTPS üzerinden erişir. Sunucunuzda One uygulaması hesapları, alanları, izinleri ve canlı düzenlemeyi yönetir. Veriler MySQL'de ve diskte ya da nesne depolamada durur. Yapay zekâ çağrıları yalnızca seçtiğiniz model uç noktasına gider."
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "Kişiler"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "Sunucunuz"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "Verileriniz"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "Tarayıcı"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "herhangi bir modern tarayıcı"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "Kimlik sağlayıcınız"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC veya SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "One uygulaması"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "hesaplar · alanlar · denetim · canlı düzenleme"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "Kit paketleri kaynağı"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "düzenleyiciler, ayrı kaynak"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "meta veriler · denetim"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "Disk veya nesne depolama"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "dosya içerikleri · sürümler"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "Model uç noktası"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "isteğe bağlı · sizin seçiminiz"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "Operasyon"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "Yedekler"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "Admin'de günlük saati ve kaç yedek tutulacağını ayarlayın. One kendini yedekler ve her çalıştırmanın geçmişini tutar; yedekleri kendi araçlarınızla sunucunun dışına kopyalayın."
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "Yükseltme ve geri alma"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "Kurulum betiği önce yedek alır, sonra yeni imaja geçer. On dakika içinde sağlıklı çalışmazsa önceki sürüm ve yükseltme öncesi yedek geri gelir."
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "Sağlık kontrolleri"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "İzleme sisteminizi durum uç noktasına yönlendirin ya da durumu Operations sayfasında okuyun."
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "Destek paketi"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "Tek tıklamayla sürümleri ve sağlık gözlemlerini içeren, dosya içeriği barındırmayan bir tanılama dosyası indirilir. Gönderip göndermemeye yöneticiniz karar verir."
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "Admin'de zamanlanmış yedekler: UTC cinsinden günlük saat, tutulacak yedek sayısı ve Back up now; kaydedilen geçmiş aşağıda."
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "Boyutlandırma"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "Ekip büyüklüğüne göre başlangıç noktaları"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "Ekip"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "Bellek"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "Disk"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "Veritabanı"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} kişi"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "Aynı sunucuda MySQL"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "Aynı sunucu ya da ayrı bir MySQL"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "Kendi yedekleri olan ayrı bir MySQL"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "Disk ihtiyacı en çok dosyalarınıza bağlıdır: tasarım, video ve CAD dosyaları büyüktür; sürümler ve yedekler de bunlara eklenir. Yönetim konsolundaki alan kotalarını izleyin ve depolamayı dolmadan büyütün."
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "Kurulumunuzu bizimle planlayın"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "Ortamınızı anlatın, kurulumu planlamanıza yardım edelim."
+  }
+}

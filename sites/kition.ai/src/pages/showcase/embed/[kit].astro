@@ -1,0 +1,55 @@
+---
+/**
+ * A kit's stage alone, for a same-origin iframe (kition.ai's home page frames a few of these): the
+ * kit page's rotation of replays filling the frame, the beat's commands on one line and a thin
+ * progress line under it. No header, footer or search; a click anywhere opens the kit page in the
+ * top window. Not indexed (its canonical is the kit page) and not in the sitemap. Without the
+ * script, with reduced motion or with the effect off, it shows the first sample's picture.
+ *
+ * It is made to start fast in a frame: the picture is the stage's WebP (the one kition.ai's home
+ * page shows in the window before the frame), the first replay's trace is in the page, the boot
+ * script preloads its first frames when the replay will play, and the build adds modulepreload links
+ * for the scripts (lib/showcase/integration.mjs). Framed by a page of its own origin, it tells that
+ * page when its stage shows its first picture (lib/showcase/embed-signal.ts).
+ */
+import type { GetStaticPaths } from 'astro'
+import '../../../styles/showcase.css'
+import Calls from '../../../components/showcase/Calls.astro'
+import HeroData from '../../../components/showcase/HeroData.astro'
+import ShowcaseScript from '../../../components/showcase/ShowcaseScript.astro'
+import { FX_KEY } from '../../../lib/showcase/fx-key'
+import { showcase } from '../../../lib/showcase/showcase'
+import { SITE_NAME, pad, plural } from '../../../lib/showcase/text.mjs'
+
+export const getStaticPaths = (async () => (await showcase()).kits.map((k) => ({ params: { kit: k.id } }))) satisfies GetStaticPaths
+
+const data = await showcase()
+const { u } = data
+const kit = data.kitById[Astro.params.kit]
+const reel = kit.reel?.length ? kit.reel : [kit.hero]
+const h = reel[0]
+const [w, hh] = h.thumbSize
+const stage = reel.some((x: { replay: string | null }) => x.replay)
+// The first replay's trace goes in the page, and its first pictures are preloaded when it will play.
+const trace = h.replay ? data.samples.find((s: { path: string }) => s.path === h.path)?.replayTrace ?? null : null
+const firstFrames = trace ? [...new Set([trace.frame0, trace.beats[0].frame, trace.beats[0].base].filter(Boolean))].map((name) => `${h.replay}${name}`) : []
+const boot = `(function(d){d.classList.add("js");var f;try{f=localStorage.getItem("${FX_KEY}")}catch(e){}if(!/^(cursors|spider|squid|off)$/.test(f||""))f=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches?"off":"cursors";d.setAttribute("data-fx",f);if(f!=="off")${JSON.stringify(firstFrames)}.forEach(function(u){var l=document.createElement("link");l.rel="preload";l.as="image";l.href=u;document.head.appendChild(l)})})(document.documentElement)`
+---
+<!doctype html>
+<html lang="en" class="emb-doc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script is:inline set:html={boot} />
+<meta name="color-scheme" content="dark">
+<title>{`${kit.title} replays | ${SITE_NAME}`}</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href={u.abs(kit.path)}>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+</head>
+<body data-page="embed" data-home={u.home} data-stage={stage ? '' : undefined} data-colors={stage ? data.colors : undefined}>
+<a class="emb" id="run" href={kit.path} target="_top" style={`--c:${kit.color}`} aria-label={`${kit.title} samples in the Kition Showcase`}><span class="emb-box" id="shot"><img id="shot-img" src={h.poster} width={w} height={hh} style={`--r:${(w / hh).toFixed(4)}`} fetchpriority="high" decoding="async" alt={h.alt}></span><span class="emb-bar"><ol class="calls" id="calls" aria-hidden="true"><Calls calls={h.calls} /></ol><span class="emb-n label" id="emb-n">{reel.length > 1 ? `01 / ${pad(reel.length)}` : plural(h.commands, 'command')}</span><span class="emb-prog" aria-hidden="true"><i id="emb-fill"></i></span></span></a>
+<HeroData data={{ prefix: u.prefix, kit: kit.id, color: kit.color, reel: reel.map((x: object, i: number) => (i === 0 && trace ? { ...x, trace } : x)) }} />
+<ShowcaseScript />
+</body>
+</html>

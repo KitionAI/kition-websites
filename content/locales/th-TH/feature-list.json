@@ -1,0 +1,42 @@
+{
+  "ai-agent.label": {
+    "source": "92c7d7f84c3e",
+    "text": "เอเจนต์ AI"
+  },
+  "ai-agent.teaser": {
+    "source": "d49197050d75",
+    "text": "เอเจนต์ที่อ่านไฟล์ของคุณ แก้ไขด้วยคำสั่งของแต่ละ kit เอง และค้นคว้าข้อมูลบนเว็บ"
+  },
+  "connected-workspace.label": {
+    "source": "a4277328874c",
+    "text": "พื้นที่ทำงานที่เชื่อมถึงกัน"
+  },
+  "connected-workspace.teaser": {
+    "source": "817d34eb231f",
+    "text": "ชุดเครื่องมือมืออาชีพแบบเปิดสำหรับ AI: kit 16 ตัวสำหรับไฟล์งานสำนักงาน งานออกแบบ สื่อ และวิศวกรรม พร้อมเอเจนต์ที่แก้ไขตามคำสั่งของคุณ"
+  },
+  "byom.label": {
+    "source": "608303a02578",
+    "text": "ใช้โมเดลของคุณเอง"
+  },
+  "byom.teaser": {
+    "source": "cc3e0a5b1514",
+    "text": "ค่าเริ่มต้นคือ Kition Cloud หรือใช้คีย์ OpenAI, Anthropic, DeepSeek, Kimi หรือผู้ให้บริการแบบกำหนดเองของคุณ"
+  },
+  "mcp.label": {
+    "source": "5bb455661ea9",
+    "text": "การเชื่อมต่อ MCP"
+  },
+  "mcp.teaser": {
+    "source": "2fb31271b7ef",
+    "text": "kit ให้บริการผ่าน MCP แก่ Claude Code, Codex, Cursor และ DeepSeek Harness และเอเจนต์เชื่อมต่อกับเซิร์ฟเวอร์ MCP ที่คุณระบุไว้"
+  },
+  "hooks.label": {
+    "source": "d412a062620e",
+    "text": "Hooks"
+  },
+  "hooks.teaser": {
+    "source": "cbb9558b949f",
+    "text": "Hooks ทำงานในรันไทม์ของเอเจนต์ Kition Desktop ยังตั้งค่า Hooks จากในแอปไม่ได้"
+  }
+}

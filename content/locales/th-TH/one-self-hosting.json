@@ -1,0 +1,326 @@
+{
+  "seo.title": {
+    "source": "396e2e1ad1fd",
+    "text": "โฮสต์ Kition One เอง — ข้อกำหนด การติดตั้ง และการดูแลระบบ"
+  },
+  "seo.description": {
+    "source": "c103645cc98d",
+    "text": "รัน Kition One บนเซิร์ฟเวอร์ Linux ของคุณเอง: ข้อกำหนด การติดตั้งด้วย Docker Compose หรือสคริปต์ติดตั้ง สถาปัตยกรรม การสำรองข้อมูล และการประเมินขนาดสำหรับ 20, 50 และ 200 คน"
+  },
+  "seo.descriptionWithoutScript": {
+    "source": "d455dbbd395b",
+    "text": "รัน Kition One บนเซิร์ฟเวอร์ Linux ของคุณเอง: ข้อกำหนด การติดตั้งด้วย Docker Compose สถาปัตยกรรม การสำรองข้อมูล และการประเมินขนาดสำหรับ 20, 50 และ 200 คน"
+  },
+  "seo.breadcrumb": {
+    "source": "b817cbd4d6df",
+    "text": "โฮสต์เอง"
+  },
+  "hero.label": {
+    "source": "04211dffed10",
+    "text": "Kition One · โฮสต์เอง"
+  },
+  "hero.title": {
+    "source": "d6f9b3d7a62e",
+    "text": "รันบนเซิร์ฟเวอร์ของคุณเอง"
+  },
+  "hero.lede": {
+    "source": "0aaf2b522825",
+    "text": "เซิร์ฟเวอร์ Linux หนึ่งเครื่องที่มี Docker ก็เพียงพอสำหรับทีมส่วนใหญ่ MySQL ทำงานข้าง One ในไฟล์ Compose เดียวกัน"
+  },
+  "requirements.title": {
+    "source": "e0cdd07f6a27",
+    "text": "ข้อกำหนด"
+  },
+  "requirements.body": {
+    "source": "8fd6a26282f3",
+    "text": "ขั้นต่ำสำหรับทีมไม่เกิน 20 คน One ทำงานในคอนเทนเนอร์ คุณไม่ต้องติดตั้ง Node, Rust หรือ SDK ใดบนเซิร์ฟเวอร์"
+  },
+  "requirements.caption": {
+    "source": "478a3a0b8b65",
+    "text": "ข้อกำหนดของเซิร์ฟเวอร์"
+  },
+  "requirements.archesBoth": {
+    "source": "7d27e1a20b3f",
+    "text": "x86_64 หรือ ARM64"
+  },
+  "requirements.rows.server.name": {
+    "source": "aef7de28d529",
+    "text": "เซิร์ฟเวอร์"
+  },
+  "requirements.rows.server.value": {
+    "source": "78e2cbb5b9e0",
+    "text": "Linux ที่มี Docker และ Docker Compose 2.29 ขึ้นไป ไม่ต้องติดตั้งอย่างอื่น"
+  },
+  "requirements.rows.cpu.name": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "requirements.rows.cpu.value": {
+    "source": "d42e0e18d476",
+    "text": "4 คอร์ขึ้นไป สถาปัตยกรรม {arches}"
+  },
+  "requirements.rows.memory.name": {
+    "source": "c3963aedaac6",
+    "text": "หน่วยความจำ"
+  },
+  "requirements.rows.memory.value": {
+    "source": "b059dd69ea1f",
+    "text": "8 GB ขึ้นไป"
+  },
+  "requirements.rows.disk.name": {
+    "source": "340e0cf3bfa8",
+    "text": "ดิสก์"
+  },
+  "requirements.rows.disk.value": {
+    "source": "a7cebe31dae9",
+    "text": "50 GB สำหรับระบบ บวกพื้นที่สำหรับไฟล์และข้อมูลสำรองของคุณ"
+  },
+  "requirements.rows.database.name": {
+    "source": "fa7fe67124e9",
+    "text": "ฐานข้อมูล"
+  },
+  "requirements.rows.database.value": {
+    "source": "651656576f56",
+    "text": "MySQL 8.0: ไฟล์ Compose รันให้ หรือใช้ของคุณเองผ่าน TLS ที่ตรวจสอบแล้ว"
+  },
+  "requirements.rows.storage.name": {
+    "source": "879ebfba113e",
+    "text": "ที่จัดเก็บไฟล์"
+  },
+  "requirements.rows.storage.value": {
+    "source": "8e982e4df83a",
+    "text": "ดิสก์ของเซิร์ฟเวอร์ หรือบักเก็ตที่เข้ากันได้กับ S3 (AWS S3, MinIO, Ceph, Cloudflare R2)"
+  },
+  "requirements.rows.network.name": {
+    "source": "1744b96470b5",
+    "text": "เครือข่าย"
+  },
+  "requirements.rows.network.value": {
+    "source": "89e7030168d0",
+    "text": "ชื่อโฮสต์สองชื่อ (แอปและเอดิเตอร์ kit) อยู่หลังพร็อกซี HTTPS ของคุณ พร้อมใบรับรองที่คุณจัดการเอง"
+  },
+  "install.title": {
+    "source": "569ca49f4aaf",
+    "text": "ติดตั้ง"
+  },
+  "install.steps.hostnames.title": {
+    "source": "b8238774ca56",
+    "text": "ชี้ชื่อโฮสต์สองชื่อมาที่เซิร์ฟเวอร์"
+  },
+  "install.steps.hostnames.text": {
+    "source": "eddeb5ad596a",
+    "text": "ชื่อหนึ่งสำหรับแอป อีกชื่อสำหรับเอดิเตอร์ kit ซึ่งทำงานบน origin ของตัวเอง"
+  },
+  "install.steps.run.title": {
+    "source": "85232be71062",
+    "text": "เริ่มการติดตั้ง"
+  },
+  "install.steps.run.text": {
+    "source": "db405e231595",
+    "text": "ด้วย Docker Compose หรือสคริปต์ติดตั้ง ซึ่งเขียนการตั้งค่าและข้อมูลลับให้คุณ"
+  },
+  "install.steps.run.textWithoutScript": {
+    "source": "96c1e5db35da",
+    "text": "ด้วย Docker Compose"
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "เปิด <code>/setup</code>"
+  },
+  "install.steps.setup.text": {
+    "source": "8068181d35d7",
+    "text": "สร้างองค์กรและเจ้าของคนแรก แล้วเชิญทีมของคุณ"
+  },
+  "install.notPublished": {
+    "source": "205e465a4e8e",
+    "text": "อิมเมจคอนเทนเนอร์และสคริปต์ติดตั้งยังไม่เผยแพร่ จะออกมาพร้อมการเปิดตัว"
+  },
+  "install.notPublishedWithoutScript": {
+    "source": "425737aa0306",
+    "text": "อิมเมจคอนเทนเนอร์ยังไม่เผยแพร่ จะออกมาพร้อมการเปิดตัว"
+  },
+  "install.tabs.compose": {
+    "source": "e3b38239bd3c",
+    "text": "Docker Compose"
+  },
+  "install.tabs.script": {
+    "source": "e707697bcd31",
+    "text": "สคริปต์ติดตั้ง"
+  },
+  "architecture.title": {
+    "source": "cd74053c5481",
+    "text": "สถาปัตยกรรม"
+  },
+  "architecture.body": {
+    "source": "995ff1048ade",
+    "text": "ทุกอย่างทำงานภายในเครือข่ายของคุณ เอดิเตอร์ kit โหลดจากชื่อโฮสต์ของตัวเอง เอดิเตอร์ของไฟล์จึงแยกออกจากส่วนอื่นของแอป"
+  },
+  "architecture.diagram": {
+    "source": "6c5f985eebb9",
+    "text": "สถาปัตยกรรม: เบราว์เซอร์เข้าถึงแอป One และ origin ของแพ็กเกจ kit ผ่าน HTTPS บนเซิร์ฟเวอร์ของคุณ แอป One ดูแลบัญชี พื้นที่ สิทธิ์ และการแก้ไขแบบสด ข้อมูลอยู่ใน MySQL และบนดิสก์หรืออ็อบเจกต์สตอเรจ การเรียก AI ส่งไปยังเอนด์พอยต์โมเดลที่คุณเลือกเท่านั้น"
+  },
+  "architecture.tiers.people": {
+    "source": "7db20897053b",
+    "text": "ผู้ใช้"
+  },
+  "architecture.tiers.server": {
+    "source": "c03391f3bc8e",
+    "text": "เซิร์ฟเวอร์ของคุณ"
+  },
+  "architecture.tiers.data": {
+    "source": "ee5ef73aae18",
+    "text": "ข้อมูลของคุณ"
+  },
+  "architecture.nodes.browser.name": {
+    "source": "d31de1a5c5c8",
+    "text": "เบราว์เซอร์"
+  },
+  "architecture.nodes.browser.note": {
+    "source": "e7b8557efe1d",
+    "text": "เบราว์เซอร์รุ่นใหม่ใดก็ได้"
+  },
+  "architecture.nodes.idp.name": {
+    "source": "d8b76e6027c2",
+    "text": "ผู้ให้บริการยืนยันตัวตนของคุณ"
+  },
+  "architecture.nodes.idp.note": {
+    "source": "c7db629fa4e9",
+    "text": "OIDC หรือ SAML"
+  },
+  "architecture.nodes.app.name": {
+    "source": "d3fc34b4de9e",
+    "text": "แอป One"
+  },
+  "architecture.nodes.app.note": {
+    "source": "fdae0ea1c217",
+    "text": "บัญชี · พื้นที่ · การตรวจสอบ · การแก้ไขแบบสด"
+  },
+  "architecture.nodes.kits.name": {
+    "source": "249fee10debc",
+    "text": "origin ของแพ็กเกจ kit"
+  },
+  "architecture.nodes.kits.note": {
+    "source": "e7f7cc4de024",
+    "text": "เอดิเตอร์ แยก origin"
+  },
+  "architecture.nodes.mysql.name": {
+    "source": "ceea0789692c",
+    "text": "MySQL 8"
+  },
+  "architecture.nodes.mysql.note": {
+    "source": "3c4ff17dd5b8",
+    "text": "เมทาดาทา · การตรวจสอบ"
+  },
+  "architecture.nodes.storage.name": {
+    "source": "02c075caff96",
+    "text": "ดิสก์หรืออ็อบเจกต์สตอเรจ"
+  },
+  "architecture.nodes.storage.note": {
+    "source": "bddd7fe518e5",
+    "text": "เนื้อหาไฟล์ · เวอร์ชัน"
+  },
+  "architecture.nodes.model.name": {
+    "source": "7988e3703bfc",
+    "text": "เอนด์พอยต์โมเดล"
+  },
+  "architecture.nodes.model.note": {
+    "source": "db72a7d28fb9",
+    "text": "ไม่บังคับ · คุณเลือกเอง"
+  },
+  "operations.title": {
+    "source": "358cc201f87d",
+    "text": "การดูแลระบบ"
+  },
+  "operations.items.backups.title": {
+    "source": "3334fee2c77f",
+    "text": "การสำรองข้อมูล"
+  },
+  "operations.items.backups.text": {
+    "source": "b7dfa157d760",
+    "text": "ตั้งเวลาประจำวันและจำนวนชุดที่จะเก็บไว้ได้ใน Admin แล้ว One จะสำรองข้อมูลตัวเองและเก็บประวัติของทุกรอบ คัดลอกข้อมูลสำรองออกจากเซิร์ฟเวอร์ด้วยเครื่องมือของคุณเอง"
+  },
+  "operations.items.upgrade.title": {
+    "source": "75be1359cf09",
+    "text": "อัปเกรดและย้อนกลับ"
+  },
+  "operations.items.upgrade.text": {
+    "source": "b88bcfa5a6eb",
+    "text": "สคริปต์ติดตั้งสำรองข้อมูลก่อน แล้วย้ายไปใช้อิมเมจใหม่ หากไม่อยู่ในสถานะปกติภายในสิบนาที ระบบจะย้อนกลับไปใช้เวอร์ชันก่อนหน้าและข้อมูลสำรองก่อนอัปเกรด"
+  },
+  "operations.items.health.title": {
+    "source": "3ac906f5758c",
+    "text": "ตรวจสอบสถานะระบบ"
+  },
+  "operations.items.health.text": {
+    "source": "ede72a482954",
+    "text": "ชี้ระบบมอนิเตอร์ของคุณไปที่เอนด์พอยต์สถานะ หรือดูได้ในหน้า Operations"
+  },
+  "operations.items.support.title": {
+    "source": "3fc31382eaf7",
+    "text": "ชุดข้อมูลสำหรับซัพพอร์ต"
+  },
+  "operations.items.support.text": {
+    "source": "aac5b92a31ae",
+    "text": "คลิกเดียวดาวน์โหลดไฟล์วินิจฉัยที่มีเวอร์ชันและผลการตรวจสถานะ โดยไม่มีเนื้อหาไฟล์ ผู้ดูแลระบบของคุณเป็นผู้ตัดสินใจว่าจะส่งหรือไม่"
+  },
+  "operations.backupsShot": {
+    "source": "8d7e4ad57df4",
+    "text": "การสำรองข้อมูลตามกำหนดเวลาใน Admin: เวลาประจำวันแบบ UTC จำนวนข้อมูลสำรองที่จะเก็บ และปุ่ม Back up now ตามด้วยประวัติที่บันทึกไว้ด้านล่าง"
+  },
+  "sizing.title": {
+    "source": "d6f8131140e3",
+    "text": "การประเมินขนาด"
+  },
+  "sizing.caption": {
+    "source": "a5edfb47ef63",
+    "text": "จุดเริ่มต้นตามขนาดทีม"
+  },
+  "sizing.columns.team": {
+    "source": "5985039f106d",
+    "text": "ทีม"
+  },
+  "sizing.columns.cpu": {
+    "source": "db9a4c7d4c19",
+    "text": "CPU"
+  },
+  "sizing.columns.memory": {
+    "source": "c3963aedaac6",
+    "text": "หน่วยความจำ"
+  },
+  "sizing.columns.disk": {
+    "source": "340e0cf3bfa8",
+    "text": "ดิสก์"
+  },
+  "sizing.columns.database": {
+    "source": "fa7fe67124e9",
+    "text": "ฐานข้อมูล"
+  },
+  "sizing.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} คน"
+  },
+  "sizing.databases.0": {
+    "source": "e423b079b678",
+    "text": "MySQL บนโฮสต์เดียวกัน"
+  },
+  "sizing.databases.1": {
+    "source": "c4c36cc7d588",
+    "text": "โฮสต์เดียวกัน หรือ MySQL แยกต่างหาก"
+  },
+  "sizing.databases.2": {
+    "source": "df7df59d5073",
+    "text": "MySQL แยกต่างหาก พร้อมการสำรองข้อมูลของตัวเอง"
+  },
+  "sizing.note": {
+    "source": "4c13c9f856fe",
+    "text": "ดิสก์ขึ้นอยู่กับไฟล์ของคุณมากที่สุด: ไฟล์งานออกแบบ วิดีโอ และ CAD มีขนาดใหญ่ และเวอร์ชันกับข้อมูลสำรองก็เพิ่มขนาดเข้าไปอีก คอยดูโควตาพื้นที่ในคอนโซลผู้ดูแลระบบ และขยายที่จัดเก็บก่อนเต็ม"
+  },
+  "close.title": {
+    "source": "cdb6517e3cbc",
+    "text": "วางแผนการติดตั้งร่วมกับเรา"
+  },
+  "close.text": {
+    "source": "9204840e3acf",
+    "text": "เล่าให้เราฟังเกี่ยวกับสภาพแวดล้อมของคุณ แล้วเราจะช่วยวางแผนการติดตั้ง"
+  }
+}

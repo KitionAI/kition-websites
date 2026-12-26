@@ -1,0 +1,410 @@
+{
+  "seo.title": {
+    "source": "5816ecd5ee5f",
+    "text": "Kition One — sahibi olduğunuz ekip çalışma alanı"
+  },
+  "seo.description": {
+    "source": "0ddb3c2c6d38",
+    "text": "{apps}, kendi sunucularınızda tek bir çalışma alanında. Belgeler, hesap tabloları, sunular, tablolar, beyaz tahtalar ve on bir dosya türü daha, her biri kendi düzenleyicisinde açılır. 10 eşzamanlı bağlantıya kadar ücretsiz."
+  },
+  "apps.withAi": {
+    "source": "9c1282a6079f",
+    "text": "Docs, Wiki, Inbox ve yapay zekâ"
+  },
+  "apps.withoutAi": {
+    "source": "e1eab0b680bc",
+    "text": "Docs, Wiki ve Inbox"
+  },
+  "shots.hero": {
+    "source": "3ff6752f5fc0",
+    "text": "Kition One'da Home: her dosya türü için New, en son açtığınız dosyalar ve sizi bekleyen bahsetmeler."
+  },
+  "shots.files": {
+    "source": "91ee9c7f8845",
+    "text": "Q3 launch plan.docx belge düzenleyicisinde açık ve Priya Raman izleniyor: yalnızca görüntüleme, bir Edit düğmesi ve bir ifadeye eklenmiş yorum."
+  },
+  "shots.control": {
+    "source": "f5079d69ee75",
+    "text": "Bir dosyayı kimin açabileceği: rolleriyle doğrudan izinler, erişimi devralmayı durduran bir anahtar ve üst düzeyden devralınan erişim."
+  },
+  "shots.ai": {
+    "source": "e1200863197b",
+    "text": "Yapay zekâ asistanı Release notes 2.4.md dosyasını bir taslakta düzenledi; bir kişi onu birleştirir ya da atar."
+  },
+  "hero.title": {
+    "source": "387024102972",
+    "text": "Sahibi olduğunuz<br/> ekip çalışma alanı"
+  },
+  "hero.lede": {
+    "source": "c7cc479a1f59",
+    "text": "{apps}, kendi sunucularınızda tek bir çalışma alanında. Docs her dosyayı barındırır: belgeler, hesap tabloları, sunular, tablolar, beyaz tahtalar ve on bir tür daha. Her biri, ekibinizin üzerinde birlikte çalıştığı kendi düzenleyicisinde açılır."
+  },
+  "hero.glance": {
+    "source": "46b396c85919",
+    "text": "Bir bakışta"
+  },
+  "hero.trust.O1": {
+    "source": "beafec79ffdd",
+    "text": "Kendi sunucunuzda"
+  },
+  "hero.trust.O2": {
+    "source": "40b931e82f5c",
+    "text": "10 eşzamanlı bağlantıya kadar ücretsiz"
+  },
+  "hero.trust.O3": {
+    "source": "ee4832c56c8d",
+    "text": "Telemetri yok"
+  },
+  "strip.label": {
+    "source": "b17981d5b26a",
+    "text": "Uygulamalar ve dosya türleri"
+  },
+  "files.title": {
+    "source": "d7ed5ff83c69",
+    "text": "Her profesyonel dosya, tek çalışma alanı"
+  },
+  "files.label": {
+    "source": "abc7e9892806",
+    "text": "Dosyalar"
+  },
+  "files.body": {
+    "source": "10edaa610d63",
+    "text": "Photoshop dosyası bir ek değildir, hesap tablosu da bir önizleme değildir. Her dosya Docs'ta durur; her tür, kendisi için yapılmış düzenleyicide, kendi tarayıcı sekmesinde açılır ve kendi biçiminde kaydedilir. Figma, Sketch, InDesign ve eski Excel dosyaları gibi içe aktarılan birkaç biçim salt okunur açılır."
+  },
+  "files.kinds": {
+    "source": "122d143f8ea8",
+    "text": "16 dosya türü"
+  },
+  "files.more": {
+    "source": "8d28af20d34a",
+    "text": "Docs'a göz atın"
+  },
+  "modules.title": {
+    "source": "654fccd6c7c0",
+    "text": "Bir ekibin çalıştığı her şey"
+  },
+  "modules.label": {
+    "source": "fd2bfafc6e57",
+    "text": "Uygulamalar ve dosyalar"
+  },
+  "showcase.label": {
+    "source": "ec24eb1c0a5d",
+    "text": "Kition One uygulamaları ve dosya türleri"
+  },
+  "showcase.kind": {
+    "source": "a0cb60b0316c",
+    "text": "{name} · Docs'ta bir dosya türü"
+  },
+  "showcase.app": {
+    "source": "68a4aced8fbe",
+    "text": "{name} · bir uygulama"
+  },
+  "showcase.more": {
+    "source": "30d0ff474f8b",
+    "text": "{name} hakkında daha fazla bilgi"
+  },
+  "control.title": {
+    "source": "ade05b0f255c",
+    "text": "Sizin sunucularınız, sizin kurallarınız"
+  },
+  "control.label": {
+    "source": "32d7e8208247",
+    "text": "Denetim"
+  },
+  "control.body": {
+    "source": "7ff406d1536c",
+    "text": "One sizin denetlediğiniz makinelerde çalışır. Kimin neyi göreceğine BT ekibiniz karar verir; kayıtları da yedekleri de o tutar."
+  },
+  "control.more": {
+    "source": "57f48ad28334",
+    "text": "One verileri nasıl güvende tutar"
+  },
+  "ai.title": {
+    "source": "5270719e1574",
+    "text": "Yapay zekâ taslak hazırlar, kararı insanlar verir"
+  },
+  "ai.label": {
+    "source": "11fb682be0a0",
+    "text": "Yapay zekâ"
+  },
+  "ai.steps.ask.title": {
+    "source": "b8c209cdead6",
+    "text": "İsteyin"
+  },
+  "ai.steps.ask.text": {
+    "source": "c68e6b505201",
+    "text": "Değişikliği herhangi bir dosyada sade sözcüklerle anlatın."
+  },
+  "ai.steps.draft.title": {
+    "source": "8ef320e5fa4f",
+    "text": "Ajan taslak hazırlar"
+  },
+  "ai.steps.draft.text": {
+    "source": "10c0d3b80722",
+    "text": "Bir kopyayı düzenler; ekibinizin kullandığı dosyaya asla dokunmaz."
+  },
+  "ai.steps.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "Karşılaştırın"
+  },
+  "ai.steps.compare.text": {
+    "source": "afc7035df9c8",
+    "text": "Taslağı mevcut dosyanın yanında, değişiklik değişiklik okuyun."
+  },
+  "ai.steps.merge.title": {
+    "source": "8851aaa7d08c",
+    "text": "Birleştirin"
+  },
+  "ai.steps.merge.text": {
+    "source": "24afb6bdfdfc",
+    "text": "Katıldıklarınızı tutun. Son kararı her zaman bir insan verir."
+  },
+  "ai.more": {
+    "source": "97e82b16e432",
+    "text": "One'da yapay zekâyı görün"
+  },
+  "install.title": {
+    "source": "9acd998e6626",
+    "text": "10 dakikada hazır"
+  },
+  "install.titleWithoutClaim": {
+    "source": "48ee99cc1d13",
+    "text": "Kendi sunucunuza kurun"
+  },
+  "install.label": {
+    "source": "569ca49f4aaf",
+    "text": "Kurulum"
+  },
+  "install.body": {
+    "source": "6193a6bc8202",
+    "text": "Bir sunucu, bir veritabanı, kendi alan adınız."
+  },
+  "install.steps.run.title": {
+    "source": "958ca26c6a61",
+    "text": "Çalıştırın"
+  },
+  "install.steps.run.text": {
+    "source": "873c6323966c",
+    "text": "Dört ayarı doldurun ve Compose dosyasını Docker yüklü bir Linux sunucusunda başlatın."
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "<code>/setup</code> sayfasını açın"
+  },
+  "install.steps.setup.text": {
+    "source": "43167a01dd1f",
+    "text": "Kuruluşu ve ilk yönetici hesabını oluşturun."
+  },
+  "install.steps.invite.title": {
+    "source": "8caa939a8117",
+    "text": "Ekibinizi davet edin"
+  },
+  "install.steps.invite.text": {
+    "source": "8371c5c31ba4",
+    "text": "Tek tek, bir CSV dosyasından ya da kimlik sağlayıcınız üzerinden."
+  },
+  "install.more": {
+    "source": "c6f11526cd8e",
+    "text": "Gereksinimler ve boyutlandırma"
+  },
+  "install.imageAtLaunch": {
+    "source": "62630cba2343",
+    "text": "imaj lansmanda kullanıma sunulacak"
+  },
+  "compare.title": {
+    "source": "5051fd48fded",
+    "text": "One diğerleriyle karşılaştırıldığında"
+  },
+  "compare.label": {
+    "source": "e888155d8c7d",
+    "text": "Karşılaştırma"
+  },
+  "compare.caption": {
+    "source": "02991ff241e1",
+    "text": "Kition One ve yerini aldığı araç yığınları"
+  },
+  "compare.ownServers": {
+    "source": "57116495875f",
+    "text": "Kendi sunucularınızda çalışır"
+  },
+  "compare.ownServersConfluenceGoogle": {
+    "source": "e21a06dec6d0",
+    "text": "Confluence Data Center: 30 Mart 2026'dan beri yeni müşteri yok; Google Workspace: hayır"
+  },
+  "compare.ownServersLark": {
+    "source": "eb502befdaf1",
+    "text": "Satış ekibi üzerinden özel kurulum"
+  },
+  "compare.yearlyFor": {
+    "source": "1d2f1e148e7d",
+    "text": "{people} kişi için yıllık maliyet"
+  },
+  "compare.asOf": {
+    "source": "f000833228c9",
+    "text": "{asOf}, yıllık faturalandırma, vergiler hariç USD"
+  },
+  "compare.onlyInOne": {
+    "source": "4e3227a6c594",
+    "text": "Yalnızca One'da"
+  },
+  "kits.title": {
+    "source": "aec89e543b4a",
+    "text": "Kition SDK ile yapıldı"
+  },
+  "kits.label": {
+    "source": "1cd93608deb9",
+    "text": "Kitler"
+  },
+  "kits.body": {
+    "source": "7a2762004f5d",
+    "text": "One'daki her düzenleyici, Kition SDK'dan bir kittir; her geliştiricinin kendi ürününe koyabileceği SDK'nın ta kendisi. One bunun üstüne ekip katmanını ekler: hesaplar, alanlar, izinler ve yedekler. One bu şekilde yapılabiliyorsa, sizin ürününüz de yapılabilir."
+  },
+  "kits.oss": {
+    "source": "a1e68721c862",
+    "text": "GitHub'da açık kaynak"
+  },
+  "kits.sdkOnGithub": {
+    "source": "e47c85cfee64",
+    "text": "GitHub'da Kition SDK"
+  },
+  "kits.kitsOnDev": {
+    "source": "8bed10ce447a",
+    "text": "16 kit, developer.kition.ai'de"
+  },
+  "kits.desktopOnGithub": {
+    "source": "45d1b94c80af",
+    "text": "GitHub'da Kition Desktop"
+  },
+  "kits.stack": {
+    "source": "74d03f9ac6a8",
+    "text": "Kition One; 16 kit, canlı düzenleme ve hesaplar, alanlar ve izinlerden oluşur; hepsi One'ın kendi sunucusunda."
+  },
+  "kits.stackTop": {
+    "source": "649c8975bd40",
+    "text": "çalışma alanınız, sizin sunucularınızda"
+  },
+  "kits.kitsCell": {
+    "source": "cbbf341dad12",
+    "text": "16 kit"
+  },
+  "kits.kitsCellText": {
+    "source": "54b16fefd63f",
+    "text": "{kits} düzenleyici ve dosya motoru"
+  },
+  "kits.liveCell": {
+    "source": "3239900ccc9d",
+    "text": "Canlı düzenleme"
+  },
+  "kits.liveCellText": {
+    "source": "88ec79a3607e",
+    "text": "One'ın sunucusunda yerleşik: sıralı değişiklikler, kilitler, çevrimiçi durum"
+  },
+  "kits.serverCell": {
+    "source": "bfb26d09e174",
+    "text": "One sunucusu"
+  },
+  "kits.serverCellText": {
+    "source": "dc0d078f72f8",
+    "text": "hesaplar, alanlar, izinler, denetim, yedekler"
+  },
+  "pricing.title": {
+    "source": "a8be00a9eae2",
+    "text": "Basit fiyatlandırma"
+  },
+  "pricing.more": {
+    "source": "30cb3432b13e",
+    "text": "Tüm fiyatlandırma"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "Sorular"
+  },
+  "faq.items.data.q": {
+    "source": "4af1bcfba878",
+    "text": "Verilerimiz nerede durur?"
+  },
+  "faq.items.data.a": {
+    "source": "e40fdd67e8cb",
+    "text": "Sizin sunucularınızda. Dosyalar, hesaplar ve denetim kaydı MySQL veritabanınızda ve disklerinizde saklanır. Yapay zekâyı etkinleştirirseniz istekler dosya içeriği de taşıyabilir ve yapılandırdığınız sağlayıcıya gider."
+  },
+  "faq.items.offline.q": {
+    "source": "7b32554b45b9",
+    "text": "İnternet erişimi olmadan çalışır mı?"
+  },
+  "faq.items.offline.a": {
+    "source": "5137c8364778",
+    "text": "Evet. One ağınızın içinde çalışır; lisans da çevrimdışı doğrulanan imzalı bir dosyadır, bu yüzden bağlanılması gereken bir etkinleştirme sunucusu yoktur. Yapay zekâ özellikleri seçtiğiniz bir model uç noktasına ihtiyaç duyar; bu uç nokta da ağınızın içinde olabilir."
+  },
+  "faq.items.connections.q": {
+    "source": "e98dce8d3f0d",
+    "text": "10 eşzamanlı bağlantıyı aştığımızda ne olur?"
+  },
+  "faq.items.connections.a": {
+    "source": "d3261eb056b3",
+    "text": "10 düzenleme sekmesi ve 10 canlı salt okunur sekmeyle başlarsınız. Yılda ödenen her 240 $, bir düzenleme sekmesi ve 10 canlı salt okunur sekme ekler. Düzenleme kapasitesi dolduğunda yeni bir sekme canlı değişiklikleri izleyip yeniden deneyebilir. Canlı okuma da doluysa son kaydedilen sürümü gösterir."
+  },
+  "faq.items.upgrades.q": {
+    "source": "8e64e24a2375",
+    "text": "Yükseltmeler nasıl yapılır?"
+  },
+  "faq.items.upgrades.a": {
+    "source": "79b312af0d34",
+    "text": "Kurulum betiğinde tek bir komutla. Önce yedek alır, sonra yeni imaja geçer; yeni sürüm on dakika içinde sağlıklı çalışmazsa önceki sürümünüze ve yükseltme öncesi yedeğe geri döner."
+  },
+  "faq.items.backups.q": {
+    "source": "b2777101ac0e",
+    "text": "Yedekler nasıl yönetilir?"
+  },
+  "faq.items.backups.a": {
+    "source": "17137d1d1a24",
+    "text": "One, bir yöneticinin Admin'de belirlediği saatte her gün kendini yedekler, seçtiğiniz sayıda yedeği tutar ve her çalıştırmanın geçmişini gösterir. Her yedek veritabanlarını ve dosyaları içerir. Yedekler sunucuda kalır; kendi araçlarınızla başka bir makineye kopyalayın."
+  },
+  "faq.items.sso.q": {
+    "source": "1263b3a582d9",
+    "text": "Kendi çoklu oturum açma sistemimizi kullanabilir miyiz?"
+  },
+  "faq.items.sso.a": {
+    "source": "6085b73ddaad",
+    "text": "Evet; Keycloak, Okta veya Microsoft Entra ID gibi herhangi bir OIDC ya da SAML 2.0 sağlayıcısıyla. Oturum açma One'dan başlar; IdP tarafından başlatılan oturum açma, şifreli onaylar ve tek oturum kapatma henüz desteklenmiyor. İsteğe bağlı MFA ile e-posta ve parola da kullanılabilir."
+  },
+  "faq.items.models.q": {
+    "source": "6f420d9ddfd1",
+    "text": "Hangi yapay zekâ modellerini kullanabiliriz?"
+  },
+  "faq.items.models.a": {
+    "source": "1f98cc7b40da",
+    "text": "Barındırılan bir model için kendi anahtarınızı getirin ya da One'ı ağınızın içindeki özel bir uç noktaya yönlendirin. Ajanlar yalnızca isteyen kişinin açabildiği dosyalarda çalışır ve bir kişinin birleştirdiği taslaklar yazar."
+  },
+  "faq.items.openSource.q": {
+    "source": "43ce85e2292b",
+    "text": "Kition One açık kaynaklı mı?"
+  },
+  "faq.items.openSource.a": {
+    "source": "48b57db6d60b",
+    "text": "Hayır. {claim} Üzerine kurulduğu temel ise açık kaynaktır: 16 Kition kiti ve Kition SDK Apache-2.0 lisanslıdır ve GitHub'dadır; Kition Desktop da öyle."
+  },
+  "faq.items.moveIn.q": {
+    "source": "178a39cadd86",
+    "text": "Başka bir araçtan geçiş yapabilir miyiz?"
+  },
+  "faq.items.moveIn.a": {
+    "source": "65289551d9af",
+    "text": "Word, Excel, PowerPoint, PDF, Photoshop ve desteklenen diğer dosyalar olduğu gibi taşınır: klasörleri yükleyin, her dosya doğrudan kendi düzenleyicisinde açılır. Notion veya Confluence sayfaları dışa aktarılmış Markdown ya da Word dosyaları olarak gelir."
+  },
+  "newsletter.label": {
+    "source": "f84ca2e7716b",
+    "text": "Bülten"
+  },
+  "newsletter.text": {
+    "source": "f8f77e72378e",
+    "text": "Kition One indirmeye hazır olduğunda bir e-posta, sonra ara sıra büyük sürümler. Spam yok."
+  },
+  "close.title": {
+    "source": "849df91db382",
+    "text": "Ekibinizin çalışma alanına sahip olun"
+  },
+  "close.text": {
+    "source": "d7b5ee4b4cbb",
+    "text": "Zaten sahip olduğunuz bir sunucuya kurun, ekibinizi davet edin ve her dosyayı görebildiğiniz yerde tutun. 20 ila 200 kişilik ekipler <a1>tasarım ortağı programına da katılabilir</a1>."
+  }
+}

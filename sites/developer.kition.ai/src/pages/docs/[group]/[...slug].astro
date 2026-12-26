@@ -1,0 +1,22 @@
+---
+// A page of kition-sdk's layered docs below its group's root: /docs/architecture/<page>,
+// /docs/standards/<page>, /docs/platform/<page> and /docs/platform/{sets,reference,kits}/<page>
+// (content/kits/dev-docs.ts DOC_GROUPS). The group roots /docs/standards and /docs/platform are
+// docs/[slug].astro's; the architecture map is /docs/architecture/map, as /docs/architecture is a
+// guide. Only the latest docs version has the groups. `group` is one of three fixed words, never a
+// docs version (0.2.6) nor `kits`, so these addresses and /docs/<version>/<slug> never meet.
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { DEV_DOCS } from '@kition-websites/content/kits/dev-docs'
+import DevLayout from '../../../layouts/DevLayout.astro'
+import Docs from '../../../components/pages/Docs'
+
+export function getStaticPaths() {
+  return DEV_DOCS.filter((p) => p.group && p.slug.includes('/')).map((p) => {
+    const at = p.slug.indexOf('/')
+    return { params: { group: p.slug.slice(0, at), slug: p.slug.slice(at + 1) } }
+  })
+}
+
+const { group, slug } = Astro.params
+---
+<RoutePage layout={DevLayout} page={Docs} route={{ pathname: `/docs/${group}/${slug}`, params: { group, slug } }} />

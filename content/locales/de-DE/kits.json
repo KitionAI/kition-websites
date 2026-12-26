@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "Notieren."
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "Notizen und Schreiben"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "Markdown-Notizen, die genau das speichern, was Sie geschrieben haben, und nur das ändern, was Sie bearbeiten; Kommentare liegen neben der Datei, Export als HTML oder PDF."
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "Ordnen."
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "Datenbanken und Ansichten"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "Tabellendokumente mit typisierten Feldern, KI-Feldern und mehreren Ansichten, die CSV-, TSV- und Excel-Dateien mit Typerkennung importieren und als CSV oder Markdown exportieren."
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "Skizzieren."
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "Unendliches Whiteboard"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "Ein unendliches Whiteboard mit Formen, Text, Verbindern, Freihandstrichen, Bildern, Rahmen und Karten, die auf andere Dateien im Arbeitsbereich verweisen, exportiert als PNG, SVG oder PDF."
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "Schreiben."
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "Dokumente"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": "Eine Textverarbeitung, die .docx-Dateien öffnet und speichert, .html-Seiten zum Lesen öffnet und PDF sowie Seiten als PNG exportiert."
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "Rechnen."
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "Tabellenkalkulation"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": "Eine Tabellenkalkulation, die .xlsx- und .xlsm-Dateien öffnet und speichert, .xls-, .xlsb-, .ods-, .csv- und andere Arbeitsmappen zum Lesen öffnet und ein Blatt als PDF, CSV, Webseite oder PNG exportiert."
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "Präsentieren."
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "Präsentationen bearbeiten"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "Ein Präsentations-Editor, der PowerPoint-Dateien (.pptx) und .kslide-Dateien öffnet, sie im selben Format zurückspeichert und PDF, PNG, JPEG, MP4-Videos sowie eine Textgliederung exportiert."
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "Kommentieren."
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "PDFs lesen, kommentieren, ausfüllen"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "Liest, kommentiert und bearbeitet PDF-Dateien, speichert sie als .pdf und exportiert ein Word-Dokument, eine Webseite, Text oder Seiten als PNG- und JPEG-Bilder."
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "Publizieren."
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "Webseiten"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": "Ein Webseiten-Editor mit Live-Vorschau, der .html- und .htm-Dateien öffnet und speichert und MP4-Videos exportiert."
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "Retuschieren."
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "Fotobearbeitung und Retusche"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "Bildbearbeitung mit Ebenen, die PSD-, PSB- und .kphoto-Dateien öffnet und speichert und auf eine Ebene reduzierte Kopien als PNG, JPEG, TIFF und WebP sowie MP4-Videos exportiert."
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "Illustrieren."
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "Vektorillustration"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": "Vektorillustration, die .svg- und .kvector-Dateien öffnet und speichert, AI und EPS liest und SVG, PDF, AI, EPS, DXF, PNG und weitere Bildformate exportiert."
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "Gestalten."
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "Layouts und Social-Media-Grafiken"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": "Seitenlayout, das .klayout- und IDML-Dateien öffnet, .klayout speichert und PDF, PNG, JPEG, HTML, IDML und EPUB exportiert."
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "Entwerfen."
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "Interface-Design"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": "Interface-Design und Prototyping, das .kdesign-Dateien öffnet und speichert, .fig- und Sketch-Dateien liest und SVG, PNG, JPEG, WebP, PDF, .fig und MP4-Videos exportiert."
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "Schneiden."
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "Videoschnitt"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "Videoschnitt in .kfilm-Projekten, begonnen aus MP4-, MOV- oder WebM-Clips, mit Export als MP4, MOV, MXF und GIF, als Audio und Standbilder sowie als Zeitleisten für andere Schnittprogramme."
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "Animieren."
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "Motion Graphics und Effekte"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": "Motion Graphics und visuelle Effekte in .kmotion-Projekten, exportiert als MP4, WebM, GIF oder Lottie oder als Einzelbilder und Audio."
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "Konstruieren."
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "2D-CAD-Zeichnen"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "2D-Konstruktionszeichnungen: öffnet und speichert DXF-Dateien und exportiert PDF, SVG und PNG."
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "Modellieren."
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "3D-Modellierung, Animation, Rendering"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": "3D-Modellierung, Animation und Rendering in .kscene-Szenen, mit Export von glTF-, FBX-, USD-, OBJ- und STL-Modellen, PNG-Renderings und MP4-Animationen."
+  }
+}

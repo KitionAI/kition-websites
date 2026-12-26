@@ -1,0 +1,12 @@
+---
+/** A sample page's picture: its thumbnail, with its animated preview or its replay when it has one. */
+import type { Showcase } from '../../lib/showcase/showcase'
+
+interface Props {
+  s: Showcase['samples'][number]
+  style: string
+}
+const { s, style } = Astro.props
+const [w, h] = s.thumbSize
+---
+<div class="view" id="view" style={style} data-preview={s.previewUrl ?? undefined} data-thumb={s.previewUrl ? s.thumbUrl : undefined} data-replay={s.replayUrl ?? undefined}>{s.previewUrl ? <button type="button" class="badge playbtn" id="playbtn" aria-pressed="false">Play preview</button> : null}<img src={s.thumbUrl} width={w} height={h} style={`--r:${(w / h).toFixed(4)};--w:${Math.round(Math.max(w, 640) * 1.25)}px`} fetchpriority="high" decoding="async" alt={s.alt}></div>

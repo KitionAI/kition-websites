@@ -1,0 +1,410 @@
+{
+  "seo.title": {
+    "source": "5816ecd5ee5f",
+    "text": "Kition One — 自分たちで持つチームのワークスペース"
+  },
+  "seo.description": {
+    "source": "0ddb3c2c6d38",
+    "text": "{apps} を、自社のサーバー上の 1 つのワークスペースに。文書、表計算、スライド、表、ホワイトボード、さらに 11 種類のファイルが、それぞれ専用のエディターで開きます。同時接続 10 まで無料。"
+  },
+  "apps.withAi": {
+    "source": "9c1282a6079f",
+    "text": "Docs、Wiki、Inbox、AI"
+  },
+  "apps.withoutAi": {
+    "source": "e1eab0b680bc",
+    "text": "Docs、Wiki、Inbox"
+  },
+  "shots.hero": {
+    "source": "3ff6752f5fc0",
+    "text": "Kition One の Home：ファイルの種類ごとの New、最近開いたファイル、未対応のメンション。"
+  },
+  "shots.files": {
+    "source": "91ee9c7f8845",
+    "text": "doc エディターで開いた Q3 launch plan.docx。Priya Raman をフォロー中：閲覧のみで、Edit ボタンと、1 つのフレーズへのコメントがあります。"
+  },
+  "shots.control": {
+    "source": "f5079d69ee75",
+    "text": "ファイルを開ける人：ロール付きの直接の付与、アクセスの継承を止めるスイッチ、上位から継承したアクセス。"
+  },
+  "shots.ai": {
+    "source": "e1200863197b",
+    "text": "AI アシスタントが Release notes 2.4.md を下書きで編集しました。人がそれをマージするか破棄します。"
+  },
+  "hero.title": {
+    "source": "387024102972",
+    "text": "自分たちで持つ<br/>チームのワークスペース"
+  },
+  "hero.lede": {
+    "source": "c7cc479a1f59",
+    "text": "{apps} を、自社のサーバー上の 1 つのワークスペースに。Docs にはすべてのファイルが入ります。文書、表計算、スライド、表、ホワイトボード、さらに 11 種類。どれも専用のエディターで開き、チームで一緒に作業できます。"
+  },
+  "hero.glance": {
+    "source": "46b396c85919",
+    "text": "ひと目で"
+  },
+  "hero.trust.O1": {
+    "source": "beafec79ffdd",
+    "text": "セルフホスト"
+  },
+  "hero.trust.O2": {
+    "source": "40b931e82f5c",
+    "text": "同時接続 10 まで無料"
+  },
+  "hero.trust.O3": {
+    "source": "ee4832c56c8d",
+    "text": "テレメトリーなし"
+  },
+  "strip.label": {
+    "source": "b17981d5b26a",
+    "text": "アプリとファイルの種類"
+  },
+  "files.title": {
+    "source": "d7ed5ff83c69",
+    "text": "すべてのプロ向けファイルを、1 つのワークスペースに"
+  },
+  "files.label": {
+    "source": "abc7e9892806",
+    "text": "ファイル"
+  },
+  "files.body": {
+    "source": "10edaa610d63",
+    "text": "Photoshop のファイルは添付ファイルではなく、表計算はプレビューではありません。すべてのファイルは Docs にあり、種類ごとに専用のエディターで、それぞれのブラウザータブで開き、元の形式のまま保存されます。Figma、Sketch、InDesign、古い Excel ファイルなど、取り込んだ一部の形式は読み取り専用で開きます。"
+  },
+  "files.kinds": {
+    "source": "122d143f8ea8",
+    "text": "16 種類のファイル"
+  },
+  "files.more": {
+    "source": "8d28af20d34a",
+    "text": "Docs を見る"
+  },
+  "modules.title": {
+    "source": "654fccd6c7c0",
+    "text": "チームの仕事に必要なものすべて"
+  },
+  "modules.label": {
+    "source": "fd2bfafc6e57",
+    "text": "アプリとファイル"
+  },
+  "showcase.label": {
+    "source": "ec24eb1c0a5d",
+    "text": "Kition One のアプリとファイルの種類"
+  },
+  "showcase.kind": {
+    "source": "a0cb60b0316c",
+    "text": "{name}・Docs のファイルの種類"
+  },
+  "showcase.app": {
+    "source": "68a4aced8fbe",
+    "text": "{name}・アプリ"
+  },
+  "showcase.more": {
+    "source": "30d0ff474f8b",
+    "text": "{name} について詳しく"
+  },
+  "control.title": {
+    "source": "ade05b0f255c",
+    "text": "あなたのサーバー、あなたのルール"
+  },
+  "control.label": {
+    "source": "32d7e8208247",
+    "text": "管理"
+  },
+  "control.body": {
+    "source": "7ff406d1536c",
+    "text": "One は自社で管理するマシンで動きます。誰が何を見られるかを決め、ログを保管し、バックアップを持つのは、自社の IT チームです。"
+  },
+  "control.more": {
+    "source": "57f48ad28334",
+    "text": "One がデータを守る方法"
+  },
+  "ai.title": {
+    "source": "5270719e1574",
+    "text": "AI が下書きし、人が決める"
+  },
+  "ai.label": {
+    "source": "11fb682be0a0",
+    "text": "AI"
+  },
+  "ai.steps.ask.title": {
+    "source": "b8c209cdead6",
+    "text": "依頼する"
+  },
+  "ai.steps.ask.text": {
+    "source": "c68e6b505201",
+    "text": "どのファイルでも、変更内容をふつうの言葉で伝えます。"
+  },
+  "ai.steps.draft.title": {
+    "source": "8ef320e5fa4f",
+    "text": "エージェントが下書き"
+  },
+  "ai.steps.draft.text": {
+    "source": "10c0d3b80722",
+    "text": "編集するのはコピーです。チームが使っているファイルには触れません。"
+  },
+  "ai.steps.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "比較"
+  },
+  "ai.steps.compare.text": {
+    "source": "afc7035df9c8",
+    "text": "下書きを現在のファイルと並べて、変更を 1 つずつ確認します。"
+  },
+  "ai.steps.merge.title": {
+    "source": "8851aaa7d08c",
+    "text": "マージ"
+  },
+  "ai.steps.merge.text": {
+    "source": "24afb6bdfdfc",
+    "text": "納得したものだけを残します。最後に決めるのは、いつも人です。"
+  },
+  "ai.more": {
+    "source": "97e82b16e432",
+    "text": "One の AI を見る"
+  },
+  "install.title": {
+    "source": "9acd998e6626",
+    "text": "10 分で稼働"
+  },
+  "install.titleWithoutClaim": {
+    "source": "48ee99cc1d13",
+    "text": "自社のサーバーにインストール"
+  },
+  "install.label": {
+    "source": "569ca49f4aaf",
+    "text": "インストール"
+  },
+  "install.body": {
+    "source": "6193a6bc8202",
+    "text": "サーバー 1 台、データベース 1 つ、自社のドメイン。"
+  },
+  "install.steps.run.title": {
+    "source": "958ca26c6a61",
+    "text": "起動する"
+  },
+  "install.steps.run.text": {
+    "source": "873c6323966c",
+    "text": "4 つの設定を入力し、Docker の入った Linux サーバーで Compose ファイルを起動します。"
+  },
+  "install.steps.setup.title": {
+    "source": "42ea255bb388",
+    "text": "<code>/setup</code> を開く"
+  },
+  "install.steps.setup.text": {
+    "source": "43167a01dd1f",
+    "text": "組織と最初の管理者アカウントを作成します。"
+  },
+  "install.steps.invite.title": {
+    "source": "8caa939a8117",
+    "text": "チームを招待する"
+  },
+  "install.steps.invite.text": {
+    "source": "8371c5c31ba4",
+    "text": "1 人ずつ、CSV から、または ID プロバイダー経由で。"
+  },
+  "install.more": {
+    "source": "c6f11526cd8e",
+    "text": "要件とサイジング"
+  },
+  "install.imageAtLaunch": {
+    "source": "62630cba2343",
+    "text": "イメージはローンチ時に公開"
+  },
+  "compare.title": {
+    "source": "5051fd48fded",
+    "text": "One と他の製品の比較"
+  },
+  "compare.label": {
+    "source": "e888155d8c7d",
+    "text": "比較"
+  },
+  "compare.caption": {
+    "source": "02991ff241e1",
+    "text": "Kition One と、それで置き換えられるツールの組み合わせ"
+  },
+  "compare.ownServers": {
+    "source": "57116495875f",
+    "text": "自社のサーバーで動く"
+  },
+  "compare.ownServersConfluenceGoogle": {
+    "source": "e21a06dec6d0",
+    "text": "Confluence Data Center：2026 年 3 月 30 日以降は新規顧客の受け付けなし。Google Workspace：不可"
+  },
+  "compare.ownServersLark": {
+    "source": "eb502befdaf1",
+    "text": "営業経由のプライベートデプロイ"
+  },
+  "compare.yearlyFor": {
+    "source": "1d2f1e148e7d",
+    "text": "{people} 人での年間費用"
+  },
+  "compare.asOf": {
+    "source": "f000833228c9",
+    "text": "{asOf}、年払い、税抜き USD"
+  },
+  "compare.onlyInOne": {
+    "source": "4e3227a6c594",
+    "text": "One だけ"
+  },
+  "kits.title": {
+    "source": "aec89e543b4a",
+    "text": "Kition SDK で構築"
+  },
+  "kits.label": {
+    "source": "1cd93608deb9",
+    "text": "kit"
+  },
+  "kits.body": {
+    "source": "7a2762004f5d",
+    "text": "One のエディターはどれも Kition SDK の kit です。どの開発者も自分のプロダクトに組み込める、同じ SDK です。One はその上に、アカウント、スペース、権限、バックアップというチームの層を加えています。One がこの方法で作れるなら、あなたのプロダクトも作れます。"
+  },
+  "kits.oss": {
+    "source": "a1e68721c862",
+    "text": "GitHub でオープンソース"
+  },
+  "kits.sdkOnGithub": {
+    "source": "e47c85cfee64",
+    "text": "GitHub の Kition SDK"
+  },
+  "kits.kitsOnDev": {
+    "source": "8bed10ce447a",
+    "text": "developer.kition.ai の 16 の kit"
+  },
+  "kits.desktopOnGithub": {
+    "source": "45d1b94c80af",
+    "text": "GitHub の Kition Desktop"
+  },
+  "kits.stack": {
+    "source": "74d03f9ac6a8",
+    "text": "Kition One は、16 の kit にライブ編集と、アカウント、スペース、権限を加えたもので、すべて One 自身のサーバーに収まっています。"
+  },
+  "kits.stackTop": {
+    "source": "649c8975bd40",
+    "text": "あなたのワークスペースを、あなたのサーバーで"
+  },
+  "kits.kitsCell": {
+    "source": "cbbf341dad12",
+    "text": "16 の kit"
+  },
+  "kits.kitsCellText": {
+    "source": "54b16fefd63f",
+    "text": "{kits} のエディターとファイルエンジン"
+  },
+  "kits.liveCell": {
+    "source": "3239900ccc9d",
+    "text": "ライブ編集"
+  },
+  "kits.liveCellText": {
+    "source": "88ec79a3607e",
+    "text": "One のサーバーに組み込み：順序付きの変更、ロック、プレゼンス"
+  },
+  "kits.serverCell": {
+    "source": "bfb26d09e174",
+    "text": "One のサーバー"
+  },
+  "kits.serverCellText": {
+    "source": "dc0d078f72f8",
+    "text": "アカウント、スペース、権限、監査、バックアップ"
+  },
+  "pricing.title": {
+    "source": "a8be00a9eae2",
+    "text": "シンプルな料金"
+  },
+  "pricing.more": {
+    "source": "30cb3432b13e",
+    "text": "料金の詳細"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "よくある質問"
+  },
+  "faq.items.data.q": {
+    "source": "4af1bcfba878",
+    "text": "データはどこに保存されますか？"
+  },
+  "faq.items.data.a": {
+    "source": "e40fdd67e8cb",
+    "text": "自社のサーバーです。ファイル、アカウント、監査ログは、自社の MySQL データベースとディスクに保存されます。AI を有効にした場合、リクエストにファイルの内容が含まれることがあり、それは設定したプロバイダーに送られます。"
+  },
+  "faq.items.offline.q": {
+    "source": "7b32554b45b9",
+    "text": "インターネットに接続しなくても動きますか？"
+  },
+  "faq.items.offline.a": {
+    "source": "5137c8364778",
+    "text": "はい。One はあなたのネットワーク内で動き、ライセンスはオフラインで検証される署名付きファイルなので、接続すべき有効化サーバーはありません。AI 機能には選んだモデルのエンドポイントが必要で、それもネットワーク内に置けます。"
+  },
+  "faq.items.connections.q": {
+    "source": "e98dce8d3f0d",
+    "text": "同時接続が 10 を超えるとどうなりますか？"
+  },
+  "faq.items.connections.a": {
+    "source": "d3261eb056b3",
+    "text": "最初は編集タブ 10 個とライブの読み取り専用タブ 10 個です。年 $240 ごとに、編集タブ 1 つとライブの読み取り専用タブ 10 個が加わります。編集枠が埋まっていると、新しいタブはライブで変更を追い、再試行できます。ライブ閲覧の枠も埋まっていれば、最後に保存されたバージョンを表示します。"
+  },
+  "faq.items.upgrades.q": {
+    "source": "8e64e24a2375",
+    "text": "アップグレードはどう行いますか？"
+  },
+  "faq.items.upgrades.a": {
+    "source": "79b312af0d34",
+    "text": "インストールスクリプトのコマンド 1 つです。まずバックアップを取り、それから新しいイメージに移ります。新しいバージョンが 10 分以内に正常にならなければ、元のバージョンとアップグレード前のバックアップに戻ります。"
+  },
+  "faq.items.backups.q": {
+    "source": "b2777101ac0e",
+    "text": "バックアップはどう扱われますか？"
+  },
+  "faq.items.backups.a": {
+    "source": "17137d1d1a24",
+    "text": "One は管理者が Admin で設定した時刻に毎日自動でバックアップし、指定した数だけ保持し、すべての実行の履歴を表示します。各バックアップにはデータベースとファイルが含まれます。バックアップはサーバーに残るので、別のマシンへはご自身のツールで複製してください。"
+  },
+  "faq.items.sso.q": {
+    "source": "1263b3a582d9",
+    "text": "自社のシングルサインオンを使えますか？"
+  },
+  "faq.items.sso.a": {
+    "source": "6085b73ddaad",
+    "text": "はい。Keycloak、Okta、Microsoft Entra ID など、任意の OIDC または SAML 2.0 プロバイダーで使えます。サインインは One から始まります。IdP 起点のサインイン、暗号化されたアサーション、シングルログアウトにはまだ対応していません。メールアドレスとパスワード（MFA は任意）でもサインインできます。"
+  },
+  "faq.items.models.q": {
+    "source": "6f420d9ddfd1",
+    "text": "どの AI モデルを使えますか？"
+  },
+  "faq.items.models.a": {
+    "source": "1f98cc7b40da",
+    "text": "ホスト型のモデルに自分のキーを使うか、ネットワーク内のプライベートなエンドポイントを One に指定します。エージェントは依頼した人が開けるファイルの中だけで作業し、人がマージする下書きを書きます。"
+  },
+  "faq.items.openSource.q": {
+    "source": "43ce85e2292b",
+    "text": "Kition One はオープンソースですか？"
+  },
+  "faq.items.openSource.a": {
+    "source": "48b57db6d60b",
+    "text": "いいえ。{claim} 土台はオープンソースです。16 の Kition の kit と Kition SDK は Apache-2.0 で GitHub にあり、Kition Desktop も同様です。"
+  },
+  "faq.items.moveIn.q": {
+    "source": "178a39cadd86",
+    "text": "他のツールから移行できますか？"
+  },
+  "faq.items.moveIn.a": {
+    "source": "65289551d9af",
+    "text": "Word、Excel、PowerPoint、PDF、Photoshop など対応するファイルは、そのまま移せます。フォルダーをアップロードすれば、ネイティブに開きます。Notion や Confluence のページは、エクスポートした Markdown や Word のファイルとして移せます。"
+  },
+  "newsletter.label": {
+    "source": "f84ca2e7716b",
+    "text": "ニュースレター"
+  },
+  "newsletter.text": {
+    "source": "f8f77e72378e",
+    "text": "Kition One がダウンロードできるようになったら 1 通、その後は大きなリリースのときだけお送りします。スパムはありません。"
+  },
+  "close.title": {
+    "source": "849df91db382",
+    "text": "チームのワークスペースを自分たちの手に"
+  },
+  "close.text": {
+    "source": "d7b5ee4b4cbb",
+    "text": "手持ちのサーバーにインストールし、チームを招待し、すべてのファイルを目の届くところに。20〜200 人のチームは<a1>デザインパートナープログラムに参加</a1>することもできます。"
+  }
+}

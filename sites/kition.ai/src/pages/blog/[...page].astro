@@ -1,0 +1,18 @@
+---
+// The Blog's feed: /blog, then /blog/2, /blog/3 ... (BLOG_PAGE_SIZE posts each, newest first).
+import type { GetStaticPaths, Page } from 'astro'
+import type { BlogPost } from '@kition-websites/content/docs/articles'
+import AiLayout from '../../layouts/AiLayout.astro'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import BlogFeed from '../../components/pages/blog/Feed'
+import { BLOG_PAGE_SIZE, blogTypes, feedPosts } from '../../lib/blog'
+
+export const getStaticPaths = (({ paginate }) => paginate(feedPosts(), { pageSize: BLOG_PAGE_SIZE })) satisfies GetStaticPaths
+const { page } = Astro.props as { page: Page<BlogPost> }
+const route = { pathname: page.url.current }
+const props = { posts: page.data, current: page.currentPage, last: page.lastPage, url: page.url.current, prev: page.url.prev, next: page.url.next, types: blogTypes() }
+---
+<AiLayout seo={pageSeo(BlogFeed, route, props)}>
+  <Routed page={BlogFeed} route={route} {...props} />
+</AiLayout>

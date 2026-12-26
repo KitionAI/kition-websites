@@ -1,0 +1,294 @@
+{
+  "meta.siteName": {
+    "source": "884085c6c214",
+    "text": "Kition"
+  },
+  "meta.description": {
+    "source": "51ce78b8df6a",
+    "text": "Kition es la suite profesional abierta para la IA: 16 kits profesionales y un agente en una app de escritorio gratuita para macOS, Windows y Linux."
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Precios"
+  },
+  "nav.download": {
+    "source": "1f5dc651678a",
+    "text": "Descargar gratis"
+  },
+  "nav.login": {
+    "source": "bfd402b2f6f3",
+    "text": "Iniciar sesión"
+  },
+  "nav.console": {
+    "source": "29a40861bafe",
+    "text": "Consola"
+  },
+  "common.learnMore": {
+    "source": "1445799c033a",
+    "text": "Más información"
+  },
+  "common.readMore": {
+    "source": "83b794145c0c",
+    "text": "Leer más"
+  },
+  "common.backToFeatures": {
+    "source": "a402a7770e6e",
+    "text": "Volver a todas las funciones"
+  },
+  "common.perMonth": {
+    "source": "eec5d08bc9b2",
+    "text": "/mes"
+  },
+  "common.perYear": {
+    "source": "a2d5f1bcdaab",
+    "text": "/año"
+  },
+  "common.yes": {
+    "source": "85a39ab345d6",
+    "text": "Sí"
+  },
+  "common.no": {
+    "source": "1ea442a134b2",
+    "text": "No"
+  },
+  "common.partial": {
+    "source": "a4d50fb85403",
+    "text": "Parcial"
+  },
+  "hero.ctaPrimary": {
+    "source": "8bcac586edb6",
+    "text": "Descargar Kition"
+  },
+  "footer.tagline": {
+    "source": "e65afc8d5040",
+    "text": "La suite profesional abierta para la IA."
+  },
+  "footer.kits": {
+    "source": "1cd93608deb9",
+    "text": "Kits"
+  },
+  "footer.product": {
+    "source": "fb9ef894175c",
+    "text": "Producto"
+  },
+  "footer.resources": {
+    "source": "e89b30aa1dc3",
+    "text": "Recursos"
+  },
+  "footer.company": {
+    "source": "de4743c87973",
+    "text": "Empresa"
+  },
+  "footer.legal": {
+    "source": "4787eaf7c938",
+    "text": "Legal"
+  },
+  "footer.rights": {
+    "source": "a87a59e2b90c",
+    "text": "© 2026 Kition. Todos los derechos reservados."
+  },
+  "footer.cookieSettings": {
+    "source": "df9b9219f0e5",
+    "text": "Configuración de cookies"
+  },
+  "footer.links.khp": {
+    "source": "042b9cf7e029",
+    "text": "KHP"
+  },
+  "footer.links.features": {
+    "source": "5697d03daef4",
+    "text": "Funciones"
+  },
+  "footer.links.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Precios"
+  },
+  "footer.links.download": {
+    "source": "d6eafe823591",
+    "text": "Descargar"
+  },
+  "footer.links.changelog": {
+    "source": "ead07c84baac",
+    "text": "Novedades"
+  },
+  "footer.links.docs": {
+    "source": "7af023c43013",
+    "text": "Documentación"
+  },
+  "footer.links.templates": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "footer.links.compare": {
+    "source": "e888155d8c7d",
+    "text": "Comparar"
+  },
+  "footer.links.useCases": {
+    "source": "ff27a991e855",
+    "text": "Casos de uso"
+  },
+  "footer.links.about": {
+    "source": "4efca0d10c5f",
+    "text": "Acerca de"
+  },
+  "footer.links.contact": {
+    "source": "2b5c3d26721a",
+    "text": "Contacto"
+  },
+  "footer.links.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Seguridad"
+  },
+  "footer.links.privacy": {
+    "source": "54a57c3147c4",
+    "text": "Privacidad"
+  },
+  "footer.links.terms": {
+    "source": "ede548996483",
+    "text": "Condiciones"
+  },
+  "notFound.code": {
+    "source": "6b3c238ebcf1",
+    "text": "404"
+  },
+  "notFound.title": {
+    "source": "a469ab4ca4e5",
+    "text": "Página no encontrada"
+  },
+  "notFound.desc": {
+    "source": "168574d5fdc5",
+    "text": "Puede que el enlace se haya movido o eliminado."
+  },
+  "notFound.cta": {
+    "source": "76c5505ff2e2",
+    "text": "Volver al inicio"
+  },
+  "pageLabels.features": {
+    "source": "5697d03daef4",
+    "text": "Funciones"
+  },
+  "pageLabels.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Precios"
+  },
+  "pageLabels.download": {
+    "source": "d6eafe823591",
+    "text": "Descargar"
+  },
+  "pageLabels.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "Por qué Kition"
+  },
+  "pageLabels.about": {
+    "source": "5c2a889b814a",
+    "text": "Acerca de Kition"
+  },
+  "pageLabels.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Seguridad"
+  },
+  "pageLabels.privacy": {
+    "source": "ba445cff3898",
+    "text": "Política de privacidad"
+  },
+  "pageLabels.terms": {
+    "source": "e69e06144877",
+    "text": "Condiciones del servicio"
+  },
+  "pageLabels.contact": {
+    "source": "47aaf31b83d6",
+    "text": "Contacto"
+  },
+  "pageLabels.changelog": {
+    "source": "ead07c84baac",
+    "text": "Novedades"
+  },
+  "pageLabels.blog": {
+    "source": "8c6bc099534a",
+    "text": "Blog"
+  },
+  "pageLabels.docs": {
+    "source": "7af023c43013",
+    "text": "Documentación"
+  },
+  "pageLabels.templates": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "pageLabels.examples": {
+    "source": "e68ee04dff59",
+    "text": "Ejemplos"
+  },
+  "pageLabels.useCases": {
+    "source": "ff27a991e855",
+    "text": "Casos de uso"
+  },
+  "pageLabels.compare": {
+    "source": "e888155d8c7d",
+    "text": "Comparar"
+  },
+  "pageLabels.login": {
+    "source": "bfd402b2f6f3",
+    "text": "Iniciar sesión"
+  },
+  "oneShots.home": {
+    "source": "a2cb9853e3bd",
+    "text": "Inicio de Kition One: un cuadro de búsqueda, botones New para crear una nota, un documento, una hoja de cálculo, una presentación, una tabla o una pizarra, los archivos abiertos recientemente, una lista Waiting for you con cuatro menciones y, debajo, la wiki Team handbook."
+  },
+  "oneShots.docs-list": {
+    "source": "99e437760282",
+    "text": "Docs de Kition One: el espacio Product de un equipo, con sus carpetas Design, Research y Roadmap, filtros para cada tipo de archivo y archivos de distintos tipos uno junto a otro: un documento de Word, una tabla, una pizarra, una presentación, una nota, una página HTML, un PDF y una hoja de cálculo."
+  },
+  "oneShots.doc-following": {
+    "source": "f31d549423a7",
+    "text": "Q3 launch plan.docx abierto en el editor de documentos de Kition One para alguien que sigue a otra persona: la barra superior dice Following Priya Raman, con los botones Edit, Comments y Share; la página es de solo lectura, con su resumen, objetivos, calendario y riesgos, y una frase marcada con un comentario."
+  },
+  "oneShots.sheet": {
+    "source": "461a090600e5",
+    "text": "Launch budget.xlsx abierto en el editor de hojas de cálculo de Kition One, en su propia pestaña: una cinta de opciones con Home, Insert, Formulas y Data, una barra de fórmulas y una tabla de costes de marketing por responsable de julio a septiembre, con totales."
+  },
+  "oneShots.slide": {
+    "source": "6023d9a39a96",
+    "text": "Customer kickoff.kslide abierto en el editor de diapositivas de Kition One: una cinta de opciones con Home, Insert, Design, Transitions y Animations, las cuatro diapositivas en la barra lateral, la diapositiva de título Customer kickoff en el lienzo y un panel de notas debajo."
+  },
+  "oneShots.board": {
+    "source": "7b7e9e70ccb0",
+    "text": "Sprint planning.kboard abierto en el editor de pizarras de Kition One: una barra de herramientas de dibujo, columnas To do, In progress y Done con tarjetas de colores, un panel de estilo y un minimapa."
+  },
+  "oneShots.wiki-page": {
+    "source": "f4849805453f",
+    "text": "Una base de conocimiento de Kition One, Team handbook: su árbol de contenidos con Welcome.md como página de entrada, las secciones Onboarding y Policies, y la página Welcome abierta en el editor de notas con una tabla de a quién preguntar."
+  },
+  "oneShots.inbox": {
+    "source": "388dfcbd5866",
+    "text": "La bandeja de entrada de Kition One: cuatro menciones en comentarios, agrupadas por archivo, cada una con quién te mencionó, cuándo y qué escribió, con Unread only, Mark all as read y un interruptor Also e-mail me."
+  },
+  "oneShots.ai-draft": {
+    "source": "4258e21e872c",
+    "text": "El asistente de IA sobre Release notes 2.4.md en Kition One: un aviso indica que ha cambiado el documento en un borrador, con los botones Merge y Discard; el panel lateral muestra el cuadro de petición, la respuesta del asistente, una forma de conectar tu propio agente y el registro de la ejecución."
+  },
+  "oneShots.sharing": {
+    "source": "27d1f5a3dfa6",
+    "text": "Acceso a este archivo en Kition One: las personas con permiso directo sobre Board update draft.docx y sus roles (can view, can edit, can manage), un interruptor para restringir el archivo y el acceso heredado de niveles superiores."
+  },
+  "oneShots.table": {
+    "source": "5f0bff363b75",
+    "text": "Feature requests.ktable abierto en el editor de tablas de Kition One: una vista de cuadrícula All junto a una vista By status, doce peticiones de funciones con etiquetas de colores de estado, responsable, prioridad y versión, fechas límite, recuentos de peticiones y notas, y la suma de las peticiones al final."
+  },
+  "oneShots.admin-members": {
+    "source": "0fa18f180238",
+    "text": "Admin › Members en Kition One: un formulario Create account con nombre, correo electrónico, contraseña temporal y rol, y la lista de seis miembros con sus roles, su estado activo, cuándo se unieron y acciones para desactivar una cuenta, restablecer una contraseña, configurar el inicio de sesión único o asignar funciones de administración."
+  },
+  "oneShots.admin-audit": {
+    "source": "f86ef46dfdaf",
+    "text": "Admin › Audit log en Kition One: una exportación de auditoría a JSONL, filtros por acción, autor, objetivo y fecha, y los registros más recientes, llamadas a la IA y ejecuciones de herramientas de IA de Maya Lindqvist sobre Release notes 2.4.md, cada uno con su hora, acción, autor e ID del objetivo."
+  },
+  "oneShots.admin-backups": {
+    "source": "a0ebc68a6572",
+    "text": "Copias de seguridad programadas en el Admin de Kition One: una copia diaria a las 02:00 UTC, conservando 14 copias, con la fecha de la próxima copia, los botones Save schedule y Back up now y, debajo, el inicio del historial de copias registradas."
+  },
+  "oneShots.admin-licence": {
+    "source": "7917cf78cba8",
+    "text": "Admin › Licence en Kition One: conexiones simultáneas en uso frente al límite, gratis hasta 10 conexiones sin licencia, y un formulario para añadir una licencia que permita más."
+  }
+}

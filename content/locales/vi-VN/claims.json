@@ -1,0 +1,62 @@
+{
+  "D6": {
+    "source": "7246958e32e9",
+    "text": "Chế độ không giao diện miễn phí, không cần khóa."
+  },
+  "D40": {
+    "source": "0cc5b0e3b5e0",
+    "text": "Apache-2.0: Kition SDK và cả 16 kit đều là mã nguồn mở, trên GitHub."
+  },
+  "D60": {
+    "source": "42a452aea30c",
+    "text": "Yêu cầu agent của bạn cập nhật một ô, di chuyển một lớp hay cắt một clip, rồi kiểm tra kết quả."
+  },
+  "D64": {
+    "source": "be9edb409d45",
+    "text": "Mỗi kit có một tệp thực thi gốc để mở, chỉnh sửa, kết xuất và lưu tệp của nó."
+  },
+  "D65": {
+    "source": "b4cf514edbf2",
+    "text": "Chạy nó từ một script, trên máy của bạn hoặc trên máy chủ của bạn."
+  },
+  "D66": {
+    "source": "e07ed0241ec8",
+    "text": "Agent của bạn dùng cùng engine mà con người dùng để chỉnh sửa, và có thể yêu cầu engine đó xuất bản xem trước đã kết xuất."
+  },
+  "D68": {
+    "source": "c83ce36bad1f",
+    "text": "Các kit dùng chung tên lệnh cho thao tác thông dụng: trong mọi kit, edit.undo hoàn tác một thay đổi và file.inspect đọc cấu trúc của tệp."
+  },
+  "D69": {
+    "source": "f56d0f32933a",
+    "text": "Mọi lệnh mà agent có thể gọi đều có trang tham khảo công khai, kèm các tham số."
+  },
+  "D70": {
+    "source": "c0642daed27d",
+    "text": "Mỗi mẫu có các bước đã dùng để tạo ra nó và tệp mà kit đã lưu. Một số mẫu chọn lọc còn có bản phát lại."
+  },
+  "D83": {
+    "source": "041ac06627c5",
+    "text": "Một kỹ năng chỉnh sửa cho mỗi kit trong {kits} kit, trong các plugin Claude Code và DeepSeek Harness."
+  },
+  "D86": {
+    "source": "7f745e69a56b",
+    "text": "Cùng vài công cụ trên mọi kit: đọc tài liệu, tìm lệnh, chạy lệnh, kiểm tra kết quả."
+  },
+  "D87": {
+    "source": "f6f7875d4a12",
+    "text": "Agent của bạn đọc chính tài liệu, không phải ảnh chụp màn hình: văn bản, ô, hình và layer, mỗi thứ có một id để dùng trong lệnh gọi tiếp theo."
+  },
+  "D88": {
+    "source": "5f7d8b10ec86",
+    "text": "Mỗi lệnh gọi đều được kiểm tra trước khi chạy. Lệnh gọi sai không thay đổi gì, và câu trả lời cho biết cần viết thế nào."
+  },
+  "D89": {
+    "source": "7f3da2e58436",
+    "text": "Khi một bước của lần chạy thất bại, các bước trước đó được hoàn tác, nên bạn không bị bỏ lại với chỉnh sửa dở dang. Câu trả lời nêu rõ bước nào không hoàn tác được."
+  },
+  "D90": {
+    "source": "c4866c8e3e4a",
+    "text": "Engine của chính kit tính toán lại, dàn trang và kết xuất kết quả. Sau đó nó báo những gì chưa đúng, chẳng hạn chữ tràn khỏi khung, và ở đâu."
+  }
+}

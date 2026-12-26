@@ -1,0 +1,9 @@
+---
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import CopyCommandScript from '@kition-websites/ui/chrome/CopyCommandScript.astro'
+import AiLayout from '../../layouts/AiLayout.astro'
+import Agents from '../../components/pages/Agents'
+---
+<RoutePage layout={AiLayout} page={Agents} route={{ pathname: '/agents' }}>
+  <CopyCommandScript slot="scripts" />
+</RoutePage>

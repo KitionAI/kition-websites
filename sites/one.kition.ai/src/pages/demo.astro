@@ -1,0 +1,8 @@
+---
+import OneLayout from '../layouts/OneLayout.astro'
+import { seo } from '../components/pages/demo'
+import DemoPage from '../components/islands/DemoPage'
+---
+<OneLayout seo={seo()}>
+  <DemoPage client:load />
+</OneLayout>

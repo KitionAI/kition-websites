@@ -1,0 +1,46 @@
+{
+  "asOf": {
+    "source": "5061e77e507d",
+    "text": "Kasım 2026"
+  },
+  "connections.note": {
+    "source": "0f7c956b1408",
+    "text": "Kition One eşzamanlı bağlantıya göre, diğerleri kişi başına fiyatlandırılır. Karşılaştırabilmek için dört ekip üyesi başına bir eşzamanlı bağlantı varsayıyoruz. {examples}. İlk {free} eşzamanlı bağlantı ücretsizdir, sonrası her biri için yılda {price}. Bu örnekler canlı okumanın dahil olan kota içinde kaldığını varsayar."
+  },
+  "connections.example": {
+    "source": "2d125af55513",
+    "text": "{people} kişi için {connections} bağlantı"
+  },
+  "connections.separator": {
+    "source": "0a07f6594619",
+    "text": ", "
+  },
+  "stacks": {
+    "source": "e56594f1ab0e",
+    "text": "Google Workspace ve Lark ayrıca e-posta, sohbet ve görüntülü toplantı da içerir, One içermez; One'ın fiyatı yazılımı kapsar, üzerinde çalıştığı sunucuyu ise siz işletirsiniz."
+  },
+  "sources.notion": {
+    "source": "870c1dfe33d3",
+    "text": "Notion fiyatlandırması"
+  },
+  "sources.lark": {
+    "source": "807c435dbfef",
+    "text": "Lark planları"
+  },
+  "sources.larkPrivate": {
+    "source": "d5cca25f28da",
+    "text": "Lark'ın kendi sunucunuzda barındırılması"
+  },
+  "sources.confluence": {
+    "source": "fb7164441801",
+    "text": "Confluence fiyatlandırması"
+  },
+  "sources.confluenceDc": {
+    "source": "fafd38a7dc36",
+    "text": "Atlassian Data Center kullanım ömrünün sonu"
+  },
+  "sources.google": {
+    "source": "f60035782938",
+    "text": "Google Workspace fiyatlandırması"
+  }
+}

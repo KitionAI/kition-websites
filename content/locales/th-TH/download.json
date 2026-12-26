@@ -1,0 +1,98 @@
+{
+  "seo.title": {
+    "source": "305ee76ec7d9",
+    "text": "ดาวน์โหลด Kition Desktop"
+  },
+  "seo.description": {
+    "source": "b10b967b72af",
+    "text": "ดาวน์โหลด Kition Desktop ฟรี สำหรับ macOS (Apple silicon และ Intel), Windows และ Linux: kit ระดับมืออาชีพ 16 ตัวและเอเจนต์ในแอปเดสก์ท็อปเดียว Kition Desktop {version}"
+  },
+  "seo.titleBefore": {
+    "source": "3fd20330a788",
+    "text": "Kition Desktop: รุ่นแรกออกเดือนธันวาคม 2026"
+  },
+  "seo.descriptionBefore": {
+    "source": "cd8270bdbbd7",
+    "text": "Kition Desktop ใช้ฟรีบน macOS, Windows และ Linux รุ่นสาธารณะแรกออกใน {month} เป็นโอเพนซอร์ส: บิลด์จากซอร์สโค้ดได้ตั้งแต่วันนี้"
+  },
+  "header.title": {
+    "source": "305ee76ec7d9",
+    "text": "ดาวน์โหลด Kition Desktop"
+  },
+  "header.subtitle": {
+    "source": "176f38fc9dc8",
+    "text": "ชุดเครื่องมือมืออาชีพแบบเปิดสำหรับ AI: kit ระดับมืออาชีพ 16 ตัวและเอเจนต์ในแอปเดสก์ท็อปฟรีแอปเดียว สำหรับ macOS, Windows และ Linux"
+  },
+  "before": {
+    "source": "6458b4d1e804",
+    "text": "รุ่นสาธารณะแรกจะออกใน {month} Kition Desktop เป็นโอเพนซอร์สภายใต้ Apache-2.0: ระหว่างนี้คุณ<a1>บิลด์จากซอร์สโค้ดได้</a1>"
+  },
+  "languages": {
+    "source": "ae1cdac0adae",
+    "text": "อินเทอร์เฟซของ Kition Desktop รองรับภาษา {languages}"
+  },
+  "notYet": {
+    "source": "84d437c34bd5",
+    "text": "ขณะนี้อินเทอร์เฟซของแอปเป็นภาษาอังกฤษ ยังไม่รองรับภาษา{language}"
+  },
+  "installers.title": {
+    "source": "ffdf38d9ed6a",
+    "text": "ตัวติดตั้งทั้งหมด"
+  },
+  "installers.published": {
+    "source": "14a4c836f234",
+    "text": "Kition Desktop {version} เผยแพร่เมื่อ <date/> ทำงานบนคอมพิวเตอร์ที่ใช้ macOS, Windows หรือ Linux Kition Desktop อยู่ในช่วงเบต้า โดยรองรับ Linux แบบทดลอง ไม่มีเวอร์ชันสำหรับมือถือ"
+  },
+  "installers.systems.mac": {
+    "source": "ce24679c4e46",
+    "text": "macOS 13.3 ขึ้นไป, Apple silicon (M1 ขึ้นไป)"
+  },
+  "installers.systems.macIntel": {
+    "source": "90d2ccbf694a",
+    "text": "macOS 13.3 ขึ้นไป, โปรเซสเซอร์ Intel"
+  },
+  "installers.systems.windows": {
+    "source": "c253d3080600",
+    "text": "Windows, x64"
+  },
+  "installers.systems.linux": {
+    "source": "d5d9b91b3bef",
+    "text": "Linux, x64"
+  },
+  "installers.whichMac": {
+    "source": "0b2507fcb0a7",
+    "text": "ไม่แน่ใจว่าใช้ Mac แบบไหน ไปที่เมนู Apple › เกี่ยวกับ Mac เครื่องนี้: ถ้าชิปชื่อ Apple M1 ขึ้นไปคือ Apple silicon ถ้าโปรเซสเซอร์ชื่อ Intel คือ Intel ไฟล์ทุกไฟล์ของรุ่นนี้ รวมถึงไฟล์และลายเซ็นของตัวอัปเดต อยู่บน <a1>GitHub</a1> ส่วนสิ่งที่เปลี่ยนไปอยู่ใน<a2>บันทึกการเปลี่ยนแปลง</a2>"
+  },
+  "after.title": {
+    "source": "4a30573b8025",
+    "text": "หลังติดตั้ง"
+  },
+  "after.steps.0": {
+    "source": "8872e36fc045",
+    "text": "เริ่มจากพื้นที่ทำงานใหม่ โฟลเดอร์ของคุณเอง หรือพื้นที่ทำงานตัวอย่าง"
+  },
+  "after.steps.1": {
+    "source": "f350e540e443",
+    "text": "ใช้ Kition Cloud คีย์ของผู้ให้บริการของคุณเอง หรือเอเจนต์ที่มีอยู่แล้วในคอมพิวเตอร์ของคุณ หรือทำงานโดยไม่ใช้ AI"
+  },
+  "after.steps.2": {
+    "source": "a38ead6ed8a8",
+    "text": "กด ⌘K บน macOS หรือ Ctrl+K บน Windows และ Linux เพื่อเปิดแผงคำสั่ง"
+  },
+  "after.guide": {
+    "source": "da8640314e40",
+    "text": "ต้องการความช่วยเหลือไหม ดู<a1>คู่มือเริ่มต้นใช้งาน</a1>"
+  },
+  "elsewhere.title": {
+    "source": "b3472f84f3eb",
+    "text": "ไม่ได้ใช้เดสก์ท็อปใช่ไหม"
+  },
+  "elsewhere.agent": {
+    "source": "3c35b205f78c",
+    "text": "ใช้ Claude Code, Codex, Cursor หรือ DeepSeek Harness อยู่แล้วใช่ไหม ให้เอเจนต์ของคุณได้ kit ชุดเดียวกันด้วยสองคำสั่ง: <a1>Kition ในเอเจนต์ของคุณ</a1>"
+  },
+  "elsewhere.sdk": {
+    "source": "40969148d2cf",
+    "text": "กำลังสร้างผลิตภัณฑ์ใช่ไหม ฝังตัวแก้ไขหรือเขียนสคริปต์จัดการไฟล์ด้วย <a1>Kition SDK</a1> แบบโอเพนซอร์ส"
+  }
+}

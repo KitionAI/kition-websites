@@ -1,0 +1,162 @@
+{
+  "ui.setup": {
+    "source": "a044b6731216",
+    "text": "Thiết lập"
+  },
+  "ui.other": {
+    "source": "507b1b211009",
+    "text": "Cách khác"
+  },
+  "ui.pick": {
+    "source": "7cafea620a42",
+    "text": "Chọn agent của bạn"
+  },
+  "ui.agents": {
+    "source": "279b44d2ab4b",
+    "text": "Agent"
+  },
+  "ui.more": {
+    "source": "a044b6731216",
+    "text": "Thiết lập"
+  },
+  "ui.inDesktop": {
+    "source": "ea8cd3aa158e",
+    "text": "Muốn xem nó làm việc?"
+  },
+  "ui.inDesktopText": {
+    "source": "7c3a82dd2b04",
+    "text": "Kition Desktop miễn phí và chạy Codex, Claude Code, Gemini hoặc Grok ngay trong AI Chat, bằng gói bạn đã có với họ. Tài liệu thay đổi ngay trước mắt bạn, và bạn cũng có thể tự chỉnh sửa."
+  },
+  "ui.inDesktopLink": {
+    "source": "b0b7f470a74b",
+    "text": "Tải Kition Desktop"
+  },
+  "ui.forDevelopers": {
+    "source": "1b3515a8ff5b",
+    "text": "Đang xây dựng sản phẩm?"
+  },
+  "ui.forDevelopersText": {
+    "source": "22c4cb6adb56",
+    "text": "Cách nhúng trình soạn thảo, chạy script trên máy chủ và toàn bộ tài liệu tham chiếu lệnh có trên trang dành cho nhà phát triển."
+  },
+  "ui.kition": {
+    "source": "5461f20d5ab6",
+    "text": "Lệnh kition"
+  },
+  "title": {
+    "source": "770d5f748160",
+    "text": "Kition cho AI agent của bạn: Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "description": {
+    "source": "8c290c1fc136",
+    "text": "Để agent bạn đang dùng mở, chỉnh sửa và kiểm tra {kits} loại tệp chuyên nghiệp (docx, xlsx, pptx, PDF, PSD, SVG, DXF và nhiều hơn) bằng lệnh và cơ chế kiểm tra riêng của mỗi kit, rồi để lại bản nháp cho bạn hợp nhất. Miễn phí, không cần khóa."
+  },
+  "eyebrow": {
+    "source": "279b44d2ab4b",
+    "text": "Agent"
+  },
+  "h1": {
+    "source": "afe140878512",
+    "text": "Trao cho agent của bạn tệp thật"
+  },
+  "lede": {
+    "source": "fc3befdfd245",
+    "text": "Cài kition một lần và thêm vào agent bạn dùng. Khi đó, tệp Word, Excel, PowerPoint, PDF và Photoshop đều đi qua chính engine của từng kit: agent chỉnh sửa bằng lệnh thật, nhờ kit kiểm tra kết quả, và có thể để lại bản nháp để bạn xem lại."
+  },
+  "sections.0.heading": {
+    "source": "662a7d1be7fb",
+    "text": "Agent của bạn làm được gì"
+  },
+  "sections.0.list.0": {
+    "source": "9d96809ac7c7",
+    "text": "Mở {kits} loại tệp: tài liệu, bảng tính, trang chiếu, PDF, hình ảnh, vector, dàn trang, thiết kế giao diện, video, chuyển động, CAD, cảnh 3D, bảng trắng, ghi chú, bảng và trang web."
+  },
+  "sections.0.list.1": {
+    "source": "156cea1eaa99",
+    "text": "Chỉnh sửa bằng lệnh thật của kit, không phải viết ra một tệp trông giống: id lệnh và tham số đến từ chính kit."
+  },
+  "sections.0.list.2": {
+    "source": "2376b71f69b9",
+    "text": "Nhờ kit kiểm tra kết quả (_check) và sửa những gì nó báo, theo mã lỗi, cho đến khi sạch lỗi."
+  },
+  "sections.0.list.3": {
+    "source": "15f7ce7cb14b",
+    "text": "Làm việc trên bản nháp: tệp giữ nguyên cho đến khi bạn so sánh và hợp nhất, hoặc hủy bỏ."
+  },
+  "sections.0.list.4": {
+    "source": "fec6fb9a7c90",
+    "text": "Một kho kit cho mọi agent: kit cài một lần dùng được cho cả Claude Code, Codex, Cursor và DeepSeek Harness."
+  },
+  "sections.1.heading": {
+    "source": "b5346eabec7e",
+    "text": "Bên trong Kition Desktop"
+  },
+  "sections.1.paras.0": {
+    "source": "05a53a47ea27",
+    "text": "Kition Desktop làm việc với các agent đã có trên máy tính của bạn. Trong AI Chat, chọn Codex, Claude Code, Gemini hoặc Grok thay cho agent của Kition. Mỗi agent giữ cách đăng nhập và mô hình riêng, và có công cụ của các kit mà không cần cài kition."
+  },
+  "sections.1.paras.1": {
+    "source": "2e3bc1e02b90",
+    "text": "“Settings › Local agents” cho biết những agent nào đã được cài, đặt agent mặc định và đặt cách agent của chính Kition chỉnh sửa tài liệu: “Edit directly” (trực tiếp) hoặc “Draft first” (bản nháp trước). Các agent trên máy tính của bạn luôn chỉnh sửa trực tiếp."
+  },
+  "sections.2.heading": {
+    "source": "9c870aa6e5e9",
+    "text": "Cách hoạt động"
+  },
+  "sections.2.paras.0": {
+    "source": "1d50f4be1e72",
+    "text": "Agent của bạn khởi động kition mcp, một máy chủ MCP trên một thư mục làm việc. Nó chạy engine không giao diện của từng kit và trao cho agent các công cụ của kit. Đường dẫn bên ngoài thư mục bị từ chối, và không cần chạy ứng dụng Kition nào."
+  },
+  "sections.2.paras.1": {
+    "source": "19fabbbcc6fb",
+    "text": "Muốn theo dõi? kition gateway mở một tệp trong không gian làm việc bằng chính trình soạn thảo của kit ngay trong trình duyệt; một kition mcp trên cùng thư mục sẽ chuyển tiếp tới đó, nên mỗi chỉnh sửa của agent hiện ra trong trình soạn thảo ngay khi diễn ra."
+  },
+  "cards.claude-code.name": {
+    "source": "246ef8c1130d",
+    "text": "Claude Code"
+  },
+  "cards.claude-code.card": {
+    "source": "0c41dc5cf330",
+    "text": "Chạy trong thư mục dự án của bạn; cũng có plugin cho Claude Code."
+  },
+  "cards.codex.name": {
+    "source": "616efbe96852",
+    "text": "Codex"
+  },
+  "cards.codex.card": {
+    "source": "115424369f33",
+    "text": "Codex lưu máy chủ cho người dùng của bạn, trong ~/.codex/config.toml."
+  },
+  "cards.cursor.name": {
+    "source": "2c014f8f8986",
+    "text": "Cursor"
+  },
+  "cards.cursor.card": {
+    "source": "d06f3d793aca",
+    "text": "Chạy trong thư mục dự án của bạn: lệnh sẽ thêm máy chủ vào .cursor/mcp.json."
+  },
+  "cards.deepseek-harness.name": {
+    "source": "e562a9c52c7a",
+    "text": "DeepSeek Harness"
+  },
+  "cards.deepseek-harness.card": {
+    "source": "826fc742dd6c",
+    "text": "Plugin của nó, @kition/dsh-kits: trình soạn thảo của các kit ở thanh bên, chỉnh sửa của agent hiện trực tiếp, và một thẻ xem lại sau mỗi lượt."
+  },
+  "cards.mcp.name": {
+    "source": "cc9699bebf74",
+    "text": "Mọi MCP client"
+  },
+  "cards.mcp.card": {
+    "source": "3e4aaa49fcfb",
+    "text": "Một máy chủ stdio trên một thư mục làm việc: đăng ký lệnh này với client của bạn."
+  },
+  "cards.kition.name": {
+    "source": "5461f20d5ab6",
+    "text": "Lệnh kition"
+  },
+  "cards.kition.card": {
+    "source": "a3736526d273",
+    "text": "Kéo kit về như Docker kéo image: cài một lần, mọi agent đều dùng được."
+  }
+}

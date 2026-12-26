@@ -1,0 +1,882 @@
+{
+  "seo.title": {
+    "source": "dd3db468bbb0",
+    "text": "Kition — AI のためのオープンなプロ向けスイート：{kits} の kit と無料のデスクトップアプリ"
+  },
+  "seo.description": {
+    "source": "b3e439ed4a57",
+    "text": "{kits} のプロ向けエディター。ファイルの種類ごとに 1 つ。あなたと AI エージェントとコードが、同じファイルを同じコマンドで扱います。macOS、Windows、Linux で無料。"
+  },
+  "seo.kitList": {
+    "source": "914d2bb77c5e",
+    "text": "Kition の kit"
+  },
+  "hero.withLead": {
+    "source": "9faea861308f",
+    "text": "あなたと "
+  },
+  "hero.withAi": {
+    "source": "da8e5b3c13f6",
+    "text": "AI で。"
+  },
+  "hero.kit": {
+    "source": "1e456dd58da7",
+    "text": "{kit} kit"
+  },
+  "hero.tag": {
+    "source": "e65afc8d5040",
+    "text": "AI のためのオープンなプロ向けスイート。"
+  },
+  "hero.lede": {
+    "source": "d90abd886363",
+    "text": "{kits} のプロ向けエディター。ファイルの種類ごとに 1 つ。あなたと AI エージェントとコードが、同じファイルを、同じエンジンと同じコマンドで扱います。<claim/>"
+  },
+  "hero.seeKits": {
+    "source": "707e78c32192",
+    "text": "{kits} の kit を見る"
+  },
+  "hero.agentLabel": {
+    "source": "91e046b2c32a",
+    "text": "Claude Code、Codex、Cursor に対応"
+  },
+  "hero.agentNote": {
+    "source": "d617271f9f57",
+    "text": "Codex や Cursor では、claude の代わりに codex または cursor と入力してください。"
+  },
+  "hero.kitsList": {
+    "source": "3d5f2d0343aa",
+    "text": "Kition の kit（全 {kits} 種類）"
+  },
+  "hero.beat": {
+    "source": "3fd70317c31d",
+    "text": "{kits} の kit・ひとつのビート"
+  },
+  "doors.title": {
+    "source": "6d435da0cf60",
+    "text": "3 つの入り口"
+  },
+  "doors.desktopWho": {
+    "source": "143134f93925",
+    "text": "個人向け"
+  },
+  "doors.desktopLine": {
+    "source": "c0133a620988",
+    "text": "無料のデスクトップアプリ。AI が操作できる 16 のプロ向け kit。"
+  },
+  "doors.oneWho": {
+    "source": "7b11bd08f4db",
+    "text": "チーム向け"
+  },
+  "doors.oneLine": {
+    "source": "6a5f50319bc7",
+    "text": "自分でホストするチームのワークスペース。同時接続 10 まで無料です。"
+  },
+  "doors.oneCta": {
+    "source": "a12eb9554510",
+    "text": "Kition One を見る"
+  },
+  "doors.devWho": {
+    "source": "6f79cf5c144a",
+    "text": "開発者向け"
+  },
+  "doors.devLine": {
+    "source": "a29b0674a959",
+    "text": "16 種類のプロ向けファイルに対応したオープンソース。エディターや閲覧専用ビューアーの埋め込み、スクリプト処理、ヘッドレス実行が可能です。"
+  },
+  "doors.devCta": {
+    "source": "6d9c8bbdddce",
+    "text": "npm i・ドキュメントを見る"
+  },
+  "tape.stats.0": {
+    "source": "34689cfc63e7",
+    "text": "{kits} の kit"
+  },
+  "tape.stats.1": {
+    "source": "3606e76531be",
+    "text": "プロトコルは 1 つ"
+  },
+  "tape.stats.2": {
+    "source": "9b45bcbedaa0",
+    "text": "アカウント 0"
+  },
+  "tape.stats.3": {
+    "source": "cbe376b194ba",
+    "text": "デスクトップは無料"
+  },
+  "tape.stats.4": {
+    "source": "37929ef7f78d",
+    "text": "オープンな SDK"
+  },
+  "tape.agent.0": {
+    "source": "936008c7fe92",
+    "text": "写真をレタッチ"
+  },
+  "tape.agent.1": {
+    "source": "0b6fb9482afe",
+    "text": "ロゴを動かす"
+  },
+  "tape.agent.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "カットとタイトル"
+  },
+  "tape.agent.3": {
+    "source": "eea2745e2867",
+    "text": "検証"
+  },
+  "tape.agent.4": {
+    "source": "1509f561f241",
+    "text": "保存"
+  },
+  "users.label": {
+    "source": "ab7ba08d7b0d",
+    "text": "(01) 1 つの kit、3 人の使い手"
+  },
+  "users.title": {
+    "source": "bc3c445cf457",
+    "text": "1 つの kit。<em>3 人の使い手。</em>"
+  },
+  "users.lede": {
+    "source": "05ddbb0f75c9",
+    "text": "エディターを使う人、AI エージェント、プログラムのどれもが、同じエンジンと同じコマンドでファイルを変更します。誰が編集しても、同じ 1 つのファイルです。"
+  },
+  "users.cards.you.who": {
+    "source": "08b041935798",
+    "text": "あなた"
+  },
+  "users.cards.you.title": {
+    "source": "cdb2a7b1781a",
+    "text": "エディターで"
+  },
+  "users.cards.you.body": {
+    "source": "063adc827488",
+    "text": "メニュー、ツールバー、ショートカット。ほかのプロ向けエディターと同じです。"
+  },
+  "users.cards.agent.who": {
+    "source": "a6a5e762d1a1",
+    "text": "あなたの AI エージェント"
+  },
+  "users.cards.agent.title": {
+    "source": "0929fe37398b",
+    "text": "kit のツールで"
+  },
+  "users.cards.agent.body": {
+    "source": "8e3b2b2a4d8a",
+    "text": "ドキュメントを読み、コマンドを実行し、結果を確かめます。Kition Desktop でも、すでに使っているエージェントでも動きます。"
+  },
+  "users.cards.code.who": {
+    "source": "77ed10a2d34b",
+    "text": "あなたのコード"
+  },
+  "users.cards.code.title": {
+    "source": "8796a8afc250",
+    "text": "Kition SDK で"
+  },
+  "users.cards.code.body": {
+    "source": "8a0c4490a42c",
+    "text": "スクリプトや自社の製品から、id を指定してコマンドを実行します。ページの中でも、ウィンドウなしでも動きます。"
+  },
+  "users.example": {
+    "source": "e83ced5fda07",
+    "text": "1 つのコマンド、3 通りの使い方：スプレッドシートに 3 行挿入する。"
+  },
+  "windows.label": {
+    "source": "cf41e19d841f",
+    "text": "Showcase・ライブ"
+  },
+  "windows.title": {
+    "source": "23303a00ffff",
+    "text": "kit が<em>働く</em>ところを見る。"
+  },
+  "windows.lede": {
+    "source": "3c4cab5409f2",
+    "text": "どのウィンドウも動画ではなく、kit 自身のコマンドを実際に再生したものです。コマンドが流れていく間、カーソルが文書の上で作業します。"
+  },
+  "windows.all": {
+    "source": "9f96764a213f",
+    "text": "Showcase をすべて見る →"
+  },
+  "windows.frame": {
+    "source": "7fd680dc0d60",
+    "text": "ライブ再生：{kit} kit が文書を作っているところ"
+  },
+  "windows.more": {
+    "source": "b8156648dff9",
+    "text": "{kit} のサンプルをすべて見る →"
+  },
+  "fan.label": {
+    "source": "5cccafe0c08d",
+    "text": "(02) kit"
+  },
+  "fan.title": {
+    "source": "ce85cb4ec080",
+    "text": "{kits} のプロ向けツール。<br/><span>ひとつ</span>のスイート。"
+  },
+  "fan.lede": {
+    "source": "61675f7ca370",
+    "text": "どの kit も、独自のエンジンを持つ本物のプロ向けエディターです。1 つを開くのも、AI に 5 つ開かせるのも自由。Doc、Sheet、Slide、PDF はおなじみのリボンで、Photo、Film などのクリエイティブ系 kit はメニューで開きます。"
+  },
+  "fan.dealt": {
+    "source": "5833fc66885b",
+    "text": "/ {kits} の kit を<br/>配りました"
+  },
+  "fan.soon": {
+    "source": "cf0ee3547a4e",
+    "text": "近日公開"
+  },
+  "compact.compact-kits": {
+    "source": "680a5714f46a",
+    "text": "すべての kit を、あなたのデスクトップに。無料で。"
+  },
+  "compact.compact-agent": {
+    "source": "61b5d7a58310",
+    "text": "AI に実際の仕事を。ローカルで。"
+  },
+  "compact.compact-numbers": {
+    "source": "02d13922767c",
+    "text": "アカウント不要。無料。"
+  },
+  "compact.compact-sdk": {
+    "source": "11f7a72a3f88",
+    "text": "埋め込む前に kit を試せます。"
+  },
+  "compact.compact-khp": {
+    "source": "151a82e21e61",
+    "text": "すべての kit が KHP に対応。全部そろえて。"
+  },
+  "compact.compact-pricing": {
+    "source": "1346dd0e4b2f",
+    "text": "デスクトップアプリは無料です。"
+  },
+  "compact.fallback": {
+    "source": "a8ff06e364a2",
+    "text": "macOS、Windows、Linux 対応の無料デスクトップアプリ。"
+  },
+  "compact.labels.compact-kits": {
+    "source": "9ea848b63520",
+    "text": "kit"
+  },
+  "compact.labels.compact-agent": {
+    "source": "d4f0bc5a29de",
+    "text": "エージェント"
+  },
+  "compact.labels.compact-numbers": {
+    "source": "f3c7807d4750",
+    "text": "数字"
+  },
+  "compact.labels.compact-sdk": {
+    "source": "a9d0df1873a0",
+    "text": "SDK"
+  },
+  "compact.labels.compact-khp": {
+    "source": "2f44164ffb0f",
+    "text": "KHP"
+  },
+  "compact.labels.compact-pricing": {
+    "source": "1e2ea6d9b72e",
+    "text": "料金"
+  },
+  "compact.otherLabel": {
+    "source": "1f24f33ab2cb",
+    "text": "{os} 版をダウンロード"
+  },
+  "compact.or": {
+    "source": "ccfbb4eba190",
+    "text": "または <os/>"
+  },
+  "agent.label": {
+    "source": "07e2b52c1883",
+    "text": "(03) AI が Kition と話す"
+  },
+  "agent.title": {
+    "source": "9a9e8936f81c",
+    "text": "あなたが頼む。<br/>AI が<em>仕上げる</em>。"
+  },
+  "agent.lede": {
+    "source": "c13b6d8fa5e4",
+    "text": "商品写真のレタッチから短いローンチ動画の書き出しまで、リクエストの一例を追ってみましょう。"
+  },
+  "agent.chat": {
+    "source": "a52aa30511fd",
+    "text": "エージェントとの会話の例"
+  },
+  "agent.bar": {
+    "source": "b01ad83d93c3",
+    "text": "台本どおりのデモ・kition"
+  },
+  "agent.you": {
+    "source": "08b041935798",
+    "text": "あなた"
+  },
+  "agent.agent": {
+    "source": "11b39c93777e",
+    "text": "エージェント"
+  },
+  "agent.prompt": {
+    "source": "2325b6f34842",
+    "text": "商品写真をレタッチして、ロゴ入りの 6 秒のローンチアニメーションにして。"
+  },
+  "agent.steps": {
+    "source": "da5b0ae1eed1",
+    "text": "エージェントのステップ"
+  },
+  "agent.stepNames.0": {
+    "source": "936008c7fe92",
+    "text": "写真をレタッチ"
+  },
+  "agent.stepNames.1": {
+    "source": "0b6fb9482afe",
+    "text": "ロゴを動かす"
+  },
+  "agent.stepNames.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "カットとタイトル"
+  },
+  "agent.stepNames.3": {
+    "source": "eea2745e2867",
+    "text": "検証"
+  },
+  "agent.stepNames.4": {
+    "source": "a2207635cbc9",
+    "text": "MP4 を書き出し"
+  },
+  "agent.done": {
+    "source": "ed251864987c",
+    "text": "完了。"
+  },
+  "agent.output": {
+    "source": "d4a028c1e752",
+    "text": "出力の例"
+  },
+  "agent.worksWith": {
+    "source": "f8496b6b2622",
+    "text": "対応 → Claude Code・Codex・Cursor・ローカルの MCP クライアント"
+  },
+  "modes.label": {
+    "source": "6a93d45962ec",
+    "text": "決めるのはあなた"
+  },
+  "modes.title": {
+    "source": "8c887d182c94",
+    "text": "あなたのファイル。<em>決めるのはあなた。</em>"
+  },
+  "modes.lede": {
+    "source": "61bd88d081aa",
+    "text": "エージェントに直接編集させることも、あなただけがマージできる下書きで作業させることもできます。"
+  },
+  "modes.cards.0.title": {
+    "source": "e8c85c78718b",
+    "text": "直接編集"
+  },
+  "modes.cards.0.body": {
+    "source": "8052c201ea88",
+    "text": "開いているドキュメントをエージェントが変更し、編集が一つひとつその場で見えます。"
+  },
+  "modes.cards.1.title": {
+    "source": "63b7757cf3a9",
+    "text": "まず下書き"
+  },
+  "modes.cards.1.body": {
+    "source": "be3f73744c56",
+    "text": "エージェントは下書きで作業し、ドキュメントはそのまま残ります。両方を比べてから、下書きをマージするか破棄します。"
+  },
+  "modes.cards.2.title": {
+    "source": "787c03400ee6",
+    "text": "別々の取り消し"
+  },
+  "modes.cards.2.body": {
+    "source": "744ae8360c02",
+    "text": "あなたの取り消しはあなたの編集を、エージェントの取り消しはエージェントの編集を戻します。各ターンの後に、変更点を比べたり、そのターンを取り消したりできます。"
+  },
+  "headless.label": {
+    "source": "75d51b241f11",
+    "text": "(04) ヘッドレス"
+  },
+  "headless.title": {
+    "source": "985c1cf1b448",
+    "text": "同じエディターを、<em>ウィンドウなしで。</em>"
+  },
+  "headless.cli": {
+    "source": "cd88e1f147cb",
+    "text": "<code>kition</code> コマンドラインは、Docker がイメージを取得して実行するように、kit を取得して実行します。<code>kition kit install</code> が kit インデックスから kit を取ってきて、<code>kition serve</code>、<code>mcp</code>、<code>gateway</code> がそれをフォルダー上で動かします。どの言語のプログラムからも、エージェントからも、ブラウザーからも使えます。"
+  },
+  "headless.more": {
+    "source": "5fbc94a64bcd",
+    "text": "ヘッドレスについて開発者サイトで見る"
+  },
+  "headless.cliMore": {
+    "source": "9c22a4e1a97d",
+    "text": "kition コマンドライン"
+  },
+  "headless.scriptExample": {
+    "source": "248b48141918",
+    "text": "ヘッドレススクリプトの例"
+  },
+  "headless.cliExample": {
+    "source": "6b1bb81c8a43",
+    "text": "kition コマンドラインの例"
+  },
+  "inAgent.label": {
+    "source": "fd31e0d41871",
+    "text": "(05) あなたのエージェントで"
+  },
+  "inAgent.title": {
+    "source": "53042a45cf11",
+    "text": "<em>いま使っている</em>エージェントに。"
+  },
+  "inAgent.lede": {
+    "source": "2543a8b5e636",
+    "text": "npm install -g @kition/cli で kition コマンドを一度インストールし、エージェントに追加します。DeepSeek Harness には、コマンドを同梱したプラグインがあります。"
+  },
+  "inAgent.lines.claude": {
+    "source": "83be915bfa03",
+    "text": "プロジェクトのフォルダーで実行します。"
+  },
+  "inAgent.lines.codex": {
+    "source": "115424369f33",
+    "text": "Codex はサーバーをユーザー単位で ~/.codex/config.toml に保存します。"
+  },
+  "inAgent.lines.cursor": {
+    "source": "d06f3d793aca",
+    "text": "プロジェクトのフォルダーで実行すると、サーバーが .cursor/mcp.json に追加されます。"
+  },
+  "inAgent.lines.dsh": {
+    "source": "d2ff2aa5bbf1",
+    "text": "プラグイン @kition/dsh-kits が kit のエディターをサイドバーに開き、エージェントの編集をライブで表示し、ターンごとに下書きをレビューします。"
+  },
+  "inAgent.lines.any": {
+    "source": "3e4aaa49fcfb",
+    "text": "1 つのワークスペースフォルダーで動く stdio サーバー。このコマンドをクライアントに登録してください。"
+  },
+  "inAgent.anyName": {
+    "source": "cc9699bebf74",
+    "text": "任意の MCP クライアント"
+  },
+  "inAgent.foot": {
+    "source": "68137f16b9d0",
+    "text": "サーバーは 1 つ、<span>kit はすべて。</span>"
+  },
+  "inAgent.setup": {
+    "source": "56aa1cf4e24f",
+    "text": "エージェントの設定"
+  },
+  "inAgent.command": {
+    "source": "5461f20d5ab6",
+    "text": "kition コマンド"
+  },
+  "numbers.label": {
+    "source": "ce3e140e1124",
+    "text": "(06) 要点はこれだけ"
+  },
+  "numbers.title": {
+    "source": "7600771b6e1e",
+    "text": "2 つの数字。"
+  },
+  "numbers.kits": {
+    "source": "9ea848b63520",
+    "text": "kit"
+  },
+  "numbers.kitsNote": {
+    "source": "acc20f4112bd",
+    "text": "アニメーション、映像、写真、スライド、ベクター、3D、表計算、文書など"
+  },
+  "numbers.tools": {
+    "source": "5598149567a4",
+    "text": "ツールセット"
+  },
+  "why.label": {
+    "source": "913e56b2733e",
+    "text": "うまくいく理由"
+  },
+  "why.title": {
+    "source": "42ad87d18125",
+    "text": "エージェントが<em> Kition でうまく働く理由。</em>"
+  },
+  "why.points.D87": {
+    "source": "de6c11957f43",
+    "text": "ドキュメントそのものを読む"
+  },
+  "why.points.D88": {
+    "source": "dd9f07783f0b",
+    "text": "すべての呼び出しを先に検査"
+  },
+  "why.points.D89": {
+    "source": "148404f4d088",
+    "text": "失敗した実行は取り消される"
+  },
+  "why.points.D90": {
+    "source": "c249726a278b",
+    "text": "結果は kit が確かめる"
+  },
+  "why.more": {
+    "source": "efd6d147a694",
+    "text": "設計の原則を読む"
+  },
+  "learned.label": {
+    "source": "ef562529be8d",
+    "text": "(07) モデルが覚えやすい設計"
+  },
+  "learned.title": {
+    "source": "b271f5b6c027",
+    "text": "モデルが<em>学べる</em>ように。"
+  },
+  "learned.lede": {
+    "source": "53ddbfd64003",
+    "text": "モデルがツールをうまく使えるのは、そのツールをすでに知っているときです。だから kit はオープンで、コマンドは 1 つの規約に従っています。"
+  },
+  "learned.naming": {
+    "source": "34bab7647374",
+    "text": "共通の操作は同じ名前です。edit.undo と edit.redo は {kits} すべての kit に、edit.copy と edit.paste は {copies} の kit にあります。"
+  },
+  "learned.points.D68.title": {
+    "source": "ea6272635ee8",
+    "text": "命名規約は 1 つ"
+  },
+  "learned.points.D68.more": {
+    "source": "e3a7834d1d4a",
+    "text": "コマンドの命名方法"
+  },
+  "learned.points.D69.title": {
+    "source": "17f99b1834f1",
+    "text": "カタログはすべて公開"
+  },
+  "learned.points.D69.more": {
+    "source": "64a0c611be35",
+    "text": "コマンドリファレンス"
+  },
+  "learned.points.D70.title": {
+    "source": "0597e1de3a65",
+    "text": "サンプルはコマンドのリスト"
+  },
+  "learned.points.D70.more": {
+    "source": "218b64e84b9d",
+    "text": "サンプルを見る"
+  },
+  "learned.points.D83.title": {
+    "source": "bab9c0758975",
+    "text": "スキルを同梱"
+  },
+  "learned.points.D83.more": {
+    "source": "d3bea48abd24",
+    "text": "エージェントのスキル"
+  },
+  "learned.points.D40.title": {
+    "source": "67a0d2e0dab4",
+    "text": "オープンソース"
+  },
+  "learned.points.D40.more": {
+    "source": "a4c428d9d091",
+    "text": "GitHub の KitionAI"
+  },
+  "learned.blueprint": {
+    "source": "f7bb1f73f927",
+    "text": "設計図を読む"
+  },
+  "sdk.label": {
+    "source": "85d228617d86",
+    "text": "(08) Kition SDK"
+  },
+  "sdk.title": {
+    "source": "8df943dd2fcb",
+    "text": "どんなプロダクトでも <em>Kition の kit</em> を使えます。"
+  },
+  "sdk.big": {
+    "source": "e6b79b014ec3",
+    "text": "呼び出し 1 つで、プロ向けエディターをアプリに。"
+  },
+  "sdk.points.0": {
+    "source": "9af6004dea88",
+    "text": "各 kit は、エディターと WebAssembly エンジンをまとめた独立したパッケージです。"
+  },
+  "sdk.points.1": {
+    "source": "e21a1b60096f",
+    "text": "KitionEmbed.mount は、指定した要素をサンドボックス化されたフレーム内のエディターで満たすので、アプリと干渉しません。"
+  },
+  "sdk.points.2": {
+    "source": "1b797a0f937f",
+    "text": "ファイルはあなたのページが自分のストレージに保管します。エディターはそれを読み込み、保存時に書き戻します。"
+  },
+  "sdk.example": {
+    "source": "3c22db9689dc",
+    "text": "コード例"
+  },
+  "khp.label": {
+    "source": "670547006aaf",
+    "text": "(09) Kition の仕組み"
+  },
+  "khp.title": {
+    "source": "2de9f530da64",
+    "text": "3 つの層。<em>1 つのオープンなプロトコル。</em>"
+  },
+  "khp.lede": {
+    "source": "6b443f85a128",
+    "text": "KHP（Kit Harness Protocol）は、AI がプロ向けソフトウェアを使うためのオープンなプロトコルです。その下の 2 つの層が、エージェントに何を変更できるか、ドキュメントがどう保存されるかを定めます。"
+  },
+  "khp.layers.KHP": {
+    "source": "5413484d4e95",
+    "text": "エージェントが kit とやり取りする方法。どの kit でも、同じツール、検査、下書きです。"
+  },
+  "khp.layers.KCA": {
+    "source": "06b8763a134c",
+    "text": "読めるもの、変更できるもの。各 kit のオブジェクトとコマンドで、1 つのものに名前は 1 つです。"
+  },
+  "khp.layers.KDM": {
+    "source": "120aa472b0fb",
+    "text": "ドキュメントの保存方法。オブジェクト、変更、取り消し、下書き。"
+  },
+  "khp.foot": {
+    "source": "a6aba6c94eb1",
+    "text": "すべての kit が KHP に従う <span>MCP サーバー</span>です。"
+  },
+  "khp.more": {
+    "source": "b6beeeee9edc",
+    "text": "3 つの層を見る"
+  },
+  "finale.label": {
+    "source": "e6b6154bdfb8",
+    "text": "(10) デスクトップ"
+  },
+  "finale.pre": {
+    "source": "e4c13d58170f",
+    "text": "Kition Desktop：macOS、Windows、Linux 向けに無料。"
+  },
+  "finale.lead": {
+    "source": "d6eafe823591",
+    "text": "ダウンロードは"
+  },
+  "finale.word": {
+    "source": "052240923633",
+    "text": "無料。"
+  },
+  "finale.leadBefore": {
+    "source": "d40305874b18",
+    "text": "公開は"
+  },
+  "finale.wordBefore": {
+    "source": "dcd02440197f",
+    "text": "12 月。"
+  },
+  "finale.points.0": {
+    "source": "3fe3b9adfcae",
+    "text": "ローカルのファイルを編集。"
+  },
+  "finale.points.1": {
+    "source": "14c0beac3bff",
+    "text": "始めるのにアカウントは不要。"
+  },
+  "finale.points.2": {
+    "source": "1981d6f6e5a3",
+    "text": "macOS、Windows、Linux。"
+  },
+  "finale.other": {
+    "source": "6fcd5e006fec",
+    "text": "<os/> 版をダウンロード"
+  },
+  "newsletter": {
+    "source": "f84ca2e7716b",
+    "text": "ニュースレター"
+  },
+  "pricing.label": {
+    "source": "d980a503dc95",
+    "text": "(11) 料金"
+  },
+  "pricing.title": {
+    "source": "438b9a16191c",
+    "text": "大事なところは<em>無料。</em>"
+  },
+  "pricing.cards.0.label": {
+    "source": "9bd88f2485ac",
+    "text": "デスクトップ"
+  },
+  "pricing.cards.0.big": {
+    "source": "f411a1fb6275",
+    "text": "無料"
+  },
+  "pricing.cards.0.title": {
+    "source": "76454bd4e49a",
+    "text": "Kition Desktop。"
+  },
+  "pricing.cards.0.body": {
+    "source": "a8ff06e364a2",
+    "text": "macOS、Windows、Linux 対応の無料デスクトップアプリ。"
+  },
+  "pricing.cards.1.label": {
+    "source": "f6a98fef3820",
+    "text": "ホスト型 AI"
+  },
+  "pricing.cards.1.big": {
+    "source": "df3da632cd4b",
+    "text": "${rent} から"
+  },
+  "pricing.cards.1.title": {
+    "source": "6d97f15decda",
+    "text": "月額のコンピューティング。"
+  },
+  "pricing.cards.1.body": {
+    "source": "3a7882642c83",
+    "text": "モデルは私たちが実行し、コンピューティングをレンタルします。自分のモデルキーを使えば、私たちへの支払いはありません。"
+  },
+  "pricing.cards.2.label": {
+    "source": "1e1a1c078af2",
+    "text": "チーム"
+  },
+  "pricing.cards.2.big": {
+    "source": "85c1312a5f05",
+    "text": "{free} 接続無料"
+  },
+  "pricing.cards.2.title": {
+    "source": "d5f2353589ef",
+    "text": "Kition One。"
+  },
+  "pricing.cards.2.body": {
+    "source": "5225fe79ba67",
+    "text": "自社のサーバーで一緒に編集。無料で始められます。すべての料金を見る →"
+  },
+  "universe.label": {
+    "source": "6f140a999ce3",
+    "text": "(12) ファミリー・Kition Universe"
+  },
+  "universe.title": {
+    "source": "b4593f63351c",
+    "text": "Kition <em>Universe</em> を探検する。"
+  },
+  "universe.lede": {
+    "source": "2a8b6f425529",
+    "text": "Kition Universe は Kition のすべてを描いた地図です。1 つのプロトコルを中心に、Kition の kit を並べた 3D の星図です。"
+  },
+  "universe.enter": {
+    "source": "ab4dd5525a3b",
+    "text": "Universe に入る"
+  },
+  "universe.stage": {
+    "source": "f8cb3ac0d344",
+    "text": "Kition Universe を探検する"
+  },
+  "explore.label": {
+    "source": "0ac194fec24c",
+    "text": "(13) もっと知る"
+  },
+  "explore.title": {
+    "source": "1dfc32393f10",
+    "text": "<em>Kition</em> をもっと知る。"
+  },
+  "explore.lede": {
+    "source": "f453f3c6141c",
+    "text": "アニメーション、画像、デザイン、そしてそれを支える文書と表。スキル、例、ガイド、比較。"
+  },
+  "explore.hubs.use-cases.title": {
+    "source": "ff27a991e855",
+    "text": "ユースケース"
+  },
+  "explore.hubs.use-cases.body": {
+    "source": "7e76c1118a49",
+    "text": "アニメーション、映像、写真、ベクター、レイアウト、スライドの作業から、リサーチ、文書レビュー、レポート作成まで。"
+  },
+  "explore.hubs.skills.title": {
+    "source": "66d0f523a379",
+    "text": "スキル"
+  },
+  "explore.hubs.skills.body": {
+    "source": "0d0b2d77b5b1",
+    "text": "AI が kit を使って実行するテンプレート。無料の表のひな形とホワイトボード。"
+  },
+  "explore.hubs.features.title": {
+    "source": "5697d03daef4",
+    "text": "機能"
+  },
+  "explore.hubs.features.body": {
+    "source": "f145e8a879bf",
+    "text": "すべての一覧：kit、エージェント、コンピューター上のエージェント、自分のモデル、MCP。"
+  },
+  "explore.hubs.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "比較"
+  },
+  "explore.hubs.compare.body": {
+    "source": "3d3f9635269c",
+    "text": "Notion、Obsidian、Cursor、ChatGPT などのツールと Kition を並べて比較。"
+  },
+  "explore.hubs.blueprint.title": {
+    "source": "696f52e5d179",
+    "text": "設計図"
+  },
+  "explore.hubs.blueprint.body": {
+    "source": "5544e4c0b666",
+    "text": "Kition の設計：原則、アーキテクチャ、データモデル、コマンド、コラボレーション。"
+  },
+  "explore.hubs.docs.title": {
+    "source": "7af023c43013",
+    "text": "ドキュメント"
+  },
+  "explore.hubs.docs.body": {
+    "source": "ce5ec24a72e9",
+    "text": "AI による文書編集、AI を使った表作成、レイアウト、デザインの書き出しのガイド。"
+  },
+  "faq.label": {
+    "source": "a4bee3a98d59",
+    "text": "(14) FAQ"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "よくある質問"
+  },
+  "faq.items.0.q": {
+    "source": "1f48799b1cd3",
+    "text": "Kition は無料ですか？"
+  },
+  "faq.items.0.a": {
+    "source": "96c2b2b2f0a3",
+    "text": "はい。デスクトップアプリ、16 のすべての kit、Kition SDK は無料です。お支払いが必要なのは、ホスト型 AI を使う場合と、同時接続 {free} を超えて Kition One を使う場合だけです。"
+  },
+  "faq.items.1.q": {
+    "source": "5ca032931229",
+    "text": "Kition はどのプラットフォームで動きますか？"
+  },
+  "faq.items.1.a": {
+    "source": "96c7819b6652",
+    "text": "macOS、Windows、Linux（AppImage。Linux 版は試験的です）で動きます。アカウントなしでファイルをローカルで編集できます。リモートの AI を使う場合、リクエストにファイルの内容が含まれることがあります。"
+  },
+  "faq.items.2.q": {
+    "source": "b3edc18245ad",
+    "text": "自社のプロダクトで Kition の kit を使えますか？"
+  },
+  "faq.items.2.a": {
+    "source": "55903c961f85",
+    "text": "はい。各 kit は独立したパッケージで、どんな Web プロダクトにも Kition SDK で埋め込めます。無料で、キーは不要です。リアルタイムの共同編集は Kition One の機能で、同時接続 {free} まで無料です。"
+  },
+  "faq.items.3.q": {
+    "source": "f8e9a71f2c70",
+    "text": "エージェントの変更を確認できますか？"
+  },
+  "faq.items.3.a": {
+    "source": "73f4515155d0",
+    "text": "はい。「Draft first」（まず下書き）を選ぶと、エージェントは下書きで作業し、ファイルはそのまま残ります。両方を比べてから、下書きをマージするか破棄します。マージできるのはあなただけです。"
+  },
+  "faq.items.4.q": {
+    "source": "39a0e09045ac",
+    "text": "Claude Code、Codex、Cursor から kit を使えますか？"
+  },
+  "faq.items.4.a": {
+    "source": "979cc956390c",
+    "text": "はい。kition コマンドをインストールし（npm install -g @kition/cli）、kition agent add に claude、codex、cursor のいずれかを付けて実行します。アプリがなくても、エージェントが同じ 16 の kit を使えます。Kition Desktop は、コンピューターにすでにあるエージェント（Codex、Claude Code、Gemini、Grok）とも連携します。"
+  },
+  "faq.items.5.q": {
+    "source": "a26e1ed9ce27",
+    "text": "Kition は利用データを収集しますか？"
+  },
+  "faq.items.5.a": {
+    "source": "85dbd4696bf6",
+    "text": "いいえ。Kition Desktop は利用状況の分析データを収集も送信もしません。それを有効にする設定もありません。"
+  },
+  "faq.items.6.q": {
+    "source": "627b0997202a",
+    "text": "Kit Harness Protocol とは何ですか？"
+  },
+  "faq.items.6.a": {
+    "source": "50675d342a7f",
+    "text": "KHP は、AI がプロ向けソフトウェアを使うためのオープンなプロトコルです。observe、act、execute、verify、recover から成ります。Kition の kit はすべて、これに従う MCP サーバーです。"
+  },
+  "sticky.title": {
+    "source": "6f662dbcf321",
+    "text": "Kition・AI のためのオープンなプロ向けスイート"
+  }
+}

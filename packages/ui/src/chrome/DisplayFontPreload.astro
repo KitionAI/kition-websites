@@ -1,0 +1,10 @@
+---
+/**
+ * The preload of the one font file a landing-style page paints its headline (its H1, above the fold)
+ * with: Archivo's Latin range, the display face of styles/landing.css (`--display`). The URL is the
+ * file the build emits for it, the same one the stylesheet's @font-face names. The sites' other pages
+ * (docs, the command reference, the articles) paint with the system fonts and preload nothing.
+ */
+import displayFont from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url'
+---
+<link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />

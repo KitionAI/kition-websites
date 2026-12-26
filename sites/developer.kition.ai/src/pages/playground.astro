@@ -1,0 +1,16 @@
+---
+// The playground: the page's heading is static; the playground itself (kit tabs, samples, your own
+// file, the live editor, and the code for what is open) hydrates when the browser is idle.
+import DevLayout from '../layouts/DevLayout.astro'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import Playground from '../components/pages/Playground'
+import { PlaygroundApp } from '../components/islands/PlaygroundApp'
+
+const route = { pathname: '/playground' }
+---
+<DevLayout seo={pageSeo(Playground, route)}>
+  <Routed page={Playground} route={route}>
+    <PlaygroundApp slot="app" client:idle />
+  </Routed>
+</DevLayout>

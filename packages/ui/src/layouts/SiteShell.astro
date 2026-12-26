@@ -1,0 +1,92 @@
+---
+/**
+ * The page shell every site shares, without a stylesheet: the document head (the site's name for
+ * browsers and home screens, icons, the web manifest, the theme set before first paint, and the
+ * page's own head in the `head` slot; on kition.ai, its pages and its showcase's, the Blog's RSS
+ * feed), the
+ * header, the page in <main>, the footer, the cookie banner and analytics after consent. kition.ai
+ * has the launch countdown above its header while FLAGS.launchCountdown is on (its day count depends
+ * on the visitor's clock: it appears in the browser). A page's own scripts go in the `scripts` slot,
+ * at the end of the body.
+ *
+ * A layout brings the stylesheet: MarketingLayout (app.css) for the sites' pages; kition.ai's
+ * ShowcaseLayout (chrome.css and the showcase's own) for /showcase, whose pages keep their dark look
+ * inside the same header and footer. The showcase also uses the `top` slot (its skip link), the
+ * `after-main` slot (what the showcase is, between its page and the footer) and the props below.
+ */
+import { FLAGS } from '@kition-websites/content/claims/flags'
+import CookieConsent from '../chrome/CookieConsent.astro'
+import { CountdownBar } from '../islands/CountdownBar'
+import Footer from '../chrome/Footer.astro'
+import Header from '../chrome/Header.astro'
+import LanguageBanner from '../chrome/LanguageBanner.astro'
+import { inlineThemeScript } from '../lib/theme-init'
+import { SITE, SITE_URL } from '../site'
+import { APP_NAMES } from '@kition-websites/seo/head.mjs'
+import { BLOG } from '@kition-websites/content/pages/blog'
+import { isCurrent, copyOrEnglish } from '@kition-websites/content/locales/copy'
+
+interface Props {
+  /** `<html lang>`: the page's locale (docs/i18n.md); the header, footer and cookie banner speak it. */
+  lang?: string
+  /** The page's hreflang set (its languages): the header's language switch and the language banner read it. */
+  alternates?: Array<{ hrefLang: string; href: string }>
+  /** The classes of the element around the header, the page and the footer. */
+  rootClass?: string
+  /** Attributes of `<body>` (the showcase's page type and replay data for its script). */
+  bodyAttrs?: Record<string, string | undefined>
+  /** Attributes of `<main>` besides its class. */
+  mainAttrs?: Record<string, string | undefined>
+  mainClass?: string
+}
+const {
+  lang = 'en',
+  alternates,
+  rootClass = 'marketing-root dark flex min-h-screen flex-col bg-canvas text-ink',
+  bodyAttrs = {},
+  mainAttrs = {},
+  mainClass = 'flex-1',
+} = Astro.props
+const pathname = Astro.url.pathname === '/' ? '/' : Astro.url.pathname.replace(/\/+$/, '')
+// A page in another language states its download buttons' words for the download script (lib/download.ts).
+const downloadWords = lang !== 'en' && isCurrent('chrome', lang) ? JSON.stringify(copyOrEnglish('chrome', lang).download).replace(/</g, '\\u003c') : null
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="application-name" content={APP_NAMES[SITE]} />
+    <meta name="apple-mobile-web-app-title" content={APP_NAMES[SITE]} />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    {SITE === 'ai' && <link rel="alternate" type="application/rss+xml" title={BLOG.rssTitle} href={`${SITE_URL}/rss.xml`} />}
+    <slot name="head" />
+    <script is:inline set:html={inlineThemeScript} />
+    {downloadWords && <script type="application/json" data-download-words set:html={downloadWords} />}
+  </head>
+  <body {...bodyAttrs}>
+    <slot name="top" />
+    <div class={rootClass}>
+      {SITE === 'ai' && FLAGS.launchCountdown.enabled && <CountdownBar client:idle />}
+      <Header pathname={pathname} lang={lang} alternates={alternates} />
+      <LanguageBanner lang={lang} alternates={alternates} />
+      <main class={mainClass || undefined} {...mainAttrs}>
+        <slot />
+      </main>
+      <slot name="after-main" />
+      <Footer lang={lang} />
+    </div>
+    <CookieConsent lang={lang} />
+    <script>
+      import { initSiteAnalytics } from '../lib/site-analytics'
+      initSiteAnalytics()
+    </script>
+    <slot name="scripts" />
+  </body>
+</html>

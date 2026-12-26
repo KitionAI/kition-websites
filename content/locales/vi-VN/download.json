@@ -1,0 +1,98 @@
+{
+  "seo.title": {
+    "source": "305ee76ec7d9",
+    "text": "Tải Kition Desktop"
+  },
+  "seo.description": {
+    "source": "b10b967b72af",
+    "text": "Tải Kition Desktop miễn phí cho macOS (Apple silicon và Intel), Windows và Linux: 16 kit chuyên nghiệp và một agent trong một ứng dụng desktop. Kition Desktop {version}."
+  },
+  "seo.titleBefore": {
+    "source": "3fd20330a788",
+    "text": "Kition Desktop: bản phát hành đầu tiên vào tháng 12/2026"
+  },
+  "seo.descriptionBefore": {
+    "source": "cd8270bdbbd7",
+    "text": "Kition Desktop, miễn phí cho macOS, Windows và Linux. Bản phát hành công khai đầu tiên: {month}. Đây là phần mềm mã nguồn mở: bạn có thể tự build từ mã nguồn ngay hôm nay."
+  },
+  "header.title": {
+    "source": "305ee76ec7d9",
+    "text": "Tải Kition Desktop"
+  },
+  "header.subtitle": {
+    "source": "176f38fc9dc8",
+    "text": "Bộ công cụ chuyên nghiệp mở cho AI: 16 kit chuyên nghiệp và một agent trong một ứng dụng desktop miễn phí, cho macOS, Windows và Linux."
+  },
+  "before": {
+    "source": "6458b4d1e804",
+    "text": "Bản phát hành công khai đầu tiên: {month}. Kition Desktop là mã nguồn mở theo giấy phép Apache-2.0: trước đó, bạn có thể <a1>tự build từ mã nguồn</a1>."
+  },
+  "languages": {
+    "source": "ae1cdac0adae",
+    "text": "Giao diện Kition Desktop có sẵn bằng {languages}."
+  },
+  "notYet": {
+    "source": "84d437c34bd5",
+    "text": "Giao diện ứng dụng hiện bằng tiếng Anh: chưa có bản {language}."
+  },
+  "installers.title": {
+    "source": "ffdf38d9ed6a",
+    "text": "Tất cả bộ cài đặt"
+  },
+  "installers.published": {
+    "source": "14a4c836f234",
+    "text": "Kition Desktop {version}, phát hành ngày <date/>. Ứng dụng chạy trên máy tính dùng macOS, Windows hoặc Linux. Kition Desktop đang ở giai đoạn beta, hỗ trợ Linux ở mức thử nghiệm. Chưa có phiên bản cho điện thoại di động."
+  },
+  "installers.systems.mac": {
+    "source": "ce24679c4e46",
+    "text": "macOS 13.3 trở lên, Apple silicon (M1 trở lên)"
+  },
+  "installers.systems.macIntel": {
+    "source": "90d2ccbf694a",
+    "text": "macOS 13.3 trở lên, bộ xử lý Intel"
+  },
+  "installers.systems.windows": {
+    "source": "c253d3080600",
+    "text": "Windows, x64"
+  },
+  "installers.systems.linux": {
+    "source": "d5d9b91b3bef",
+    "text": "Linux, x64"
+  },
+  "installers.whichMac": {
+    "source": "0b2507fcb0a7",
+    "text": "Không chắc máy Mac của bạn là loại nào? Vào menu Apple › Giới thiệu về máy Mac này: nếu chip là Apple M1 trở lên thì đó là Apple silicon; nếu bộ xử lý là Intel thì đó là Intel. Mọi tệp của bản phát hành, kèm các tệp và chữ ký của trình cập nhật, đều có trên <a1>GitHub</a1>; những thay đổi nằm trong <a2>nhật ký thay đổi</a2>."
+  },
+  "after.title": {
+    "source": "4a30573b8025",
+    "text": "Sau khi cài đặt"
+  },
+  "after.steps.0": {
+    "source": "8872e36fc045",
+    "text": "Bắt đầu với một không gian làm việc mới, một thư mục của bạn hoặc không gian làm việc mẫu."
+  },
+  "after.steps.1": {
+    "source": "f350e540e443",
+    "text": "Dùng Kition Cloud, khóa của nhà cung cấp của riêng bạn hoặc một agent đã có trên máy tính của bạn, hoặc làm việc mà không dùng AI."
+  },
+  "after.steps.2": {
+    "source": "a38ead6ed8a8",
+    "text": "Nhấn ⌘K trên macOS, hoặc Ctrl+K trên Windows và Linux, để mở bảng lệnh."
+  },
+  "after.guide": {
+    "source": "da8640314e40",
+    "text": "Cần trợ giúp? Hãy xem <a1>hướng dẫn bắt đầu</a1>."
+  },
+  "elsewhere.title": {
+    "source": "b3472f84f3eb",
+    "text": "Không dùng desktop?"
+  },
+  "elsewhere.agent": {
+    "source": "3c35b205f78c",
+    "text": "Bạn đã dùng Claude Code, Codex, Cursor hoặc DeepSeek Harness? Cung cấp cho nó cùng các kit chỉ với hai lệnh: <a1>Kition trong agent của bạn</a1>."
+  },
+  "elsewhere.sdk": {
+    "source": "40969148d2cf",
+    "text": "Đang xây dựng sản phẩm? Nhúng các trình soạn thảo hoặc xử lý tệp bằng script với <a1>Kition SDK</a1> mã nguồn mở."
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "Tạo chuyển động cho tiêu đề và hình khối bằng keyframe"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "Dựng một composition từ layer, chữ, mask và hiệu ứng, để Agent tạo chuyển động bằng keyframe, rồi xuất kết quả thành video, GIF hoặc Lottie."
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "Đồ họa chuyển động · Thẻ tiêu đề · Hoạt hình ngắn"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "Hoạt hình"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "Hình minh họa một composition đồ họa chuyển động phía trên timeline layer có keyframe"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "Dựng video từ các clip của bạn"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "Bắt đầu dự án từ một clip MP4, MOV hoặc WebM, cắt gọn và tách clip trên timeline, thêm tiêu đề và chuyển cảnh, rồi xuất video."
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "Dựng video · Trailer · Clip mạng xã hội"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "Dựng video"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "Hình minh họa khung xem video phía trên timeline có một clip đã tách và dạng sóng âm thanh"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "Chỉnh sửa ảnh PSD nhiều layer"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "Mở tệp PSD hoặc PSB, làm việc với layer, điều chỉnh, bộ lọc và vùng chọn, lưu dưới dạng PSD, và xuất PNG, JPEG, TIFF hoặc WebP."
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "Chỉnh sửa ảnh · Ảnh sản phẩm · Ảnh ghép"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "Chỉnh sửa ảnh"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "Hình minh họa canvas gồm các layer ảnh xếp chồng bên cạnh bảng layer"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "Chỉnh sửa hình vector trên artboard"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "Đưa hình SVG, AI hoặc EPS vào và chỉnh sửa hình khối, path, màu tô và chữ trên artboard, còn Agent thêm artboard giúp bạn."
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "Minh họa · Biểu tượng · Đồ họa thương hiệu"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "Minh họa vector"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "Hình minh họa một artboard vector với một path cong, các điểm neo và tay nắm"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "Dàn trang với khung và style"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "Mở tệp IDML hoặc bố cục .klayout và làm việc với trang, khung, story, style đoạn văn, mẫu màu và bảng cùng với Agent."
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "Tờ rơi · Brochure · Dàn trang"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "Dàn trang"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "Hình minh họa bố cục hai trang với khung chữ, khung ảnh và các mẫu màu"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "Tạo trang chiếu từ tệp PPTX"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": "Mở tệp .pptx hoặc .kslide và để Agent thêm trang chiếu bằng chính bố cục và placeholder của tệp, rồi kiểm tra chúng qua bản xem trước."
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "Bài thuyết trình · Báo cáo · Bài pitch"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "Thuyết trình"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "Hình minh họa danh sách trang chiếu bên cạnh trang chiếu hiện tại có tiêu đề, placeholder và biểu đồ"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "Lập bản tóm tắt đối thủ có thể xem lại"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "Bắt đầu từ một bộ bằng chứng đầy đủ, chạy Agent trên các tệp thật, và kiểm tra nhật ký công cụ cùng báo cáo trước khi chúng rời khỏi không gian làm việc."
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "Nghiên cứu thị trường · Phân tích cạnh tranh · Bản tóm tắt"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "Nghiên cứu & báo cáo"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "Một báo cáo Markdown đang mở trong kit Note"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "Xem lại thay đổi tài liệu do AI thực hiện trước khi giữ lại"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "Để Agent chỉnh sửa bản nháp của tệp thật, so sánh với tài liệu, rồi hợp nhất bản nháp hoặc hủy bỏ."
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "Chính sách · Đề xuất · Nội dung dài"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "Rà soát tài liệu"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "Một ghi chú Markdown đang mở trong kit Note"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "Biến hóa đơn thành bản ghi có cấu trúc"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "Đính kèm ảnh hóa đơn và trích xuất nhà cung cấp, địa chỉ, danh mục, JSON có cấu trúc và toàn bộ văn bản OCR thành các hàng có thể chỉnh sửa."
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "Vận hành tài chính · Chi phí · Lưu trữ tài liệu"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "Trích xuất dữ liệu"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "Bảng OCR hóa đơn của Kition trích xuất nhà cung cấp, địa chỉ, danh mục, dữ liệu có cấu trúc và văn bản thuần từ ảnh hóa đơn"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "Xây dựng quy trình tài nguyên sản phẩm hoàn chỉnh"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "Mở rộng một bản brief sản phẩm thành các phương án thiết kế, hình chiếu trực giao, ảnh tính năng, ảnh phong cách sống, style board và nội dung ra mắt."
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "Thiết kế sản phẩm · Thương mại điện tử · Chiến dịch ra mắt"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "Sản xuất sáng tạo"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "Bảng tài nguyên sản phẩm của Kition liên kết ý tưởng với thiết kế, hình chiếu trực giao, ảnh tính năng, ảnh phong cách sống, style board và nội dung ra mắt"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "Tạo tài nguyên chiến dịch hàng loạt"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "Biến một thông điệp chính và một ảnh chân dung thành các biến thể sáng tạo 16:9 và 9:16 liên kết với nhau, đồng thời luôn hiển thị nhận diện, định dạng và trạng thái phê duyệt."
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "Nhà sáng tạo nội dung · Đội mạng xã hội · Vận hành truyền thông"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "Sản xuất chiến dịch"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "Bảng Kition tạo các biến thể thumbnail video ngang và dọc liên kết với nhau từ thông điệp, ảnh chân dung, loại nội dung và cảm xúc"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "Phân tích dữ liệu kinh doanh và soạn báo cáo"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "Lưu chỉ số vận hành trong một bảng có kiểu dữ liệu, để Agent tính toán và giải thích xu hướng, rồi lưu phần phân tích thành tài liệu quản trị có thể chỉnh sửa."
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "Vận hành · Tài chính · Báo cáo cho lãnh đạo"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "Phân tích kinh doanh"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "Kit Table và kit Doc của Kition"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "Chuyển ảnh hóa đơn thành bảng rà soát có cấu trúc"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "Giữ mỗi ảnh nguồn bên cạnh tên cửa hàng, địa chỉ, danh mục, JSON và văn bản OCR đã trích xuất, để các giá trị chưa đầy đủ vẫn sửa được."
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "Lưu trữ hóa đơn · Vận hành tài chính · Rà soát OCR"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "Quy trình bảng"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "Ảnh hóa đơn trong Kition bên cạnh tên cửa hàng, danh mục, dữ liệu có cấu trúc và văn bản OCR đã trích xuất"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "Tạo nội dung và hình ảnh sản phẩm từ một hàng trong bảng"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "Dùng một ý tưởng có cấu trúc làm nguồn cho các phương án thiết kế, hình ảnh sản phẩm, định hướng phong cách và nội dung ra mắt cho từng kênh."
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "Ý tưởng sản phẩm · Sản xuất sáng tạo · Tài nguyên ra mắt"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "Quy trình trường AI"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "Hàng ý tưởng sản phẩm trong Kition nối với các đầu ra được tạo: thiết kế, ảnh phong cách sống, style board và nội dung ra mắt"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "Tạo thumbnail YouTube và TikTok hàng loạt, có thể xem lại"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "Giữ ảnh chân dung nguồn, thông điệp video, cảm xúc, bố cục, tiêu đề và các biến thể ảnh ngang, dọc ở cùng một chỗ."
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "Nhà sáng tạo video · Mạng xã hội · Rà soát sáng tạo"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "Sáng tạo hàng loạt"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "Quy trình tạo thumbnail hàng loạt trong Kition với các biến thể sáng tạo ngang và dọc"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "Xây dựng CRM khách hàng đơn giản, theo dõi báo giá riêng"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "Theo dõi giai đoạn quan hệ, dịch vụ, giá trị, tình trạng, người phụ trách, việc cần theo dõi và trạng thái báo giá mà không dồn tất cả vào một bảng."
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "Chuyên gia tư vấn · Người làm tự do · Nhóm dịch vụ nhỏ"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "Vận hành CRM"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "Kit Table của Kition"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "Tạo sơ đồ tư duy nghiên cứu tách bạch dữ kiện và ý tưởng"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "Dùng các nhánh riêng cho phát hiện có nguồn dẫn chứng, hướng đi khả thi và câu hỏi chưa được giải đáp trước khi viết bản tóm tắt."
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "Lập kế hoạch nghiên cứu · Khám phá sản phẩm · Viết"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "Lập kế hoạch trên bảng trắng"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "Một sơ đồ tư duy trên bảng Kition"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "Vẽ quy trình phê duyệt với vòng chỉnh sửa hiển thị rõ ràng"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "Biến một chính sách rà soát mơ hồ thành các trạng thái bắt đầu, hành động, quyết định, chỉnh sửa và kết thúc có thể chỉnh sửa, với các nhánh có và không được gắn nhãn."
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "Vận hành · Biên tập · Thiết kế quy trình"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "Quy trình trên bảng trắng"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "Một lưu đồ trên bảng Kition"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "Trình tạo bảng bằng AI: biến văn bản hoặc bảng tính thành bảng có kiểu dữ liệu"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "Mô tả bảng bạn cần, dán một danh sách, hoặc nhập trang tính CSV hay Excel, và để Agent dựng các trường có kiểu dữ liệu, bản ghi và chế độ xem mà bạn có thể tiếp tục chỉnh sửa."
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "Vận hành · Nghiên cứu · Nhóm nhỏ"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "Dữ liệu có cấu trúc"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "Một bảng có kiểu dữ liệu trong kit Table của Kition"
+  }
+}

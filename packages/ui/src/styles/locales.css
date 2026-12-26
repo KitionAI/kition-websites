@@ -1,0 +1,124 @@
+/* The pages in other languages (docs/i18n.md). `<html lang>` is the page's locale.
+
+   Fonts: the sites' faces (Archivo, Inter Tight, JetBrains Mono) have no Chinese, Japanese or Korean
+   glyphs, so a page in one of those languages names its system fonts after them, deliberately and per
+   language: Latin letters keep the site's face, the rest is the language's own system font (no web
+   font is downloaded for it). Headlines are set tighter than body text in the Latin faces; for these
+   scripts the tracking goes back to normal and the lines open up. Long German, French, Spanish,
+   Portuguese, Russian and Turkish words break with hyphens where a headline is narrower than the word.
+   Turkish needs no rule of its own: `<html lang="tr-TR">` makes `text-transform: uppercase` write
+   i as İ and ı as I. */
+
+:root:lang(zh-CN) { --cjk: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC"; }
+:root:lang(zh-TW) { --cjk: "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC", "Source Han Sans TC"; }
+:root:lang(ja) { --cjk: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "YuGothic", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP"; }
+:root:lang(ko) { --cjk: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR"; }
+
+:root:is(:lang(zh), :lang(ja), :lang(ko)) {
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", var(--cjk), system-ui, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", var(--cjk), system-ui, sans-serif;
+}
+:root:is(:lang(zh), :lang(ja), :lang(ko)) .kl {
+  --display: "Archivo Variable", var(--cjk), system-ui, sans-serif;
+  --sans: "Inter Tight Variable", var(--cjk), system-ui, sans-serif;
+  line-break: strict;
+}
+:root:is(:lang(zh), :lang(ja), :lang(ko)) :is(.kl .d, .kl .headline, .kl .hero-sub .tag, .kl .cta-say, .kl h1, .kl h2, .kl h3) {
+  letter-spacing: 0;
+  line-height: 1.12;
+}
+:root:is(:lang(zh), :lang(ja), :lang(ko)) .kl .headline { line-height: 1.04; font-size: clamp(40px, 9.6vw, 138px); }
+:root:is(:lang(zh), :lang(ja), :lang(ko)) :is(em, i) { font-style: normal; }
+:root:lang(ja) :is(h1, h2, h3, p) { word-break: auto-phrase; }
+
+:root:is(:lang(de), :lang(fr), :lang(es), :lang(pt), :lang(ru), :lang(tr)) :is(h1, h2, h3, .d) {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+/* Russian: Archivo has no Cyrillic, so the display face's Cyrillic comes from Inter Tight (loaded with
+   its Cyrillic subset by landing.css) at the same weight, not from a system fallback. */
+:root:lang(ru) .kl { --display: "Archivo Variable", "Inter Tight Variable", "Arial Black", system-ui, sans-serif; }
+
+/* Vietnamese stacks a tone mark over a vowel's own mark (Ấ, Ở): the display face has the glyphs, and
+   its headlines get the line height those marks need above the capitals, and a little more space
+   between words, which are short and many (Vietnamese writes a space between syllables). */
+:root:lang(vi) :is(.kl .d, .kl .headline, .kl .hero-sub .tag, .kl .cta-say, .kl .cap :is(h2, h3), .kl .big, .kl .pg-lede-big, .kl .dl-pre p, .kl .kit-fact :is(h2, h3), .kl .khp-foot p, .kl .cmd .txt) {
+  line-height: 1.08;
+  word-spacing: .06em;
+}
+
+/* Thai: none of the sites' faces has Thai, so a Thai page names the systems' Thai fonts after them
+   (macOS Thonburi, Windows Leelawadee UI, Linux and Android Noto Sans Thai, older Windows Tahoma).
+   Thai writes no spaces between words: the browser breaks lines by its Thai dictionary (`lang="th"`
+   on <html>), never inside a word; a word longer than its line wraps rather than overflowing. Thai's
+   marks sit above and below the letters, so the display type gets normal tracking and open lines. */
+:root:lang(th) { --thai: "Thonburi", "Leelawadee UI", "Leelawadee", "Noto Sans Thai", "Noto Sans Thai UI", "Tahoma"; }
+:root:lang(th) {
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", var(--thai), system-ui, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", var(--thai), system-ui, sans-serif;
+}
+:root:lang(th) .kl {
+  --display: "Archivo Variable", var(--thai), system-ui, sans-serif;
+  --sans: "Inter Tight Variable", var(--thai), system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, var(--thai), monospace;
+}
+:root:lang(th) :is(h1, h2, h3, h4, p, li, dt, dd, .d) { word-break: normal; overflow-wrap: anywhere; line-break: strict; }
+:root:lang(th) :is(.kl .d, .kl .headline, .kl .hero-sub .tag, .kl .cta-say, .kl .cap :is(h2, h3), .kl .big, .kl .pg-lede-big, .kl .dl-pre p, .kl .kit-fact :is(h2, h3), .kl .khp-foot p, .kl .cmd .txt, .kl h1, .kl h2, .kl h3) {
+  letter-spacing: 0;
+  line-height: 1.22;
+}
+:root:lang(th) .kl .headline { line-height: 1.12; font-size: clamp(40px, 9.6vw, 138px); }
+:root:lang(th) :is(h1, h2, h3) { text-wrap: pretty; }
+
+/* The language banner (chrome/LanguageBanner.astro): over the top of the page, under the sticky
+   header, so the page does not move when it appears. */
+.lang-offer {
+  position: fixed;
+  inset: 4rem 0 auto;
+  z-index: 45;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(18, 18, 27, 0.96);
+  color: #ededf2;
+  backdrop-filter: blur(10px);
+  transform: translateY(-8px);
+  opacity: 0;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+.lang-offer.on { transform: none; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .lang-offer { transition: none; } }
+.lang-offer-in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.75rem; font-size: 0.875rem; }
+.lang-offer-in p { margin: 0; padding: 0.5rem 0; }
+.lang-offer-link { margin-left: 0.5rem; font-weight: 600; color: #b3a8ff; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.lang-offer-link:hover { color: #fff; }
+.lang-offer-close { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; flex: none; border-radius: 0.5rem; color: rgba(237, 237, 242, 0.7); }
+.lang-offer-close:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.lang-offer :focus-visible { outline: 2px solid #8b7cf0; outline-offset: 2px; }
+
+/* The header's language switch: a list under its button. */
+.lang-switch > summary::-webkit-details-marker { display: none; }
+
+/* The header's language list (#lang-menu), under the sticky header at its right edge. */
+.lang-menu { position: fixed; top: 4rem; right: max(1rem, calc((100vw - 1200px) / 2 + 1.5rem)); z-index: 60; }
+/* kition.ai's header row is 1360px wide (.container-header): the list keeps to its right edge. */
+.lang-menu.lang-menu-wide { right: max(1rem, calc((100vw - 1360px) / 2 + 1.5rem)); }
+
+/* kition.ai's mark on the narrowest phones (below 380px): in Russian, whose download button's words
+   ("Скачать бесплатно") are the longest, the mark stands without its word, as the other sites' marks
+   do on a phone (Header.astro NARROW); the link keeps its name. */
+@media (max-width: 379px) {
+  :root:lang(ru) .brand-word { display: none; }
+}
+/* Portuguese's label ("Acesso antecipado") needs the tighter button up to 399px. */
+@media (min-width: 380px) and (max-width: 399px) {
+  :root:lang(pt) .btn-download.btn-download-narrow { padding: 0 10px; gap: 4px; font-size: 13px; }
+  :root:lang(pt) .btn-download.btn-download-narrow .arr { display: none; }
+}
+
+/* The landing's buttons keep their label on one line; on the narrowest phones a translated label
+   longer than the screen ("Le mode sans interface sur le site développeurs →") wraps instead of
+   running past the edge, where the landing clips it. */
+@media (max-width: 479px) {
+  :root:not(:lang(en)) .kl .btn { white-space: normal; height: auto; min-height: 52px; padding-block: 10px; text-align: left; }
+  :root:not(:lang(en)) .kl .btn-xl { min-height: 68px; }
+}

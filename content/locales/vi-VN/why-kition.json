@@ -1,0 +1,82 @@
+{
+  "eyebrow": {
+    "source": "9e00a2379d28",
+    "text": "Vì sao chọn Kition"
+  },
+  "title": {
+    "source": "bebb0aca05b7",
+    "text": "Bạn và agent của bạn, trên cùng một tệp"
+  },
+  "subtitle": {
+    "source": "422856efa1c8",
+    "text": "Kition là mười sáu trình soạn thảo chuyên nghiệp, mỗi loại tệp một trình. Bạn, agent AI và mã của bạn làm việc trên cùng một tệp, với cùng engine và cùng bộ lệnh."
+  },
+  "sections.0.title": {
+    "source": "070da123ef87",
+    "text": "Cùng một tệp, không phải bản sao"
+  },
+  "sections.0.body": {
+    "source": "7a2ba0eea726",
+    "text": "Mở một tệp `.docx`, `.xlsx`, `.pptx`, `.psd` hoặc `.dxf` và agent của bạn làm việc ngay trong tệp đó. Không phải dán gì vào khung chat rồi ghép lại sau. Bạn tiếp tục chỉnh sửa, và tệp được lưu ở đúng định dạng của nó."
+  },
+  "sections.1.title": {
+    "source": "60215132b237",
+    "text": "Agent dùng lệnh thật"
+  },
+  "sections.1.body": {
+    "source": "a213cc19a73b",
+    "text": "Agent của bạn đọc chính tài liệu, không phải ảnh chụp màn hình: đoạn này, ô kia, layer này. Sau đó nó chạy đúng những lệnh có trong menu của trình soạn thảo. Mỗi lệnh gọi đều được kiểm tra trước khi chạy. Nếu một bước trong lần chạy thất bại, cả lần chạy được hoàn lại."
+  },
+  "sections.2.title": {
+    "source": "42a7dc3f4554",
+    "text": "Kit kiểm tra công việc"
+  },
+  "sections.2.body": {
+    "source": "8158da8760e2",
+    "text": "Mỗi kit là một trình soạn thảo đầy đủ với engine riêng. Nó tính lại công thức, dàn trang và kết xuất hình ảnh. Agent của bạn sau đó có thể hỏi điều gì chưa đúng, chẳng hạn chữ tràn khỏi khung, và sửa lại."
+  },
+  "sections.3.title": {
+    "source": "6a93d45962ec",
+    "text": "Bạn quyết định"
+  },
+  "sections.3.body": {
+    "source": "f22d48e2d21a",
+    "text": "Để agent chỉnh sửa trực tiếp và xem từng thay đổi diễn ra. Hoặc chọn **Draft first** (bản nháp trước), so sánh bản nháp với tệp của bạn, rồi hợp nhất hoặc hủy bỏ. Chỉ bạn mới hợp nhất được. Hoàn tác của nó và của bạn tách riêng."
+  },
+  "sections.4.title": {
+    "source": "f9fb52d74e05",
+    "text": "Bạn chọn mô hình và agent"
+  },
+  "sections.4.body": {
+    "source": "449e7c7df11a",
+    "text": "Dùng Kition Cloud, khóa của nhà cung cấp của riêng bạn, hoặc một agent đã có trên máy tính của bạn, như Codex hoặc Claude Code. Cùng các kit đó cũng chạy trong Claude Code, Codex, Cursor và các agent khác mà không cần ứng dụng."
+  },
+  "sections.4.links.0": {
+    "source": "4118982cf0b2",
+    "text": "Kition trong agent của bạn"
+  },
+  "sections.5.title": {
+    "source": "858b6bfc17ef",
+    "text": "Tệp là của bạn"
+  },
+  "sections.5.body": {
+    "source": "afab4dd5156c",
+    "text": "Chúng nằm trong thư mục bạn chọn, ở đúng định dạng của chúng. Bạn có thể chỉnh sửa mà không cần tài khoản. Nếu bạn dùng mô hình từ xa, nhà cung cấp mô hình sẽ nhận prompt của bạn và có thể nhận nội dung từ tệp của bạn."
+  },
+  "sections.5.links.0": {
+    "source": "8f6fb4eb7f42",
+    "text": "Bảo mật"
+  },
+  "sections.6.title": {
+    "source": "859714b405c3",
+    "text": "Mã nguồn mở, trên một giao thức mở"
+  },
+  "sections.6.body": {
+    "source": "b074185ea121",
+    "text": "Ứng dụng, mười sáu kit và Kition SDK là mã nguồn mở theo giấy phép Apache-2.0. Agent tiếp cận các kit qua KHP, Kit Harness Protocol, giao thức mà bất kỳ ai cũng có thể triển khai cho một agent khác hoặc một loại tệp khác."
+  },
+  "sections.6.links.0": {
+    "source": "8120c736ab14",
+    "text": "Được xây dựng thế nào"
+  }
+}

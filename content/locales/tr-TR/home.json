@@ -1,0 +1,882 @@
+{
+  "seo.title": {
+    "source": "dd3db468bbb0",
+    "text": "Kition — Yapay zekâ için açık profesyonel paket: {kits} kit, ücretsiz masaüstü uygulaması"
+  },
+  "seo.description": {
+    "source": "b3e439ed4a57",
+    "text": "Her dosya türü için bir tane olmak üzere {kits} profesyonel düzenleyici. Siz, yapay zekâ ajanınız ve kodunuz aynı dosyada aynı komutlarla çalışırsınız. macOS, Windows ve Linux için ücretsiz."
+  },
+  "seo.kitList": {
+    "source": "914d2bb77c5e",
+    "text": "Kition kitleri"
+  },
+  "hero.withLead": {
+    "source": "9faea861308f",
+    "text": "siz ve "
+  },
+  "hero.withAi": {
+    "source": "da8e5b3c13f6",
+    "text": "AI."
+  },
+  "hero.kit": {
+    "source": "1e456dd58da7",
+    "text": "{kit} kiti"
+  },
+  "hero.tag": {
+    "source": "e65afc8d5040",
+    "text": "Yapay zekâ için açık profesyonel paket."
+  },
+  "hero.lede": {
+    "source": "d90abd886363",
+    "text": "Her dosya türü için bir tane olmak üzere {kits} profesyonel düzenleyici. Siz, yapay zekâ ajanınız ve kodunuz aynı dosyada, aynı motorla ve aynı komutlarla çalışırsınız. <claim/>"
+  },
+  "hero.seeKits": {
+    "source": "707e78c32192",
+    "text": "{kits} kiti görün"
+  },
+  "hero.agentLabel": {
+    "source": "91e046b2c32a",
+    "text": "Claude Code, Codex ve Cursor için"
+  },
+  "hero.agentNote": {
+    "source": "d617271f9f57",
+    "text": "Codex ya da Cursor için claude yerine codex ya da cursor yazın."
+  },
+  "hero.kitsList": {
+    "source": "3d5f2d0343aa",
+    "text": "{kits} Kition kiti"
+  },
+  "hero.beat": {
+    "source": "3fd70317c31d",
+    "text": "{kits} kit · tek ritim"
+  },
+  "doors.title": {
+    "source": "6d435da0cf60",
+    "text": "Üç giriş kapısı"
+  },
+  "doors.desktopWho": {
+    "source": "143134f93925",
+    "text": "Sizin için"
+  },
+  "doors.desktopLine": {
+    "source": "c0133a620988",
+    "text": "Ücretsiz masaüstü uygulaması: yapay zekânızın kullanabildiği 16 profesyonel kit."
+  },
+  "doors.oneWho": {
+    "source": "7b11bd08f4db",
+    "text": "Ekipler için"
+  },
+  "doors.oneLine": {
+    "source": "6a5f50319bc7",
+    "text": "Kendi sunucunuzda barındırdığınız bir ekip çalışma alanı. 10 eşzamanlı bağlantıya kadar ücretsiz."
+  },
+  "doors.oneCta": {
+    "source": "a12eb9554510",
+    "text": "Kition One’ı görün"
+  },
+  "doors.devWho": {
+    "source": "6f79cf5c144a",
+    "text": "Geliştiriciler için"
+  },
+  "doors.devLine": {
+    "source": "a29b0674a959",
+    "text": "Açık kaynak, 16 profesyonel dosya türü için. Bir düzenleyici ya da salt okunur bir görüntüleyici gömün, betik yazın ya da arayüzsüz çalıştırın."
+  },
+  "doors.devCta": {
+    "source": "6d9c8bbdddce",
+    "text": "npm i · belgelere bakın"
+  },
+  "tape.stats.0": {
+    "source": "34689cfc63e7",
+    "text": "{kits} kit"
+  },
+  "tape.stats.1": {
+    "source": "3606e76531be",
+    "text": "1 protokol"
+  },
+  "tape.stats.2": {
+    "source": "9b45bcbedaa0",
+    "text": "0 hesap"
+  },
+  "tape.stats.3": {
+    "source": "cbe376b194ba",
+    "text": "Ücretsiz masaüstü"
+  },
+  "tape.stats.4": {
+    "source": "37929ef7f78d",
+    "text": "Açık SDK"
+  },
+  "tape.agent.0": {
+    "source": "936008c7fe92",
+    "text": "Fotoğrafı rötuşla"
+  },
+  "tape.agent.1": {
+    "source": "0b6fb9482afe",
+    "text": "Logoyu canlandır"
+  },
+  "tape.agent.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "Kes ve başlık ekle"
+  },
+  "tape.agent.3": {
+    "source": "eea2745e2867",
+    "text": "Doğrula"
+  },
+  "tape.agent.4": {
+    "source": "1509f561f241",
+    "text": "Kaydet"
+  },
+  "users.label": {
+    "source": "ab7ba08d7b0d",
+    "text": "(01) Tek kit, üç kullanıcı"
+  },
+  "users.title": {
+    "source": "bc3c445cf457",
+    "text": "Tek kit. <em>Üç kullanıcı.</em>"
+  },
+  "users.lede": {
+    "source": "05ddbb0f75c9",
+    "text": "Düzenleyicideki kişi, yapay zekâ ajanı ve program bir dosyayı aynı motorla ve aynı komutlarla değiştirir. Düzenlemeyi kim yaparsa yapsın, dosya aynı dosyadır."
+  },
+  "users.cards.you.who": {
+    "source": "08b041935798",
+    "text": "Siz"
+  },
+  "users.cards.you.title": {
+    "source": "cdb2a7b1781a",
+    "text": "Düzenleyicide"
+  },
+  "users.cards.you.body": {
+    "source": "063adc827488",
+    "text": "Her profesyonel düzenleyicide olduğu gibi menüler, araç çubukları ve kısayollar."
+  },
+  "users.cards.agent.who": {
+    "source": "a6a5e762d1a1",
+    "text": "Yapay zekâ ajanınız"
+  },
+  "users.cards.agent.title": {
+    "source": "0929fe37398b",
+    "text": "Kitin araçlarıyla"
+  },
+  "users.cards.agent.body": {
+    "source": "8e3b2b2a4d8a",
+    "text": "Belgeyi okur, komutları çalıştırır ve sonucu denetler; Kition Desktop'ta ya da zaten kullandığınız ajanda."
+  },
+  "users.cards.code.who": {
+    "source": "77ed10a2d34b",
+    "text": "Kodunuz"
+  },
+  "users.cards.code.title": {
+    "source": "8796a8afc250",
+    "text": "Kition SDK ile"
+  },
+  "users.cards.code.body": {
+    "source": "8a0c4490a42c",
+    "text": "Bir betik ya da kendi ürününüz, bir komutu kimliğiyle çalıştırır; bir sayfanın içinde ya da hiç pencere açmadan."
+  },
+  "users.example": {
+    "source": "e83ced5fda07",
+    "text": "Tek komut, üç yol: bir hesap tablosuna üç satır eklemek."
+  },
+  "windows.label": {
+    "source": "cf41e19d841f",
+    "text": "Showcase · canlı"
+  },
+  "windows.title": {
+    "source": "23303a00ffff",
+    "text": "Kitleri <em>iş başında</em> izleyin."
+  },
+  "windows.lede": {
+    "source": "3c4cab5409f2",
+    "text": "Her pencere video değil, kitin kendi komutlarının gerçek bir yeniden oynatımı: komutlar akarken imleçler belge üzerinde çalışır."
+  },
+  "windows.all": {
+    "source": "9f96764a213f",
+    "text": "Showcase’in tamamını açın →"
+  },
+  "windows.frame": {
+    "source": "7fd680dc0d60",
+    "text": "Canlı yeniden oynatım: {kit} kiti bir belge oluşturuyor"
+  },
+  "windows.more": {
+    "source": "b8156648dff9",
+    "text": "Tüm {kit} örneklerini görün →"
+  },
+  "fan.label": {
+    "source": "5cccafe0c08d",
+    "text": "(02) Kitler"
+  },
+  "fan.title": {
+    "source": "ce85cb4ec080",
+    "text": "{kits} profesyonel araç.<br/><span>Tek</span> paket."
+  },
+  "fan.lede": {
+    "source": "61675f7ca370",
+    "text": "Her kit, kendi motoru olan gerçek bir profesyonel düzenleyicidir. Birini siz açın ya da yapay zekânız beşini açsın. Doc, Sheet, Slide ve PDF klasik bir şeritle; Photo, Film ve diğer yaratıcı kitler menülerle açılır."
+  },
+  "fan.dealt": {
+    "source": "5833fc66885b",
+    "text": "/ {kits} kit<br/>dağıtıldı"
+  },
+  "fan.soon": {
+    "source": "cf0ee3547a4e",
+    "text": "Yakında"
+  },
+  "compact.compact-kits": {
+    "source": "680a5714f46a",
+    "text": "Her kit masaüstünüzde. Ücretsiz."
+  },
+  "compact.compact-agent": {
+    "source": "61b5d7a58310",
+    "text": "Yapay zekânız gerçek işler yapsın. Yerelde."
+  },
+  "compact.compact-numbers": {
+    "source": "02d13922767c",
+    "text": "Hesap yok. Ücretsiz."
+  },
+  "compact.compact-sdk": {
+    "source": "11f7a72a3f88",
+    "text": "Kitleri gömmeden önce deneyin."
+  },
+  "compact.compact-khp": {
+    "source": "151a82e21e61",
+    "text": "Her kit KHP konuşur. Hepsini edinin."
+  },
+  "compact.compact-pricing": {
+    "source": "1346dd0e4b2f",
+    "text": "Masaüstü uygulaması ücretsiz."
+  },
+  "compact.fallback": {
+    "source": "a8ff06e364a2",
+    "text": "macOS, Windows ve Linux için ücretsiz masaüstü uygulaması."
+  },
+  "compact.labels.compact-kits": {
+    "source": "9ea848b63520",
+    "text": "kitler"
+  },
+  "compact.labels.compact-agent": {
+    "source": "d4f0bc5a29de",
+    "text": "ajan"
+  },
+  "compact.labels.compact-numbers": {
+    "source": "f3c7807d4750",
+    "text": "rakamlar"
+  },
+  "compact.labels.compact-sdk": {
+    "source": "a9d0df1873a0",
+    "text": "sdk"
+  },
+  "compact.labels.compact-khp": {
+    "source": "2f44164ffb0f",
+    "text": "khp"
+  },
+  "compact.labels.compact-pricing": {
+    "source": "1e2ea6d9b72e",
+    "text": "fiyatlar"
+  },
+  "compact.otherLabel": {
+    "source": "1f24f33ab2cb",
+    "text": "{os} için indirin"
+  },
+  "compact.or": {
+    "source": "ccfbb4eba190",
+    "text": "ya da <os/>"
+  },
+  "agent.label": {
+    "source": "07e2b52c1883",
+    "text": "(03) Yapay zekâ Kition ile konuşur"
+  },
+  "agent.title": {
+    "source": "9a9e8936f81c",
+    "text": "Siz isteyin.<br/>İşi o <em>yapsın.</em>"
+  },
+  "agent.lede": {
+    "source": "c13b6d8fa5e4",
+    "text": "Bir ürün fotoğrafının rötuşundan kısa bir lansman videosunun dışa aktarımına kadar örnek bir isteği adım adım izleyin."
+  },
+  "agent.chat": {
+    "source": "a52aa30511fd",
+    "text": "Örnek ajan konuşması"
+  },
+  "agent.bar": {
+    "source": "b01ad83d93c3",
+    "text": "senaryolu demo · kition"
+  },
+  "agent.you": {
+    "source": "08b041935798",
+    "text": "Siz"
+  },
+  "agent.agent": {
+    "source": "11b39c93777e",
+    "text": "Ajan"
+  },
+  "agent.prompt": {
+    "source": "2325b6f34842",
+    "text": "Ürün fotoğrafını rötuşla ve logoyla birlikte 6 saniyelik bir lansman animasyonuna dönüştür."
+  },
+  "agent.steps": {
+    "source": "da5b0ae1eed1",
+    "text": "Ajan adımları"
+  },
+  "agent.stepNames.0": {
+    "source": "936008c7fe92",
+    "text": "Fotoğrafı rötuşla"
+  },
+  "agent.stepNames.1": {
+    "source": "0b6fb9482afe",
+    "text": "Logoyu canlandır"
+  },
+  "agent.stepNames.2": {
+    "source": "e6e6cc52c4a2",
+    "text": "Kes ve başlık ekle"
+  },
+  "agent.stepNames.3": {
+    "source": "eea2745e2867",
+    "text": "Doğrula"
+  },
+  "agent.stepNames.4": {
+    "source": "a2207635cbc9",
+    "text": "MP4 olarak dışa aktar"
+  },
+  "agent.done": {
+    "source": "ed251864987c",
+    "text": "Tamam."
+  },
+  "agent.output": {
+    "source": "d4a028c1e752",
+    "text": "Örnek çıktı"
+  },
+  "agent.worksWith": {
+    "source": "f8496b6b2622",
+    "text": "Birlikte çalışır → Claude Code · Codex · Cursor · yerel MCP istemcileri"
+  },
+  "modes.label": {
+    "source": "6a93d45962ec",
+    "text": "Karar sizin"
+  },
+  "modes.title": {
+    "source": "8c887d182c94",
+    "text": "Dosya sizin. <em>Karar da sizin.</em>"
+  },
+  "modes.lede": {
+    "source": "61bd88d081aa",
+    "text": "Ajanınız doğrudan düzenlesin ya da yalnızca sizin birleştirebileceğiniz bir taslakta çalışsın."
+  },
+  "modes.cards.0.title": {
+    "source": "e8c85c78718b",
+    "text": "Doğrudan düzenle"
+  },
+  "modes.cards.0.body": {
+    "source": "8052c201ea88",
+    "text": "Ajan açık olan belgeyi değiştirir, siz de her düzenlemeyi yapıldığı anda görürsünüz."
+  },
+  "modes.cards.1.title": {
+    "source": "63b7757cf3a9",
+    "text": "Önce taslak"
+  },
+  "modes.cards.1.body": {
+    "source": "be3f73744c56",
+    "text": "Ajan bir taslakta çalışır, belge olduğu gibi kalır. İkisini karşılaştırın, sonra taslağı birleştirin ya da atın."
+  },
+  "modes.cards.2.title": {
+    "source": "787c03400ee6",
+    "text": "Ayrı geri alma"
+  },
+  "modes.cards.2.body": {
+    "source": "744ae8360c02",
+    "text": "Sizin geri almanız sizin düzenlemelerinizi, ajanınki kendi düzenlemelerini geri alır. Her turdan sonra nelerin değiştiğini karşılaştırabilir ya da turu geri alabilirsiniz."
+  },
+  "headless.label": {
+    "source": "75d51b241f11",
+    "text": "(04) Arayüzsüz"
+  },
+  "headless.title": {
+    "source": "985c1cf1b448",
+    "text": "Aynı düzenleyici, <em>penceresiz.</em>"
+  },
+  "headless.cli": {
+    "source": "cd88e1f147cb",
+    "text": "<code>kition</code> komut satırı, Docker’ın imajları çekip çalıştırdığı gibi kitleri çeker ve çalıştırır: <code>kition kit install</code> kit dizininden bir kit getirir; <code>kition serve</code>, <code>mcp</code> ya da <code>gateway</code> ise onu bir klasör üzerinde, herhangi bir dildeki bir program, bir ajan ya da bir tarayıcı için çalıştırır."
+  },
+  "headless.more": {
+    "source": "5fbc94a64bcd",
+    "text": "Geliştirici sitesinde arayüzsüz kullanım"
+  },
+  "headless.cliMore": {
+    "source": "9c22a4e1a97d",
+    "text": "kition komut satırı"
+  },
+  "headless.scriptExample": {
+    "source": "248b48141918",
+    "text": "Arayüzsüz betik örneği"
+  },
+  "headless.cliExample": {
+    "source": "6b1bb81c8a43",
+    "text": "kition komut satırı örneği"
+  },
+  "inAgent.label": {
+    "source": "fd31e0d41871",
+    "text": "(05) Ajanınızda"
+  },
+  "inAgent.title": {
+    "source": "53042a45cf11",
+    "text": "<em>Zaten kullandığınız</em> ajana ekleyin."
+  },
+  "inAgent.lede": {
+    "source": "2543a8b5e636",
+    "text": "kition komutunu bir kez npm install -g @kition/cli ile kurun, sonra ajanınıza ekleyin. DeepSeek Harness ise kendi komutunu getiren bir eklenti kullanır."
+  },
+  "inAgent.lines.claude": {
+    "source": "83be915bfa03",
+    "text": "Proje klasörünüzde çalıştırın."
+  },
+  "inAgent.lines.codex": {
+    "source": "115424369f33",
+    "text": "Codex sunucuyu kullanıcınız için ~/.codex/config.toml dosyasında tutar."
+  },
+  "inAgent.lines.cursor": {
+    "source": "d06f3d793aca",
+    "text": "Proje klasörünüzde çalıştırın: sunucuyu .cursor/mcp.json dosyasına ekler."
+  },
+  "inAgent.lines.dsh": {
+    "source": "d2ff2aa5bbf1",
+    "text": "Eklentisi @kition/dsh-kits, kitlerin düzenleyicilerini kenar çubuğunda açar, ajanlarının düzenlemelerini canlı gösterir ve her turdan sonra taslaklarını inceler."
+  },
+  "inAgent.lines.any": {
+    "source": "3e4aaa49fcfb",
+    "text": "Tek bir çalışma alanı klasörü üzerinde bir stdio sunucusu: bu komutu istemcinize kaydedin."
+  },
+  "inAgent.anyName": {
+    "source": "cc9699bebf74",
+    "text": "Herhangi bir MCP istemcisi"
+  },
+  "inAgent.foot": {
+    "source": "68137f16b9d0",
+    "text": "Tek sunucu, <span>her kit.</span>"
+  },
+  "inAgent.setup": {
+    "source": "56aa1cf4e24f",
+    "text": "Ajan kurulumu"
+  },
+  "inAgent.command": {
+    "source": "5461f20d5ab6",
+    "text": "kition komutu"
+  },
+  "numbers.label": {
+    "source": "ce3e140e1124",
+    "text": "(06) Kısacası"
+  },
+  "numbers.title": {
+    "source": "7600771b6e1e",
+    "text": "İki rakam."
+  },
+  "numbers.kits": {
+    "source": "9ea848b63520",
+    "text": "kit"
+  },
+  "numbers.kitsNote": {
+    "source": "acc20f4112bd",
+    "text": "Animasyon, film, fotoğraf, slayt, vektör, 3D, hesap tablosu, belge ve daha fazlası"
+  },
+  "numbers.tools": {
+    "source": "5598149567a4",
+    "text": "araç takımı"
+  },
+  "why.label": {
+    "source": "913e56b2733e",
+    "text": "Neden işe yarıyor"
+  },
+  "why.title": {
+    "source": "42ad87d18125",
+    "text": "Ajanlar neden <em>Kition ile iyi çalışır.</em>"
+  },
+  "why.points.D87": {
+    "source": "de6c11957f43",
+    "text": "Belgenin kendisini okur"
+  },
+  "why.points.D88": {
+    "source": "dd9f07783f0b",
+    "text": "Her çağrı önce denetlenir"
+  },
+  "why.points.D89": {
+    "source": "148404f4d088",
+    "text": "Başarısız çalıştırma geri alınır"
+  },
+  "why.points.D90": {
+    "source": "c249726a278b",
+    "text": "Sonucu kit denetler"
+  },
+  "why.more": {
+    "source": "efd6d147a694",
+    "text": "İlkeleri okuyun"
+  },
+  "learned.label": {
+    "source": "ef562529be8d",
+    "text": "(07) Öğrenilmek için yapıldı"
+  },
+  "learned.title": {
+    "source": "b271f5b6c027",
+    "text": "Modellerin <em>öğrenmesi</em> için yapıldı."
+  },
+  "learned.lede": {
+    "source": "53ddbfd64003",
+    "text": "Bir model bir aracı zaten tanıdığında iyi kullanır. Bu yüzden kitler açık ve komutları tek bir standarda uyar."
+  },
+  "learned.naming": {
+    "source": "34bab7647374",
+    "text": "Ortak eylemlerin adları aynı. edit.undo ve edit.redo {kits} kitin hepsinde, edit.copy ve edit.paste {copies} kitte var."
+  },
+  "learned.points.D68.title": {
+    "source": "ea6272635ee8",
+    "text": "Tek bir adlandırma standardı"
+  },
+  "learned.points.D68.more": {
+    "source": "e3a7834d1d4a",
+    "text": "Komutlar nasıl adlandırılır"
+  },
+  "learned.points.D69.title": {
+    "source": "17f99b1834f1",
+    "text": "Kataloğun tamamı herkese açık"
+  },
+  "learned.points.D69.more": {
+    "source": "64a0c611be35",
+    "text": "Komut başvurusu"
+  },
+  "learned.points.D70.title": {
+    "source": "0597e1de3a65",
+    "text": "Örnekler birer komut listesi"
+  },
+  "learned.points.D70.more": {
+    "source": "218b64e84b9d",
+    "text": "Örneklere bakın"
+  },
+  "learned.points.D83.title": {
+    "source": "bab9c0758975",
+    "text": "Beceriler dahil"
+  },
+  "learned.points.D83.more": {
+    "source": "d3bea48abd24",
+    "text": "Ajan becerileri"
+  },
+  "learned.points.D40.title": {
+    "source": "67a0d2e0dab4",
+    "text": "Açık kaynak"
+  },
+  "learned.points.D40.more": {
+    "source": "a4c428d9d091",
+    "text": "GitHub’da KitionAI"
+  },
+  "learned.blueprint": {
+    "source": "f7bb1f73f927",
+    "text": "Mimariyi okuyun"
+  },
+  "sdk.label": {
+    "source": "85d228617d86",
+    "text": "(08) Kition SDK"
+  },
+  "sdk.title": {
+    "source": "8df943dd2fcb",
+    "text": "Her ürün <em>Kition’ın kitlerini</em> kullanabilir."
+  },
+  "sdk.big": {
+    "source": "e6b79b014ec3",
+    "text": "Tek bir çağrıyla uygulamanıza profesyonel bir düzenleyici ekleyin."
+  },
+  "sdk.points.0": {
+    "source": "9af6004dea88",
+    "text": "Her kit kendi içinde tam bir pakettir: düzenleyici + WebAssembly motoru."
+  },
+  "sdk.points.1": {
+    "source": "e21a1b60096f",
+    "text": "KitionEmbed.mount, öğenizi korumalı bir çerçevede düzenleyiciyle doldurur; böylece uygulamanızla asla çakışmaz."
+  },
+  "sdk.points.2": {
+    "source": "1b797a0f937f",
+    "text": "Sayfanız dosyayı kendi depolamasında tutar. Düzenleyici onu okur ve kaydederken geri yazar."
+  },
+  "sdk.example": {
+    "source": "3c22db9689dc",
+    "text": "Kod örneği"
+  },
+  "khp.label": {
+    "source": "670547006aaf",
+    "text": "(09) Kition nasıl kuruldu"
+  },
+  "khp.title": {
+    "source": "2de9f530da64",
+    "text": "Üç katman. <em>Tek açık protokol.</em>"
+  },
+  "khp.lede": {
+    "source": "6b443f85a128",
+    "text": "KHP, yani Kit Harness Protocol, yapay zekânın profesyonel yazılım kullanması için açık protokoldür. Altındaki iki katman, ajanın neleri değiştirebileceğini ve belgenin nasıl saklandığını belirler."
+  },
+  "khp.layers.KHP": {
+    "source": "5413484d4e95",
+    "text": "Ajanın bir kitle nasıl konuştuğu: her kitte aynı araçlar, denetimler ve taslaklar."
+  },
+  "khp.layers.KCA": {
+    "source": "06b8763a134c",
+    "text": "Neleri okuyup değiştirebileceği: her kitin nesneleri ve komutları, her şey için tek bir ad."
+  },
+  "khp.layers.KDM": {
+    "source": "120aa472b0fb",
+    "text": "Belgenin nasıl saklandığı: nesneler, değişiklikler, geri alma ve taslaklar."
+  },
+  "khp.foot": {
+    "source": "a6aba6c94eb1",
+    "text": "Her kit, KHP’ye uyan bir <span>MCP sunucusudur</span>."
+  },
+  "khp.more": {
+    "source": "b6beeeee9edc",
+    "text": "Üç katmanı görün"
+  },
+  "finale.label": {
+    "source": "e6b6154bdfb8",
+    "text": "(10) Masaüstü"
+  },
+  "finale.pre": {
+    "source": "e4c13d58170f",
+    "text": "Kition Desktop: macOS, Windows ve Linux için ücretsiz."
+  },
+  "finale.lead": {
+    "source": "d6eafe823591",
+    "text": "Ücretsiz"
+  },
+  "finale.word": {
+    "source": "052240923633",
+    "text": "indirin."
+  },
+  "finale.leadBefore": {
+    "source": "d40305874b18",
+    "text": "Çıkış:"
+  },
+  "finale.wordBefore": {
+    "source": "dcd02440197f",
+    "text": "Aralık."
+  },
+  "finale.points.0": {
+    "source": "3fe3b9adfcae",
+    "text": "Yerel dosyaları düzenleyin."
+  },
+  "finale.points.1": {
+    "source": "14c0beac3bff",
+    "text": "Başlamak için hesap gerekmez."
+  },
+  "finale.points.2": {
+    "source": "1981d6f6e5a3",
+    "text": "macOS, Windows ve Linux."
+  },
+  "finale.other": {
+    "source": "6fcd5e006fec",
+    "text": "<os/> için indirin"
+  },
+  "newsletter": {
+    "source": "f84ca2e7716b",
+    "text": "Bülten"
+  },
+  "pricing.label": {
+    "source": "d980a503dc95",
+    "text": "(11) Fiyatlar"
+  },
+  "pricing.title": {
+    "source": "438b9a16191c",
+    "text": "<em>Önemli olan yerde</em> ücretsiz."
+  },
+  "pricing.cards.0.label": {
+    "source": "9bd88f2485ac",
+    "text": "Masaüstü"
+  },
+  "pricing.cards.0.big": {
+    "source": "f411a1fb6275",
+    "text": "Ücretsiz"
+  },
+  "pricing.cards.0.title": {
+    "source": "76454bd4e49a",
+    "text": "Kition Desktop."
+  },
+  "pricing.cards.0.body": {
+    "source": "a8ff06e364a2",
+    "text": "macOS, Windows ve Linux için ücretsiz masaüstü uygulaması."
+  },
+  "pricing.cards.1.label": {
+    "source": "f6a98fef3820",
+    "text": "Barındırılan yapay zekâ"
+  },
+  "pricing.cards.1.big": {
+    "source": "df3da632cd4b",
+    "text": "${rent} ve üzeri"
+  },
+  "pricing.cards.1.title": {
+    "source": "6d97f15decda",
+    "text": "Aylık işlem gücü."
+  },
+  "pricing.cards.1.body": {
+    "source": "3a7882642c83",
+    "text": "Modelleri biz çalıştırıyoruz, işlem gücünü siz kiralıyorsunuz. Ya da kendi model anahtarınızı getirin ve bize hiçbir şey ödemeyin."
+  },
+  "pricing.cards.2.label": {
+    "source": "1e1a1c078af2",
+    "text": "Ekipler"
+  },
+  "pricing.cards.2.big": {
+    "source": "85c1312a5f05",
+    "text": "{free} ücretsiz"
+  },
+  "pricing.cards.2.title": {
+    "source": "d5f2353589ef",
+    "text": "Kition One."
+  },
+  "pricing.cards.2.body": {
+    "source": "5225fe79ba67",
+    "text": "Kendi sunucunuzda birlikte düzenleyin, başlamak ücretsiz. Tüm fiyatları görün →"
+  },
+  "universe.label": {
+    "source": "6f140a999ce3",
+    "text": "(12) Aile · Kition Universe"
+  },
+  "universe.title": {
+    "source": "b4593f63351c",
+    "text": "Kition <em>Universe’ü</em> keşfedin."
+  },
+  "universe.lede": {
+    "source": "2a8b6f425529",
+    "text": "Kition Universe, Kition’a dair her şeyin haritası: tek bir protokolün çevresinde Kition kitlerinin 3D yıldız haritası."
+  },
+  "universe.enter": {
+    "source": "ab4dd5525a3b",
+    "text": "Universe’e girin"
+  },
+  "universe.stage": {
+    "source": "f8cb3ac0d344",
+    "text": "Kition Universe’ü keşfedin"
+  },
+  "explore.label": {
+    "source": "0ac194fec24c",
+    "text": "(13) Keşfedin"
+  },
+  "explore.title": {
+    "source": "1dfc32393f10",
+    "text": "<em>Kition’ı</em> keşfedin."
+  },
+  "explore.lede": {
+    "source": "f453f3c6141c",
+    "text": "Animasyon, görseller ve tasarım, bir de arkalarındaki belgeler ve tablolar: Skills, örnekler, kılavuzlar ve karşılaştırmalar."
+  },
+  "explore.hubs.use-cases.title": {
+    "source": "ff27a991e855",
+    "text": "Kullanım örnekleri"
+  },
+  "explore.hubs.use-cases.body": {
+    "source": "7e76c1118a49",
+    "text": "Animasyon, video, fotoğraf, vektör, sayfa düzeni ve slayt işleri; ardından araştırma, belge incelemesi ve raporlama."
+  },
+  "explore.hubs.skills.title": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "explore.hubs.skills.body": {
+    "source": "0d0b2d77b5b1",
+    "text": "Yapay zekânızın kitlerle çalıştırdığı şablonlar: ücretsiz tablo başlangıçları ve beyaz tahtalar."
+  },
+  "explore.hubs.features.title": {
+    "source": "5697d03daef4",
+    "text": "Özellikler"
+  },
+  "explore.hubs.features.body": {
+    "source": "f145e8a879bf",
+    "text": "Tam liste: kitler, Ajan, bilgisayarınızdaki ajanlar, kendi modeliniz ve MCP."
+  },
+  "explore.hubs.compare.title": {
+    "source": "e888155d8c7d",
+    "text": "Karşılaştır"
+  },
+  "explore.hubs.compare.body": {
+    "source": "3d3f9635269c",
+    "text": "Notion, Obsidian, Cursor, ChatGPT ve diğer araçların yanında Kition."
+  },
+  "explore.hubs.blueprint.title": {
+    "source": "696f52e5d179",
+    "text": "Mimari"
+  },
+  "explore.hubs.blueprint.body": {
+    "source": "5544e4c0b666",
+    "text": "Kition nasıl tasarlandı: ilkeler, mimari, veri modeli, komutlar ve iş birliği."
+  },
+  "explore.hubs.docs.title": {
+    "source": "7af023c43013",
+    "text": "Belgeler"
+  },
+  "explore.hubs.docs.body": {
+    "source": "ce5ec24a72e9",
+    "text": "Yapay zekâyla belge düzenleme, yapay zekâ tabloları, sayfa düzenleri ve tasarım dışa aktarımları için kılavuzlar."
+  },
+  "faq.label": {
+    "source": "a4bee3a98d59",
+    "text": "(14) SSS"
+  },
+  "faq.title": {
+    "source": "9a72221a2747",
+    "text": "Sorular"
+  },
+  "faq.items.0.q": {
+    "source": "1f48799b1cd3",
+    "text": "Kition ücretsiz mi?"
+  },
+  "faq.items.0.a": {
+    "source": "96c2b2b2f0a3",
+    "text": "Evet. Masaüstü uygulaması, on altı kitin tümü ve Kition SDK ücretsizdir. Yalnızca kullanırsanız barındırılan yapay zekâ için ve {free} eşzamanlı bağlantının üzerinde Kition One için ödersiniz."
+  },
+  "faq.items.1.q": {
+    "source": "5ca032931229",
+    "text": "Kition hangi platformlarda çalışır?"
+  },
+  "faq.items.1.a": {
+    "source": "96c7819b6652",
+    "text": "macOS, Windows ve Linux (AppImage olarak; Linux sürümleri deneyseldir). Dosyaları hesap olmadan yerelde düzenleyebilirsiniz. Uzak bir yapay zekâ kullandığınızda istekler dosya içeriğini içerebilir."
+  },
+  "faq.items.2.q": {
+    "source": "b3edc18245ad",
+    "text": "Ürünüm Kition kitlerini kullanabilir mi?"
+  },
+  "faq.items.2.a": {
+    "source": "55903c961f85",
+    "text": "Evet. Her kit, herhangi bir web ürününün Kition SDK ile gömebileceği, kendi içinde tam bir pakettir; ücretsiz, anahtar gerekmez. Gerçek zamanlı ortak düzenleme Kition One’ın parçasıdır ve {free} eşzamanlı bağlantıya kadar ücretsizdir."
+  },
+  "faq.items.3.q": {
+    "source": "f8e9a71f2c70",
+    "text": "Ajanın değiştirdiklerini inceleyebilir miyim?"
+  },
+  "faq.items.3.a": {
+    "source": "73f4515155d0",
+    "text": "Evet. “Draft first” (önce taslak) seçeneğini seçin: ajan bir taslakta çalışır, dosyanız olduğu gibi kalır. İkisini karşılaştırın, sonra taslağı birleştirin ya da atın. Taslağı yalnızca siz birleştirebilirsiniz."
+  },
+  "faq.items.4.q": {
+    "source": "39a0e09045ac",
+    "text": "Kitleri Claude Code, Codex ya da Cursor’dan kullanabilir miyim?"
+  },
+  "faq.items.4.a": {
+    "source": "979cc956390c",
+    "text": "Evet. kition komutunu kurun (npm install -g @kition/cli) ve kition agent add komutunu claude, codex ya da cursor ile çalıştırın: ajanınız, uygulama olmadan aynı on altı kiti kullanır. Kition Desktop, bilgisayarınızda zaten bulunan ajanlarla da çalışır: Codex, Claude Code, Gemini ve Grok."
+  },
+  "faq.items.5.q": {
+    "source": "a26e1ed9ce27",
+    "text": "Kition kullanım verisi topluyor mu?"
+  },
+  "faq.items.5.a": {
+    "source": "85dbd4696bf6",
+    "text": "Hayır. Kition Desktop hiçbir kullanım analizi toplamaz ve göndermez; bunu açan bir ayar da yoktur."
+  },
+  "faq.items.6.q": {
+    "source": "627b0997202a",
+    "text": "Kit Harness Protocol nedir?"
+  },
+  "faq.items.6.a": {
+    "source": "50675d342a7f",
+    "text": "KHP, yapay zekânın profesyonel yazılım kullanması için açık protokoldür: gözlemle, işlem yap, yürüt, doğrula ve kurtar. Her Kition kiti, bu protokolü izleyen bir MCP sunucusudur."
+  },
+  "sticky.title": {
+    "source": "6f662dbcf321",
+    "text": "Kition · yapay zekâ için açık profesyonel paket"
+  }
+}

@@ -1,0 +1,38 @@
+---
+/**
+ * The front page: the headline rolling through the kits beside a stage playing each kit's sample, the
+ * kit row, the numbers, and every sample's card behind the search.
+ */
+import Card from '../Card.astro'
+import HeroData from '../HeroData.astro'
+import KitRow from '../KitRow.astro'
+import SearchForm from '../SearchForm.astro'
+import Stage from '../Stage.astro'
+import Strip from '../Strip.astro'
+import type { Showcase } from '../../../lib/showcase/showcase'
+import { fmt, pad, plural } from '../../../lib/showcase/text.mjs'
+
+interface Props {
+  data: Showcase
+}
+const { data } = Astro.props
+const { kits, totals, samples, kitById } = data
+// The first cards load at once; the rest when they come near.
+const EAGER_CARDS = 4
+const first = kits[0]
+const h = first.hero
+let i = 0
+const words = ['built', 'by', 'commands.'].map((word, w) => [...word].map((ch) => ({ ch, em: w === 2 && ch !== '.', i: i++ })))
+const stats: Array<[string, number]> = [['Samples', totals.samples], ['Kits', totals.kits], ['Build steps', totals.commands], ['Checks per build', totals.checks], ['Animated', totals.animated]]
+---
+<div id="list">
+<section class="hero wrap" id="hero" aria-labelledby="hero-title"><div class="hero-in"><div class="hero-copy"><p class="hud label"><span class="ok">Showcase</span><span>{fmt(totals.samples)} samples</span><span>{totals.kits} kits</span><span>{fmt(totals.commands)} build steps</span></p><h1 class="headline" id="hero-title"><span class="sr">Kition Showcase: {fmt(totals.samples)} sample documents built by the kits' own commands.</span><span class="row1" aria-hidden="true"><span class="slot" id="slot" style={`--c:${first.color}`}><span class="reel" id="reel"><span data-first="">{first.word}</span></span></span><span class="tick" id="tick" style={`--c:${first.color}`}><i></i><b id="tick-n">01 / {pad(kits.length)}</b><span id="tick-kit">{first.id} kit</span><span id="tick-count">{plural(first.count, 'sample')}<span class="tcur"></span></span></span></span><span class="row2" aria-hidden="true">{words.map((chars, w) => <Fragment>{w > 0 ? ' ' : null}<span class="wd">{chars.map((c) => <span class={c.em ? 'ch em' : 'ch'} style={`--i:${c.i}`}>{c.ch}</span>)}</span></Fragment>)}</span></h1><p class="lede">Each kit builds and renders real documents. <b>Explore the build steps, download the files and watch selected samples play back.</b></p><Strip kit={first} h={h} /></div><Stage kit={first} h={h} /></div></section>
+<KitRow data={data} />
+<section class="wrap" id="stats-wrap" aria-labelledby="stats-h"><h2 class="sr" id="stats-h">In numbers</h2><dl class="stats">{stats.map(([label, n]) => <div class="stat"><dt class="label">{label}</dt><dd><b data-n={String(n)}>{fmt(n)}</b></dd></div>)}</dl></section>
+<div class="bar" id="bar"><div class="wrap bar-in" id="bar-in"><span class="bar-kit"><i class="all-sq"></i><b>All kits</b></span><span class="query mute" id="bar-q">Every sample in every kit. Pick a kit above to see its own page.</span><SearchForm action={data.u.home} total={totals.samples} /><span class="count label"><b id="count">{totals.samples}</b> samples</span></div></div>
+<section class="wrap" id="samples" aria-labelledby="samples-h"><h2 class="sr" id="samples-h">All samples</h2>
+<div class="grid" id="grid">{samples.map((s, n) => <Card s={s} kit={kitById[s.kit]} load={n < EAGER_CARDS ? 'eager' : 'lazy'} />)}</div>
+<div id="empty" hidden></div>
+</section>
+</div>
+<HeroData data={data.heroData} />

@@ -1,0 +1,18 @@
+---
+// /embed: the two live editors (in your page, by link) and the doc kit's, each loading when it
+// scrolls into view.
+import DevLayout from '../layouts/DevLayout.astro'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import Embed from '../components/pages/Embed'
+import { LiveBoth } from '../components/islands/LiveBoth'
+import { LiveKit } from '../components/islands/LiveKit'
+
+const route = { pathname: '/embed' }
+---
+<DevLayout seo={pageSeo(Embed, route)}>
+  <Routed page={Embed} route={route}>
+    <LiveBoth slot="both" client:visible />
+    <LiveKit slot="doc" client:visible kit="doc" height={420} />
+  </Routed>
+</DevLayout>

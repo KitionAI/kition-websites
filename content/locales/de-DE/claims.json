@@ -1,0 +1,62 @@
+{
+  "D6": {
+    "source": "7246958e32e9",
+    "text": "Headless ist kostenlos, ohne Schlüssel."
+  },
+  "D40": {
+    "source": "0cc5b0e3b5e0",
+    "text": "Apache-2.0: Das Kition SDK und alle 16 Kits sind Open Source und liegen auf GitHub."
+  },
+  "D60": {
+    "source": "42a452aea30c",
+    "text": "Bitten Sie Ihren Agenten, eine Zelle zu ändern, eine Ebene zu verschieben oder einen Clip zu kürzen, und prüfen Sie dann das Ergebnis."
+  },
+  "D64": {
+    "source": "be9edb409d45",
+    "text": "Jedes Kit hat ein natives Programm, das seine Dateien öffnet, bearbeitet, rendert und speichert."
+  },
+  "D65": {
+    "source": "b4cf514edbf2",
+    "text": "Führen Sie es per Skript aus, auf Ihrem Rechner oder auf Ihren Servern."
+  },
+  "D66": {
+    "source": "e07ed0241ec8",
+    "text": "Ihr Agent nutzt dieselbe Engine, mit der ein Mensch Dateien bearbeitet, und kann sie um eine gerenderte Vorschau bitten."
+  },
+  "D68": {
+    "source": "c83ce36bad1f",
+    "text": "Für gängige Aktionen verwenden alle Kits dieselben Befehlsnamen: In jedem Kit macht edit.undo eine Änderung rückgängig, und file.inspect liest die Struktur der Datei."
+  },
+  "D69": {
+    "source": "f56d0f32933a",
+    "text": "Jeder Befehl, den ein Agent aufrufen kann, hat eine öffentliche Referenzseite mit seinen Parametern."
+  },
+  "D70": {
+    "source": "c0642daed27d",
+    "text": "Jedes Beispiel enthält die Schritte, mit denen es gebaut wurde, und die Datei, die das Kit gespeichert hat. Ausgewählte Beispiele haben auch eine Wiedergabe."
+  },
+  "D83": {
+    "source": "041ac06627c5",
+    "text": "Ein Bearbeitungs-Skill für jedes der {kits} Kits, in den Plugins für Claude Code und DeepSeek Harness."
+  },
+  "D86": {
+    "source": "7f745e69a56b",
+    "text": "Dieselben wenigen Werkzeuge in jedem Kit: das Dokument lesen, einen Befehl finden, ihn ausführen, das Ergebnis prüfen."
+  },
+  "D87": {
+    "source": "f6f7875d4a12",
+    "text": "Ihr Agent liest das Dokument selbst, keinen Screenshot: Text, Zellen, Formen und Ebenen, jeweils mit einer ID, die er im nächsten Aufruf verwenden kann."
+  },
+  "D88": {
+    "source": "5f7d8b10ec86",
+    "text": "Jeder Aufruf wird geprüft, bevor er läuft. Ein falscher ändert nichts, und die Antwort sagt, was stattdessen zu schreiben ist."
+  },
+  "D89": {
+    "source": "7f3da2e58436",
+    "text": "Schlägt ein Schritt eines Laufs fehl, werden die Schritte davor zurückgenommen. So bleibt keine halbfertige Änderung zurück. Die Antwort nennt jeden Schritt, bei dem das nicht möglich war."
+  },
+  "D90": {
+    "source": "c4866c8e3e4a",
+    "text": "Die eigene Engine des Kits berechnet, setzt und rendert das Ergebnis neu. Dann meldet sie, was nicht stimmt, etwa Text, der über sein Feld hinausläuft, und wo."
+  }
+}

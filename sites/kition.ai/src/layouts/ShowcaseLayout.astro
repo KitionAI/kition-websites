@@ -1,0 +1,41 @@
+---
+/**
+ * Every page of kition.ai/showcase but the embeds: kition.ai's shell (SiteShell: the same head
+ * icons, header, footer, cookie banner and analytics after consent as every kition.ai page; owner
+ * 2026-12-04: the showcase is part of kition.ai, one header and footer), with the showcase's own
+ * head (ShowcaseHead: its title, description, canonical, share tags, JSON-LD, fonts and the boot
+ * script) and its dark page body (styles/showcase.css). The header and footer are styled by
+ * packages/ui's chrome.css, as the showcase's pages bring their own reset.
+ *
+ * Between the page and the footer, a strip says what the Showcase is and links the samples'
+ * repository, its contributing guide and licence (what the showcase's own footer said before).
+ * The site's one showcase script (lib/showcase/showcase-page.ts) wires the page: each part wires
+ * the markup it finds and does nothing on a page without it; the replay player loads only when a
+ * replay is about to play.
+ */
+import '@kition-websites/ui/styles/chrome.css'
+import '../styles/showcase.css'
+import SiteShell from '@kition-websites/ui/layouts/SiteShell.astro'
+import ShowcaseHead, { type ShowcaseSeo } from '../components/showcase/ShowcaseHead.astro'
+import ShowcaseAbout from '../components/showcase/ShowcaseAbout.astro'
+import ShowcaseScript from '../components/showcase/ShowcaseScript.astro'
+import { showcase } from '../lib/showcase/showcase'
+
+interface Props {
+  seo: ShowcaseSeo
+  /** The page type, for the browser script: home, kit, kit-info, sample or 404. */
+  page: string
+  /** Whether the page has a replay to play: it then carries the kits' colours for the actors. */
+  stage?: boolean
+}
+const { seo, page, stage = false } = Astro.props
+const data = await showcase()
+const bodyAttrs = { 'data-page': page, 'data-home': data.u.home, 'data-stage': stage ? '' : undefined, 'data-colors': stage ? data.colors : undefined }
+---
+<SiteShell rootClass="dark" bodyAttrs={bodyAttrs} mainClass="" mainAttrs={{ id: 'main', tabindex: '-1' }}>
+  <ShowcaseHead slot="head" seo={seo}><slot name="head" /></ShowcaseHead>
+  <a slot="top" class="skip" href="#main">Skip to the content</a>
+  <slot />
+  <ShowcaseAbout slot="after-main" />
+  <ShowcaseScript slot="scripts" />
+</SiteShell>

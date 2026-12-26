@@ -1,0 +1,98 @@
+{
+  "seo.title": {
+    "source": "305ee76ec7d9",
+    "text": "Kition Desktop'u indirin"
+  },
+  "seo.description": {
+    "source": "b10b967b72af",
+    "text": "Kition Desktop’ı macOS (Apple silicon ve Intel), Windows ve Linux için ücretsiz indirin: tek masaüstü uygulamasında 16 profesyonel kit ve bir ajan. Kition Desktop {version}."
+  },
+  "seo.titleBefore": {
+    "source": "3fd20330a788",
+    "text": "Kition Desktop: ilk sürüm Aralık 2026'da"
+  },
+  "seo.descriptionBefore": {
+    "source": "cd8270bdbbd7",
+    "text": "macOS, Windows ve Linux için ücretsiz Kition Desktop açık kaynaklıdır; ilk herkese açık sürümün çıkış tarihi: {month}. Bugün kaynağından derleyebilirsiniz."
+  },
+  "header.title": {
+    "source": "305ee76ec7d9",
+    "text": "Kition Desktop'u indirin"
+  },
+  "header.subtitle": {
+    "source": "176f38fc9dc8",
+    "text": "Yapay zekâ için açık profesyonel paket: macOS, Windows ve Linux için ücretsiz tek bir masaüstü uygulamasında 16 profesyonel kit ve bir ajan."
+  },
+  "before": {
+    "source": "6458b4d1e804",
+    "text": "Kition Desktop, Apache-2.0 lisansıyla açık kaynaklıdır ve ilk herkese açık sürümün çıkış tarihi: {month}. O zamana kadar <a1>kaynağından derleyebilirsiniz</a1>."
+  },
+  "languages": {
+    "source": "ae1cdac0adae",
+    "text": "Kition Desktop'un arayüzü şu dillerde kullanılabilir: {languages}."
+  },
+  "notYet": {
+    "source": "84d437c34bd5",
+    "text": "Uygulamanın arayüzü şu anda İngilizce: henüz {language} olarak sunulmuyor."
+  },
+  "installers.title": {
+    "source": "ffdf38d9ed6a",
+    "text": "Tüm yükleyiciler"
+  },
+  "installers.published": {
+    "source": "14a4c836f234",
+    "text": "Kition Desktop {version}, yayın tarihi <date/>. macOS, Windows veya Linux yüklü bilgisayarlarda çalışır. Kition Desktop beta aşamasındadır; Linux desteği deneyseldir. Mobil sürümü yoktur."
+  },
+  "installers.systems.mac": {
+    "source": "ce24679c4e46",
+    "text": "macOS 13.3 ve sonrası, Apple silicon (M1 ve sonrası)"
+  },
+  "installers.systems.macIntel": {
+    "source": "90d2ccbf694a",
+    "text": "macOS 13.3 ve sonrası, Intel işlemci"
+  },
+  "installers.systems.windows": {
+    "source": "c253d3080600",
+    "text": "Windows, x64"
+  },
+  "installers.systems.linux": {
+    "source": "d5d9b91b3bef",
+    "text": "Linux, x64"
+  },
+  "installers.whichMac": {
+    "source": "0b2507fcb0a7",
+    "text": "Hangi Mac'e sahip olduğunuzdan emin değil misiniz? Apple menüsü › Bu Mac Hakkında: Apple M1 veya sonrası adlı bir çip Apple silicon'dır; Intel adlı bir işlemci Intel'dir. Sürümün tüm dosyaları, güncelleyici dosyaları ve imzalarıyla birlikte <a1>GitHub</a1>'da; nelerin değiştiği <a2>değişiklik günlüğünde</a2>."
+  },
+  "after.title": {
+    "source": "4a30573b8025",
+    "text": "Kurulumdan sonra"
+  },
+  "after.steps.0": {
+    "source": "8872e36fc045",
+    "text": "Yeni bir çalışma alanıyla, kendi klasörünüzle ya da örnek çalışma alanıyla başlayın."
+  },
+  "after.steps.1": {
+    "source": "f350e540e443",
+    "text": "Kition Cloud'u, kendi sağlayıcınızın anahtarını ya da bilgisayarınızda zaten bulunan bir ajanı kullanın veya yapay zekâ olmadan çalışın."
+  },
+  "after.steps.2": {
+    "source": "a38ead6ed8a8",
+    "text": "Komut paletini açmak için macOS'ta ⌘K, Windows ve Linux'ta Ctrl+K tuşlarına basın."
+  },
+  "after.guide": {
+    "source": "da8640314e40",
+    "text": "Yardım mı lazım? <a1>Başlangıç kılavuzuna</a1> göz atın."
+  },
+  "elsewhere.title": {
+    "source": "b3472f84f3eb",
+    "text": "Masaüstünde değil misiniz?"
+  },
+  "elsewhere.agent": {
+    "source": "3c35b205f78c",
+    "text": "Zaten Claude Code, Codex, Cursor veya DeepSeek Harness mı kullanıyorsunuz? İki komutla ona aynı kitleri verin: <a1>Ajanınızda Kition</a1>."
+  },
+  "elsewhere.sdk": {
+    "source": "40969148d2cf",
+    "text": "Bir ürün mü geliştiriyorsunuz? Açık kaynaklı <a1>Kition SDK</a1> ile düzenleyicileri gömün ya da dosyaları betiklerle işleyin."
+  }
+}

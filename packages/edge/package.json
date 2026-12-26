@@ -1,0 +1,22 @@
+{
+  "name": "@kition-websites/edge",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "What the sites' Cloudflare Workers do besides serving the build: origin pass-through, redirects, Markdown negotiation, 404s, security probes, headers and page-view records. Pure functions over a host's rules.",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@kition-websites/content": "workspace:*",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "wrangler": "4.171.0"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "eyebrow": {
+    "source": "9e00a2379d28",
+    "text": "為什麼選 Kition"
+  },
+  "title": {
+    "source": "bebb0aca05b7",
+    "text": "你和你的 Agent，處理同一個檔案"
+  },
+  "subtitle": {
+    "source": "422856efa1c8",
+    "text": "Kition 是十六個專業編輯器，每種檔案一個。你、你的 AI Agent 和你的程式碼處理同一個檔案，用同一個引擎、同一套指令。"
+  },
+  "sections.0.title": {
+    "source": "070da123ef87",
+    "text": "是同一個檔案，不是副本"
+  },
+  "sections.0.body": {
+    "source": "7a2ba0eea726",
+    "text": "開啟一個 `.docx`、`.xlsx`、`.pptx`、`.psd` 或 `.dxf` 檔案，你的 Agent 就在這個檔案裡工作。不必把內容貼到聊天視窗，事後再拼回去。你可以繼續編輯，檔案會以自己的格式儲存。"
+  },
+  "sections.1.title": {
+    "source": "60215132b237",
+    "text": "Agent 用的是真正的指令"
+  },
+  "sections.1.body": {
+    "source": "a213cc19a73b",
+    "text": "你的 Agent 讀的是文件本身，不是螢幕截圖：這一段、那個儲存格、這個圖層。接著它執行和編輯器選單相同的指令。每次呼叫在執行前都會檢查。一次執行中如果有一個步驟失敗，整次執行都會撤回。"
+  },
+  "sections.2.title": {
+    "source": "42a7dc3f4554",
+    "text": "kit 會檢查成果"
+  },
+  "sections.2.body": {
+    "source": "8158da8760e2",
+    "text": "每個 kit 都是擁有自己引擎的完整編輯器，會重新計算公式、排好頁面、算繪畫面。你的 Agent 接著可以詢問哪裡有問題，例如文字超出文字方塊，再把它修好。"
+  },
+  "sections.3.title": {
+    "source": "6a93d45962ec",
+    "text": "由你決定"
+  },
+  "sections.3.body": {
+    "source": "f22d48e2d21a",
+    "text": "讓 Agent 直接編輯，看著每一處變更出現。或選擇**先出草稿**（Draft first），把草稿和你的檔案比對，再合併或捨棄。只有你能合併。它的復原和你的復原互不影響。"
+  },
+  "sections.4.title": {
+    "source": "f9fb52d74e05",
+    "text": "模型和 Agent 都由你選擇"
+  },
+  "sections.4.body": {
+    "source": "449e7c7df11a",
+    "text": "使用 Kition Cloud、你自己的供應商金鑰，或電腦上已有的 Agent，例如 Codex 或 Claude Code。同樣的 kit 不必安裝應用程式，也能在 Claude Code、Codex、Cursor 和其他 Agent 裡使用。"
+  },
+  "sections.4.links.0": {
+    "source": "4118982cf0b2",
+    "text": "在你的 Agent 裡使用 Kition"
+  },
+  "sections.5.title": {
+    "source": "858b6bfc17ef",
+    "text": "檔案是你的"
+  },
+  "sections.5.body": {
+    "source": "afab4dd5156c",
+    "text": "它們留在你選擇的資料夾裡，維持原本的格式。沒有帳號也能編輯。如果你使用遠端模型，模型的供應商會收到你的提示詞，也可能收到檔案中的內容。"
+  },
+  "sections.5.links.0": {
+    "source": "8f6fb4eb7f42",
+    "text": "安全性"
+  },
+  "sections.6.title": {
+    "source": "859714b405c3",
+    "text": "開源，建立在開放協定之上"
+  },
+  "sections.6.body": {
+    "source": "b074185ea121",
+    "text": "應用程式、十六個 kit 和 Kition SDK 都以 Apache-2.0 開源。Agent 透過 KHP（Kit Harness Protocol）使用 kit，任何人都可以為其他 Agent 或其他檔案類型實作這個協定。"
+  },
+  "sections.6.links.0": {
+    "source": "8120c736ab14",
+    "text": "它是如何構成的"
+  }
+}

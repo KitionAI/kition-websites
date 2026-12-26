@@ -1,0 +1,5 @@
+# Expected results and the rules that define "passing" belong to the maintainers (see docs/quality.md).
+**/expected/ @KitionAI/owners
+/docs/quality.md @KitionAI/owners
+/.claude/ @KitionAI/owners
+/.github/ @KitionAI/owners

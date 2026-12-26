@@ -1,0 +1,42 @@
+{
+  "ai-agent.label": {
+    "source": "92c7d7f84c3e",
+    "text": "ИИ-агент"
+  },
+  "ai-agent.teaser": {
+    "source": "d49197050d75",
+    "text": "Агент, который читает ваши файлы, правит их собственными командами каждого kit и ищет информацию в интернете."
+  },
+  "connected-workspace.label": {
+    "source": "a4277328874c",
+    "text": "Связанное рабочее пространство"
+  },
+  "connected-workspace.teaser": {
+    "source": "817d34eb231f",
+    "text": "Открытый профессиональный пакет для ИИ: 16 kit для офисных, дизайнерских, медиа- и инженерных файлов и агент, который редактирует их по вашим командам."
+  },
+  "byom.label": {
+    "source": "608303a02578",
+    "text": "Своя модель"
+  },
+  "byom.teaser": {
+    "source": "cc3e0a5b1514",
+    "text": "По умолчанию Kition Cloud — или ваш собственный ключ OpenAI, Anthropic, DeepSeek, Kimi либо другого провайдера."
+  },
+  "mcp.label": {
+    "source": "5bb455661ea9",
+    "text": "Интеграции MCP"
+  },
+  "mcp.teaser": {
+    "source": "2fb31271b7ef",
+    "text": "Kit доступны по MCP в Claude Code, Codex, Cursor и DeepSeek Harness, а агент подключает перечисленные вами MCP-серверы."
+  },
+  "hooks.label": {
+    "source": "d412a062620e",
+    "text": "Хуки"
+  },
+  "hooks.teaser": {
+    "source": "cbb9558b949f",
+    "text": "Хуки выполняются в среде агента; Kition Desktop пока не настраивает их из приложения."
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "料金 — デスクトップアプリは無料、コンピューティングは月額"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "Kition Desktop は無料です。ホスト型 AI には、コンピューティングを月額でレンタルします。${rent} で {rentCredits} クレジットから。自分のモデルキーも使えます。"
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "デスクトップアプリは無料。コンピューティングは、必要なときにレンタル。"
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "すべての kit は無料の Kition Desktop で動きます。ホスト型 AI には、コンピューティングを月額でレンタルします。"
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "何をしたいですか？"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "Kition の全製品と、それぞれの対象ユーザーと料金"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "やりたいこと"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "使うもの"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "料金"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "AI を使っても使わなくても、コンピューター上のファイルを編集する"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "無料"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "Claude Code、Codex、Cursor に kit を使わせる"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "kition コマンド"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "無料"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "自分のキーなしで、Kition のモデルでエージェントを動かす"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "Kition Cloud のクレジット"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "月 ${rent} から"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "自社のサーバーでチームと一緒に編集する"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One（早期アクセス中）"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "同時接続 {free} まで無料、それ以上は 1 接続ごとに年 {connection}"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "自社のプロダクトにエディターを組み込む"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "無料、キー不要"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "すべての kit を備えた、機能制限のないデスクトップアプリ。無料で、有料の機能プランはありません。"
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "無料"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "ずっと無料"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "ダウンロード"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "すべての kit を収めたデスクトップアプリ。macOS、Windows、Linux に対応"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "ファイルは手元のデバイス上で編集"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "自分のモデルキーを使えます。プロバイダーの料金がかかる場合があります。"
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "有料の機能プランはなし。ソフトウェアは無料です"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "ホスト型 AI"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "モデルは Kition Cloud 上で、私たちが実行します。コンピューティングは、クレジット単位で月ごとにレンタルします。"
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "${rent} から"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "月額、{rentCredits} クレジット付き"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "レンタルを選ぶ"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "毎月決まった量のクレジット。1 クレジットあたりの価格は最安です"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "プロバイダーのキーやモデルの設定は不要"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "モデル、リクエストの大きさ、生成する画像に応じて課金"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "足りない月は、クレジットパックで追加できます"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "各リクエストの使用量は、アカウントで確認できます。"
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "コンピューティングの月額レンタル"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "決まった価格で、決まった量のクレジットが毎月手に入ります。いつでも解約できます。"
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "請求間隔"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "月払い"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "年払い"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "2 か月分お得"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "コンピューティングのレンタル：月 {credits} クレジット"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "年払いで月あたり ${perMonth} — 2 か月分お得"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "または年 ${annual}（2 か月分お得）"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "レンタルする"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "コンピューティングのレンタル：月 {credits} クレジット"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "足りない月は、追加購入。"
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "クレジットパックは 1 回払いです。有効期限はなく、毎月のクレジットが先に使われます。"
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} クレジット"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "クレジットパックを購入"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "自分のモデルキーも使えます・いつでも解約可能・Stripe による安全な決済"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "AI の使い方は 3 通り"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "アプリは AI なしでも使えます。エージェントを使いたいときは、次の中から 1 つ選んでください。いつでも切り替えられます。"
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "Kition Desktop で AI を使う方法と、それぞれの料金"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "選択肢"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "支払うもの"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "必要なもの"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "コンピューティングの月額レンタル。足りないときはクレジットパック"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "Kition アカウント"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "自分のプロバイダーキー"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "プロバイダーの料金のみ。Kition への支払いはありません"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "OpenAI、Anthropic、DeepSeek、Kimi、または互換サービスのキー"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "コンピューター上のエージェント"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "そのエージェントにいま支払っている料金のみ。Kition への支払いはありません"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "インストールしてサインイン済みの Codex、Claude Code、Gemini、または Grok"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "モデルプロバイダーの設定"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "クレジットと使用量"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "よくある質問"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "デスクトップアプリは本当に無料ですか？"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "はい。Kition Desktop とその中のすべての kit は無料で、有料の機能プランはありません。課金するのは、ホスト型 AI を使った場合だけです。自分のキーを使う場合、支払い先はプロバイダーで、私たちではありません。"
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "クレジットとは何ですか？"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "Kition Cloud の課金単位です。レンタルすると、毎月決まった量が手に入ります。1 回のリクエストで使う量はモデルとリクエストの大きさによって変わるため、1 クレジットがチャットや画像の一定の回数にあたるわけではありません。"
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "クレジットを使い切るとどうなりますか？"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "デスクトップアプリが動かなくなることはありません。クレジットパックで追加するか、レンタルの翌月分を待ってください。AI を自分のキーに切り替えることもできます。"
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "コンピューティングを毎月レンタルする必要はありますか？"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "いいえ。アプリはホスト型 AI なしでも動き、自分のキーも使えます。クレジットパックだけを買うこともできます（${pack} で {packCredits} クレジット）。1 クレジットあたりの価格は、レンタルのほうが安くなります。"
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "使わなかったクレジットは繰り越されますか？"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "毎月のクレジットは繰り越されません。年払いでも、毎月あらためて全量から始まります。パックのクレジットに有効期限はありません。"
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "解約するには？"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "アカウントの Billing ページで、いつでも解約できます。レンタルは支払い済みの期間の終わりまで続き、更新されません。購入したクレジットはそのまま残ります。"
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "返金はできますか？"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "購入時の参照番号と、起きた問題を添えて support@kition.ai にご連絡ください。すべてのお問い合わせを担当者が読みます。"
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "自分の AI キーは必要ですか？"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "いいえ。Kition Cloud のクレジット、自分のキー、またはコンピューターにすでにあるエージェントを使えます。AI へのリクエストにはファイルの内容が含まれることがあり、選んだサービスに送られます。"
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "チームの料金は？"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "自分でホストするワークスペース Kition One は、同時接続 {free} まで、全機能を無料で使えます。それを超える分は、1 接続ごとに年 {connection} です。アカウント数は無制限です。現在は早期アクセス中です。one.kition.ai からお申し込みください。"
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "Kition SDK の料金は？"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "Kition SDK はどの形で使っても無料で、キーも不要です：developer.kition.ai/pricing。"
+  }
+}

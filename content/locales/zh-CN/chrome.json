@@ -1,0 +1,326 @@
+{
+  "nav.product": {
+    "source": "fb9ef894175c",
+    "text": "产品"
+  },
+  "nav.desktopText": {
+    "source": "9b29f4cfc1e6",
+    "text": "免费的桌面应用，用不用 AI 都行"
+  },
+  "nav.inAgent": {
+    "source": "8b70d4370e13",
+    "text": "在你的 Agent 中"
+  },
+  "nav.inAgentText": {
+    "source": "60563e9addf8",
+    "text": "适用于 Claude Code、Codex、Cursor 等，免费"
+  },
+  "nav.oneText": {
+    "source": "18b85bab8e59",
+    "text": "部署在自己服务器上的团队工作区，最多 {free} 个并发连接免费"
+  },
+  "nav.sdkText": {
+    "source": "a98e9872a77e",
+    "text": "面向开发者：把编辑器放进你自己的产品，免费，无需密钥"
+  },
+  "nav.showcase": {
+    "source": "9a15dc9c62db",
+    "text": "作品展示"
+  },
+  "nav.showcaseText": {
+    "source": "81093f918156",
+    "text": "{kits} 个 kit 各自做出的真实文件"
+  },
+  "nav.useCases": {
+    "source": "ff27a991e855",
+    "text": "使用场景"
+  },
+  "nav.useCasesText": {
+    "source": "ea65851936d0",
+    "text": "按 kit 分类，一项任务从头到尾怎么完成"
+  },
+  "nav.skills": {
+    "source": "66d0f523a379",
+    "text": "技能"
+  },
+  "nav.skillsText": {
+    "source": "17a284e1a970",
+    "text": "你的 AI 配合 kit 运行的模板"
+  },
+  "nav.compare": {
+    "source": "e888155d8c7d",
+    "text": "对比"
+  },
+  "nav.compareText": {
+    "source": "79f815b417e2",
+    "text": "Kition 与 Notion、Obsidian 等产品的对比"
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "价格"
+  },
+  "nav.universe": {
+    "source": "7572e44117a8",
+    "text": "Universe"
+  },
+  "nav.docs": {
+    "source": "7af023c43013",
+    "text": "文档"
+  },
+  "nav.guides": {
+    "source": "ebae211ee75f",
+    "text": "使用指南"
+  },
+  "nav.guidesText": {
+    "source": "6f429c338153",
+    "text": "Kition Desktop 和各个 kit 怎么用"
+  },
+  "nav.devDocs": {
+    "source": "68cfb8137789",
+    "text": "开发者文档"
+  },
+  "nav.devDocsText": {
+    "source": "fccf6cb1f066",
+    "text": "Kition SDK、KHP 和全部命令"
+  },
+  "nav.changelog": {
+    "source": "ead07c84baac",
+    "text": "更新日志"
+  },
+  "nav.changelogText": {
+    "source": "7199156681a2",
+    "text": "每个版本改了什么"
+  },
+  "nav.primary": {
+    "source": "efe10c80ec8a",
+    "text": "主导航"
+  },
+  "nav.mobile": {
+    "source": "cbaad3cf4a65",
+    "text": "移动端导航"
+  },
+  "nav.openMenu": {
+    "source": "b40b3713b43d",
+    "text": "打开菜单"
+  },
+  "nav.closeMenu": {
+    "source": "6ccd5c785604",
+    "text": "关闭菜单"
+  },
+  "nav.backToMain": {
+    "source": "373b4f468602",
+    "text": "Kition，返回 kition.ai"
+  },
+  "nav.githubStars": {
+    "source": "d77bc625547a",
+    "text": "Kition 在 GitHub 上已获 {stars} 个星标"
+  },
+  "one.product": {
+    "source": "fb9ef894175c",
+    "text": "产品"
+  },
+  "one.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "安全"
+  },
+  "one.selfHosting": {
+    "source": "b817cbd4d6df",
+    "text": "自托管"
+  },
+  "one.pricing": {
+    "source": "dfe95783edfe",
+    "text": "价格"
+  },
+  "one.deployFree": {
+    "source": "a008afc0c47e",
+    "text": "免费部署"
+  },
+  "one.earlyAccess": {
+    "source": "321217e9e556",
+    "text": "抢先体验"
+  },
+  "doors.desktop": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "doors.one": {
+    "source": "5f2030b9037c",
+    "text": "Kition One 团队版"
+  },
+  "doors.developers": {
+    "source": "319ff94cda39",
+    "text": "面向开发者的 Kition"
+  },
+  "footer.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "为什么选择 Kition"
+  },
+  "footer.blueprint": {
+    "source": "696f52e5d179",
+    "text": "蓝图"
+  },
+  "language.label": {
+    "source": "a4fe65264ef7",
+    "text": "语言"
+  },
+  "language.current": {
+    "source": "c09c83fed7aa",
+    "text": "语言：{language}"
+  },
+  "language.offer": {
+    "source": "d069fa1270a3",
+    "text": "本页面也提供简体中文版。"
+  },
+  "language.offerLink": {
+    "source": "340d82826f0d",
+    "text": "查看简体中文版"
+  },
+  "language.dismiss": {
+    "source": "7d9eb7acb13e",
+    "text": "关闭"
+  },
+  "cookies.title": {
+    "source": "a57cb2590dbc",
+    "text": "Cookie 与分析"
+  },
+  "cookies.text": {
+    "source": "98f335baf5d8",
+    "text": "我们希望使用 Google Analytics 和一个 Kition 访客 Cookie 来了解网站的使用情况。只有在你同意后它们才会加载。拒绝后，仅保留网站正常运行所需的存储。"
+  },
+  "cookies.textCompact": {
+    "source": "97e9cfe5de71",
+    "text": "能否允许我们使用 Google Analytics 和一个 Kition 访客 Cookie 来了解网站的使用情况？只有在你同意后它们才会加载。"
+  },
+  "cookies.privacy": {
+    "source": "ba445cff3898",
+    "text": "隐私政策"
+  },
+  "cookies.accept": {
+    "source": "b9dae63cc251",
+    "text": "接受分析"
+  },
+  "cookies.decline": {
+    "source": "a2d285b35287",
+    "text": "拒绝"
+  },
+  "download.free": {
+    "source": "1f5dc651678a",
+    "text": "免费下载"
+  },
+  "download.headerButton": {
+    "source": "1f5dc651678a",
+    "text": "免费下载"
+  },
+  "download.getDesktop": {
+    "source": "b0b7f470a74b",
+    "text": "获取 Kition Desktop"
+  },
+  "download.forOs": {
+    "source": "1f24f33ab2cb",
+    "text": "下载 {os} 版"
+  },
+  "download.yourPlatform": {
+    "source": "627a9e7130cd",
+    "text": "你的平台"
+  },
+  "download.allDownloads": {
+    "source": "c32efbf1f24a",
+    "text": "查看全部下载"
+  },
+  "download.buildFromSource": {
+    "source": "2f6a2e837148",
+    "text": "从源码构建"
+  },
+  "download.firstRelease": {
+    "source": "8d29ba13877c",
+    "text": "首个版本：{month}"
+  },
+  "download.noAccount": {
+    "source": "0d59f7d9458c",
+    "text": "无需账号"
+  },
+  "download.meta": {
+    "source": "c945a6a46329",
+    "text": "免费 · macOS、Windows 和 Linux · {note}"
+  },
+  "download.platforms": {
+    "source": "65aae3f13428",
+    "text": "免费 · macOS、Windows 和 Linux"
+  },
+  "download.alsoFor": {
+    "source": "3bf23d72cfe3",
+    "text": "也有 <os/> 版 →"
+  },
+  "download.orOther": {
+    "source": "ccfbb4eba190",
+    "text": "或 <os/>"
+  },
+  "download.downloadForOther": {
+    "source": "1f24f33ab2cb",
+    "text": "下载 {os} 版"
+  },
+  "download.viewOnGithub": {
+    "source": "20672423d716",
+    "text": "在 GitHub 上查看"
+  },
+  "closing.title": {
+    "source": "5c54e7b034ad",
+    "text": "随时<em>为你就绪。</em>"
+  },
+  "closing.yourselfEyebrow": {
+    "source": "18ccb2637f4c",
+    "text": "自己使用"
+  },
+  "closing.yourselfText": {
+    "source": "0889449073eb",
+    "text": "十六个 kit 和一个 AI Agent，集成在一个免费应用中，支持 macOS、Windows 和 Linux。"
+  },
+  "closing.agentEyebrow": {
+    "source": "8b70d4370e13",
+    "text": "在你的 Agent 中"
+  },
+  "closing.agentTitle": {
+    "source": "e1676a285eca",
+    "text": "Claude Code、Codex、Cursor、DeepSeek Harness"
+  },
+  "closing.agentText": {
+    "source": "36194161e8ea",
+    "text": "两条命令，就能让你正在用的 Agent 用上这些 kit：它能打开、编辑和检查 docx、xlsx、pptx、PDF 和 PSD 文件，并留下供你合并的草稿。"
+  },
+  "closing.agentCta": {
+    "source": "d9b036b2566e",
+    "text": "设置你的 Agent"
+  },
+  "closing.productEyebrow": {
+    "source": "7f8ea31cff89",
+    "text": "在你的产品中"
+  },
+  "closing.productTitle": {
+    "source": "8c92ed87ac71",
+    "text": "Kition SDK"
+  },
+  "closing.productText": {
+    "source": "e17845eba6a9",
+    "text": "把编辑器嵌入你的应用，在服务器上用脚本处理同样的文件，或基于 kit 工具构建 Agent。开源、免费、无需密钥。"
+  },
+  "closing.seeFirst": {
+    "source": "64c1720f062a",
+    "text": "先看看这些 kit 能做出什么：<a1>作品展示</a1>"
+  },
+  "pricingFor.label": {
+    "source": "c0e537f4a15b",
+    "text": "价格适用于"
+  },
+  "pricingFor.personal": {
+    "source": "845f9286400f",
+    "text": "个人"
+  },
+  "pricingFor.teams": {
+    "source": "eb3273125d14",
+    "text": "团队 · Kition One"
+  },
+  "pricingFor.developers": {
+    "source": "fc799da2088d",
+    "text": "开发者"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "seo.title": {
+    "source": "305ee76ec7d9",
+    "text": "下载 Kition Desktop"
+  },
+  "seo.description": {
+    "source": "b10b967b72af",
+    "text": "免费下载 Kition Desktop，支持 macOS（Apple 芯片和 Intel）、Windows 和 Linux：16 个专业 kit 和一个 Agent，集成在一个桌面应用中。Kition Desktop {version}。"
+  },
+  "seo.titleBefore": {
+    "source": "3fd20330a788",
+    "text": "Kition Desktop：首个版本于 2026 年 12 月发布"
+  },
+  "seo.descriptionBefore": {
+    "source": "cd8270bdbbd7",
+    "text": "Kition Desktop 免费，支持 macOS、Windows 和 Linux，首个公开版本将于 {month} 发布。它是开源的：现在就可以从源码构建。"
+  },
+  "header.title": {
+    "source": "305ee76ec7d9",
+    "text": "下载 Kition Desktop"
+  },
+  "header.subtitle": {
+    "source": "176f38fc9dc8",
+    "text": "面向 AI 的开放专业套件：16 个专业 kit 和一个 Agent，集成在一个免费桌面应用中，支持 macOS、Windows 和 Linux。"
+  },
+  "before": {
+    "source": "6458b4d1e804",
+    "text": "首个公开版本将于 {month} 发布。Kition Desktop 以 Apache-2.0 许可开源：在此之前，你可以<a1>从源码构建</a1>。"
+  },
+  "languages": {
+    "source": "ae1cdac0adae",
+    "text": "Kition Desktop 的界面提供以下语言：{languages}。"
+  },
+  "notYet": {
+    "source": "84d437c34bd5",
+    "text": "应用界面目前为英文：暂不提供{language}界面。"
+  },
+  "installers.title": {
+    "source": "ffdf38d9ed6a",
+    "text": "全部安装包"
+  },
+  "installers.published": {
+    "source": "14a4c836f234",
+    "text": "Kition Desktop {version}，发布于 <date/>。可在 macOS、Windows 或 Linux 电脑上运行。Kition Desktop 目前处于测试阶段，Linux 支持为实验性。没有移动版。"
+  },
+  "installers.systems.mac": {
+    "source": "ce24679c4e46",
+    "text": "macOS 13.3 或更高版本，Apple 芯片（M1 及更新）"
+  },
+  "installers.systems.macIntel": {
+    "source": "90d2ccbf694a",
+    "text": "macOS 13.3 或更高版本，Intel 处理器"
+  },
+  "installers.systems.windows": {
+    "source": "c253d3080600",
+    "text": "Windows，x64"
+  },
+  "installers.systems.linux": {
+    "source": "d5d9b91b3bef",
+    "text": "Linux，x64"
+  },
+  "installers.whichMac": {
+    "source": "0b2507fcb0a7",
+    "text": "不确定你的 Mac 是哪种？打开苹果菜单 › 关于本机：芯片名为 Apple M1 或更新的是 Apple 芯片；处理器名为 Intel 的是 Intel。该版本的全部文件，包括更新程序的文件和签名，都在 <a1>GitHub</a1> 上；改动内容见<a2>更新日志</a2>。"
+  },
+  "after.title": {
+    "source": "4a30573b8025",
+    "text": "安装之后"
+  },
+  "after.steps.0": {
+    "source": "8872e36fc045",
+    "text": "新建一个工作区，打开你自己的文件夹，或从示例工作区开始。"
+  },
+  "after.steps.1": {
+    "source": "f350e540e443",
+    "text": "使用 Kition Cloud、你自己的服务商密钥，或电脑上已有的 Agent，也可以不用 AI。"
+  },
+  "after.steps.2": {
+    "source": "a38ead6ed8a8",
+    "text": "在 macOS 上按 ⌘K，在 Windows 和 Linux 上按 Ctrl+K，打开命令面板。"
+  },
+  "after.guide": {
+    "source": "da8640314e40",
+    "text": "需要帮助？请看<a1>入门指南</a1>。"
+  },
+  "elsewhere.title": {
+    "source": "b3472f84f3eb",
+    "text": "不用桌面应用？"
+  },
+  "elsewhere.agent": {
+    "source": "3c35b205f78c",
+    "text": "已经在用 Claude Code、Codex、Cursor 或 DeepSeek Harness？两条命令就能让它用上同样的 kit：<a1>在你的 Agent 中使用 Kition</a1>。"
+  },
+  "elsewhere.sdk": {
+    "source": "40969148d2cf",
+    "text": "在做产品？用开源的 <a1>Kition SDK</a1> 嵌入编辑器，或用脚本处理文件。"
+  }
+}

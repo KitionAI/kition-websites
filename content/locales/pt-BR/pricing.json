@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "Preços — App para desktop gratuito, computação por mês"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "O Kition Desktop é gratuito. Para a IA hospedada, você aluga computação por mês, a partir de ${rent} por {rentCredits} créditos. Ou use sua própria chave de modelo."
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "O app para desktop é gratuito. Alugue computação quando precisar."
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "Todos os kits rodam no Kition Desktop, que é gratuito. Para a IA hospedada, você aluga computação por mês."
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "O que você quer fazer?"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "Todos os produtos Kition, para quem são e quanto custam"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "Você quer"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "Use"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "Preço"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "Editar arquivos no seu computador, com ou sem IA"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Grátis"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "Dar os kits ao Claude Code, Codex ou Cursor"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "O comando kition"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "Grátis"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "Rodar o agente nos nossos modelos, sem chave própria"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "Créditos do Kition Cloud"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "A partir de ${rent} por mês"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "Editar em equipe, no seu próprio servidor"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One, em acesso antecipado"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "Grátis para até {free} conexões simultâneas; depois, {connection} por ano para cada uma a mais"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "Colocar os editores no seu próprio produto"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "Grátis, sem chave"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "O app para desktop completo, com todos os kits. Gratuito, sem nenhum recurso reservado a planos pagos."
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Grátis"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "Grátis para sempre"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "Baixar"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "Todos os kits no app para desktop, para macOS, Windows e Linux"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "Edite arquivos localmente no seu dispositivo"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "Use sua própria chave de modelo. O provedor pode cobrar pelo uso."
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "Nenhum recurso reservado a planos pagos: o software é gratuito"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "IA hospedada"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "Nós rodamos os modelos, no Kition Cloud. Você aluga a computação por mês, em créditos."
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "A partir de ${rent}"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "por mês, com {rentCredits} créditos"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "Escolher um aluguel"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "Um número fixo de créditos por mês, pelo menor preço por crédito"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "Sem chave de provedor nem configuração de modelo"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "Cobrança conforme o modelo, o tamanho da solicitação e as imagens geradas"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "Precisa de mais em um mês? Recarregue com um pacote de créditos"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "Sua conta mostra quanto cada solicitação consumiu."
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "Alugue computação por mês"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "Um número fixo de créditos por mês, por um preço fixo. Cancele quando quiser."
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "Período de cobrança"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "Mensal"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "Anual"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "Economize 2 meses"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "Aluguel de computação: {credits} créditos por mês"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "US$ {perMonth}/mês com cobrança anual — economize 2 meses"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "ou US$ {annual}/ano (economize 2 meses)"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "Alugar computação"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "Alugar computação: {credits} créditos por mês"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "Precisa de mais em um mês? Recarregue."
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "Um pacote de créditos é um pagamento único. Os créditos dele nunca expiram, e os créditos mensais são usados primeiro."
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} créditos"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "Comprar um pacote de créditos"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "Use sua própria chave de modelo · Cancele quando quiser · Pagamento seguro pela Stripe"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "Três formas de usar a IA"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "O app funciona sem IA. Quando quiser um agente, escolha uma destas opções. Você pode trocar quando quiser."
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "Formas de usar a IA no Kition Desktop e quanto custa cada uma"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "Opção"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "O que você paga"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "Do que você precisa"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "Computação por mês, e um pacote de créditos quando precisar de mais"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "Uma conta Kition"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "Sua própria chave de provedor"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "As tarifas do seu provedor, e nada à Kition"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "Uma chave da OpenAI, Anthropic, DeepSeek, Kimi ou de um serviço compatível"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "Um agente no seu computador"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "O que você já paga por ele, e nada à Kition"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "Codex, Claude Code, Gemini ou Grok, instalado e com login feito"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "Configuração do provedor de modelos"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "Seus créditos e seu consumo"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "Perguntas frequentes"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "O app para desktop é mesmo gratuito?"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "Sim. O Kition Desktop e todos os kits dele são gratuitos, sem nenhum recurso reservado a planos pagos. Cobramos pela IA hospedada, se você a usar. Com sua própria chave, você paga ao seu provedor, e não a nós."
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "O que é um crédito?"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "É a unidade em que o Kition Cloud cobra. Um aluguel dá a você um número fixo por mês. Quantos uma solicitação consome depende do modelo e do tamanho da solicitação, então um crédito não equivale a um número fixo de conversas ou imagens."
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "O que acontece quando meus créditos acabam?"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "Nada para de funcionar no app para desktop. Recarregue com um pacote de créditos ou espere o próximo mês do seu aluguel. Você também pode passar a IA para a sua própria chave."
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "Preciso alugar computação todo mês?"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "Não. O app funciona sem a IA hospedada, e você pode usar sua própria chave. Também pode comprar só um pacote de créditos: ${pack} por {packCredits} créditos. No aluguel, cada crédito custa menos."
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "Os créditos não usados acumulam?"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "Os créditos mensais não: cada mês recomeça com o número completo, também na cobrança anual. Os créditos de um pacote nunca expiram."
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "Como cancelo?"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "Na página Billing da sua conta, quando quiser. O aluguel vale até o fim do período pago e não é renovado. Os créditos que você comprou continuam seus."
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "Posso pedir reembolso?"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "Escreva para support@kition.ai com o número do recibo e o que deu errado. Uma pessoa lê cada solicitação."
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "Preciso da minha própria chave de IA?"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "Não. Você pode usar créditos do Kition Cloud, sua própria chave ou um agente que já está no seu computador. As solicitações de IA podem incluir conteúdo dos seus arquivos e vão para o serviço que você escolher."
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "Quanto uma equipe paga?"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "O Kition One, o espaço de trabalho que você mesmo hospeda, é gratuito para até {free} conexões simultâneas, com todos os recursos. Cada conexão além disso custa {connection} por ano. As contas são ilimitadas. Está em acesso antecipado: peça em one.kition.ai."
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "Quanto custa o Kition SDK?"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "O Kition SDK é gratuito e não precisa de chave, seja qual for a forma de uso: developer.kition.ai/pricing."
+  }
+}

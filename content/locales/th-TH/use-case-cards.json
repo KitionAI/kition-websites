@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "ทำแอนิเมชันข้อความและรูปทรงด้วยคีย์เฟรม"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "สร้างคอมโพสิชันจากเลเยอร์ ข้อความ มาสก์ และเอฟเฟกต์ ให้เอเจนต์ทำแอนิเมชันด้วยคีย์เฟรม แล้วส่งออกผลลัพธ์เป็นวิดีโอ GIF หรือ Lottie"
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "โมชันกราฟิก · การ์ดไตเติล · แอนิเมชันสั้น"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "แอนิเมชัน"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "ภาพประกอบคอมโพสิชันโมชันกราฟิกเหนือไทม์ไลน์เลเยอร์ที่มีคีย์เฟรม"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "ตัดต่อวิดีโอจากคลิปของคุณ"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "เริ่มโปรเจกต์จากคลิป MP4, MOV หรือ WebM ตัดและแยกคลิปบนไทม์ไลน์ ใส่ไตเติลและทรานซิชัน แล้วส่งออกวิดีโอ"
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "ตัดต่อวิดีโอ · ตัวอย่างหนัง · คลิปโซเชียล"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "ตัดต่อวิดีโอ"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "ภาพประกอบหน้าจอดูวิดีโอเหนือไทม์ไลน์ที่มีคลิปถูกแยกและคลื่นเสียง"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "รีทัช PSD แบบหลายเลเยอร์"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "เปิด PSD หรือ PSB ทำงานกับเลเยอร์ การปรับแต่ง ฟิลเตอร์ และส่วนที่เลือก บันทึกเป็น PSD และส่งออกเป็น PNG, JPEG, TIFF หรือ WebP"
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "รีทัชภาพ · ภาพสินค้า · ภาพคอมโพสิต"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "แต่งภาพ"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "ภาพประกอบผืนผ้าใบที่มีเลเยอร์ภาพซ้อนกันข้างแผงเลเยอร์"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "แก้ไขงานเวกเตอร์บนอาร์ตบอร์ด"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "นำเข้างาน SVG, AI หรือ EPS แล้วแก้ไขรูปทรง พาธ สี และตัวอักษรบนอาร์ตบอร์ด โดยมีเอเจนต์ช่วยเพิ่มอาร์ตบอร์ดให้"
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "ภาพประกอบ · ไอคอน · กราฟิกแบรนด์"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "ภาพประกอบเวกเตอร์"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "ภาพประกอบอาร์ตบอร์ดเวกเตอร์ที่มีพาธโค้ง จุดยึด และแฮนเดิล"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "จัดหน้าด้วยเฟรมและสไตล์"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "เปิดไฟล์ IDML หรือเลย์เอาต์ .klayout แล้วทำงานกับหน้า เฟรม สตอรี สไตล์ย่อหน้า แถบสี และตาราง ร่วมกับเอเจนต์"
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "ใบปลิว · โบรชัวร์ · การจัดหน้า"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "จัดหน้า"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "ภาพประกอบเลย์เอาต์สองหน้าที่มีเฟรมข้อความ เฟรมภาพ และแถบสี"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "สร้างสไลด์จากไฟล์ PPTX"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": "เปิดไฟล์ .pptx หรือ .kslide ให้เอเจนต์เพิ่มสไลด์ด้วยเลย์เอาต์และตัวยึดตำแหน่งของไฟล์นั้นเอง แล้วตรวจดูเป็นภาพตัวอย่าง"
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "งานนำเสนอ · รายงาน · การพิตช์"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "งานนำเสนอ"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "ภาพประกอบรายการสไลด์ข้างสไลด์ปัจจุบันที่มีชื่อเรื่อง ตัวยึดตำแหน่ง และแผนภูมิ"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "สร้างบรีฟคู่แข่งที่ตรวจสอบได้"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "เริ่มจากชุดหลักฐานที่ครบถ้วน ให้เอเจนต์ทำงานกับไฟล์จริง แล้วตรวจบันทึกเครื่องมือและรายงานก่อนที่รายงานจะออกจากพื้นที่ทำงาน"
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "วิจัยตลาด · วิเคราะห์คู่แข่ง · บรีฟฟิง"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "ค้นคว้าและรายงาน"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "รายงาน Markdown ที่เปิดอยู่ใน kit Note"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "ตรวจการแก้ไขเอกสารโดย AI ก่อนยืนยัน"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "ให้เอเจนต์แก้ไขฉบับร่างของไฟล์จริง เปรียบเทียบกับเอกสาร แล้วผสานฉบับร่างหรือทิ้งไป"
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "นโยบาย · ข้อเสนอ · เนื้อหาขนาดยาว"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "ตรวจเอกสาร"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "โน้ต Markdown ที่เปิดอยู่ใน kit Note"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "เปลี่ยนใบเสร็จเป็นระเบียนข้อมูลแบบมีโครงสร้าง"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "แนบภาพใบเสร็จแล้วดึงชื่อผู้ขาย ที่อยู่ หมวดหมู่ JSON แบบมีโครงสร้าง และข้อความ OCR ทั้งหมดออกมาเป็นแถวที่แก้ไขได้"
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "งานการเงิน · ค่าใช้จ่าย · คลังเอกสาร"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "ดึงข้อมูล"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "ตาราง OCR ใบเสร็จของ Kition ที่ดึงชื่อผู้ขาย ที่อยู่ หมวดหมู่ ข้อมูลแบบมีโครงสร้าง และข้อความธรรมดาจากภาพใบเสร็จ"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "สร้างไปป์ไลน์ชิ้นงานสินค้าแบบครบวงจร"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "ขยายบรีฟสินค้าหนึ่งชิ้นเป็นแบบดีไซน์ที่เป็นตัวเลือก ภาพฉาย ภาพจุดเด่น ภาพไลฟ์สไตล์ สไตล์บอร์ด และข้อความเปิดตัว"
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "ออกแบบผลิตภัณฑ์ · อีคอมเมิร์ซ · แคมเปญเปิดตัว"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "งานผลิตสร้างสรรค์"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "ตารางชิ้นงานสินค้าของ Kition ที่เชื่อมคอนเซปต์เข้ากับดีไซน์ ภาพฉาย ภาพจุดเด่น ภาพไลฟ์สไตล์ สไตล์บอร์ด และข้อความเปิดตัว"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "สร้างชิ้นงานแคมเปญเป็นชุด"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "เปลี่ยนข้อความหลักและภาพบุคคลเป็นชิ้นงานหลายแบบในสัดส่วน 16:9 และ 9:16 ที่เชื่อมกัน โดยยังเห็นตัวตน รูปแบบ และสถานะการอนุมัติชัดเจน"
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "ครีเอเตอร์ · ทีมโซเชียล · งานปฏิบัติการสื่อ"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "ผลิตแคมเปญ"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "ตาราง Kition ที่สร้างภาพปกวิดีโอแนวนอนและแนวตั้งหลายแบบที่เชื่อมกัน จากข้อความ ภาพบุคคล ประเภทเนื้อหา และอารมณ์"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "วิเคราะห์ข้อมูลธุรกิจและร่างรายงาน"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "เก็บตัวชี้วัดการดำเนินงานในตารางที่กำหนดชนิดข้อมูล ให้เอเจนต์คำนวณและอธิบายแนวโน้ม แล้วบันทึกการวิเคราะห์เป็นเอกสารผู้บริหารที่แก้ไขได้"
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "ปฏิบัติการ · การเงิน · รายงานผู้บริหาร"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "ธุรกิจอัจฉริยะ"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "kit Table และ Doc ของ Kition"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "แปลงภาพใบเสร็จเป็นตารางตรวจสอบแบบมีโครงสร้าง"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "เก็บภาพต้นทางแต่ละภาพไว้ข้างชื่อร้านค้า ที่อยู่ หมวดหมู่ JSON และข้อความ OCR ที่ดึงออกมา เพื่อให้ค่าที่ไม่ครบยังแก้ไขได้"
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "คลังใบเสร็จ · งานการเงิน · ตรวจ OCR"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "เวิร์กโฟลว์ตาราง"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "ภาพใบเสร็จใน Kition ข้างชื่อร้านค้า หมวดหมู่ ข้อมูลแบบมีโครงสร้าง และข้อความ OCR ที่ดึงออกมา"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "สร้างข้อความและภาพสินค้าจากแถวเดียวในตาราง"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "ใช้คอนเซปต์แบบมีโครงสร้างเป็นต้นทางของแบบดีไซน์ที่เป็นตัวเลือก ภาพสินค้า แนวทางสไตล์ และข้อความเปิดตัวสำหรับแต่ละช่องทาง"
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "คอนเซปต์สินค้า · งานผลิตสร้างสรรค์ · ชิ้นงานเปิดตัว"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "เวิร์กโฟลว์ฟิลด์ AI"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "แถวคอนเซปต์สินค้าใน Kition ที่เชื่อมกับดีไซน์ ภาพไลฟ์สไตล์ สไตล์บอร์ด และข้อความเปิดตัวที่สร้างขึ้น"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "สร้างภาพปก YouTube และ TikTok เป็นชุดที่ตรวจได้"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "เก็บภาพบุคคลต้นทาง ข้อความของวิดีโอ อารมณ์ เลย์เอาต์ ชื่อเรื่อง และภาพแนวนอนกับแนวตั้งหลายแบบไว้ด้วยกัน"
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "ครีเอเตอร์วิดีโอ · โซเชียลมีเดีย · ตรวจงานสร้างสรรค์"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "งานสร้างสรรค์แบบชุด"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "เวิร์กโฟลว์ภาพปกแบบชุดของ Kition ที่มีชิ้นงานแนวนอนและแนวตั้งหลายแบบ"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "สร้าง CRM ลูกค้าอย่างง่ายพร้อมการติดตามใบเสนอราคาแยกต่างหาก"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "ติดตามขั้นความสัมพันธ์ บริการ มูลค่า สถานะ ผู้รับผิดชอบ การติดตามผล และสถานะใบเสนอราคา โดยไม่ต้องรวมทุกอย่างไว้ในตารางเดียว"
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "ที่ปรึกษา · ฟรีแลนซ์ · ทีมบริการขนาดเล็ก"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "งาน CRM"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "kit Table ของ Kition"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "สร้างผังความคิดการค้นคว้าที่แยกข้อเท็จจริงออกจากไอเดีย"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "ใช้กิ่งแยกกันสำหรับข้อค้นพบที่มีแหล่งอ้างอิง ทิศทางที่เป็นไปได้ และคำถามที่ยังไม่มีคำตอบ ก่อนเขียนบรีฟ"
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "วางแผนการค้นคว้า · สำรวจผลิตภัณฑ์ · การเขียน"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "วางแผนบนไวท์บอร์ด"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "ผังความคิดบนบอร์ดของ Kition"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "วาดผังกระบวนการอนุมัติที่เห็นวงรอบการแก้ไขชัดเจน"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "เปลี่ยนนโยบายการตรวจที่คลุมเครือให้เป็นสถานะเริ่มต้น การดำเนินการ การตัดสินใจ การแก้ไข และสิ้นสุด ที่แก้ไขได้ พร้อมเส้นทางใช่และไม่ใช่ที่มีป้ายกำกับ"
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "ปฏิบัติการ · ตรวจงานบรรณาธิการ · ออกแบบกระบวนการ"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "เวิร์กโฟลว์บนไวท์บอร์ด"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "ผังงานบนบอร์ดของ Kition"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "ตัวสร้างตารางด้วย AI: เปลี่ยนข้อความหรือสเปรดชีตเป็นตารางที่กำหนดชนิดข้อมูล"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "อธิบายตารางที่ต้องการ วางรายการ หรือนำเข้าชีต CSV หรือ Excel แล้วให้เอเจนต์สร้างฟิลด์ที่กำหนดชนิดข้อมูล ระเบียน และมุมมองที่คุณแก้ไขต่อได้"
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "ปฏิบัติการ · การค้นคว้า · ทีมขนาดเล็ก"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "ข้อมูลแบบมีโครงสร้าง"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "ตารางที่กำหนดชนิดข้อมูลใน kit Table ของ Kition"
+  }
+}

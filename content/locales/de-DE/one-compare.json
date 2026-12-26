@@ -1,0 +1,46 @@
+{
+  "asOf": {
+    "source": "5061e77e507d",
+    "text": "November 2026"
+  },
+  "connections.note": {
+    "source": "0f7c956b1408",
+    "text": "Kition One wird nach gleichzeitigen Verbindungen berechnet, die anderen pro Person. Für den Vergleich schätzen wir eine gleichzeitige Verbindung pro vier Teammitglieder. {examples}. Die ersten {free} gleichzeitigen Verbindungen sind kostenlos, danach {price} pro Verbindung und Jahr. Diese Beispiele gehen davon aus, dass das Live-Lesen im enthaltenen Kontingent bleibt."
+  },
+  "connections.example": {
+    "source": "2d125af55513",
+    "text": "{people} Personen entsprechen {connections} Verbindungen"
+  },
+  "connections.separator": {
+    "source": "0a07f6594619",
+    "text": ", "
+  },
+  "stacks": {
+    "source": "e56594f1ab0e",
+    "text": "Google Workspace und Lark enthalten außerdem E-Mail, Chat und Videokonferenzen, One nicht; der Preis von One deckt die Software ab, und den Server, auf dem sie läuft, betreiben Sie."
+  },
+  "sources.notion": {
+    "source": "870c1dfe33d3",
+    "text": "Preise von Notion"
+  },
+  "sources.lark": {
+    "source": "807c435dbfef",
+    "text": "Tarife von Lark"
+  },
+  "sources.larkPrivate": {
+    "source": "d5cca25f28da",
+    "text": "Lark zum Self-Hosting"
+  },
+  "sources.confluence": {
+    "source": "fb7164441801",
+    "text": "Preise von Confluence"
+  },
+  "sources.confluenceDc": {
+    "source": "fafd38a7dc36",
+    "text": "Einstellung von Atlassian Data Center"
+  },
+  "sources.google": {
+    "source": "f60035782938",
+    "text": "Preise von Google Workspace"
+  }
+}

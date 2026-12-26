@@ -1,0 +1,15 @@
+---
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../../layouts/AiLayout.astro'
+import Page from '../../../components/pages/use-cases/Detail'
+import { mainPaths } from '../../../lib/paths'
+
+export function getStaticPaths() {
+  return mainPaths()
+    .map((path) => path.match(/^\/use-cases\/([^/]+)\/([^/]+)$/))
+    .filter((m): m is RegExpMatchArray => m !== null)
+    .map((m) => ({ params: { kit: m[1], slug: m[2] } }))
+}
+const params = Astro.params as Record<string, string>
+---
+<RoutePage layout={AiLayout} page={Page} route={{ pathname: Astro.url.pathname.replace(/\/+$/, ''), params }} />

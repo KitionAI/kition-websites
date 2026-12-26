@@ -1,0 +1,16 @@
+name: Request
+description: A missing feature in Kition websites, or a change to an existing one.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you working on, and what is missing?
+      description: What you want to do, and what you do today instead.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How it would work, or how you would use it.

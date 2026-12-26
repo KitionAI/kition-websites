@@ -1,0 +1,194 @@
+{
+  "note.verb": {
+    "source": "76050b686260",
+    "text": "Écrivez."
+  },
+  "note.blurb": {
+    "source": "0ca7f7f9b32a",
+    "text": "Notes et écriture"
+  },
+  "note.summary": {
+    "source": "a43423577e25",
+    "text": "Des notes Markdown qui enregistrent exactement ce que vous avez écrit, en ne modifiant que ce que vous changez, avec des commentaires conservés à côté du fichier, et des exports HTML ou PDF."
+  },
+  "table.verb": {
+    "source": "d7661cfb3041",
+    "text": "Organisez."
+  },
+  "table.blurb": {
+    "source": "9f1ea83e6cd3",
+    "text": "Bases de données et vues"
+  },
+  "table.summary": {
+    "source": "619caa72b06a",
+    "text": "Des documents de table avec des champs typés, des champs IA et plusieurs vues, qui importent les fichiers CSV, TSV et Excel en déduisant les types et exportent en CSV ou en Markdown."
+  },
+  "board.verb": {
+    "source": "62ac44f16b31",
+    "text": "Esquissez."
+  },
+  "board.blurb": {
+    "source": "fb9813d1447b",
+    "text": "Tableau blanc infini"
+  },
+  "board.summary": {
+    "source": "166108656501",
+    "text": "Un tableau blanc infini de formes, de textes, de connecteurs, de traits à main levée, d’images, de cadres et de cartes pointant vers d’autres fichiers de l’espace de travail, exporté en PNG, SVG ou PDF."
+  },
+  "doc.verb": {
+    "source": "00720c0f8fd4",
+    "text": "Rédigez."
+  },
+  "doc.blurb": {
+    "source": "b4e929d8bcfe",
+    "text": "Documents"
+  },
+  "doc.summary": {
+    "source": "5e989308d5b9",
+    "text": "Un traitement de texte qui ouvre et enregistre les fichiers .docx, ouvre les pages .html en lecture et exporte en PDF et en PNG page par page."
+  },
+  "sheet.verb": {
+    "source": "e00d730a9c2d",
+    "text": "Calculez."
+  },
+  "sheet.blurb": {
+    "source": "33952bc5c268",
+    "text": "Édition de tableurs"
+  },
+  "sheet.summary": {
+    "source": "49f50324a344",
+    "text": "Un tableur qui ouvre et enregistre les fichiers .xlsx et .xlsm, ouvre en lecture les classeurs .xls, .xlsb, .ods, .csv et autres, et exporte une feuille en PDF, CSV, page web ou PNG."
+  },
+  "slide.verb": {
+    "source": "6a542f421eef",
+    "text": "Présentez."
+  },
+  "slide.blurb": {
+    "source": "22f8cf8eb45c",
+    "text": "Édition de présentations"
+  },
+  "slide.summary": {
+    "source": "204a2dd62604",
+    "text": "Un éditeur de présentations qui ouvre les fichiers PowerPoint .pptx et .kslide, les enregistre dans le même format et exporte en PDF, PNG, JPEG, vidéo MP4 et en plan texte."
+  },
+  "pdf.verb": {
+    "source": "ff3dab240a6e",
+    "text": "Annotez."
+  },
+  "pdf.blurb": {
+    "source": "58b27690293c",
+    "text": "Lire, annoter, remplir des PDF"
+  },
+  "pdf.summary": {
+    "source": "6caca3b87f52",
+    "text": "Lit, annote et modifie les fichiers PDF, les enregistre en .pdf et exporte un document Word, une page web, du texte ou des pages en images PNG et JPEG."
+  },
+  "html.verb": {
+    "source": "2574d2623411",
+    "text": "Publiez."
+  },
+  "html.blurb": {
+    "source": "8b4df1e9c8a4",
+    "text": "Pages web"
+  },
+  "html.summary": {
+    "source": "310b70c7c57e",
+    "text": "Un éditeur de pages web avec aperçu en direct qui ouvre et enregistre les fichiers .html et .htm, et exporte en vidéo MP4."
+  },
+  "photo.verb": {
+    "source": "90bea3d6dac7",
+    "text": "Retouchez."
+  },
+  "photo.blurb": {
+    "source": "e25693121028",
+    "text": "Édition et retouche photo"
+  },
+  "photo.summary": {
+    "source": "fa2bff7c2015",
+    "text": "L’édition d’images par calques, qui ouvre et enregistre les fichiers PSD, PSB et .kphoto, et exporte des copies aplaties en PNG, JPEG, TIFF et WebP ainsi que des vidéos MP4."
+  },
+  "vector.verb": {
+    "source": "9a61ad40d3f2",
+    "text": "Illustrez."
+  },
+  "vector.blurb": {
+    "source": "40531054ea6a",
+    "text": "Illustration vectorielle"
+  },
+  "vector.summary": {
+    "source": "14282673da3e",
+    "text": "L’illustration vectorielle, qui ouvre et enregistre les fichiers .svg et .kvector, lit AI et EPS, et exporte en SVG, PDF, AI, EPS, DXF, PNG et d’autres formats d’image."
+  },
+  "layout.verb": {
+    "source": "aa734f1414cf",
+    "text": "Mettez en page."
+  },
+  "layout.blurb": {
+    "source": "9679e2e5c56d",
+    "text": "Mises en page et visuels pour les réseaux sociaux"
+  },
+  "layout.summary": {
+    "source": "129383ed28ca",
+    "text": "La mise en page, qui ouvre les fichiers .klayout et IDML, enregistre en .klayout et exporte en PDF, PNG, JPEG, HTML, IDML et EPUB."
+  },
+  "design.verb": {
+    "source": "2cc9edf56073",
+    "text": "Prototypez."
+  },
+  "design.blurb": {
+    "source": "7bea759936a1",
+    "text": "Design d’interface"
+  },
+  "design.summary": {
+    "source": "0c9758c02b2c",
+    "text": "Le design et le prototypage d’interfaces, qui ouvre et enregistre les fichiers .kdesign, lit les fichiers .fig et Sketch, et exporte en SVG, PNG, JPEG, WebP, PDF, .fig et vidéo MP4."
+  },
+  "film.verb": {
+    "source": "d4118273ed38",
+    "text": "Montez."
+  },
+  "film.blurb": {
+    "source": "d0e082eff23f",
+    "text": "Montage vidéo"
+  },
+  "film.summary": {
+    "source": "11874df76cad",
+    "text": "Le montage vidéo dans des projets .kfilm, à partir de clips MP4, MOV ou WebM, avec export en MP4, MOV, MXF et GIF, en audio, en images fixes et en timelines pour d’autres logiciels de montage."
+  },
+  "motion.verb": {
+    "source": "1f4f214b7dd6",
+    "text": "Animez."
+  },
+  "motion.blurb": {
+    "source": "181194a71abf",
+    "text": "Motion design et effets"
+  },
+  "motion.summary": {
+    "source": "16497968e726",
+    "text": "Le motion design et les effets visuels dans des projets .kmotion, exportés en MP4, WebM, GIF ou Lottie, ou en images et en audio."
+  },
+  "cad.verb": {
+    "source": "e29d99f2290b",
+    "text": "Concevez."
+  },
+  "cad.blurb": {
+    "source": "2f55298b1f3a",
+    "text": "Dessin CAO 2D"
+  },
+  "cad.summary": {
+    "source": "98d062cf7d82",
+    "text": "Le dessin 2D, qui ouvre et enregistre les fichiers DXF et exporte en PDF, SVG et PNG."
+  },
+  "scene.verb": {
+    "source": "4df615183b01",
+    "text": "Modélisez."
+  },
+  "scene.blurb": {
+    "source": "b40cd7339c9c",
+    "text": "Modélisation, animation et rendu 3D"
+  },
+  "scene.summary": {
+    "source": "197c957dd6b9",
+    "text": "La modélisation, l’animation et le rendu 3D dans des scènes .kscene, avec export de modèles glTF, FBX, USD, OBJ et STL, de rendus PNG et d’animations MP4."
+  }
+}

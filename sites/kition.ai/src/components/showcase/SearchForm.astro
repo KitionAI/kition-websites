@@ -1,0 +1,16 @@
+---
+/** The search over the listed cards, in the filter bar of the home and kit pages. */
+import { fmt } from '../../lib/showcase/text.mjs'
+
+interface Props {
+  action: string
+  total: number
+}
+const { action, total } = Astro.props
+---
+<form class="search" role="search" action={action} method="get">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <label class="sr" for="q">Search samples</label>
+      <input id="q" name="q" type="search" placeholder={`Search ${fmt(total)} samples`} autocomplete="off" spellcheck="false">
+      <kbd aria-hidden="true">/</kbd>
+    </form>

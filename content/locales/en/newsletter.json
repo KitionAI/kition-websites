@@ -1,0 +1,18 @@
+{
+  "title": "Get notified",
+  "text": "An email when there is a big release. No spam, and you can unsubscribe at any time.",
+  "email": "Email",
+  "interest": "What are you interested in? (optional)",
+  "interestNone": "Interested in… (optional)",
+  "interests": {
+    "desktop": "The desktop app",
+    "team": "Kition One for teams",
+    "developers": "Kits for developers"
+  },
+  "submit": "Notify me",
+  "sending": "Sending…",
+  "done": "You’re on the list. We’ll email you when there is a big release.",
+  "error": "Something went wrong. Try again in a moment.",
+  "tooMany": "Too many requests. Try again in a while.",
+  "failed": "Something went wrong. Try again, or email us directly."
+}

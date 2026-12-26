@@ -1,0 +1,162 @@
+{
+  "ui.setup": {
+    "source": "a044b6731216",
+    "text": "Einrichten"
+  },
+  "ui.other": {
+    "source": "507b1b211009",
+    "text": "Andere Wege"
+  },
+  "ui.pick": {
+    "source": "7cafea620a42",
+    "text": "Wählen Sie Ihren Agenten"
+  },
+  "ui.agents": {
+    "source": "279b44d2ab4b",
+    "text": "Agenten"
+  },
+  "ui.more": {
+    "source": "a044b6731216",
+    "text": "Einrichten"
+  },
+  "ui.inDesktop": {
+    "source": "ea8cd3aa158e",
+    "text": "Möchten Sie bei der Arbeit zusehen?"
+  },
+  "ui.inDesktopText": {
+    "source": "7c3a82dd2b04",
+    "text": "Kition Desktop ist kostenlos und führt Codex, Claude Code, Gemini oder Grok in seinem AI Chat aus, mit dem Tarif, den Sie dort schon haben. Das Dokument ändert sich vor Ihren Augen, und Sie können es auch selbst bearbeiten."
+  },
+  "ui.inDesktopLink": {
+    "source": "b0b7f470a74b",
+    "text": "Kition Desktop holen"
+  },
+  "ui.forDevelopers": {
+    "source": "1b3515a8ff5b",
+    "text": "Sie bauen ein Produkt?"
+  },
+  "ui.forDevelopersText": {
+    "source": "22c4cb6adb56",
+    "text": "Das Einbetten der Editoren, Skripte auf einem Server und die vollständige Befehlsreferenz finden Sie auf der Entwicklerseite."
+  },
+  "ui.kition": {
+    "source": "5461f20d5ab6",
+    "text": "Der Befehl kition"
+  },
+  "title": {
+    "source": "770d5f748160",
+    "text": "Kition für Ihren KI-Agenten: Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "description": {
+    "source": "8c290c1fc136",
+    "text": "Lassen Sie Ihren gewohnten Agenten {kits} Arten professioneller Dateien (docx, xlsx, pptx, PDF, PSD, SVG, DXF und mehr) mit den eigenen Befehlen und Prüfungen jedes Kits öffnen, bearbeiten und prüfen, und Entwürfe hinterlassen, die Sie übernehmen. Kostenlos, ohne Schlüssel."
+  },
+  "eyebrow": {
+    "source": "279b44d2ab4b",
+    "text": "Agenten"
+  },
+  "h1": {
+    "source": "afe140878512",
+    "text": "Geben Sie Ihrem Agenten echte Dateien"
+  },
+  "lede": {
+    "source": "fc3befdfd245",
+    "text": "Installieren Sie kition einmal und fügen Sie es dem Agenten hinzu, den Sie nutzen. Word-, Excel-, PowerPoint-, PDF- und Photoshop-Dateien laufen dann durch die eigene Engine jedes Kits: Der Agent bearbeitet mit echten Befehlen, lässt das Kit seine Arbeit prüfen und kann Ihnen einen Entwurf zur Prüfung hinterlassen."
+  },
+  "sections.0.heading": {
+    "source": "662a7d1be7fb",
+    "text": "Was Ihr Agent kann"
+  },
+  "sections.0.list.0": {
+    "source": "9d96809ac7c7",
+    "text": "{kits} Dateiarten öffnen: Dokumente, Tabellenkalkulationen, Präsentationen, PDF, Bilder, Vektorgrafiken, Layouts, Interface-Designs, Video, Motion Graphics, CAD, 3D-Szenen, Whiteboards, Notizen, Tabellen und Webseiten."
+  },
+  "sections.0.list.1": {
+    "source": "156cea1eaa99",
+    "text": "Mit den echten Befehlen des Kits bearbeiten, statt eine nachgeahmte Datei zu schreiben: Befehls-IDs und Parameter kommen vom Kit."
+  },
+  "sections.0.list.2": {
+    "source": "2376b71f69b9",
+    "text": "Die eigene Arbeit vom Kit prüfen lassen (_check) und das Gemeldete anhand des Fehlercodes beheben, bis nichts mehr gemeldet wird."
+  },
+  "sections.0.list.3": {
+    "source": "15f7ce7cb14b",
+    "text": "In einem Entwurf arbeiten: Die Datei bleibt, wie sie ist, bis Sie den Entwurf vergleichen und übernehmen oder verwerfen."
+  },
+  "sections.0.list.4": {
+    "source": "fec6fb9a7c90",
+    "text": "Ein Kit-Speicher für jeden Agenten: Ein einmal installiertes Kit dient Claude Code, Codex, Cursor und DeepSeek Harness gleichermaßen."
+  },
+  "sections.1.heading": {
+    "source": "b5346eabec7e",
+    "text": "In Kition Desktop"
+  },
+  "sections.1.paras.0": {
+    "source": "05a53a47ea27",
+    "text": "Kition Desktop arbeitet mit den Agenten, die schon auf Ihrem Computer sind. Wählen Sie im AI Chat Codex, Claude Code, Gemini oder Grok statt des Agenten von Kition. Jeder behält seine eigene Anmeldung und sein eigenes Modell und hat die Werkzeuge der Kits, ohne dass Sie kition installieren."
+  },
+  "sections.1.paras.1": {
+    "source": "2e3bc1e02b90",
+    "text": "„Settings › Local agents“ zeigt, welche installiert sind, legt den Standard fest und bestimmt, wie Kitions eigener Agent ein Dokument bearbeitet: „Edit directly“ (direkt) oder „Draft first“ (erst als Entwurf). Die Agenten auf Ihrem Computer bearbeiten Dokumente immer direkt."
+  },
+  "sections.2.heading": {
+    "source": "9c870aa6e5e9",
+    "text": "So funktioniert es"
+  },
+  "sections.2.paras.0": {
+    "source": "1d50f4be1e72",
+    "text": "Ihr Agent startet kition mcp, einen MCP-Server für einen Arbeitsordner. Dieser startet die Headless-Engine jedes Kits und gibt dem Agenten die Werkzeuge des Kits. Pfade außerhalb des Ordners werden abgelehnt, und es muss keine Kition-App laufen."
+  },
+  "sections.2.paras.1": {
+    "source": "19fabbbcc6fb",
+    "text": "Sie möchten zusehen? kition gateway öffnet eine Datei des Arbeitsbereichs im Editor ihres Kits in Ihrem Browser; ein kition mcp für denselben Ordner leitet dorthin weiter, sodass jede Änderung des Agenten sofort im Editor erscheint."
+  },
+  "cards.claude-code.name": {
+    "source": "246ef8c1130d",
+    "text": "Claude Code"
+  },
+  "cards.claude-code.card": {
+    "source": "0c41dc5cf330",
+    "text": "Führen Sie es in Ihrem Projektordner aus; es gibt auch ein Plugin für Claude Code."
+  },
+  "cards.codex.name": {
+    "source": "616efbe96852",
+    "text": "Codex"
+  },
+  "cards.codex.card": {
+    "source": "115424369f33",
+    "text": "Codex trägt den Server für Ihr Benutzerkonto in ~/.codex/config.toml ein."
+  },
+  "cards.cursor.name": {
+    "source": "2c014f8f8986",
+    "text": "Cursor"
+  },
+  "cards.cursor.card": {
+    "source": "d06f3d793aca",
+    "text": "Führen Sie es in Ihrem Projektordner aus: Es trägt den Server in .cursor/mcp.json ein."
+  },
+  "cards.deepseek-harness.name": {
+    "source": "e562a9c52c7a",
+    "text": "DeepSeek Harness"
+  },
+  "cards.deepseek-harness.card": {
+    "source": "826fc742dd6c",
+    "text": "Sein Plugin, @kition/dsh-kits: die Editoren der Kits in seiner Seitenleiste, die Änderungen des Agenten live, eine Prüfkarte nach jedem Durchgang."
+  },
+  "cards.mcp.name": {
+    "source": "cc9699bebf74",
+    "text": "Jeder MCP-Client"
+  },
+  "cards.mcp.card": {
+    "source": "3e4aaa49fcfb",
+    "text": "Ein stdio-Server für einen Arbeitsordner: Registrieren Sie diesen Befehl in Ihrem Client."
+  },
+  "cards.kition.name": {
+    "source": "5461f20d5ab6",
+    "text": "Der Befehl kition"
+  },
+  "cards.kition.card": {
+    "source": "a3736526d273",
+    "text": "Kits holen, so wie Docker Images holt: einmal installieren, jeder Agent nutzt sie."
+  }
+}

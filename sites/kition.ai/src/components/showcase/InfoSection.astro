@@ -1,0 +1,10 @@
+---
+/** A section of a kit's Info page: its heading, an optional label beside it, and its body. */
+interface Props {
+  id: string
+  title: string
+  label?: string
+}
+const { id, title, label } = Astro.props
+---
+<section class="sec" aria-labelledby={id}><div class="sec-head"><h2 class="d" id={id}>{title}</h2>{label ? <span class="label">{label}</span> : null}</div><slot /></section>

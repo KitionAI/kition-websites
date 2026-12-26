@@ -1,0 +1,382 @@
+{
+  "animate-motion-graphics.label": {
+    "source": "feadc7cd730c",
+    "text": "用关键帧为标题和形状制作动画"
+  },
+  "animate-motion-graphics.teaser": {
+    "source": "085965d91cc5",
+    "text": "用图层、文字、蒙版和特效搭建合成，让 Agent 用关键帧为它制作动画，再把结果导出为视频、GIF 或 Lottie。"
+  },
+  "animate-motion-graphics.audience": {
+    "source": "26a905f030a5",
+    "text": "动态图形 · 标题卡 · 短动画"
+  },
+  "animate-motion-graphics.category": {
+    "source": "1dd10f244a62",
+    "text": "动画"
+  },
+  "animate-motion-graphics.imageAlt": {
+    "source": "8e888d25e5e2",
+    "text": "插图：动态图形合成，下方是带关键帧的图层时间线"
+  },
+  "cut-video-from-clips.label": {
+    "source": "86eb6cd69a2e",
+    "text": "用你的片段剪出一段视频"
+  },
+  "cut-video-from-clips.teaser": {
+    "source": "5ec55f062f35",
+    "text": "从一段 MP4、MOV 或 WebM 片段新建项目，在时间线上修剪和拆分，添加标题和转场，再导出视频。"
+  },
+  "cut-video-from-clips.audience": {
+    "source": "88b3dcc8ecce",
+    "text": "视频剪辑 · 预告片 · 社交媒体短片"
+  },
+  "cut-video-from-clips.category": {
+    "source": "d0e082eff23f",
+    "text": "视频剪辑"
+  },
+  "cut-video-from-clips.imageAlt": {
+    "source": "56924582c96b",
+    "text": "插图：视频查看器，下方是带拆分片段和音频波形的时间线"
+  },
+  "retouch-layered-psd.label": {
+    "source": "f2bd3025f417",
+    "text": "修饰一个分层 PSD"
+  },
+  "retouch-layered-psd.teaser": {
+    "source": "71b33eafe82f",
+    "text": "打开 PSD 或 PSB，处理图层、调整、滤镜和选区，保存为 PSD，并导出 PNG、JPEG、TIFF 或 WebP。"
+  },
+  "retouch-layered-psd.audience": {
+    "source": "b3cafb4f2007",
+    "text": "照片修饰 · 产品图 · 合成图"
+  },
+  "retouch-layered-psd.category": {
+    "source": "a65ed4773179",
+    "text": "照片编辑"
+  },
+  "retouch-layered-psd.imageAlt": {
+    "source": "72b926113c26",
+    "text": "插图：叠放图像图层的画布，旁边是图层面板"
+  },
+  "edit-vector-artwork.label": {
+    "source": "6f421b358ab1",
+    "text": "在画板上编辑矢量作品"
+  },
+  "edit-vector-artwork.teaser": {
+    "source": "91cf7c6e9609",
+    "text": "导入 SVG、AI 或 EPS 作品，在画板上编辑形状、路径、颜色和文字，由 Agent 帮你添加画板。"
+  },
+  "edit-vector-artwork.audience": {
+    "source": "37e1b7bdfbbf",
+    "text": "插画 · 图标 · 品牌图形"
+  },
+  "edit-vector-artwork.category": {
+    "source": "40531054ea6a",
+    "text": "矢量插画"
+  },
+  "edit-vector-artwork.imageAlt": {
+    "source": "97fd2c5fdffb",
+    "text": "插图：矢量画板上的一条曲线路径，及其锚点和控制柄"
+  },
+  "lay-out-pages.label": {
+    "source": "251bb80a0f4f",
+    "text": "用框架和样式排版页面"
+  },
+  "lay-out-pages.teaser": {
+    "source": "016780b7be0d",
+    "text": "打开 IDML 文件或 .klayout 版式，与 Agent 一起处理页面、框架、文章、段落样式、色板和表格。"
+  },
+  "lay-out-pages.audience": {
+    "source": "e9096a4ec25c",
+    "text": "传单 · 宣传册 · 页面版式"
+  },
+  "lay-out-pages.category": {
+    "source": "fc7cdce7cf40",
+    "text": "页面排版"
+  },
+  "lay-out-pages.imageAlt": {
+    "source": "b556498c7b90",
+    "text": "插图：一个双页版式，带文本框、图片框和色板"
+  },
+  "build-slides-from-pptx.label": {
+    "source": "95edafde78ac",
+    "text": "基于 PPTX 文件制作幻灯片"
+  },
+  "build-slides-from-pptx.teaser": {
+    "source": "327c53983764",
+    "text": "打开 .pptx 或 .kslide 文件，让 Agent 用文件自带的版式和占位符添加幻灯片，再以预览图检查它们。"
+  },
+  "build-slides-from-pptx.audience": {
+    "source": "7e093a124208",
+    "text": "演示文稿 · 报告 · 路演"
+  },
+  "build-slides-from-pptx.category": {
+    "source": "cf31f39501ec",
+    "text": "演示文稿"
+  },
+  "build-slides-from-pptx.imageAlt": {
+    "source": "695efa504f71",
+    "text": "插图：幻灯片列表旁是当前幻灯片，带标题、占位符和图表"
+  },
+  "research-to-report.label": {
+    "source": "a62e57f9eb50",
+    "text": "制作一份可审阅的竞品简报"
+  },
+  "research-to-report.teaser": {
+    "source": "c40619c6495d",
+    "text": "从一套完整的证据材料出发，让 Agent 处理真实文件，并在报告离开工作区之前检查工具日志和报告本身。"
+  },
+  "research-to-report.audience": {
+    "source": "f7efa862027d",
+    "text": "市场研究 · 竞品分析 · 简报"
+  },
+  "research-to-report.category": {
+    "source": "4578b1e482e0",
+    "text": "研究与报告"
+  },
+  "research-to-report.imageAlt": {
+    "source": "45be98b94ce6",
+    "text": "在 Note kit 中打开的一份 Markdown 报告"
+  },
+  "document-review.label": {
+    "source": "ac46a2ba7374",
+    "text": "在 AI 的文档修改生效之前先审阅"
+  },
+  "document-review.teaser": {
+    "source": "ae42d7712cb4",
+    "text": "让 Agent 编辑真实文件的一份草稿，与原文档对比，然后合并或丢弃草稿。"
+  },
+  "document-review.audience": {
+    "source": "6e39b7bf8420",
+    "text": "政策 · 提案 · 长篇内容"
+  },
+  "document-review.category": {
+    "source": "da28ff269ecf",
+    "text": "文档审阅"
+  },
+  "document-review.imageAlt": {
+    "source": "a9f87f2fe085",
+    "text": "在 Note kit 中打开的一条 Markdown 笔记"
+  },
+  "receipt-extraction.label": {
+    "source": "f39b4a6cc584",
+    "text": "把收据变成结构化记录"
+  },
+  "receipt-extraction.teaser": {
+    "source": "6fab4df09683",
+    "text": "附上收据图片，把商家、地址、类别、结构化 JSON 和完整的 OCR 文本提取到可编辑的行中。"
+  },
+  "receipt-extraction.audience": {
+    "source": "fb29d2d1b65b",
+    "text": "财务运营 · 报销 · 文档归档"
+  },
+  "receipt-extraction.category": {
+    "source": "745c7eda61f6",
+    "text": "数据提取"
+  },
+  "receipt-extraction.imageAlt": {
+    "source": "2a2747e2f7e6",
+    "text": "Kition 收据 OCR 表格，从收据图片中提取商家、地址、类别、结构化数据和纯文本"
+  },
+  "product-asset-pipeline.label": {
+    "source": "48994fb93c87",
+    "text": "搭建完整的产品素材流水线"
+  },
+  "product-asset-pipeline.teaser": {
+    "source": "64830f2aeef0",
+    "text": "把一份产品简报扩展为设计候选、正交视图、卖点图、场景图、风格板和发布文案。"
+  },
+  "product-asset-pipeline.audience": {
+    "source": "b502bf0d5913",
+    "text": "产品设计 · 电商 · 发布活动"
+  },
+  "product-asset-pipeline.category": {
+    "source": "b5776fe7cf0e",
+    "text": "创意制作"
+  },
+  "product-asset-pipeline.imageAlt": {
+    "source": "71061bf8b07c",
+    "text": "Kition 产品素材表格，把概念与设计、正交视图、卖点图、场景图、风格板和发布文案关联起来"
+  },
+  "campaign-assets.label": {
+    "source": "95de9c4a8e60",
+    "text": "批量生成营销活动素材"
+  },
+  "campaign-assets.teaser": {
+    "source": "626c7715548a",
+    "text": "把一条核心信息和一张人像变成相互关联的 16:9 和 9:16 创意版本，同时让人物形象、格式和审批状态一目了然。"
+  },
+  "campaign-assets.audience": {
+    "source": "a6a60494446d",
+    "text": "创作者 · 社交媒体团队 · 媒体运营"
+  },
+  "campaign-assets.category": {
+    "source": "08e96837cc3a",
+    "text": "营销活动制作"
+  },
+  "campaign-assets.imageAlt": {
+    "source": "a7cea3dde8a2",
+    "text": "Kition 表格根据信息、人像、内容类型和情绪，生成相互关联的横版和竖版视频缩略图版本"
+  },
+  "business-reporting.label": {
+    "source": "621d9c278521",
+    "text": "分析业务数据并起草报告"
+  },
+  "business-reporting.teaser": {
+    "source": "c1b11a181247",
+    "text": "把经营指标保存在带类型的表格中，让 Agent 计算并解释趋势，再把分析保存为可编辑的管理文档。"
+  },
+  "business-reporting.audience": {
+    "source": "aa29407db74b",
+    "text": "运营 · 财务 · 管理层报告"
+  },
+  "business-reporting.category": {
+    "source": "fdf7cfff8c90",
+    "text": "商业智能"
+  },
+  "business-reporting.imageAlt": {
+    "source": "f877c42950f5",
+    "text": "Kition 的 table 和 doc kit"
+  },
+  "receipt-images-to-structured-table.label": {
+    "source": "76a3d8739d39",
+    "text": "把收据图片转换为结构化的审阅表"
+  },
+  "receipt-images-to-structured-table.teaser": {
+    "source": "ae84deb905b8",
+    "text": "把每张来源图片与提取出的商户、地址、类别、JSON 和 OCR 文本放在一起，让不完整的值仍可修正。"
+  },
+  "receipt-images-to-structured-table.audience": {
+    "source": "3af71889a732",
+    "text": "收据归档 · 财务运营 · OCR 审阅"
+  },
+  "receipt-images-to-structured-table.category": {
+    "source": "fa8841463d33",
+    "text": "表格工作流程"
+  },
+  "receipt-images-to-structured-table.imageAlt": {
+    "source": "3d5f585093db",
+    "text": "Kition 中的收据图片，旁边是提取出的商户、类别、结构化数据和 OCR 文本"
+  },
+  "generate-product-copy-and-images-from-table.label": {
+    "source": "968769907796",
+    "text": "从一行表格生成产品文案和图片"
+  },
+  "generate-product-copy-and-images-from-table.teaser": {
+    "source": "470ab159eb7a",
+    "text": "以一个结构化的概念为来源，生成设计候选、产品图、风格方向以及针对各渠道的发布文案。"
+  },
+  "generate-product-copy-and-images-from-table.audience": {
+    "source": "1af3f15d57d1",
+    "text": "产品概念 · 创意制作 · 发布素材"
+  },
+  "generate-product-copy-and-images-from-table.category": {
+    "source": "49d26a722cd0",
+    "text": "AI 字段工作流程"
+  },
+  "generate-product-copy-and-images-from-table.imageAlt": {
+    "source": "ff5b39ad65f1",
+    "text": "Kition 中的一行产品概念，连接到生成的设计图、场景图、风格板和发布文案"
+  },
+  "generate-youtube-thumbnails-in-batch.label": {
+    "source": "8cb7aef997b0",
+    "text": "批量生成可审阅的 YouTube 和 TikTok 缩略图"
+  },
+  "generate-youtube-thumbnails-in-batch.teaser": {
+    "source": "8bfb5150d634",
+    "text": "把来源人像、视频信息、情绪、版式、标题，以及横版和竖版图片版本放在一起。"
+  },
+  "generate-youtube-thumbnails-in-batch.audience": {
+    "source": "e44e24ceb1ea",
+    "text": "视频创作者 · 社交媒体 · 创意审阅"
+  },
+  "generate-youtube-thumbnails-in-batch.category": {
+    "source": "60d7d5268f23",
+    "text": "批量创意"
+  },
+  "generate-youtube-thumbnails-in-batch.imageAlt": {
+    "source": "64f97b2b526f",
+    "text": "Kition 批量缩略图工作流程，带横版和竖版创意版本"
+  },
+  "build-simple-client-crm.label": {
+    "source": "df348470115f",
+    "text": "搭建一个简单的客户 CRM，单独跟踪报价"
+  },
+  "build-simple-client-crm.teaser": {
+    "source": "dbed1d5d91fa",
+    "text": "跟踪关系阶段、服务、金额、健康度、负责人、跟进和报价状态，而不必把一切塞进一张表格。"
+  },
+  "build-simple-client-crm.audience": {
+    "source": "b4aa5b7ce374",
+    "text": "顾问 · 自由职业者 · 小型服务团队"
+  },
+  "build-simple-client-crm.category": {
+    "source": "41c01e687942",
+    "text": "CRM 运营"
+  },
+  "build-simple-client-crm.imageAlt": {
+    "source": "cc122ceef403",
+    "text": "Kition 的 table kit"
+  },
+  "create-mind-map-for-research.label": {
+    "source": "d2e0e48bd3cf",
+    "text": "创建区分事实与想法的研究思维导图"
+  },
+  "create-mind-map-for-research.teaser": {
+    "source": "f9973e1ecdbe",
+    "text": "在撰写简报之前，用不同的分支分别放置有来源支撑的发现、可能的方向和尚未解决的问题。"
+  },
+  "create-mind-map-for-research.audience": {
+    "source": "448fbc85e3f9",
+    "text": "研究规划 · 产品探索 · 写作"
+  },
+  "create-mind-map-for-research.category": {
+    "source": "9143a5228750",
+    "text": "白板规划"
+  },
+  "create-mind-map-for-research.imageAlt": {
+    "source": "c5a7c2ef4040",
+    "text": "Kition 白板上的一张思维导图"
+  },
+  "map-approval-process-with-flowchart.label": {
+    "source": "5a32988135a0",
+    "text": "画出带有清晰修订回路的审批流程"
+  },
+  "map-approval-process-with-flowchart.teaser": {
+    "source": "79647e3e5c4b",
+    "text": "把含糊的审阅规定变成可编辑的开始、操作、判断、修订和结束状态，并标明“是”和“否”两条路径。"
+  },
+  "map-approval-process-with-flowchart.audience": {
+    "source": "094ed734e07a",
+    "text": "运营 · 编辑审阅 · 流程设计"
+  },
+  "map-approval-process-with-flowchart.category": {
+    "source": "ef084535276c",
+    "text": "白板工作流程"
+  },
+  "map-approval-process-with-flowchart.imageAlt": {
+    "source": "8db3052fdf71",
+    "text": "Kition 白板上的一张流程图"
+  },
+  "ai-table-generator.label": {
+    "source": "a8c21ea6eeac",
+    "text": "AI 表格生成器：把文字或电子表格变成带类型的表格"
+  },
+  "ai-table-generator.teaser": {
+    "source": "2c9dacb07343",
+    "text": "描述你需要的表格、粘贴一份列表，或导入 CSV 或 Excel 工作表，让 Agent 构建带类型的字段、记录和视图，你可以继续编辑。"
+  },
+  "ai-table-generator.audience": {
+    "source": "dfbc24fe685e",
+    "text": "运营 · 研究 · 小团队"
+  },
+  "ai-table-generator.category": {
+    "source": "6a2dc3111b5f",
+    "text": "结构化数据"
+  },
+  "ai-table-generator.imageAlt": {
+    "source": "e69bdd34152b",
+    "text": "Kition Table kit 中一张带类型的表格"
+  }
+}

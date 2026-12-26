@@ -1,0 +1,294 @@
+{
+  "meta.siteName": {
+    "source": "884085c6c214",
+    "text": "Kition"
+  },
+  "meta.description": {
+    "source": "51ce78b8df6a",
+    "text": "Kition은 AI를 위한 오픈 프로 스위트입니다. 16개의 전문가용 kit과 에이전트를 macOS, Windows, Linux용 무료 데스크톱 앱 하나에 담았습니다."
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "요금"
+  },
+  "nav.download": {
+    "source": "1f5dc651678a",
+    "text": "무료 다운로드"
+  },
+  "nav.login": {
+    "source": "bfd402b2f6f3",
+    "text": "로그인"
+  },
+  "nav.console": {
+    "source": "29a40861bafe",
+    "text": "콘솔"
+  },
+  "common.learnMore": {
+    "source": "1445799c033a",
+    "text": "자세히 알아보기"
+  },
+  "common.readMore": {
+    "source": "83b794145c0c",
+    "text": "더 읽기"
+  },
+  "common.backToFeatures": {
+    "source": "a402a7770e6e",
+    "text": "전체 기능으로 돌아가기"
+  },
+  "common.perMonth": {
+    "source": "eec5d08bc9b2",
+    "text": "/월"
+  },
+  "common.perYear": {
+    "source": "a2d5f1bcdaab",
+    "text": "/년"
+  },
+  "common.yes": {
+    "source": "85a39ab345d6",
+    "text": "예"
+  },
+  "common.no": {
+    "source": "1ea442a134b2",
+    "text": "아니요"
+  },
+  "common.partial": {
+    "source": "a4d50fb85403",
+    "text": "일부"
+  },
+  "hero.ctaPrimary": {
+    "source": "8bcac586edb6",
+    "text": "Kition 다운로드"
+  },
+  "footer.tagline": {
+    "source": "e65afc8d5040",
+    "text": "AI를 위한 오픈 프로 스위트."
+  },
+  "footer.kits": {
+    "source": "1cd93608deb9",
+    "text": "kit"
+  },
+  "footer.product": {
+    "source": "fb9ef894175c",
+    "text": "제품"
+  },
+  "footer.resources": {
+    "source": "e89b30aa1dc3",
+    "text": "리소스"
+  },
+  "footer.company": {
+    "source": "de4743c87973",
+    "text": "회사"
+  },
+  "footer.legal": {
+    "source": "4787eaf7c938",
+    "text": "법적 고지"
+  },
+  "footer.rights": {
+    "source": "a87a59e2b90c",
+    "text": "© 2026 Kition. 모든 권리 보유."
+  },
+  "footer.cookieSettings": {
+    "source": "df9b9219f0e5",
+    "text": "쿠키 설정"
+  },
+  "footer.links.khp": {
+    "source": "042b9cf7e029",
+    "text": "KHP"
+  },
+  "footer.links.features": {
+    "source": "5697d03daef4",
+    "text": "기능"
+  },
+  "footer.links.pricing": {
+    "source": "dfe95783edfe",
+    "text": "요금"
+  },
+  "footer.links.download": {
+    "source": "d6eafe823591",
+    "text": "다운로드"
+  },
+  "footer.links.changelog": {
+    "source": "ead07c84baac",
+    "text": "변경 내역"
+  },
+  "footer.links.docs": {
+    "source": "7af023c43013",
+    "text": "문서"
+  },
+  "footer.links.templates": {
+    "source": "66d0f523a379",
+    "text": "스킬"
+  },
+  "footer.links.compare": {
+    "source": "e888155d8c7d",
+    "text": "비교"
+  },
+  "footer.links.useCases": {
+    "source": "ff27a991e855",
+    "text": "활용 사례"
+  },
+  "footer.links.about": {
+    "source": "4efca0d10c5f",
+    "text": "소개"
+  },
+  "footer.links.contact": {
+    "source": "2b5c3d26721a",
+    "text": "문의"
+  },
+  "footer.links.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "보안"
+  },
+  "footer.links.privacy": {
+    "source": "54a57c3147c4",
+    "text": "개인정보"
+  },
+  "footer.links.terms": {
+    "source": "ede548996483",
+    "text": "약관"
+  },
+  "notFound.code": {
+    "source": "6b3c238ebcf1",
+    "text": "404"
+  },
+  "notFound.title": {
+    "source": "a469ab4ca4e5",
+    "text": "페이지를 찾을 수 없습니다"
+  },
+  "notFound.desc": {
+    "source": "168574d5fdc5",
+    "text": "링크가 옮겨졌거나 삭제되었을 수 있습니다."
+  },
+  "notFound.cta": {
+    "source": "76c5505ff2e2",
+    "text": "홈으로 돌아가기"
+  },
+  "pageLabels.features": {
+    "source": "5697d03daef4",
+    "text": "기능"
+  },
+  "pageLabels.pricing": {
+    "source": "dfe95783edfe",
+    "text": "요금"
+  },
+  "pageLabels.download": {
+    "source": "d6eafe823591",
+    "text": "다운로드"
+  },
+  "pageLabels.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "왜 Kition인가"
+  },
+  "pageLabels.about": {
+    "source": "5c2a889b814a",
+    "text": "Kition 소개"
+  },
+  "pageLabels.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "보안"
+  },
+  "pageLabels.privacy": {
+    "source": "ba445cff3898",
+    "text": "개인정보 처리방침"
+  },
+  "pageLabels.terms": {
+    "source": "e69e06144877",
+    "text": "서비스 약관"
+  },
+  "pageLabels.contact": {
+    "source": "47aaf31b83d6",
+    "text": "문의하기"
+  },
+  "pageLabels.changelog": {
+    "source": "ead07c84baac",
+    "text": "변경 내역"
+  },
+  "pageLabels.blog": {
+    "source": "8c6bc099534a",
+    "text": "블로그"
+  },
+  "pageLabels.docs": {
+    "source": "7af023c43013",
+    "text": "문서"
+  },
+  "pageLabels.templates": {
+    "source": "66d0f523a379",
+    "text": "스킬"
+  },
+  "pageLabels.examples": {
+    "source": "e68ee04dff59",
+    "text": "예시"
+  },
+  "pageLabels.useCases": {
+    "source": "ff27a991e855",
+    "text": "활용 사례"
+  },
+  "pageLabels.compare": {
+    "source": "e888155d8c7d",
+    "text": "비교"
+  },
+  "pageLabels.login": {
+    "source": "bfd402b2f6f3",
+    "text": "로그인"
+  },
+  "oneShots.home": {
+    "source": "a2cb9853e3bd",
+    "text": "Kition One 홈: 검색창, 노트·문서·시트·슬라이드·테이블·보드를 만드는 New 버튼, 최근 연 파일, 멘션 4개가 담긴 Waiting for you 목록, 그 아래의 Team handbook 위키."
+  },
+  "oneShots.docs-list": {
+    "source": "99e437760282",
+    "text": "Kition One 문서: 한 팀의 Product 스페이스와 그 안의 Design, Research, Roadmap 폴더, 파일 종류별 필터, 그리고 Word 문서, 테이블, 보드, 슬라이드 덱, 노트, HTML 페이지, PDF, 스프레드시트 등 여러 종류의 파일이 나란히 있는 화면."
+  },
+  "oneShots.doc-following": {
+    "source": "f31d549423a7",
+    "text": "팔로어에게 Kition One 문서 편집기로 열린 Q3 launch plan.docx: 상단 바에 Following Priya Raman과 Edit, Comments, Share 버튼이 보이고, 페이지는 보기 전용이며 요약, 목표, 일정, 위험 요소와 댓글이 달린 문구가 표시됩니다."
+  },
+  "oneShots.sheet": {
+    "source": "461a090600e5",
+    "text": "Kition One 시트 편집기의 자체 탭으로 열린 Launch budget.xlsx: Home, Insert, Formulas, Data가 있는 리본, 수식 입력줄, 7월부터 9월까지 담당자별 마케팅 비용과 합계를 담은 표."
+  },
+  "oneShots.slide": {
+    "source": "6023d9a39a96",
+    "text": "Kition One 슬라이드 편집기로 열린 Customer kickoff.kslide: Home, Insert, Design, Transitions, Animations가 있는 리본, 사이드바의 슬라이드 4장, 캔버스의 제목 슬라이드 Customer kickoff, 그 아래의 노트 창."
+  },
+  "oneShots.board": {
+    "source": "7b7e9e70ccb0",
+    "text": "Kition One 보드 편집기로 열린 Sprint planning.kboard: 그리기 도구 모음, 색깔 카드가 놓인 To do, In progress, Done 열, 스타일 패널과 미니맵."
+  },
+  "oneShots.wiki-page": {
+    "source": "f4849805453f",
+    "text": "Kition One 지식 베이스 Team handbook: Welcome.md를 시작 페이지로 하는 목차 트리, Onboarding과 Policies 섹션, 노트 편집기로 열린 Welcome 페이지와 그 안의 담당자 문의 표."
+  },
+  "oneShots.inbox": {
+    "source": "388dfcbd5866",
+    "text": "Kition One 받은편지함: 파일별로 묶인 댓글 속 멘션 4개. 각각 누가 언제 무엇을 쓰며 나를 멘션했는지 보여 주고, Unread only, Mark all as read, Also e-mail me 스위치가 있습니다."
+  },
+  "oneShots.ai-draft": {
+    "source": "4258e21e872c",
+    "text": "Kition One에서 Release notes 2.4.md에 대해 작동하는 AI 어시스턴트: 배너가 문서를 초안에서 변경했다고 알리며 Merge와 Discard 버튼을 보여 줍니다. 사이드 패널에는 요청 입력창, 어시스턴트의 답변, 직접 쓰는 에이전트를 연결하는 방법, 실행 로그가 있습니다."
+  },
+  "oneShots.sharing": {
+    "source": "27d1f5a3dfa6",
+    "text": "Kition One의 이 파일에 대한 액세스: Board update draft.docx에 직접 권한을 받은 사람들과 그 역할(can view, can edit, can manage), 파일을 제한하는 스위치, 상위에서 상속된 액세스."
+  },
+  "oneShots.table": {
+    "source": "5f0bff363b75",
+    "text": "Kition One 테이블 편집기로 열린 Feature requests.ktable: By status 보기 옆의 All 그리드 보기, 색상 상태·담당자·우선순위·릴리스 태그, 마감일, 요청 수, 메모가 달린 기능 요청 12건, 맨 아래의 요청 수 합계."
+  },
+  "oneShots.admin-members": {
+    "source": "0fa18f180238",
+    "text": "Kition One의 Admin › Members: 이름, 이메일, 임시 비밀번호, 역할을 입력하는 Create account 양식과 6명의 멤버 목록. 각 멤버의 역할, 활성 상태, 가입 시점, 그리고 계정 비활성화, 비밀번호 재설정, 싱글 사인온 설정, 관리자 권한 부여 작업이 보입니다."
+  },
+  "oneShots.admin-audit": {
+    "source": "f86ef46dfdaf",
+    "text": "Kition One의 Admin › Audit log: JSONL 감사 로그 내보내기, 작업·수행자·대상·시간별 필터, Maya Lindqvist가 Release notes 2.4.md에서 실행한 AI 호출과 AI 도구 실행 등 최신 기록. 각 기록에 시간, 작업, 수행자, 대상 ID가 있습니다."
+  },
+  "oneShots.admin-backups": {
+    "source": "a0ebc68a6572",
+    "text": "Kition One Admin의 예약 백업: 매일 02:00 UTC 백업, 백업 14개 보관, 다음 백업 날짜, Save schedule과 Back up now 버튼, 그 아래에 시작되는 백업 기록."
+  },
+  "oneShots.admin-licence": {
+    "source": "7917cf78cba8",
+    "text": "Kition One의 Admin › Licence: 한도 대비 사용 중인 동시 연결 수, 라이선스 없이 최대 10개 연결까지 무료, 더 많은 연결을 위한 라이선스 추가 양식."
+  }
+}

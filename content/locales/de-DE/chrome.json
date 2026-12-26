@@ -1,0 +1,326 @@
+{
+  "nav.product": {
+    "source": "fb9ef894175c",
+    "text": "Produkt"
+  },
+  "nav.desktopText": {
+    "source": "9b29f4cfc1e6",
+    "text": "Die kostenlose App, mit oder ohne KI"
+  },
+  "nav.inAgent": {
+    "source": "8b70d4370e13",
+    "text": "In Ihrem Agenten"
+  },
+  "nav.inAgentText": {
+    "source": "60563e9addf8",
+    "text": "Für Claude Code, Codex, Cursor und weitere. Kostenlos"
+  },
+  "nav.oneText": {
+    "source": "18b85bab8e59",
+    "text": "Ein Team-Arbeitsbereich auf Ihrem eigenen Server. Kostenlos für bis zu {free} gleichzeitige Verbindungen"
+  },
+  "nav.sdkText": {
+    "source": "a98e9872a77e",
+    "text": "Für Entwickler: die Editoren in Ihrem eigenen Produkt. Kostenlos, ohne Schlüssel"
+  },
+  "nav.showcase": {
+    "source": "9a15dc9c62db",
+    "text": "Showcase"
+  },
+  "nav.showcaseText": {
+    "source": "81093f918156",
+    "text": "Echte Dateien aus jedem der {kits} Kits"
+  },
+  "nav.useCases": {
+    "source": "ff27a991e855",
+    "text": "Anwendungsfälle"
+  },
+  "nav.useCasesText": {
+    "source": "ea65851936d0",
+    "text": "Wie eine Aufgabe erledigt wird, von Anfang bis Ende, nach Kit"
+  },
+  "nav.skills": {
+    "source": "66d0f523a379",
+    "text": "Skills"
+  },
+  "nav.skillsText": {
+    "source": "17a284e1a970",
+    "text": "Vorlagen, die Ihre KI mit den Kits ausführt"
+  },
+  "nav.compare": {
+    "source": "e888155d8c7d",
+    "text": "Vergleich"
+  },
+  "nav.compareText": {
+    "source": "79f815b417e2",
+    "text": "Kition neben Notion, Obsidian und mehr"
+  },
+  "nav.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Preise"
+  },
+  "nav.universe": {
+    "source": "7572e44117a8",
+    "text": "Universe"
+  },
+  "nav.docs": {
+    "source": "7af023c43013",
+    "text": "Doku"
+  },
+  "nav.guides": {
+    "source": "ebae211ee75f",
+    "text": "Anleitungen"
+  },
+  "nav.guidesText": {
+    "source": "6f429c338153",
+    "text": "So nutzen Sie Kition Desktop und seine Kits"
+  },
+  "nav.devDocs": {
+    "source": "68cfb8137789",
+    "text": "Entwicklerdokumentation"
+  },
+  "nav.devDocsText": {
+    "source": "fccf6cb1f066",
+    "text": "Das Kition SDK, KHP und jeder Befehl"
+  },
+  "nav.changelog": {
+    "source": "ead07c84baac",
+    "text": "Änderungsprotokoll"
+  },
+  "nav.changelogText": {
+    "source": "7199156681a2",
+    "text": "Was sich in jeder Version geändert hat"
+  },
+  "nav.primary": {
+    "source": "efe10c80ec8a",
+    "text": "Hauptnavigation"
+  },
+  "nav.mobile": {
+    "source": "cbaad3cf4a65",
+    "text": "Mobil"
+  },
+  "nav.openMenu": {
+    "source": "b40b3713b43d",
+    "text": "Menü öffnen"
+  },
+  "nav.closeMenu": {
+    "source": "6ccd5c785604",
+    "text": "Menü schließen"
+  },
+  "nav.backToMain": {
+    "source": "373b4f468602",
+    "text": "Kition, zurück zu kition.ai"
+  },
+  "nav.githubStars": {
+    "source": "d77bc625547a",
+    "text": "Kition auf GitHub, {stars} Sterne"
+  },
+  "one.product": {
+    "source": "fb9ef894175c",
+    "text": "Produkt"
+  },
+  "one.security": {
+    "source": "8f6fb4eb7f42",
+    "text": "Sicherheit"
+  },
+  "one.selfHosting": {
+    "source": "b817cbd4d6df",
+    "text": "Self-Hosting"
+  },
+  "one.pricing": {
+    "source": "dfe95783edfe",
+    "text": "Preise"
+  },
+  "one.deployFree": {
+    "source": "a008afc0c47e",
+    "text": "Kostenlos bereitstellen"
+  },
+  "one.earlyAccess": {
+    "source": "321217e9e556",
+    "text": "Early Access"
+  },
+  "doors.desktop": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "doors.one": {
+    "source": "5f2030b9037c",
+    "text": "Kition One für Teams"
+  },
+  "doors.developers": {
+    "source": "319ff94cda39",
+    "text": "Kition für Entwickler"
+  },
+  "footer.whyKition": {
+    "source": "9e00a2379d28",
+    "text": "Warum Kition"
+  },
+  "footer.blueprint": {
+    "source": "696f52e5d179",
+    "text": "Blueprint"
+  },
+  "language.label": {
+    "source": "a4fe65264ef7",
+    "text": "Sprache"
+  },
+  "language.current": {
+    "source": "c09c83fed7aa",
+    "text": "Sprache: {language}"
+  },
+  "language.offer": {
+    "source": "d069fa1270a3",
+    "text": "Diese Seite gibt es auch auf Deutsch."
+  },
+  "language.offerLink": {
+    "source": "340d82826f0d",
+    "text": "Auf Deutsch ansehen"
+  },
+  "language.dismiss": {
+    "source": "7d9eb7acb13e",
+    "text": "Schließen"
+  },
+  "cookies.title": {
+    "source": "a57cb2590dbc",
+    "text": "Cookies und Analyse"
+  },
+  "cookies.text": {
+    "source": "98f335baf5d8",
+    "text": "Wir möchten Google Analytics und ein Besucher-Cookie von Kition verwenden, um zu verstehen, wie die Website genutzt wird. Beides wird nur geladen, wenn Sie zustimmen. Wenn Sie ablehnen, bleibt nur der Speicher, den die Website zum Funktionieren braucht."
+  },
+  "cookies.textCompact": {
+    "source": "97e9cfe5de71",
+    "text": "Dürfen wir Google Analytics und ein Besucher-Cookie von Kition verwenden, um zu sehen, wie die Website genutzt wird? Beides wird nur geladen, wenn Sie zustimmen."
+  },
+  "cookies.privacy": {
+    "source": "ba445cff3898",
+    "text": "Datenschutzerklärung"
+  },
+  "cookies.accept": {
+    "source": "b9dae63cc251",
+    "text": "Analyse zulassen"
+  },
+  "cookies.decline": {
+    "source": "a2d285b35287",
+    "text": "Ablehnen"
+  },
+  "download.free": {
+    "source": "1f5dc651678a",
+    "text": "Kostenlos herunterladen"
+  },
+  "download.headerButton": {
+    "source": "1f5dc651678a",
+    "text": "Herunterladen"
+  },
+  "download.getDesktop": {
+    "source": "b0b7f470a74b",
+    "text": "Kition Desktop herunterladen"
+  },
+  "download.forOs": {
+    "source": "1f24f33ab2cb",
+    "text": "Für {os} herunterladen"
+  },
+  "download.yourPlatform": {
+    "source": "627a9e7130cd",
+    "text": "Ihr System"
+  },
+  "download.allDownloads": {
+    "source": "c32efbf1f24a",
+    "text": "Alle Downloads"
+  },
+  "download.buildFromSource": {
+    "source": "2f6a2e837148",
+    "text": "Aus dem Quellcode bauen"
+  },
+  "download.firstRelease": {
+    "source": "8d29ba13877c",
+    "text": "Erste Version: {month}"
+  },
+  "download.noAccount": {
+    "source": "0d59f7d9458c",
+    "text": "ohne Konto"
+  },
+  "download.meta": {
+    "source": "c945a6a46329",
+    "text": "Kostenlos · macOS, Windows und Linux · {note}"
+  },
+  "download.platforms": {
+    "source": "65aae3f13428",
+    "text": "Kostenlos · macOS, Windows und Linux"
+  },
+  "download.alsoFor": {
+    "source": "3bf23d72cfe3",
+    "text": "Auch für <os/> →"
+  },
+  "download.orOther": {
+    "source": "ccfbb4eba190",
+    "text": "oder <os/>"
+  },
+  "download.downloadForOther": {
+    "source": "1f24f33ab2cb",
+    "text": "Für {os} herunterladen"
+  },
+  "download.viewOnGithub": {
+    "source": "20672423d716",
+    "text": "Auf GitHub ansehen"
+  },
+  "closing.title": {
+    "source": "5c54e7b034ad",
+    "text": "Bereit, wenn <em>Sie es sind.</em>"
+  },
+  "closing.yourselfEyebrow": {
+    "source": "18ccb2637f4c",
+    "text": "Selbst nutzen"
+  },
+  "closing.yourselfText": {
+    "source": "0889449073eb",
+    "text": "Sechzehn Kits und ein KI-Agent in einer kostenlosen App für macOS, Windows und Linux."
+  },
+  "closing.agentEyebrow": {
+    "source": "8b70d4370e13",
+    "text": "In Ihrem Agenten"
+  },
+  "closing.agentTitle": {
+    "source": "e1676a285eca",
+    "text": "Claude Code, Codex, Cursor, DeepSeek Harness"
+  },
+  "closing.agentText": {
+    "source": "36194161e8ea",
+    "text": "Zwei Befehle geben Ihrem gewohnten Agenten die Kits: Er öffnet, bearbeitet und prüft docx-, xlsx-, pptx-, PDF- und PSD-Dateien und hinterlässt Entwürfe, die Sie übernehmen."
+  },
+  "closing.agentCta": {
+    "source": "d9b036b2566e",
+    "text": "Agenten einrichten"
+  },
+  "closing.productEyebrow": {
+    "source": "7f8ea31cff89",
+    "text": "In Ihrem Produkt"
+  },
+  "closing.productTitle": {
+    "source": "8c92ed87ac71",
+    "text": "Das Kition SDK"
+  },
+  "closing.productText": {
+    "source": "e17845eba6a9",
+    "text": "Betten Sie die Editoren in Ihre App ein, verarbeiten Sie dieselben Dateien per Skript auf einem Server, oder bauen Sie einen Agenten auf den Kit-Werkzeugen. Open Source, kostenlos, ohne Schlüssel."
+  },
+  "closing.seeFirst": {
+    "source": "64c1720f062a",
+    "text": "Sehen Sie zuerst, was die Kits erstellen: <a1>der Showcase</a1>"
+  },
+  "pricingFor.label": {
+    "source": "c0e537f4a15b",
+    "text": "Preise für"
+  },
+  "pricingFor.personal": {
+    "source": "845f9286400f",
+    "text": "Einzelpersonen"
+  },
+  "pricingFor.teams": {
+    "source": "eb3273125d14",
+    "text": "Teams · Kition One"
+  },
+  "pricingFor.developers": {
+    "source": "fc799da2088d",
+    "text": "Entwickler"
+  }
+}

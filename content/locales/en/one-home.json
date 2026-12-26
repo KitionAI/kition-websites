@@ -1,0 +1,157 @@
+{
+  "seo": {
+    "title": "Kition One — the team workspace you own",
+    "description": "{apps} in one workspace on your own servers. Documents, sheets, slides, tables, whiteboards and eleven more kinds of file each open in their own editor. Free for up to 10 concurrent connections."
+  },
+  "apps": {
+    "withAi": "Docs, Wiki, Inbox and AI",
+    "withoutAi": "Docs, Wiki and Inbox"
+  },
+  "shots": {
+    "hero": "Home in Kition One: New for each kind of file, the files you opened last, and the mentions waiting for you.",
+    "files": "Q3 launch plan.docx open in the doc editor, following Priya Raman: view only, with an Edit button, and a comment on one phrase.",
+    "control": "Who can open a file: direct grants with their roles, a switch to stop inheriting access, and the access inherited from above.",
+    "ai": "The AI assistant has edited Release notes 2.4.md in a draft; a person merges it or discards it."
+  },
+  "hero": {
+    "title": "The team workspace<br/> you own",
+    "lede": "{apps} in one workspace on your own servers. Docs holds every file: documents, sheets, slides, tables, whiteboards and eleven more kinds. Each opens in its own editor, where your team works on it together.",
+    "glance": "At a glance",
+    "trust": {
+      "O1": "Self-hosted",
+      "O2": "Free for up to 10 concurrent connections",
+      "O3": "No telemetry"
+    }
+  },
+  "strip": {
+    "label": "Apps and kinds of file"
+  },
+  "files": {
+    "title": "Every pro file, one workspace",
+    "label": "Files",
+    "body": "A Photoshop file is not an attachment and a spreadsheet is not a preview. Every file lives in Docs, and each kind opens in the editor built for it, in its own browser tab, and saves back in its own format; a few imported formats, such as Figma, Sketch, InDesign and older Excel files, open read-only.",
+    "kinds": "The 16 kinds of file",
+    "more": "See Docs"
+  },
+  "modules": {
+    "title": "Everything a team works in",
+    "label": "Apps and files"
+  },
+  "showcase": {
+    "label": "Kition One apps and kinds of file",
+    "kind": "{name} · a kind of file in Docs",
+    "app": "{name} · an app",
+    "more": "Learn more about {name}"
+  },
+  "control": {
+    "title": "Your servers, your rules",
+    "label": "Control",
+    "body": "One runs on machines you control. Your IT team decides who sees what, keeps the logs and holds the backups.",
+    "more": "How One keeps data safe"
+  },
+  "ai": {
+    "title": "AI that drafts, people decide",
+    "label": "AI",
+    "steps": {
+      "ask": { "title": "Ask", "text": "Describe the change in plain words, in any file." },
+      "draft": { "title": "The agent drafts", "text": "It edits a copy, never the file your team is using." },
+      "compare": { "title": "Compare", "text": "Read the draft beside the current file, change by change." },
+      "merge": { "title": "Merge", "text": "Keep what you agree with. A person always makes the last call." }
+    },
+    "more": "See AI in One"
+  },
+  "install": {
+    "title": "Up in 10 minutes",
+    "titleWithoutClaim": "Install on your own server",
+    "label": "Install",
+    "body": "One server, one database, your own domain.",
+    "steps": {
+      "run": { "title": "Run it", "text": "Fill in four settings and start the Compose file on a Linux server with Docker." },
+      "setup": { "title": "Open <code>/setup</code>", "text": "Create the organisation and the first admin account." },
+      "invite": { "title": "Invite your team", "text": "One by one, from a CSV, or through your identity provider." }
+    },
+    "more": "Requirements and sizing",
+    "imageAtLaunch": "image available at launch"
+  },
+  "compare": {
+    "title": "How One compares",
+    "label": "Compare",
+    "caption": "Kition One next to the stacks it replaces",
+    "ownServers": "Runs on your own servers",
+    "ownServersConfluenceGoogle": "Confluence Data Center: no new customers since 30 March 2026; Google Workspace: no",
+    "ownServersLark": "Private deployment through sales",
+    "yearlyFor": "Yearly cost for {people} people",
+    "asOf": "{asOf}, annual billing, USD before tax",
+    "onlyInOne": "Only in One"
+  },
+  "kits": {
+    "title": "Built with the Kition SDK",
+    "label": "Kits",
+    "body": "Every editor in One is a kit from the Kition SDK, the same SDK any developer can put in their own product. One adds the team layer on top: accounts, spaces, permissions and backups. If One can be built this way, so can your product.",
+    "oss": "Open source on GitHub",
+    "sdkOnGithub": "Kition SDK on GitHub",
+    "kitsOnDev": "The 16 kits, on developer.kition.ai",
+    "desktopOnGithub": "Kition Desktop on GitHub",
+    "stack": "Kition One is the 16 kits plus live editing plus accounts, spaces and permissions, all in One's own server.",
+    "stackTop": "your workspace, on your servers",
+    "kitsCell": "The 16 kits",
+    "kitsCellText": "{kits} editors and file engines",
+    "liveCell": "Live editing",
+    "liveCellText": "built into One’s server: ordered changes, locks, presence",
+    "serverCell": "One server",
+    "serverCellText": "accounts, spaces, permissions, audit, backups"
+  },
+  "pricing": {
+    "title": "Simple pricing",
+    "more": "Full pricing"
+  },
+  "faq": {
+    "title": "Questions",
+    "items": {
+      "data": {
+        "q": "Where does our data live?",
+        "a": "On your servers. Files, accounts and the audit log are stored in your MySQL database and on your disks. If you enable AI, requests may include file content and go to the provider you configure."
+      },
+      "offline": {
+        "q": "Does it work without internet access?",
+        "a": "Yes. One runs inside your network, and the licence is a signed file checked offline, so there is no activation server to reach. AI features need a model endpoint you choose, which can also be inside your network."
+      },
+      "connections": {
+        "q": "What happens when we pass 10 concurrent connections?",
+        "a": "Start with 10 editing tabs and 10 live read-only tabs. Each $240 per year adds one editing tab and 10 live read-only tabs. When editing is full, a new tab can follow live changes and retry. If live reading is full too, it shows the last saved version."
+      },
+      "upgrades": {
+        "q": "How do upgrades work?",
+        "a": "One command in the install script. It backs up first, then moves to the new image; if the new version is not healthy within ten minutes, it goes back to the version you had and the pre-upgrade backup."
+      },
+      "backups": {
+        "q": "How are backups handled?",
+        "a": "One backs itself up every day at a time an admin sets in Admin, keeps as many backups as you choose and shows a history of every run. Each backup holds the databases and the files. Backups stay on the server; copy them to another machine with your own tools."
+      },
+      "sso": {
+        "q": "Can we use our single sign-on?",
+        "a": "Yes, through any OIDC or SAML 2.0 provider, such as Keycloak, Okta or Microsoft Entra ID. Sign-in starts from One; IdP-initiated sign-in, encrypted assertions and single logout are not supported yet. Email and password with optional MFA also works."
+      },
+      "models": {
+        "q": "Which AI models can we use?",
+        "a": "Bring your own key for a hosted model, or point One at a private endpoint inside your network. Agents work only in files the person asking can open, and write drafts that a person merges."
+      },
+      "openSource": {
+        "q": "Is Kition One open source?",
+        "a": "No. {claim} What it is built on is open source: the 16 Kition kits and the Kition SDK are Apache-2.0 and on GitHub, and so is Kition Desktop."
+      },
+      "moveIn": {
+        "q": "Can we move in from another tool?",
+        "a": "Word, Excel, PowerPoint, PDF, Photoshop and the other supported files move in as they are: upload the folders and they open natively. Pages from Notion or Confluence come across as exported Markdown or Word files."
+      }
+    }
+  },
+  "newsletter": {
+    "label": "Newsletter",
+    "text": "One email when Kition One is ready to download, then the occasional big release. No spam."
+  },
+  "close": {
+    "title": "Own your team’s workspace",
+    "text": "Install it on a server you already have, invite your team, and keep every file where you can see it. Teams of 20 to 200 can also <a1>join the design-partner programme</a1>."
+  }
+}

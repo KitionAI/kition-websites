@@ -1,0 +1,21 @@
+---
+// Every article (content/docs/articles) that is published or archived by the day of the build, at
+// /blog/<slug>; the feed (lib/blog.ts) lists the published ones.
+import { prerenderablePosts } from '@kition-websites/content/docs/articles'
+import { NewsletterForm } from '@kition-websites/ui/islands/NewsletterForm'
+import AiLayout from '../../layouts/AiLayout.astro'
+import { Routed } from '@kition-websites/ui/routed/router'
+import { pageSeo } from '@kition-websites/ui/routed/page-seo'
+import BlogPost from '../../components/pages/blog/Post'
+
+export function getStaticPaths() {
+  return prerenderablePosts().map((p) => ({ params: { slug: p.slug } }))
+}
+const slug = Astro.params.slug as string
+const route = { pathname: `/blog/${slug}`, params: { slug } }
+---
+<AiLayout seo={pageSeo(BlogPost, route)}>
+  <Routed page={BlogPost} route={route}>
+    <NewsletterForm slot="newsletter" client:visible placement="article-footer" anchor />
+  </Routed>
+</AiLayout>

@@ -1,0 +1,9 @@
+---
+import { localizedStaticPaths } from '@kition-websites/content/locales/pages'
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import AiLayout from '../../layouts/AiLayout.astro'
+import Page from '../../components/pages/use-cases/Index'
+
+export const getStaticPaths = () => localizedStaticPaths('ai', '/use-cases')
+---
+<RoutePage layout={AiLayout} page={Page} route={{ pathname: `/${Astro.params.locale}/use-cases` }} />

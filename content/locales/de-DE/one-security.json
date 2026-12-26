@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "Sicherheit von Kition One – Ihre Dateien auf Ihren Servern"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Wie Kition One Ihre Daten schützt: selbst gehostet, keine Telemetrie, vererbte Berechtigungen, Audit-Log, geplante Backups, Anmeldung über OIDC und SAML, eine Offline-Lizenz, und was wir noch nicht haben."
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Wie Kition One Ihre Daten schützt: selbst gehostet, keine Telemetrie, vererbte Berechtigungen, Audit-Log, geplante Backups, Anmeldung über OIDC und SAML, und was wir noch nicht haben."
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "Sicherheit"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One · Sicherheit"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "Ihre Dateien auf Ihren Servern"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "Sehen Sie, wo Kition One Dateien speichert und wie Sie den Zugriff steuern. Prüfen Sie Protokollierung, Backups und die Dienste, die Sie anbinden."
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "Datenhoheit"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "Wo die Daten liegen"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "Dateien, Konten und Protokolle liegen in Ihrer MySQL-Datenbank und auf Ihren Festplatten."
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "Was den Server verlässt"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "Standardmäßig nichts."
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "KI-Anfragen können Dateiinhalte enthalten und gehen an den Modell-Endpunkt, den Sie einrichten."
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "Wer sie lesen kann"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "Berechtigungsmodell"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "Zugriff wird für einen Bereich gewährt und gilt für jeden Ordner und jede Datei darin. Schränken Sie einen Ordner ein, um ihn aus der Vererbung zu nehmen, oder geben Sie einer Person Zugriff für begrenzte Zeit."
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "Diagramm der Berechtigungen: Eine Organisation enthält Bereiche; ein Bereich gewährt seinem Team Zugriff; Ordner und Dateien erben ihn, außer ein Ordner ist eingeschränkt oder eine Freigabe läuft ab."
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "Organisation · Admins verwalten Personen, keine Inhalte"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "Product space"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "Product-Team · kann bearbeiten"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "Planning"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "erbt vom Bereich"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "erbt · zusätzlich kann Jonas ansehen"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "Hiring"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "eingeschränkt · nur Führungskräfte"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "Agency brief"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "Agentur · kann bis 30. Nov. ansehen"
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "Für den Bereich gewährt, darunter vererbt"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "Eingeschränkter Ordner"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "Ablaufende Freigabe"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "Die Schutzmaßnahmen im Einzelnen"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "Identität"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "Personen melden sich über Ihren Identitätsanbieter per OIDC oder SAML 2.0 an, oder mit E-Mail und Passwort, die Sie mit MFA schützen können."
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "Audit"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "Jede sicherheitsrelevante Aktion wird im Audit-Log festgehalten, das eine separate Auditor-Rolle lesen und exportieren kann."
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "Backup und Wiederherstellung"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "Backups laufen jeden Tag zu einer Uhrzeit, die ein Admin festlegt, und jedes davon kann wiederhergestellt werden. Sie bleiben auf Ihrem Server, bis Sie sie anderswohin kopieren."
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "Verschlüsselung"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "Browser erreichen One über HTTPS, über Ihren eigenen Proxy und Ihre Zertifikate. Ein MySQL auf einem anderen Rechner wird über verifiziertes TLS erreicht. Der Speicher ist so verschlüsselt, wie Ihre Server es bereits sind."
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "Lizenz"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "Die Lizenz ist eine signierte Datei. One prüft sie offline und muss Kition nie erreichen, um weiterzulaufen."
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "Integrationen"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "Administratoren schalten Webhooks und API-Schlüssel im Admin-Bereich ein. Ein Schlüssel hat genau die Zugriffsrechte der Person, der er gehört, ein Skript sieht also nie mehr als diese Person; Webhook-Details enthalten nie Dokument- oder Kommentartext."
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "Telemetrie"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "One meldet weder Nutzung noch Fehler noch Inhalte an irgendjemanden. Support-Pakete lädt Ihr Admin herunter und sendet sie nur, wenn er sich dafür entscheidet."
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members: ein Konto mit temporärem Passwort anlegen, und die Mitgliederliste mit Rollen und Aktionen pro Person."
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log: Filter, ein JSONL-Export und die neuesten Einträge mit Akteur und Ziel."
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "Eine Schwachstelle melden"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "Schreiben Sie an <email/>, den Kontakt in unserer <a1>security.txt</a1>, auf Englisch oder Chinesisch. Bitte nennen Sie die Version, die Schritte zum Nachstellen und wie wir Sie erreichen."
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "Was wir noch nicht haben"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "Klar gesagt"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}: noch nicht verfügbar."
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "Da One auf Ihrer Infrastruktur läuft, liegen viele Maßnahmen, nach denen ein Auditor fragt (Netzwerk, Festplatten, physischer Zugang), bei Ihnen. Ihren Sicherheitsfragebogen füllen wir gern aus."
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "Prüfen Sie One nach Ihren Maßstäben"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "Buchen Sie ein Gespräch mit den Menschen, die es bauen, oder fordern Sie den Sicherheitsfragebogen an."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ai-agent.label": {
+    "source": "92c7d7f84c3e",
+    "text": "Agente de IA"
+  },
+  "ai-agent.teaser": {
+    "source": "d49197050d75",
+    "text": "Um agente que lê seus arquivos, edita-os com os comandos próprios de cada kit e pesquisa na web."
+  },
+  "connected-workspace.label": {
+    "source": "a4277328874c",
+    "text": "Espaço de trabalho conectado"
+  },
+  "connected-workspace.teaser": {
+    "source": "817d34eb231f",
+    "text": "A suíte profissional aberta para IA: 16 kits para arquivos de escritório, design, mídia e engenharia, e um agente que os edita com seus comandos."
+  },
+  "byom.label": {
+    "source": "608303a02578",
+    "text": "Use seu próprio modelo"
+  },
+  "byom.teaser": {
+    "source": "cc3e0a5b1514",
+    "text": "Kition Cloud por padrão, ou sua própria chave da OpenAI, Anthropic, DeepSeek, Kimi ou de um provedor personalizado."
+  },
+  "mcp.label": {
+    "source": "5bb455661ea9",
+    "text": "Integrações MCP"
+  },
+  "mcp.teaser": {
+    "source": "2fb31271b7ef",
+    "text": "Os kits são servidos via MCP para Claude Code, Codex, Cursor e DeepSeek Harness, e o agente se conecta aos servidores MCP que você listar."
+  },
+  "hooks.label": {
+    "source": "d412a062620e",
+    "text": "Hooks"
+  },
+  "hooks.teaser": {
+    "source": "cbb9558b949f",
+    "text": "Os hooks rodam no runtime do agente; o Kition Desktop ainda não os configura pelo app."
+  }
+}

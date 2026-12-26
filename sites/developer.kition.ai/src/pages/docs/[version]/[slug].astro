@@ -1,0 +1,16 @@
+---
+// A docs guide of an older docs version,
+// /docs/<version>/<slug> (content/kits/dev-docs-versions.ts); the latest is /docs/<slug>.
+import RoutePage from '@kition-websites/ui/routed/RoutePage.astro'
+import { DOCS_VERSIONS, docsOf, isOtherDocsVersion } from '@kition-websites/content/kits/dev-docs-versions'
+import DevLayout from '../../../layouts/DevLayout.astro'
+import Docs from '../../../components/pages/Docs'
+
+export function getStaticPaths() {
+  return DOCS_VERSIONS.filter((v) => isOtherDocsVersion(v.id)).flatMap((v) =>
+    docsOf(v.id).filter((p) => p.slug !== 'overview').map((p) => ({ params: { version: v.id, slug: p.slug } })),
+  )
+}
+const { version, slug } = Astro.params
+---
+<RoutePage layout={DevLayout} page={Docs} route={{ pathname: `/docs/${version}/${slug}`, params: { version, slug } }} />

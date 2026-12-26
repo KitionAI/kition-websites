@@ -1,0 +1,182 @@
+{
+  "seo.title": {
+    "source": "4e79237f28e4",
+    "text": "Kition One の料金 — 同時接続 10 まで無料"
+  },
+  "seo.description": {
+    "source": "edec9d76a853",
+    "text": "編集タブ 10 個とライブの読み取り専用タブ 10 個は無料。追加の接続は 1 つにつき年 $240。すべてのプランにすべての機能と無制限のアカウントが含まれます。"
+  },
+  "seo.breadcrumb": {
+    "source": "dfe95783edfe",
+    "text": "料金"
+  },
+  "hero.label": {
+    "source": "1d3a19f11005",
+    "text": "Kition One・料金"
+  },
+  "hero.title": {
+    "source": "40b931e82f5c",
+    "text": "同時接続 10 まで無料"
+  },
+  "hero.lede": {
+    "source": "449799ad956d",
+    "text": "アカウント数は無制限です。"
+  },
+  "plans": {
+    "source": "dfe8b2f0de26",
+    "text": "プラン"
+  },
+  "calcTitle": {
+    "source": "00a673bc4491",
+    "text": "お支払い額の目安"
+  },
+  "included": {
+    "source": "6e0c3ff9be94",
+    "text": "すべてのプランに含まれるもの"
+  },
+  "compare.title": {
+    "source": "43760c13b4fd",
+    "text": "年間費用を並べて比較"
+  },
+  "compare.body": {
+    "source": "f84a3ba9dc86",
+    "text": "One はドライブ、オフィスファイル、Wiki、コメント、AI を 1 つにまとめた製品です。そのため、同じものをそろえるためにチームが購入する組み合わせ、つまり Wiki やワークスペースとオフィススイートを相手に価格を比べています。"
+  },
+  "compare.caption": {
+    "source": "70f5f1f65b3c",
+    "text": "組み合わせ全体の年間定価、年払い"
+  },
+  "compare.people": {
+    "source": "74ee6b324e79",
+    "text": "{people} 人"
+  },
+  "compare.asOf": {
+    "source": "f3285e24fa7e",
+    "text": "{asOf}、税抜き USD。Confluence Standard はユーザー数の区分ごとに販売"
+  },
+  "faq.title": {
+    "source": "5af83621f419",
+    "text": "料金に関する質問"
+  },
+  "faq.items.0.q": {
+    "source": "5e7c6c3cf205",
+    "text": "何が 1 接続になりますか？"
+  },
+  "faq.items.0.a": {
+    "source": "63d1eff9bd01",
+    "text": "ファイルを編集しているブラウザータブ 1 つが 1 接続を使います。同じ人が複数のタブを開いた場合も同じです。ライブの読み取り専用タブには別の上限があります。タブを閉じると、その枠が空きます。"
+  },
+  "faq.items.1.q": {
+    "source": "2914f300a7e6",
+    "text": "AI エージェント、閲覧者、使われていないアカウントもカウントされますか？"
+  },
+  "faq.items.1.a": {
+    "source": "e0211334715c",
+    "text": "無料枠にはライブの閲覧者 10 人分が含まれます。有料の接続 1 つごとに 10 人分が加わります。たとえば編集者 1 人とライブの閲覧者 100 人なら、有料の接続 9 つ、年 $2,160 が必要です。保存済みのプレビュー、使われていないアカウント、AI エージェント、通常の API 呼び出しは、どちらの枠も消費しません。"
+  },
+  "faq.items.2.q": {
+    "source": "f96c0eaf3a57",
+    "text": "接続数を超えるとどうなりますか？"
+  },
+  "faq.items.2.a": {
+    "source": "5b1b8137b7e2",
+    "text": "編集枠がすべて使われていると、タブは変更をライブで追い、自動で再試行できます。ライブ閲覧の枠も埋まっていれば、最後に保存されたバージョンを表示します。すでに編集している人はそのまま作業を続けられます。利用状況は自社のサーバーから出ません。"
+  },
+  "faq.items.3.q": {
+    "source": "8d6dcf7c1757",
+    "text": "更新はどうなりますか？"
+  },
+  "faq.items.3.a": {
+    "source": "66d3f0fc73ab",
+    "text": "ライセンスは 1 年間の同時接続数です。終了日の前に、その時点で必要な数での更新見積もりをお送りします。年の途中で接続を増やす必要があれば、より大きな数のライセンスを追加してください。"
+  },
+  "faq.items.4.q": {
+    "source": "9141e22c1666",
+    "text": "請求書払いはできますか？"
+  },
+  "faq.items.4.a": {
+    "source": "996657166a5a",
+    "text": "はい。有料ライセンスは年ごとに請求書で請求されます。Enterprise の契約は、御社の調達プロセス、発注書、支払条件に合わせられます。"
+  },
+  "faq.credits": {
+    "source": "d92529e7b145",
+    "text": "Kition Desktop のホスト型 AI はクレジットで請求されます。<a1>個人向けの料金</a1>をご覧ください。"
+  },
+  "close.title": {
+    "source": "b711136d1954",
+    "text": "無料で始めて、必要になったら広げる"
+  },
+  "close.text": {
+    "source": "118d62b57799",
+    "text": "編集タブ 10 個とライブの読み取り専用タブ 10 個、アカウント数は無制限で始められます。"
+  },
+  "buy.licenceFor": {
+    "source": "1ce42411e8a2",
+    "text": "{connections} 接続のライセンスを購入"
+  },
+  "buy.licence": {
+    "source": "5c5d2a0d3af8",
+    "text": "ライセンスを購入"
+  },
+  "buy.earlyAccess": {
+    "source": "e492ce44272a",
+    "text": "早期アクセスを申し込む"
+  },
+  "calculator.editing": {
+    "source": "fd6ba304fb40",
+    "text": "最も混み合うときに同時に開いている編集タブ"
+  },
+  "calculator.connections": {
+    "source": "1e5fac867454",
+    "text": "接続"
+  },
+  "calculator.range": {
+    "source": "5e2a24920295",
+    "text": "同時接続のピーク"
+  },
+  "calculator.presets": {
+    "source": "20129bab9c22",
+    "text": "よくある接続数"
+  },
+  "calculator.preset": {
+    "source": "b63db49d745e",
+    "text": "{connections} 接続"
+  },
+  "calculator.reading": {
+    "source": "a4b542ddfddf",
+    "text": "最も混み合うときのライブの読み取り専用タブ"
+  },
+  "calculator.readers": {
+    "source": "d53dbffa8c04",
+    "text": "ライブの閲覧者"
+  },
+  "calculator.note": {
+    "source": "1b67e3aa3cb5",
+    "text": "両方のピークを入力してください。有料の接続 1 つごとに、編集タブ 1 つとライブの読み取り専用タブ 10 個が加わります。両方をまかなえるだけの容量に一度だけ支払います。"
+  },
+  "calculator.yearly": {
+    "source": "cf8af01cb1f9",
+    "text": "年間の価格"
+  },
+  "calculator.invalid": {
+    "source": "c3c8a79c0401",
+    "text": "編集タブは 0〜{maxEditing}、ライブの閲覧者は 0〜{maxReaders} の整数で入力してください。それ以上は営業までお問い合わせください。"
+  },
+  "calculator.free": {
+    "source": "3d59ef8eaf5b",
+    "text": "同時接続 {free} まで無料、すべての機能付き。"
+  },
+  "calculator.breakdown": {
+    "source": "139613a996f3",
+    "text": "{connections} 接続 − 無料 {free} = 有料 {paid} × 年 {price}。"
+  },
+  "calculator.includes": {
+    "source": "512f36ffed2e",
+    "text": "編集タブ {connections} 個とライブの読み取り専用タブ {readers} 個を同時に使えます。"
+  },
+  "calculator.monthly": {
+    "source": "b6536356e9c9",
+    "text": "月あたり約 {price}、年払い。"
+  }
+}

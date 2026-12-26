@@ -1,0 +1,386 @@
+{
+  "seo.title": {
+    "source": "176378156326",
+    "text": "Tarifs — Application de bureau gratuite, calcul au mois"
+  },
+  "seo.description": {
+    "source": "7b43c5bb27ea",
+    "text": "Kition Desktop est gratuit. Pour l’IA hébergée, vous louez du calcul au mois, dès ${rent} pour {rentCredits} crédits. Ou utilisez votre propre clé de modèle."
+  },
+  "header.title": {
+    "source": "f74d8e3f18a0",
+    "text": "L’application de bureau est gratuite. Louez du calcul quand vous en avez besoin."
+  },
+  "header.subtitle": {
+    "source": "fa8b3357e32f",
+    "text": "Chaque kit fonctionne dans Kition Desktop, qui est gratuit. Pour l’IA hébergée, vous louez du calcul au mois."
+  },
+  "overview.title": {
+    "source": "68f2a0c9acf0",
+    "text": "Que voulez-vous faire ?"
+  },
+  "overview.caption": {
+    "source": "e52b63f13c84",
+    "text": "Tous les produits Kition, à qui ils s’adressent et ce qu’ils coûtent"
+  },
+  "overview.headers.0": {
+    "source": "b7dbc231eb6f",
+    "text": "Vous voulez"
+  },
+  "overview.headers.1": {
+    "source": "c36d819e7bc6",
+    "text": "Utilisez"
+  },
+  "overview.headers.2": {
+    "source": "93c91c851e7a",
+    "text": "Prix"
+  },
+  "overview.rows.desktop.want": {
+    "source": "5ec3071bc5e2",
+    "text": "Modifier des fichiers sur votre ordinateur, avec ou sans IA"
+  },
+  "overview.rows.desktop.use": {
+    "source": "d5807c8b79d2",
+    "text": "Kition Desktop"
+  },
+  "overview.rows.desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Gratuit"
+  },
+  "overview.rows.agent.want": {
+    "source": "dff162f0d3d0",
+    "text": "Donner les kits à Claude Code, Codex ou Cursor"
+  },
+  "overview.rows.agent.use": {
+    "source": "5461f20d5ab6",
+    "text": "La commande kition"
+  },
+  "overview.rows.agent.price": {
+    "source": "f411a1fb6275",
+    "text": "Gratuit"
+  },
+  "overview.rows.cloud.want": {
+    "source": "3585eae95e5a",
+    "text": "Faire tourner l’agent sur nos modèles, sans clé personnelle"
+  },
+  "overview.rows.cloud.use": {
+    "source": "287222689b92",
+    "text": "Des crédits Kition Cloud"
+  },
+  "overview.rows.cloud.price": {
+    "source": "e8611d4fc1fa",
+    "text": "Dès ${rent} par mois"
+  },
+  "overview.rows.one.want": {
+    "source": "4028ea07d3ad",
+    "text": "Modifier en équipe, sur votre propre serveur"
+  },
+  "overview.rows.one.use": {
+    "source": "bf8da4a747b3",
+    "text": "Kition One, en accès anticipé"
+  },
+  "overview.rows.one.price": {
+    "source": "b032d39d41df",
+    "text": "Gratuit jusqu’à {free} connexions simultanées, puis {connection} par an pour chaque connexion supplémentaire"
+  },
+  "overview.rows.sdk.want": {
+    "source": "ac8e11a3c221",
+    "text": "Intégrer les éditeurs à votre propre produit"
+  },
+  "overview.rows.sdk.use": {
+    "source": "a727a7dc4fa4",
+    "text": "Kition SDK"
+  },
+  "overview.rows.sdk.price": {
+    "source": "b5bdb1e12204",
+    "text": "Gratuit, sans clé"
+  },
+  "desktop.lede": {
+    "source": "7d22bcc9fc82",
+    "text": "L’application de bureau complète, avec tous les kits. Gratuite, sans formule payante pour débloquer des fonctionnalités."
+  },
+  "desktop.price": {
+    "source": "f411a1fb6275",
+    "text": "Gratuit"
+  },
+  "desktop.note": {
+    "source": "56f9c1ca9d9a",
+    "text": "Gratuit pour toujours"
+  },
+  "desktop.cta": {
+    "source": "d6eafe823591",
+    "text": "Télécharger"
+  },
+  "desktop.features.0": {
+    "source": "6e3bd0c1896b",
+    "text": "Tous les kits dans l’application de bureau, pour macOS, Windows et Linux"
+  },
+  "desktop.features.1": {
+    "source": "ef389f918bbb",
+    "text": "Modifiez vos fichiers en local, sur votre appareil"
+  },
+  "desktop.features.2": {
+    "source": "59d209d1d421",
+    "text": "Utilisez votre propre clé de modèle. Des frais du fournisseur peuvent s’appliquer."
+  },
+  "desktop.features.3": {
+    "source": "d33534a4f1d1",
+    "text": "Aucune formule payante : le logiciel est gratuit"
+  },
+  "hosted.title": {
+    "source": "f6a98fef3820",
+    "text": "IA hébergée"
+  },
+  "hosted.lede": {
+    "source": "df54d8ab90b2",
+    "text": "Nous faisons tourner les modèles, sur Kition Cloud. Vous louez le calcul au mois, en crédits."
+  },
+  "hosted.price": {
+    "source": "df3da632cd4b",
+    "text": "Dès ${rent}"
+  },
+  "hosted.note": {
+    "source": "41331fb1f8b3",
+    "text": "par mois, pour {rentCredits} crédits"
+  },
+  "hosted.cta": {
+    "source": "d87091d86059",
+    "text": "Choisir une location"
+  },
+  "hosted.features.0": {
+    "source": "164da565f096",
+    "text": "Un nombre fixe de crédits chaque mois, au prix par crédit le plus bas"
+  },
+  "hosted.features.1": {
+    "source": "492408750381",
+    "text": "Ni clé de fournisseur ni configuration de modèle"
+  },
+  "hosted.features.2": {
+    "source": "f5ab53a715ef",
+    "text": "Facturation selon le modèle, la taille de la requête et les images produites"
+  },
+  "hosted.features.3": {
+    "source": "12a849f48f51",
+    "text": "Besoin de plus un mois donné ? Rechargez avec un pack de crédits"
+  },
+  "hosted.usage": {
+    "source": "d5110dccb5e9",
+    "text": "Votre compte indique ce que chaque requête a consommé."
+  },
+  "rent.title": {
+    "source": "65968aac4766",
+    "text": "Louer du calcul au mois"
+  },
+  "rent.lede": {
+    "source": "1a53b891b100",
+    "text": "Un nombre fixe de crédits chaque mois, à un prix fixe. Résiliable à tout moment."
+  },
+  "rent.interval": {
+    "source": "3ce282099242",
+    "text": "Période de facturation"
+  },
+  "rent.monthly": {
+    "source": "9b11f6b707d2",
+    "text": "Mensuel"
+  },
+  "rent.annual": {
+    "source": "2c5e81714652",
+    "text": "Annuel"
+  },
+  "rent.save": {
+    "source": "066aefb31027",
+    "text": "2 mois offerts"
+  },
+  "rent.bundle": {
+    "source": "f6c876e1c2bc",
+    "text": "Location de calcul : {credits} crédits par mois"
+  },
+  "rent.annualNote": {
+    "source": "de56480fb169",
+    "text": "{perMonth} $/mois facturés à l’année — 2 mois offerts"
+  },
+  "rent.monthlyNote": {
+    "source": "eb43469bb0e7",
+    "text": "ou {annual} $/an (2 mois offerts)"
+  },
+  "rent.cta": {
+    "source": "36a97e19da13",
+    "text": "Louer du calcul"
+  },
+  "rent.ctaLabel": {
+    "source": "f6c876e1c2bc",
+    "text": "Louer du calcul : {credits} crédits par mois"
+  },
+  "topUp.title": {
+    "source": "31aab9b78fc9",
+    "text": "Besoin de plus un mois donné ? Rechargez."
+  },
+  "topUp.lede": {
+    "source": "09d832bcc1bd",
+    "text": "Un pack de crédits se paie une seule fois. Ses crédits n’expirent jamais, et vos crédits mensuels sont utilisés en premier."
+  },
+  "topUp.packs": {
+    "source": "0269ee705edc",
+    "text": "{packs} crédits"
+  },
+  "topUp.cta": {
+    "source": "66cb969af1df",
+    "text": "Acheter un pack de crédits"
+  },
+  "foot": {
+    "source": "4c9c54fe0630",
+    "text": "Utilisez votre propre clé de modèle · Résiliable à tout moment · Paiement sécurisé via Stripe"
+  },
+  "choose.title": {
+    "source": "95cf68531fe1",
+    "text": "Trois façons d’utiliser l’IA"
+  },
+  "choose.lede": {
+    "source": "d18f02f5999c",
+    "text": "L’application fonctionne sans IA. Quand vous voulez un agent, choisissez l’une de ces options. Vous pouvez changer quand vous voulez."
+  },
+  "choose.caption": {
+    "source": "ccff80bf6759",
+    "text": "Les façons d’utiliser l’IA dans Kition Desktop et ce que coûte chacune"
+  },
+  "choose.headers.0": {
+    "source": "45aaacba7ea1",
+    "text": "Option"
+  },
+  "choose.headers.1": {
+    "source": "eb95a967e640",
+    "text": "Ce que vous payez"
+  },
+  "choose.headers.2": {
+    "source": "e17c85cc990b",
+    "text": "Ce qu’il vous faut"
+  },
+  "choose.rows.0.0": {
+    "source": "5d9572c2bce6",
+    "text": "Kition Cloud"
+  },
+  "choose.rows.0.1": {
+    "source": "937c27d1a6a2",
+    "text": "Du calcul au mois, et un pack de crédits quand il en faut plus"
+  },
+  "choose.rows.0.2": {
+    "source": "4e0557e239dd",
+    "text": "Un compte Kition"
+  },
+  "choose.rows.1.0": {
+    "source": "272a9a1415b1",
+    "text": "Votre propre clé de fournisseur"
+  },
+  "choose.rows.1.1": {
+    "source": "46a96bbcdf05",
+    "text": "Les tarifs de votre fournisseur, et rien à Kition"
+  },
+  "choose.rows.1.2": {
+    "source": "0aaea7ef49a2",
+    "text": "Une clé d’OpenAI, Anthropic, DeepSeek, Kimi ou d’un service compatible"
+  },
+  "choose.rows.2.0": {
+    "source": "15ec6cc487d0",
+    "text": "Un agent sur votre ordinateur"
+  },
+  "choose.rows.2.1": {
+    "source": "a9846674cceb",
+    "text": "Ce que vous payez déjà pour lui, et rien à Kition"
+  },
+  "choose.rows.2.2": {
+    "source": "05a756247733",
+    "text": "Codex, Claude Code, Gemini ou Grok, installé et connecté"
+  },
+  "choose.providerSetup": {
+    "source": "5eac7a9285f2",
+    "text": "Configurer un fournisseur de modèles"
+  },
+  "choose.billing": {
+    "source": "c8d007fe5222",
+    "text": "Vos crédits et votre consommation"
+  },
+  "faqTitle": {
+    "source": "e956a9404b46",
+    "text": "Questions fréquentes"
+  },
+  "faq.0.q": {
+    "source": "c3833fed0962",
+    "text": "L’application de bureau est-elle vraiment gratuite ?"
+  },
+  "faq.0.a": {
+    "source": "fe040a11ff72",
+    "text": "Oui. Kition Desktop et tous ses kits sont gratuits, sans formule payante pour débloquer des fonctionnalités. Nous facturons l’IA hébergée, si vous l’utilisez. Avec votre propre clé, vous payez votre fournisseur et pas nous."
+  },
+  "faq.1.q": {
+    "source": "cac1b0c6e2a8",
+    "text": "Qu’est-ce qu’un crédit ?"
+  },
+  "faq.1.a": {
+    "source": "199778553905",
+    "text": "C’est l’unité dans laquelle Kition Cloud facture. Une location vous en donne un nombre fixe chaque mois. Le nombre consommé par une requête dépend du modèle et de la taille de la requête ; un crédit ne correspond donc pas à un nombre fixe de conversations ou d’images."
+  },
+  "faq.2.q": {
+    "source": "6779a00f8664",
+    "text": "Que se passe-t-il quand je n’ai plus de crédits ?"
+  },
+  "faq.2.a": {
+    "source": "af7171478923",
+    "text": "L’application de bureau continue de fonctionner normalement. Rechargez avec un pack de crédits, ou attendez le mois suivant de votre location. Vous pouvez aussi passer l’IA sur votre propre clé."
+  },
+  "faq.3.q": {
+    "source": "3489cbbca5ca",
+    "text": "Dois-je louer du calcul tous les mois ?"
+  },
+  "faq.3.a": {
+    "source": "31a95196fa9f",
+    "text": "Non. L’application fonctionne sans IA hébergée, et vous pouvez utiliser votre propre clé. Vous pouvez aussi acheter seulement un pack de crédits : ${pack} pour {packCredits} crédits. Avec une location, chaque crédit coûte moins cher."
+  },
+  "faq.4.q": {
+    "source": "799bd50989cb",
+    "text": "Les crédits non utilisés sont-ils reportés ?"
+  },
+  "faq.4.a": {
+    "source": "bd8a8d14912e",
+    "text": "Les crédits mensuels, non : chaque mois repart avec le nombre complet, y compris en facturation annuelle. Les crédits d’un pack n’expirent jamais."
+  },
+  "faq.5.q": {
+    "source": "01a7bb42925f",
+    "text": "Comment résilier ?"
+  },
+  "faq.5.a": {
+    "source": "d86ba9274ef1",
+    "text": "Sur la page Billing de votre compte, à tout moment. La location court jusqu’à la fin de la période payée et n’est pas renouvelée. Les crédits que vous avez achetés restent à vous."
+  },
+  "faq.6.q": {
+    "source": "ae459247c764",
+    "text": "Puis-je être remboursé ?"
+  },
+  "faq.6.a": {
+    "source": "033cdea841c6",
+    "text": "Écrivez à support@kition.ai avec votre numéro de reçu et ce qui n’a pas fonctionné. Chaque demande est lue par une personne."
+  },
+  "faq.7.q": {
+    "source": "a8bc66f24de6",
+    "text": "Ai-je besoin de ma propre clé d’IA ?"
+  },
+  "faq.7.a": {
+    "source": "07e7f505f9a3",
+    "text": "Non. Vous pouvez utiliser des crédits Kition Cloud, votre propre clé ou un agent déjà présent sur votre ordinateur. Les requêtes d’IA peuvent contenir du contenu de vos fichiers et sont envoyées au service que vous choisissez."
+  },
+  "faq.8.q": {
+    "source": "e8d7c4e6e265",
+    "text": "Combien paie une équipe ?"
+  },
+  "faq.8.a": {
+    "source": "8ef419a68618",
+    "text": "Kition One, l’espace de travail que vous hébergez vous-même, est gratuit jusqu’à {free} connexions simultanées, avec toutes les fonctionnalités. Chaque connexion au-delà coûte {connection} par an. Le nombre de comptes est illimité. Il est en accès anticipé : demandez-le sur one.kition.ai."
+  },
+  "faq.9.q": {
+    "source": "3e09ee34a372",
+    "text": "Combien coûte le Kition SDK ?"
+  },
+  "faq.9.a": {
+    "source": "45e63840a583",
+    "text": "Le Kition SDK est gratuit et ne demande aucune clé, sous toutes ses formes : developer.kition.ai/pricing."
+  }
+}

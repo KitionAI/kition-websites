@@ -1,0 +1,20 @@
+---
+/** The cookie banner, hidden until its script shows it (lib/cookie-consent.ts). */
+import { copyOrEnglish } from '@kition-websites/content/locales/copy'
+import { cookieConsentHtml } from '../lib/cookie-consent'
+import { SITE, siteHref } from '../site'
+
+interface Props {
+  /** The page's language: the banner speaks it (docs/i18n.md). The privacy policy is English only. */
+  lang?: string
+}
+const { lang = 'en' } = Astro.props
+// The privacy policy lives on kition.ai; one.kition.ai and developer.kition.ai have no /privacy.
+const html = cookieConsentHtml({ site: SITE, privacyHref: siteHref('ai', '/privacy'), words: copyOrEnglish('chrome', lang).cookies })
+---
+<Fragment set:html={html} />
+<script>
+  import { initCookieConsent } from '../lib/cookie-consent'
+  import { SITE } from '../site'
+  initCookieConsent(SITE)
+</script>

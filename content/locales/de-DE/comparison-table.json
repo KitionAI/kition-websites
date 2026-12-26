@@ -1,0 +1,22 @@
+{
+  "feature": {
+    "source": "3d377ae910dc",
+    "text": "Funktion"
+  },
+  "yes": {
+    "source": "85a39ab345d6",
+    "text": "Ja"
+  },
+  "no": {
+    "source": "1ea442a134b2",
+    "text": "Nein"
+  },
+  "partial": {
+    "source": "a4d50fb85403",
+    "text": "Teilweise"
+  },
+  "asOf": {
+    "source": "cf9190d4b140",
+    "text": "Stand: {asOf}, laut öffentlich zugänglichen Seiten:"
+  }
+}

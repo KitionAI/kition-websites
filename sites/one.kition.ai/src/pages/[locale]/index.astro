@@ -1,0 +1,7 @@
+---
+import { localizedStaticPaths } from '@kition-websites/content/locales/pages'
+import HomeRoute from '../../components/routes/HomeRoute.astro'
+
+export const getStaticPaths = () => localizedStaticPaths('one', '/')
+---
+<HomeRoute locale={Astro.params.locale as string} />

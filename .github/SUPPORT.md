@@ -1,0 +1,27 @@
+# Kition websites Support
+
+## Questions about using Kition websites
+
+Start with the [README](../README.md) and the docs at [Kition for Developers](https://developer.kition.ai).
+
+## Bug Reports
+
+Use the [bug report form](https://github.com/KitionAI/kition-websites/issues/new?template=bug_report.yml)
+for a reproducible problem. Search
+existing issues first and include the version or commit, your environment, and the
+smallest steps that show it.
+
+## Requests
+
+Use the [request form](https://github.com/KitionAI/kition-websites/issues/new?template=feature_request.yml)
+for a missing feature, a change, or a mistake in the documentation.
+
+## Security Reports
+
+Do not open a public issue for a suspected vulnerability. Follow the
+[security policy](SECURITY.md).
+
+## Contribution Help
+
+Questions about local setup, checks, or pull requests start with
+[CONTRIBUTING.md](CONTRIBUTING.md).

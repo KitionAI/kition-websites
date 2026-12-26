@@ -1,0 +1,42 @@
+{
+  "ai-agent.label": {
+    "source": "92c7d7f84c3e",
+    "text": "AI 에이전트"
+  },
+  "ai-agent.teaser": {
+    "source": "d49197050d75",
+    "text": "파일을 읽고, 각 kit 자체의 명령으로 편집하고, 웹에서 자료를 조사하는 에이전트."
+  },
+  "connected-workspace.label": {
+    "source": "a4277328874c",
+    "text": "연결된 워크스페이스"
+  },
+  "connected-workspace.teaser": {
+    "source": "817d34eb231f",
+    "text": "AI를 위한 오픈 프로 스위트: 오피스, 디자인, 미디어, 엔지니어링 파일을 위한 16개 kit, 그리고 내 명령에 따라 이를 편집하는 에이전트."
+  },
+  "byom.label": {
+    "source": "608303a02578",
+    "text": "자신의 모델 사용"
+  },
+  "byom.teaser": {
+    "source": "cc3e0a5b1514",
+    "text": "기본은 Kition Cloud이며, 자신의 OpenAI, Anthropic, DeepSeek, Kimi 또는 사용자 지정 제공업체 키도 쓸 수 있습니다."
+  },
+  "mcp.label": {
+    "source": "5bb455661ea9",
+    "text": "MCP 통합"
+  },
+  "mcp.teaser": {
+    "source": "2fb31271b7ef",
+    "text": "kit은 MCP를 통해 Claude Code, Codex, Cursor, DeepSeek Harness에 제공되며, 에이전트는 목록에 등록한 MCP 서버에 연결합니다."
+  },
+  "hooks.label": {
+    "source": "d412a062620e",
+    "text": "훅"
+  },
+  "hooks.teaser": {
+    "source": "cbb9558b949f",
+    "text": "훅은 에이전트 런타임에서 실행됩니다. Kition Desktop은 아직 앱에서 훅을 설정하지 않습니다."
+  }
+}

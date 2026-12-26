@@ -1,0 +1,230 @@
+{
+  "seo.title": {
+    "source": "b56688985c91",
+    "text": "Kition One のセキュリティ — ファイルは自社のサーバーに"
+  },
+  "seo.description": {
+    "source": "75b1db28dba2",
+    "text": "Kition One がデータを守る方法：セルフホスト、テレメトリーなし、継承される権限、監査ログ、定期バックアップ、OIDC と SAML のサインイン、オフラインのライセンス、そしてまだないもの。"
+  },
+  "seo.descriptionWithoutLicence": {
+    "source": "1a94574ddb53",
+    "text": "Kition One がデータを守る方法：セルフホスト、テレメトリーなし、継承される権限、監査ログ、定期バックアップ、OIDC と SAML のサインイン、そしてまだないもの。"
+  },
+  "seo.breadcrumb": {
+    "source": "8f6fb4eb7f42",
+    "text": "セキュリティ"
+  },
+  "hero.label": {
+    "source": "c168a3cf2b05",
+    "text": "Kition One・セキュリティ"
+  },
+  "hero.title": {
+    "source": "2f8ec0c6db1b",
+    "text": "ファイルは自社のサーバーに"
+  },
+  "hero.lede": {
+    "source": "f98baec54e5a",
+    "text": "Kition One がファイルをどこに保存し、アクセスをどう管理できるかをご覧ください。ログ、バックアップ、接続するサービスも確認できます。"
+  },
+  "data.title": {
+    "source": "e8e49d898028",
+    "text": "データの所有権"
+  },
+  "data.where.title": {
+    "source": "49e32eb81e9c",
+    "text": "データの保存場所"
+  },
+  "data.where.text": {
+    "source": "a3e2e35fce08",
+    "text": "ファイル、アカウント、ログは、自社の MySQL データベースとディスクにあります。"
+  },
+  "data.leaves.title": {
+    "source": "b4b0def777d8",
+    "text": "サーバーの外に出るもの"
+  },
+  "data.leaves.text": {
+    "source": "35740322ecf0",
+    "text": "既定では何もありません。"
+  },
+  "data.leaves.ai": {
+    "source": "d2637013ece8",
+    "text": "AI のリクエストにはファイルの内容が含まれることがあり、設定したモデルのエンドポイントに送られます。"
+  },
+  "data.who.title": {
+    "source": "469cf77b8611",
+    "text": "読める人"
+  },
+  "perm.title": {
+    "source": "888198ecad63",
+    "text": "権限モデル"
+  },
+  "perm.body": {
+    "source": "27ae3c688b17",
+    "text": "アクセスはスペースに付与され、その中のすべてのフォルダーとファイルに引き継がれます。フォルダーを制限すればその流れから外すことができ、1 人に期間限定でアクセスを与えることもできます。"
+  },
+  "perm.diagram": {
+    "source": "5dfdb07e6906",
+    "text": "権限の図：組織がスペースを持ち、スペースがチームにアクセスを付与します。フォルダーとファイルはそれを継承します。ただし、フォルダーが制限されている場合や付与の期限が切れた場合は除きます。"
+  },
+  "perm.rows.org.name": {
+    "source": "f99297d29d2a",
+    "text": "Northwind"
+  },
+  "perm.rows.org.note": {
+    "source": "c7f1b4d96548",
+    "text": "組織・管理者が管理するのは人で、コンテンツではない"
+  },
+  "perm.rows.space.name": {
+    "source": "5bb377b169d4",
+    "text": "Product スペース"
+  },
+  "perm.rows.space.note": {
+    "source": "06078785c6d4",
+    "text": "Product チーム・編集可"
+  },
+  "perm.rows.folder.name": {
+    "source": "21cc30509578",
+    "text": "Planning"
+  },
+  "perm.rows.folder.note": {
+    "source": "a9fbc32c7351",
+    "text": "スペースから継承"
+  },
+  "perm.rows.file.name": {
+    "source": "d64382164bf1",
+    "text": "Q4 plan.docx"
+  },
+  "perm.rows.file.note": {
+    "source": "41cfddff0721",
+    "text": "継承・加えて Jonas が閲覧可"
+  },
+  "perm.rows.restricted.name": {
+    "source": "4e414af41b7d",
+    "text": "Hiring"
+  },
+  "perm.rows.restricted.note": {
+    "source": "1b49824fa9e1",
+    "text": "制限付き・マネージャーのみ"
+  },
+  "perm.rows.expiring.name": {
+    "source": "60e504eef4cd",
+    "text": "Agency brief"
+  },
+  "perm.rows.expiring.note": {
+    "source": "57400b7c5fd4",
+    "text": "Agency・11 月 30 日まで閲覧可"
+  },
+  "perm.legend.inherited": {
+    "source": "b2247ccdb6a9",
+    "text": "スペースに付与、下位に継承"
+  },
+  "perm.legend.restricted": {
+    "source": "bbcf72f9768d",
+    "text": "制限付きフォルダー"
+  },
+  "perm.legend.expiring": {
+    "source": "d4f53741a9ef",
+    "text": "期限付きの付与"
+  },
+  "topics.title": {
+    "source": "3122c31db6ab",
+    "text": "管理機能を 1 つずつ"
+  },
+  "topics.items.identity.title": {
+    "source": "999f23fcd7be",
+    "text": "ID"
+  },
+  "topics.items.identity.text": {
+    "source": "71532fb86738",
+    "text": "ユーザーは OIDC または SAML 2.0 で御社の ID プロバイダーからサインインするか、MFA で保護できるメールアドレスとパスワードでサインインします。"
+  },
+  "topics.items.audit.title": {
+    "source": "bb6aea287396",
+    "text": "監査"
+  },
+  "topics.items.audit.text": {
+    "source": "485f2ec7d3e2",
+    "text": "セキュリティに関わる操作はすべて監査ログに書き込まれます。監査ログは、独立した監査担当の役割を持つ人が閲覧し、エクスポートできます。"
+  },
+  "topics.items.backup.title": {
+    "source": "04e9259a5b81",
+    "text": "バックアップと復元"
+  },
+  "topics.items.backup.text": {
+    "source": "f22325910474",
+    "text": "バックアップは管理者が設定した時刻に毎日実行され、どれからでも復元できます。別の場所に複製するまで、バックアップはあなたのサーバーに残ります。"
+  },
+  "topics.items.encryption.title": {
+    "source": "82f4e719a19c",
+    "text": "暗号化"
+  },
+  "topics.items.encryption.text": {
+    "source": "5eb5db3a085e",
+    "text": "ブラウザーは、自社のプロキシと証明書を通して HTTPS で One に接続します。別のマシンの MySQL へは、検証付きの TLS で接続します。ストレージは、サーバーですでに行っている方法で暗号化されます。"
+  },
+  "topics.items.licence.title": {
+    "source": "f3ec8e880a46",
+    "text": "ライセンス"
+  },
+  "topics.items.licence.text": {
+    "source": "e870a69b7fb8",
+    "text": "ライセンスは署名付きのファイルです。One はそれをオフラインで検証し、動き続けるために Kition に接続する必要はありません。"
+  },
+  "topics.items.integrations.title": {
+    "source": "090512d93fcc",
+    "text": "連携"
+  },
+  "topics.items.integrations.text": {
+    "source": "f93bc58407cc",
+    "text": "Webhook と API キーは管理者が Admin で有効にします。キーはその持ち主自身のアクセス権で動作するので、スクリプトがその人以上のものを見ることはありません。Webhook の内容に文書やコメントの本文が含まれることはありません。"
+  },
+  "topics.items.telemetry.title": {
+    "source": "e87c57f59542",
+    "text": "テレメトリー"
+  },
+  "topics.items.telemetry.text": {
+    "source": "b1efb0b76f4d",
+    "text": "One は利用状況、エラー、コンテンツを誰にも報告しません。サポートバンドルは管理者がダウンロードし、送るかどうかも管理者が決めます。"
+  },
+  "topics.shots.identity": {
+    "source": "3581b2c90231",
+    "text": "Admin › Members：一時パスワードでアカウントを作成する画面と、ロールと個人ごとの操作が並ぶメンバー一覧。"
+  },
+  "topics.shots.audit": {
+    "source": "d6dc64069752",
+    "text": "Admin › Audit log：フィルター、JSONL のエクスポート、操作者と対象付きの最新の記録。"
+  },
+  "report.title": {
+    "source": "3805db21012a",
+    "text": "脆弱性を報告する"
+  },
+  "report.text": {
+    "source": "44c8ea2949de",
+    "text": "<a1>security.txt</a1> に記載の連絡先 <email/> まで、英語または中国語でお送りください。バージョン、再現手順、ご連絡先をお書き添えください。"
+  },
+  "notYet.title": {
+    "source": "45ca58984a05",
+    "text": "まだないもの"
+  },
+  "notYet.plainly": {
+    "source": "b28daf965c42",
+    "text": "率直にお伝えします"
+  },
+  "notYet.notAvailable": {
+    "source": "b9cf533c913e",
+    "text": "{claim}は、まだ対応していません。"
+  },
+  "notYet.small": {
+    "source": "d049462b234f",
+    "text": "One は自社のインフラで動くため、監査人が確認する管理項目の多く（ネットワーク、ディスク、物理アクセス）は御社の管理下にあります。セキュリティ質問票への記入は喜んでお手伝いします。"
+  },
+  "close.title": {
+    "source": "de3fed4d5a18",
+    "text": "One を御社の審査にかけてください"
+  },
+  "close.text": {
+    "source": "3bb471c1f84e",
+    "text": "開発者本人との通話を予約するか、セキュリティ質問票をご依頼ください。"
+  }
+}

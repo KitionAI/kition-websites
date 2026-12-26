@@ -1,0 +1,29 @@
+{
+  "cta": {
+    "deploy": "Deploy free — up to 10 concurrent connections",
+    "earlyAccess": "Request early access",
+    "demo": "Book a demo"
+  },
+  "prices": {
+    "small": {
+      "label": "Small teams",
+      "title": "Up to 10 concurrent connections",
+      "price": "Free",
+      "unit": "10 editing tabs and 10 live read-only tabs, with unlimited accounts"
+    },
+    "growing": {
+      "label": "Growing teams",
+      "title": "More than 10 concurrent connections",
+      "unit": "per year for each extra editing tab and 10 more live read-only tabs"
+    },
+    "large": {
+      "label": "Large organisations",
+      "title": "Enterprise",
+      "price": "Let’s talk"
+    }
+  },
+  "compare": {
+    "plansCompared": "Plans compared",
+    "oneCell": "{price} ({connections} connections)"
+  }
+}
