@@ -183,6 +183,24 @@ describe('the origin', () => {
     for (const target of ['/ops/console', '/ops/console/x', '/internal/a']) expect((await run(AI, portalDist(), target, { env })).origin, target).toHaveLength(1)
     for (const target of ['/ops/consoles', '/internal']) expect((await run(AI, portalDist(), target, { env })).origin, target).toHaveLength(0)
   })
+  it('keeps an ORIGIN_PATHS address it does not give this visitor to itself: the answer is that of any unknown address', async () => {
+    const env = { ORIGIN_PATHS: '/ops/console', PAGEVIEW_PATH: '/edge-pageviews', PAGEVIEW_SECRET: 's3cret' }
+    const refuse = () => new Response('{"error":"not found"}', { status: 404, headers: { 'X-From': 'origin' } })
+    const seen = (r: Awaited<ReturnType<typeof run>>) => [r.response.status, r.body.replace(/"request_id":"[^"]*"/, ''), [...r.response.headers].filter(([k]) => k !== 'x-request-id')]
+    for (const method of ['GET', 'HEAD']) {
+      for (const rest of ['', '/', '/users', '/assets/index-abc123.js']) {
+        const hidden = await run(AI, portalDist(), `/ops/console${rest}`, { env, method, originAnswer: refuse })
+        expect(hidden.origin, rest).toHaveLength(1)
+        expect(seen(hidden), `${method} ${rest}`).toEqual(seen(await run(AI, portalDist(), `/no/address${rest}`, { env, method })))
+        // Asking for it leaves no page view that names it.
+        expect(hidden.after, rest).toEqual([])
+      }
+    }
+    // Whoever may see it gets the origin's answer, and so does a write; another path keeps the origin's own 404.
+    expect((await run(AI, portalDist(), '/ops/console', { env })).response.headers.get('X-From')).toBe('origin')
+    expect((await run(AI, portalDist(), '/ops/console', { env, method: 'POST', originAnswer: refuse })).response.headers.get('X-From')).toBe('origin')
+    expect((await run(AI, portalDist(), '/api/nothing', { env, originAnswer: refuse })).response.headers.get('X-From')).toBe('origin')
+  })
   it('never gets a security probe, even under an origin path', async () => {
     for (const target of ['/api/.env', '/app/.git/config', '/forms/credentials.json']) {
       const r = await run(AI, portalDist(), target)

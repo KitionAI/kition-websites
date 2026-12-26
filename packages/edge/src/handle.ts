@@ -54,8 +54,12 @@ export function goesToOrigin(rules: HostRules, extra: string[], method: string, 
     if (want && want !== method) continue
     if (matchesPattern(pattern, path)) return true
   }
-  return extra.some((base) => (base.endsWith('/*') ? matchesPattern(base, path) : path === base || path.startsWith(`${base}/`)))
+  return isExtraOriginPath(extra, path)
 }
+
+/** Whether ORIGIN_PATHS names `path` (a base path: it and below; or a pattern). */
+export const isExtraOriginPath = (extra: string[], path: string): boolean =>
+  extra.some((base) => (base.endsWith('/*') ? matchesPattern(base, path) : path === base || path.startsWith(`${base}/`)))
 
 /**
  * Interim (kition.ai until the origin serves its console under its own asset prefix): a GET or HEAD
@@ -220,7 +224,14 @@ export async function handle(request: Request, { rules, assets, env, ctx, origin
   const extra = extraOriginPaths(env)
 
   if (!isSecurityProbe(path, rawQuery)) {
-    if (goesToOrigin(rules, extra, request.method, path)) return origin(request)
+    if (goesToOrigin(rules, extra, request.method, path)) {
+      const res = await origin(request)
+      // An address of ORIGIN_PATHS that the origin does not give this visitor is an unknown address
+      // like any other: the host's own 404 answers, not the origin's.
+      const unknown = res.status === 404 && (request.method === 'GET' || request.method === 'HEAD') && isExtraOriginPath(extra, path)
+      if (!unknown) return res
+      await res.body?.cancel()
+    }
     if (await originWhenMissing(rules, assets, request.method, path)) return origin(request)
   }
 
