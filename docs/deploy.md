@@ -236,8 +236,8 @@ the admin console's path gets the site's 404 page, so set it before a host takes
    base path. Leave out `PAGEVIEW_PATH` and `PAGEVIEW_SECRET` until the origin has the page-view
    endpoint (docs/edge-pageviews.md); until then the Worker sends no records and the origin's
    dashboards lose the public pages' views.
-3. The origin keeps its public pages in its image (the rollback), and needs no release for the
-   cutover: kition.ai's interim rule (above) passes the console's own `/assets/*` and `.data` to it.
+3. Nothing of the origin: it has no public pages (the rollback is the previous Worker, below), and
+   kition.ai's interim rule (above) passes the console's own `/assets/*` and `.data` to it.
 4. Node and pnpm as in development.md, a kition-showcase checkout beside this repository (for
    kition.ai), and a clean `main` at the commit to release.
 5. The zone's Workers Routes (dashboard) list no route for these hosts but kition-showcase's
@@ -407,14 +407,10 @@ and the showcase's `showcase.yaml` do not exist yet, and `/showcase` has no `Var
 
 ### Roll back
 
-- **A host, back to the origin:** remove the host's route: dashboard, the kition.ai zone, Workers
-  Routes, delete `<host>/*`; or `cd packages/edge && npx wrangler delete --config
-  ../../deploy/cloudflare/<host>/wrangler.jsonc` (the Worker and its route). The origin answers the
-  host again from the pages still in its image. For kition.ai, also put the showcase's routes back
-  (`kition.ai/showcase`, `kition.ai/showcase/*` on `kition-showcase`), or `npm run deploy` in
-  kition-showcase while it still has its deploy.
 - **A bad release of a live Worker:** `cd packages/edge && npx wrangler rollback --config
   ../../deploy/cloudflare/<host>/wrangler.jsonc` (the previous version: its build, rules and script).
+- **Never by removing a host's route.** The origin has no public pages any more: without the
+  Worker every page of the host is a JSON 404.
 
 ### After go-live
 
