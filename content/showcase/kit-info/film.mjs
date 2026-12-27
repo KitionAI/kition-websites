@@ -120,7 +120,7 @@ export default {
   switchingFrom: [
     {
       from: 'Premiere Pro',
-      line: 'Menus, tools, edit types and Effects panel folders are laid out the way Premiere Pro editors know them.',
+      line: 'Exports a timeline as EDL, AAF, OMF, OTIO or Final Cut XML for another editor. Projects themselves do not open here.',
     },
     {
       from: 'CapCut',
@@ -163,7 +163,7 @@ export default {
     'kition-film kit.json (formats, creates, exports, imports mp4/mov/webm project-from-clip, headless program kition-film)',
     'kition-film README.md and docs/gaps.md (features, playhead not saved, interchange partial)',
     'kition-film features.yaml film.editor.no-dead-ends and web/src/menus/hidden.ts (panels and menu rows that are not drawn)',
-    'kition-film docs/parity/target-app-parity.md (feature status, Premiere Pro 2026 target)',
+    'kition-film docs/parity/target-app-parity.md (feature status)',
     'kition-film crates/engine/project/src/vtransition.rs (video transition folders), crates/engine/project/src/effect.rs (effect folders, crossfades)',
     'kition-film crates/render/render/src/transitions/mod.rs (Morph Cut is a cross dissolve; Smart Tools / Text are procedural stand-ins)',
     'kition-film web/src/exportOptions.ts (formats, time span, numbered stills, burn in or sidecar captions)',

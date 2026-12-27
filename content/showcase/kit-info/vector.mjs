@@ -142,7 +142,7 @@ export default {
   switchingFrom: [
     {
       from: 'Illustrator',
-      line: 'Opens your .ai and EPS files with their layers, groups and editable type, and uses the tool names and menus you know: Pen, Shape Builder, Pathfinder, Envelope Distort, Image Trace.',
+      line: 'Opens your .ai and EPS files with their layers, groups and editable type. Pen, Shape Builder, Pathfinder, Envelope Distort and Image Trace are here.',
     },
   ],
   limits: [

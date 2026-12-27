@@ -84,7 +84,7 @@ export const POSTS_TEAMS: BlogPost[] = [
           ],
       },
     ],
-    related: ['consultant-client-system', 'hooks-audit-compliance'],
+    related: ['consultant-client-system'],
   },
   {
     slug: 'sales-personal-crm',
@@ -171,7 +171,7 @@ export const POSTS_TEAMS: BlogPost[] = [
           ],
       },
     ],
-    related: ['consultant-client-system', 'hooks-audit-compliance'],
+    related: ['consultant-client-system'],
   },
   {
     slug: 'startup-meeting-action-items',

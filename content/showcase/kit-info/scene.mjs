@@ -8,7 +8,7 @@ export default {
     'Scene is a 3D editor for modelling, sculpting, rigging, animation, simulation and rendering. ' +
     'Scenes save as .kscene. Models come in from glTF, FBX, USD, OBJ, STL and .blend, and go back out to all of them except .blend. ' +
     'Your AI models, lights, animates and renders in the same scene as you, and you can undo its steps without losing yours.',
-  forWho: '3D artists, product designers and makers who want a modeller their AI can drive, with Blender-style tools and names.',
+  forWho: '3D artists, product designers and makers who want a modeller their AI can drive.',
   features: [
     {
       title: 'Modelling',
@@ -151,7 +151,7 @@ export default {
   switchingFrom: [
     {
       from: 'Blender',
-      line: 'Brings in your .blend files (meshes, curves, text, materials, cameras, lights, armatures, keyframes and common modifiers), and uses Blender\'s names for modes, modifiers, nodes and the NLA.',
+      line: 'Brings in your .blend files (meshes, curves, text, materials, cameras, lights, armatures, keyframes and common modifiers).',
     },
   ],
   limits: [

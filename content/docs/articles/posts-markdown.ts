@@ -8,7 +8,7 @@ export const POSTS_MARKDOWN: BlogPost[] = [
     status: 'archived',
     readingTime: 6,
     author: 'Kition Team',
-    title: 'Inside Kition’s Obsidian-style Markdown editor',
+    title: 'Inside Kition’s Markdown editor',
     excerpt: 'Built on CodeMirror 6 — live preview is inline decorations, not a two-pane split. Source is what you see.',
     body: [
       {

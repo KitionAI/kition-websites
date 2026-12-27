@@ -334,7 +334,7 @@ For top 10 results:
           ],
       },
     ],
-    related: ['hooks-deep-guide', 'hooks-audit-compliance'],
+    related: [],
   },
   {
     slug: 'subagents-collaboration',
@@ -492,7 +492,7 @@ For top 10 results:
         ],
       },
     ],
-    related: ['mcp-server-config', 'mcp-dev-tools'],
+    related: ['mcp-dev-tools'],
   },
   {
     slug: 'system-prompt-principles',
@@ -520,6 +520,6 @@ For top 10 results:
           ],
       },
     ],
-    related: ['agent-plan-mode', 'hooks-deep-guide'],
+    related: ['agent-plan-mode'],
   },
 ]

@@ -133,7 +133,7 @@ export default {
   switchingFrom: [
     {
       from: 'Photoshop',
-      line: 'Opens your PSD and PSB files with their layers, masks, adjustment layers, type, smart objects and layer styles, and saves them back in the same format. The tools, menus and shortcut letters follow the layout you already know.',
+      line: 'Opens your PSD and PSB files with their layers, masks, adjustment layers, type, smart objects and layer styles, and saves them back in the same format.',
     },
   ],
   limits: [

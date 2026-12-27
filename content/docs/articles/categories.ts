@@ -27,7 +27,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
   {
     slug: 'markdown',
     label: 'Documents & Markdown',
-    description: 'Wikilinks, callouts, palette, templates — Obsidian-style writing.',
+    description: 'Wikilinks, callouts, palette, templates.',
     tint: 'bg-tint-mint',
   },
   {

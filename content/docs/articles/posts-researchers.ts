@@ -140,7 +140,7 @@ export const POSTS_RESEARCHERS: BlogPost[] = [
           ],
       },
     ],
-    related: ['hooks-audit-compliance', 'paper-writing-flow'],
+    related: ['paper-writing-flow'],
   },
   {
     slug: 'reading-club-collab',

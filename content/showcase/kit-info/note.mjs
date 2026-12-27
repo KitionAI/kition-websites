@@ -21,7 +21,7 @@ export default {
       ],
     },
     {
-      title: 'Obsidian-style notes',
+      title: 'Wikilinks, callouts and properties',
       lead: 'The syntax of an Obsidian vault reads and draws the way you expect.',
       items: [
         'Wikilinks to notes, headings and blocks; Cmd+click (Ctrl+click on Windows and Linux) opens one, or offers to create a missing note',

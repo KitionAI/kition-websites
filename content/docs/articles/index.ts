@@ -9,7 +9,6 @@ import { POSTS_DEVELOPERS } from './posts-developers'
 import { POSTS_RESEARCHERS } from './posts-researchers'
 import { POSTS_TEAMS } from './posts-teams'
 import { POSTS_COMPARE } from './posts-compare'
-import { POSTS_ADVANCED } from './posts-advanced'
 import { POSTS_SEO_TROUBLESHOOTING } from './posts-seo-troubleshooting'
 
 export const BLOG_POSTS: BlogPost[] = [
@@ -23,7 +22,6 @@ export const BLOG_POSTS: BlogPost[] = [
   ...POSTS_RESEARCHERS,
   ...POSTS_TEAMS,
   ...POSTS_COMPARE,
-  ...POSTS_ADVANCED,
   ...POSTS_SEO_TROUBLESHOOTING,
 ]
 

@@ -496,7 +496,7 @@ export const POSTS_GETTING_STARTED: BlogPost[] = [
       {
         heading: 'Tables: structured data',
         paragraphs: [
-            'Tables use Notion-style fields and views: content calendar, CRM, issue board. They live next to documents and can be embedded into documents or driven by the agent.',
+            'Tables have typed fields and views: content calendar, CRM, issue board. They live next to documents and can be embedded into documents or driven by the agent.',
           ],
       },
       {

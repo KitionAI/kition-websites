@@ -184,34 +184,6 @@ export const POSTS_DEVELOPERS: BlogPost[] = [
     related: ['developer-notes-replace-notion', 'agent-content-workflow'],
   },
   {
-    slug: 'agent-cicd-integration',
-    category: 'developers',
-    date: '2026-06-06',
-    status: 'draft',
-    readingTime: 6,
-    author: 'Kition Team',
-    title: 'Wiring the agent into your CI / CD pipeline',
-    excerpt: 'A future integration pattern for connecting CI events to reviewable Kition workflows.',
-    body: [
-      {
-        heading: 'Publication status',
-        bullets: [
-          'Kition does not currently publish a standalone CLI or headless distribution.',
-          'This article remains a private draft until a supported automation interface is released and documented.',
-        ],
-      },
-      {
-        heading: 'Guardrails',
-        bullets: [
-            'Require human approval to merge',
-            'Hooks restrict which paths the agent can touch',
-            'Stop after 3 failed fix attempts and ping you',
-          ],
-      },
-    ],
-    related: ['mcp-dev-tools', 'hooks-audit-compliance'],
-  },
-  {
     slug: 'open-source-issue-triage',
     category: 'developers',
     date: '2026-06-08',

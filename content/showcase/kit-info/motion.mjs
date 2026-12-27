@@ -5,7 +5,7 @@ export default {
   id: 'motion',
   verb: 'Animate.',
   pitch:
-    'Motion is a motion graphics editor built around compositions, layers and keyframes, the way After Effects works. It has effects, layer styles, track mattes and a graph editor, and exports the composition as MP4, WebM, GIF, pictures, sound or a Lottie animation. Your AI agent drives the same engine: it can build a title or a whole short video, animate it, check the result and export it.',
+    'Motion is a motion graphics editor built around compositions, layers and keyframes. It has effects, layer styles, track mattes and a graph editor, and exports the composition as MP4, WebM, GIF, pictures, sound or a Lottie animation. Your AI agent drives the same engine: it can build a title or a whole short video, animate it, check the result and export it.',
   forWho: 'For people who make titles, social clips, product promos and animated graphics, alone or with an AI agent.',
   features: [
     {
@@ -127,7 +127,7 @@ export default {
   switchingFrom: [
     {
       from: 'After Effects',
-      line: 'Uses the same ideas: compositions, layers, keyframes, Easy Ease, track mattes, precomps, and expressions written in the same syntax. Effect names and parameters follow the After Effects list.',
+      line: 'Compositions, layers, keyframes, Easy Ease, track mattes and precomps are here under those names, and expressions are written in the same syntax.',
     },
   ],
   limits: [
@@ -151,7 +151,7 @@ export default {
     },
     {
       q: 'What effects does it have?',
-      a: 'Color correction, blur, distort, generate, stylize, keying, transition and more, from Gaussian Blur and Glow to Card Wipe. Names and parameters follow After Effects.',
+      a: 'Color correction, blur, distort, generate, stylize, keying, transition and more, from Gaussian Blur and Glow to Card Wipe.',
     },
     {
       q: 'Can an AI agent make a motion graphic from a text request?',

@@ -115,7 +115,7 @@ export const POSTS_COMPARE: BlogPost[] = [
           ],
       },
     ],
-    related: ['developer-notes-replace-notion', 'agent-cicd-integration'],
+    related: ['developer-notes-replace-notion'],
   },
   {
     slug: 'kition-vs-claude-desktop',
@@ -230,33 +230,5 @@ export const POSTS_COMPARE: BlogPost[] = [
       },
     ],
     related: ['wikilinks-101', 'csv-import-export'],
-  },
-  {
-    slug: 'kition-vs-logseq',
-    category: 'compare',
-    date: '2026-07-22',
-    status: 'draft',
-    readingTime: 6,
-    author: 'Kition Team',
-    title: 'Kition vs Logseq: open-source outliner vs commercial agent workspace',
-    excerpt: 'Logseq is an open-source outliner with a strong research community; Kition targets connected documents, tables, and Agent workflows.',
-    body: [
-      {
-        heading: 'Key contrasts',
-        bullets: [
-            'Logseq: free, open-source, community-driven; Kition: commercial, team-supported',
-            'Logseq: outliner as the central UX; Kition: doc-first + tables',
-            'Logseq AI: plugin / experimental; Kition AI: built-in agent + hooks + MCP',
-            'Automation: Logseq through plugins; Kition through Agent tools, Hooks, MCP, and workflows',
-          ],
-      },
-      {
-        heading: 'Choosing guide',
-        paragraphs: [
-            'Like open source / outliner thinking / don’t need an agent → Logseq. Want workflow automation + tables + paid support → Kition.',
-          ],
-      },
-    ],
-    related: ['agent-tools-catalog', 'workspace-structure'],
   },
 ]

@@ -141,7 +141,7 @@ export default {
   switchingFrom: [
     {
       from: 'Figma',
-      line: 'Opens your .fig files with layers, auto layout, components, variants, variables and prototype links, best effort, and works in the same frames-and-components way.',
+      line: 'Opens your .fig files with layers, auto layout, components, variants, variables and prototype links, best effort.',
     },
     {
       from: 'Sketch',

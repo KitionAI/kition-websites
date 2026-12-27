@@ -5,7 +5,7 @@ export default {
   id: 'cad',
   verb: 'Engineer.',
   pitch:
-    'A 2D drafting editor for DXF drawings, with a command line that takes AutoCAD-style command names and short aliases. Draw, modify, dimension, hatch and organise layers and blocks on a canvas, or ask your AI to do it on the same drawing. It is an early preview for everyday 2D drafting: objects of other programs it does not model stay in the file, but you cannot see or edit them.',
+    'A 2D drafting editor for DXF drawings, with a command line that takes command names and short aliases. Draw, modify, dimension, hatch and organise layers and blocks on a canvas, or ask your AI to do it on the same drawing. It is an early preview for everyday 2D drafting: objects of other programs it does not model stay in the file, but you cannot see or edit them.',
   forWho: 'Drafters, makers and engineers who work in 2D DXF drawings and want an AI that can read and edit them.',
   features: [
     {
@@ -119,7 +119,7 @@ export default {
   switchingFrom: [
     {
       from: 'AutoCAD',
-      line: 'Uses AutoCAD’s command names and common aliases (L, C, PL) at a command line, and opens and saves DXF files.',
+      line: 'Opens and saves DXF files, and takes commands such as LINE, TRIM and OFFSET, and aliases such as L, C and PL, at a command line.',
     },
   ],
   limits: [
@@ -142,8 +142,8 @@ export default {
       a: 'It can be. Common 2D objects, layers, styles, blocks, dimensions and hatches are kept, and object types it does not model, such as multilines and 3D solids, are written back as they were read. Other programs’ extended data and the styles of those unmodelled objects are dropped, and 3D meshes become 3D polylines.',
     },
     {
-      q: 'Does it use AutoCAD commands?',
-      a: 'Yes. The command line takes AutoCAD-style names such as LINE, TRIM, OFFSET and DIMLINEAR, and short aliases such as L and C. Your AI edits the same drawing with a set of commands of its own.',
+      q: 'Does it have a command line?',
+      a: 'Yes. It takes command names such as LINE, TRIM, OFFSET and DIMLINEAR, and short aliases such as L and C. Your AI edits the same drawing with a set of commands of its own.',
     },
     {
       q: 'Can it do 3D?',

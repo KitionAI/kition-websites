@@ -121,7 +121,7 @@ export default {
   switchingFrom: [
     {
       from: 'InDesign',
-      line: 'Opens IDML exported from InDesign, with styles, threaded stories, tables and footnotes, and exports IDML to take a layout back. The tools and many shortcuts follow InDesign’s.',
+      line: 'Opens IDML exported from InDesign, with styles, threaded stories, tables and footnotes, and exports IDML to take a layout back.',
     },
   ],
   limits: [

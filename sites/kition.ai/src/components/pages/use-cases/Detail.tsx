@@ -3,10 +3,6 @@ import { ArrowLeftIcon as ArrowLeft, ArrowRightIcon as ArrowRight, CheckIcon as 
 import { Link, Navigate, useParams } from '@kition-websites/ui/routed/router'
 import { ClosingCta } from '../../marketing/ClosingCta'
 import { Container } from '@kition-websites/ui/components/Container'
-import {
-  RESEARCH_STARTER_ZIP,
-  ResearchStarterProof,
-} from '../../marketing/ResearchStarterProof'
 import { KitArt } from '../../marketing/KitArt'
 import { Section } from '../../marketing/Section'
 import { USE_CASES, getUseCase, useCaseKitPath, useCasePath, type UseCase } from '@kition-websites/content/pages/use-cases'
@@ -341,26 +337,10 @@ export default function UseCaseDetail() {
               </h1>
               <p className="mt-5 text-lg leading-relaxed text-white/75">{copy.hero}</p>
               <div className="mt-8 flex flex-wrap gap-3">
-                {useCase.slug === 'research-to-report' ? (
-                  <>
-                    <a
-                      href={RESEARCH_STARTER_ZIP}
-                      download
-                      className="btn-primary"
-                      data-analytics-placement="research-starter-hero"
-                    >
-                      Get the free starter
-                    </a>
-                    <Link to={path('/download')} className="btn-outline-dark">
-                      {downloadLinkLabel('Download Kition')}
-                    </Link>
-                  </>
-                ) : (
-                  <Link to={path('/download')} className="btn-primary">
-                    {downloadLinkLabel('Download Kition')}
-                  </Link>
-                )}
-                {useCase.slug !== 'research-to-report' && guides[0] && (
+                <Link to={path('/download')} className="btn-primary">
+                  {downloadLinkLabel('Download Kition')}
+                </Link>
+                {guides[0] && (
                   <GuideLink href={guides[0].href} path={path} className="btn-outline-dark">
                     {guides[0].label}
                   </GuideLink>
@@ -380,8 +360,6 @@ export default function UseCaseDetail() {
           <AtAGlanceItem icon={FileOutput} label="Output" body={copy.output} />
         </div>
       </Section>
-
-      {useCase.slug === 'research-to-report' && <ResearchStarterProof />}
 
       <Section tone="soft" padded="lg" className="border-y border-hairline-soft">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
