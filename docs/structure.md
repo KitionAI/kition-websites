@@ -189,9 +189,8 @@ Example: after `pnpm --filter one.kition.ai build`, `git status` shows no change
 
 ## Where page copy lives today
 
-The sites were first built by another project. Their copy was moved here as it was: data modules
-in TypeScript under `content/` (imported by `tools/import-portal.mjs`), and each page's own copy in
-its page component (`src/components/pages/*.tsx`). Page copy moves into Markdown and YAML under
+The sites' copy is in data modules in TypeScript under `content/`, and each page's own copy in its
+page component (`src/components/pages/*.tsx`). Page copy moves into Markdown and YAML under
 `content/`, one group of pages at a time; until then, edit it where it is.
 
 ## The ported page components
@@ -219,9 +218,8 @@ renders `<Routed>` itself and puts each island in the slot the component names (
 
 ## kition.ai's Blog (kition.ai/blog)
 
-The Blog lists the articles of `content/docs/articles` (imported from the earlier site with the rest
-of the content); since 2026-12-04 (owner: the Blog is restored) they are at `/blog/<slug>`, no
-longer at `/docs/articles/<slug>`.
+The Blog lists the articles of `content/docs/articles`; since 2026-12-04 (owner: the Blog is
+restored) they are at `/blog/<slug>`, no longer at `/docs/articles/<slug>`.
 
 | What | Where |
 | --- | --- |

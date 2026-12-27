@@ -138,23 +138,6 @@ node packages/checks/src/parity.mjs <old-showcase-dist> sites/kition.ai/dist --f
 node packages/checks/src/parity.mjs <old-dist> sites/developer.kition.ai/dist
 ```
 
-## Content imported from the earlier site project
-
-The sites were first built by another project, whose content and data modules are imported here
-with `tools/import-portal.mjs`. It reads a commit of that project with `git archive`, writes the
-files under `content/` (and a few shared public files under `packages/seo/assets/` and the sites'
-`public/` folders), and records the commit in `content/source.json`:
-
-```sh
-node tools/import-portal.mjs --from <checkout> --ref <commit>          # import
-node tools/import-portal.mjs --from <checkout> --ref <commit> --check  # compare only
-```
-
-It changes nothing in the text of the content. It rewrites import paths to their new places,
-removes comments that name private repositories or internal decisions, and leaves out the
-evidence of each claim (only id, text and status are public). Once a site is served from this
-repository, its content is edited here only and is no longer imported.
-
 ## Write a Blog post
 
 kition.ai's Blog (`/blog`) lists the articles of `content/docs/articles`. A post is a `BlogPost` in
@@ -165,11 +148,6 @@ its `category`, and a category gets its page (`/blog/type/<category>`) with its 
 Its `slug` must not be a number. Then build kition.ai: the post, the feed, the type pages, the RSS
 feed and the sitemap follow, and the audit checks them. [structure.md](structure.md#kitionais-blog-kitionaiblog)
 has the rest.
-
-Until kition.ai is served from this repository, `content/docs/articles` is still imported from the
-earlier site project (`tools/import-portal.mjs` rewrites the folder): a post written here would be
-undone by the next import, so add it there and import it, until the cutover. Nothing of the Blog
-itself (its words in `content/pages/blog.ts`, its code under `sites/kition.ai/src/`) is imported.
 
 ## Share images
 

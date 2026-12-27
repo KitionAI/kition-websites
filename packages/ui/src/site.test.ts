@@ -25,7 +25,7 @@ describe('the One site origin (KITION_ONE_ORIGIN)', () => {
     expect(originFromEnv(' https://one.example.com ', DEFAULT_ONE_ORIGIN)).toBe('https://one.example.com')
   })
   it('uses the bundle constant as is at run time; only the build validates', () => {
-    // A deployment may rewrite origins in the built files (kition-testenv: http://one.kition.test).
+    // A deployment may rewrite origins in the built files (a test network's: http://one.kition.test).
     expect(oneOrigin('http://one.kition.test', undefined)).toBe('http://one.kition.test')
     expect(oneOrigin(undefined, undefined)).toBe('https://one.kition.ai')
     expect(oneOrigin(undefined, 'https://one.example.com')).toBe('https://one.example.com')

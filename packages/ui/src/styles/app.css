@@ -37,14 +37,8 @@ html[data-theme="dark"],
 /* =============================================================================
  * packages/ui — the global stylesheet
  *
- * Combines web/app/src/index.css (Tailwind v4 @theme/tokens + app chrome
- * classes) and web/landing/src/styles/globals.css (landing utilities +
- * animations). The landing's Tailwind v3 directives (@tailwind base/
- * components/utilities) collapse into the single @import "tailwindcss" above.
- *
- * Google Fonts import from landing replaced by @fontsource packages
- * (already in package.json). Font imports for the app routes are loaded
- * code-split from routes/app/layout.tsx to keep marketing lean.
+ * Tailwind v4's @theme and tokens, the app chrome classes, and the landing
+ * utilities and animations. Fonts come from @fontsource packages.
  *
  * Dark mode: html[data-theme="dark"] flips every --color-* defined in
  * tokens.css. Nothing here hard-codes a hex value.
@@ -156,7 +150,7 @@ button:disabled,
 }
 
 /* =============================================================================
- * Marketing component classes (from web/landing/src/styles/globals.css)
+ * Marketing component classes
  * ===========================================================================*/
 
 /* Premium primary CTA — soft gradient + layered shadow */
@@ -306,7 +300,7 @@ button:disabled,
 }
 
 /* =============================================================================
- * Marketing animations (from web/landing/src/styles/globals.css)
+ * Marketing animations
  * ===========================================================================*/
 
 /* Blinking caret for the editor mockup */
@@ -408,7 +402,7 @@ button:disabled,
 }
 
 /* =============================================================================
- * App chrome classes (from web/app/src/index.css)
+ * App chrome classes
  * Used by /app/* routes only.
  * ===========================================================================*/
 

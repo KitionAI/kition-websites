@@ -76,7 +76,7 @@
   --code-comment: 42 3% 46%;
   --code-number: 28 100% 43%;
 
-  /* Editorial palette — used by web/app and web/admin chrome (sidebar,
+  /* Editorial palette — used by app chrome (sidebar,
      panels, nav items, typography, dashboard surfaces). Resolved as
      concrete colors so `var(--color-canvas)` etc. work everywhere.
 

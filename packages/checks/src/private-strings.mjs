@@ -1,8 +1,10 @@
 // What must never reach this public repository or the sites it builds, and the scan that finds it:
 // a private repository's name or a path into one, a decision record, an internal host name or a
 // secret. tests/private-strings.test.mjs scans the repository with it; check-private.mjs scans the
-// three builds (pnpm check:private, after the builds). The patterns are built from parts so that
-// this file does not match itself.
+// three builds (pnpm check:private, after the builds). Names are known here by their hash only, so
+// this file does not say what they are; the other patterns are built from parts so that this file
+// does not match itself.
+import { createHash } from 'node:crypto'
 import { closeSync, fstatSync, openSync, readSync, readdirSync } from 'node:fs'
 import { availableParallelism } from 'node:os'
 import { join } from 'node:path'
@@ -10,18 +12,49 @@ import { Worker, isMainThread, parentPort, workerData } from 'node:worker_thread
 
 const join2 = (...parts) => parts.join('')
 
-/** What no file may contain, each with why. */
-export const FORBIDDEN = [
-  [new RegExp(join2('kition', '-plan')), 'the private planning repository'],
-  [new RegExp(join2('khp', '-bench')), 'the private benchmark repository'],
-  [new RegExp(join2('kition', '-marketing')), 'the private marketing repository'],
-  [new RegExp(join2('\\bkition', '-console\\b')), 'the private site project (the console and the earlier sites)'],
+/**
+ * Names no file may contain: the length of each, its SHA-256 and why. A word that starts with one is
+ * found too. To add one: `printf %s <name> | shasum -a 256`; NAME_LIKE must meet it (letters after
+ * one hyphen). The last two are the tests' own.
+ */
+const NAMES = [
+  [11, '6387a44211cfd13b31b8c497fdbb42d157764812de93ba3813684a92b7b46144', 'a private repository'],
+  [9, '405f59868c906c51f1a75852a7cc5bb9f04e0510ccdf91d85d5b1d9427cf8a7d', 'a private repository'],
+  [16, 'd022fecb142ccdb63a16bbe4e307d465961e8d85bb32e025f5e531efed32c571', 'a private repository'],
+  [14, 'bf0c6e937bc0afb187fd4fa613e8b845d0369e10d592481693eaf7cb810d0d9b', 'a private repository'],
+  [14, 'c59f4656f8ec067827e6ec5dc566ea25cddb0917c5d16590777a8b22af460335', 'a private repository'],
+  [14, '62399e1cf2936986da84b01cddb2c0262a68bbd4879243d2a881833513d91baa', 'a private repository'],
+  [11, '742dafb308cf26a71b51dff67660c3a2de7ea720b34bcdc202ab1c4f4707a654', 'an internal host name'],
+  [16, 'f933e27096b6b323e453e5f72ac54141d255c53953728f126008b106fc46aa9e', 'a private repository'],
+  [11, '0bc2f319648c32739d4072adcdb87330000e8bc472eca43a034c78ac7ba295d9', 'an internal host name'],
+]
+
+/**
+ * Where one of NAMES may be, whatever stands before it: a match is only the part before the word's
+ * end (its rest is looked at, not taken), so a name right after another such word is met too.
+ */
+const NAME_LIKE = [/(kition|khp)-(?=([a-z]+))/g, /([a-z]{7})-(?=(pro))/g]
+
+/** Why each word met so far is private, or null: a text repeats its words, so each is hashed once. */
+const met = new Map()
+function privateName(word) {
+  let why = met.get(word)
+  if (why === undefined) {
+    const isIt = ([length, hash]) => word.length >= length && createHash('sha256').update(word.slice(0, length)).digest('hex') === hash
+    why = NAMES.find(isIt)?.[2] ?? null
+    met.set(word, why)
+  }
+  return why
+}
+
+/** What else no file may contain, each with why. */
+const FORBIDDEN = [
   [new RegExp(join2('owner', ' decision'), 'i'), 'a decision record'],
-  // A path into a private repository: `<repo>/<something>`. Install paths of the product that
+  // A path into the repository of Kition One: `<repo>/<something>`. Install paths of the product that
   // merely share the name (`~/<repo>/.env`, `/var/lib/<repo>`) are not repository paths.
-  [new RegExp(join2('(?<![\\w~/.-])kition-(?:one|console)', '/[\\w.-]')), 'a path into a private repository'],
-  // Internal host names: the deployment's environment and in-cluster service names.
-  [new RegExp(join2('heart', 'ie-pro|\\.svc\\.cluster', '\\.local\\b')), 'an internal host name'],
+  [new RegExp(join2('(?<![\\w~/.-])kition-one', '/[\\w.-]')), 'a path into a private repository'],
+  // Internal host names: in-cluster service names.
+  [new RegExp(join2('\\.svc\\.cluster', '\\.local\\b')), 'an internal host name'],
   // Secrets: private keys and the token shapes of GitHub, AWS and the model providers.
   [new RegExp(join2('-----BEGIN [A-Z ]*PRIVATE', ' KEY-----|\\bgh[pousr]_[A-Za-z0-9]{30,}|\\bgithub_pat_[A-Za-z0-9_]{30,}|\\bAKIA[0-9A-Z]{16}\\b|\\bsk-(?:ant-)?[A-Za-z0-9_-]{30,}')), 'a secret'],
 ]
@@ -32,10 +65,18 @@ export const FORBIDDEN = [
  */
 const ANY = new RegExp(FORBIDDEN.map(([pattern]) => `(?:${pattern.source})`).join('|'), 'i')
 
-/** Every forbidden string in `text`, as `[pattern reason, matched text]`. */
+/** Every forbidden string in `text`, as `[reason, matched text]`: each name and each pattern once. */
 export function forbiddenIn(text) {
-  if (!ANY.test(text)) return []
-  const hits = []
+  const names = new Map()
+  for (const like of NAME_LIKE) {
+    for (const [, start, rest] of text.matchAll(like)) {
+      const word = `${start}-${rest}`
+      const why = privateName(word)
+      if (why) names.set(word, why)
+    }
+  }
+  const hits = [...names].map(([word, why]) => [why, word])
+  if (!ANY.test(text)) return hits
   for (const [pattern, reason] of FORBIDDEN) {
     const m = pattern.exec(text)
     if (m) hits.push([reason, m[0]])

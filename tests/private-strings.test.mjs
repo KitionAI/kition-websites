@@ -1,10 +1,10 @@
 // Nothing private reaches this public repository or the sites it builds: no claim carries its
-// evidence, and no file of the repository names a private repository, a path inside one, a commit of
-// one, a decision record, an internal host name or a secret. The patterns and the scan are
+// evidence, and no file of the repository names a private repository, a path inside one, a decision
+// record, an internal host name or a secret. The patterns and the scan are
 // packages/checks/src/private-strings.mjs; the sites' builds are scanned by
 // packages/checks/src/check-private.mjs (pnpm check:private, after the builds), whose scan of a
-// build is tested here on a planted build. The strings below are built from parts so that this
-// file does not match itself.
+// build is tested here on a planted build. The private repository's name below is one made up for
+// these tests; the strings are built from parts so that this file does not match itself.
 import { execFileSync, spawnSync } from 'node:child_process'
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -41,7 +41,7 @@ export function repositoryFiles(root = ROOT) {
   }
 }
 
-const planted = join2('see ', 'kition', '-plan/plans/x.md')
+const planted = join2('see ', 'kition', '-forbidden/plans/x.md')
 
 /** A build with a private string planted where a scan could miss it, and a clean one. */
 function plantedRepository() {
@@ -65,11 +65,19 @@ describe('private strings', () => {
   afterAll(() => { for (const root of roots) rmSync(root, { recursive: true, force: true }) })
 
   it('the patterns catch what they are for', () => {
-    expect(forbiddenIn(planted)).toHaveLength(1)
+    expect(forbiddenIn(planted)).toEqual([['a private repository', join2('kition', '-forbidden')]])
     expect(forbiddenIn(join2('kition', '-one/docs/features/ai.md'))).toHaveLength(1)
     expect(forbiddenIn(join2('Owner', ' decision Q3'))).toHaveLength(1)
     expect(forbiddenIn('writes ~/kition-one/.env and /var/lib/kition-one')).toHaveLength(0)
-    expect(forbiddenIn(join2('imported from kition', '-console at abc1234'))).toHaveLength(1)
+    expect(forbiddenIn(join2('imported from kition', '-forbidden at abc1234'))).toHaveLength(1)
+    // A longer word that starts with the name, and the name twice.
+    expect(forbiddenIn(join2('two kition', '-forbiddens, two kition', '-forbiddens'))).toHaveLength(1)
+    // Whatever stands before the name: a letter, a digit, an underscore, another such word.
+    for (const before of ['x', '9', 'env_', 'kition-', 'khp-', 'kition-sdk-', '/']) {
+      expect(forbiddenIn(join2(before, 'kition', '-forbidden')), before).toEqual([['a private repository', join2('kition', '-forbidden')]])
+      expect(forbiddenIn(join2(before, 'example', '-pro.internal')), before).toEqual([['an internal host name', join2('example', '-pro')]])
+    }
+    expect(forbiddenIn('kition-forbid, kition-sdk, khp-role, a machine-pro')).toHaveLength(0)
     expect(forbiddenIn(join2('http://portal.default.svc', '.cluster.local:8080'))).toHaveLength(1)
     expect(forbiddenIn(join2('token gh', 'p_', 'a'.repeat(36)))).toHaveLength(1)
     expect(forbiddenIn('Kition One, the console at /app, kition.ai')).toHaveLength(0)
@@ -99,18 +107,6 @@ describe('private strings', () => {
     expect(found.map((f) => relative(ROOT, f))).toEqual([])
   })
 
-  it('records where imported data comes from by its public source, never the private project or its commit', () => {
-    const sources = repositoryFiles().filter((f) => f.startsWith('content/') && f.endsWith('source.json'))
-    expect(sources.length).toBeGreaterThan(0)
-    for (const file of sources) {
-      const record = JSON.parse(readFileSync(join(ROOT, file), 'utf8'))
-      // The synced groups' own records (skills/*/source.json) are kept as synced; the import's have a tool.
-      if (record.tool !== 'tools/import-portal.mjs') continue
-      expect(Object.keys(record), file).not.toContain('commit')
-      expect(Object.keys(record), file).not.toContain('repository')
-    }
-  })
-
   it('the build scan finds a string planted in a build, in every text file whatever its name, with or without worker threads', async () => {
     const root = plantedRepository()
     roots.push(root)
@@ -118,7 +114,7 @@ describe('private strings', () => {
     expect(builds.map((b) => [b.site, b.files, b.textFiles])).toEqual([['clean.site', 1, 1], ['example.site', 4, 3]])
     expect(builds[0].found).toEqual([])
     expect(builds[1].found.sort()).toEqual([
-      `sites/example.site/dist/docs/deep/page.md: the private planning repository (${join2('kition', '-plan')})`,
+      `sites/example.site/dist/docs/deep/page.md: a private repository (${join2('kition', '-forbidden')})`,
       `sites/example.site/dist/sample.kmotion: a decision record (${join2('owner', ' decision')})`,
     ])
     const files = ['index.html', 'docs/deep/page.md', 'sample.kmotion', 'picture.png'].map((f) => join(root, 'sites', 'example.site', 'dist', f))

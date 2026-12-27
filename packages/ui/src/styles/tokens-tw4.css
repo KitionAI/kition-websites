@@ -1,9 +1,9 @@
 /* Tailwind v4 bridge for Kition design tokens.
  *
  * Split out of tokens.css so the value layer (tokens.css) stays framework-
- * neutral and can be imported by both Tailwind v4 (web/app) and Tailwind v3
- * (web/landing). This file contains the v4-only `@theme` block and must ONLY
- * be imported into a Tailwind v4 pipeline. Import AFTER tokens.css.
+ * neutral and can be imported outside a Tailwind v4 pipeline. This file
+ * contains the v4-only `@theme` block and must ONLY be imported into a
+ * Tailwind v4 pipeline. Import AFTER tokens.css.
  *
  * Values here mirror tokens.css — keep the two in sync.
  */
@@ -93,7 +93,7 @@
   --shadow-floating: 0 10px 30px hsl(220 40% 8% / 0.12), 0 2px 8px hsl(220 40% 8% / 0.06);
 
   /* =========================================================================
-   * Landing palette — ported from web/landing/tailwind.config.ts theme.extend
+   * Landing palette
    *
    * Tailwind v4 requires every custom token to live in @theme; v3 used
    * tailwind.config.ts which is not present in the v4 pipeline. Without

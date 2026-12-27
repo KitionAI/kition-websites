@@ -32,12 +32,17 @@ jobs:
       run:
         working-directory: kition-websites
     steps:
-      - name: The hosts are known
+      - name: The hosts are known, and only main is deployed
         working-directory: .
         env:
           HOSTS: ${{ inputs.deploy }}
+          REF: ${{ github.ref }}
         run: |
           set -euo pipefail
+          if [ -n "$HOSTS" ] && [ "$REF" != refs/heads/main ]; then
+            echo "::error::only main is deployed, not $REF"
+            exit 1
+          fi
           for host in $HOSTS; do
             case $host in
               one.kition.ai | developer.kition.ai | kition.ai) ;;

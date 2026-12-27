@@ -1,4 +1,3 @@
-// web/portal/app/data/docs/index.ts
 import { DOCS_RELEASE_049 } from './pages-release-049'
 import type { DocPage } from './types'
 import { DOCS_START } from './pages-start'
