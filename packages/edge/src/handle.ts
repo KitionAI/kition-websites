@@ -227,8 +227,8 @@ export async function handle(request: Request, { rules, assets, env, ctx, origin
     if (goesToOrigin(rules, extra, request.method, path)) {
       const res = await origin(request)
       // An address of ORIGIN_PATHS that the origin does not give this visitor is an unknown address
-      // like any other: the host's own 404 answers, not the origin's.
-      const unknown = res.status === 404 && (request.method === 'GET' || request.method === 'HEAD') && isExtraOriginPath(extra, path)
+      // like any other, whatever the method: the host's own 404 answers, not the origin's.
+      const unknown = res.status === 404 && isExtraOriginPath(extra, path)
       if (!unknown) return res
       await res.body?.cancel()
     }

@@ -221,9 +221,9 @@ Set on each Worker, never in this repository:
 | `PAGEVIEW_PATH` | secret | The page-view endpoint's path on the origin (docs/edge-pageviews.md), under `/api/` |
 | `PAGEVIEW_SECRET` | secret | The endpoint's shared secret |
 
-When the origin answers a GET or HEAD of an `ORIGIN_PATHS` address with a 404 (it gives the admin
+When the origin answers a request for an `ORIGIN_PATHS` address with a 404 (it gives the admin
 console to a signed-in administrator only), the Worker answers with the host's own 404, as for any
-unknown address.
+unknown address, whatever the method.
 
 Without `PAGEVIEW_PATH` or `PAGEVIEW_SECRET` the Worker sends no records; without `ORIGIN_PATHS`
 the admin console's path gets the site's 404 page, so set it before a host takes traffic.

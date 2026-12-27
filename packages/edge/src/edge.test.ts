@@ -187,18 +187,20 @@ describe('the origin', () => {
     const env = { ORIGIN_PATHS: '/ops/console', PAGEVIEW_PATH: '/edge-pageviews', PAGEVIEW_SECRET: 's3cret' }
     const refuse = () => new Response('{"error":"not found"}', { status: 404, headers: { 'X-From': 'origin' } })
     const seen = (r: Awaited<ReturnType<typeof run>>) => [r.response.status, r.body.replace(/"request_id":"[^"]*"/, ''), [...r.response.headers].filter(([k]) => k !== 'x-request-id')]
-    for (const method of ['GET', 'HEAD']) {
+    for (const method of ['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS']) {
       for (const rest of ['', '/', '/users', '/assets/index-abc123.js']) {
         const hidden = await run(AI, portalDist(), `/ops/console${rest}`, { env, method, originAnswer: refuse })
         expect(hidden.origin, rest).toHaveLength(1)
+        expect(hidden.response.status, `${method} ${rest}`).toBe(404)
+        expect(hidden.response.headers.get('X-From'), `${method} ${rest}`).toBeNull()
         expect(seen(hidden), `${method} ${rest}`).toEqual(seen(await run(AI, portalDist(), `/no/address${rest}`, { env, method })))
         // Asking for it leaves no page view that names it.
         expect(hidden.after, rest).toEqual([])
       }
     }
-    // Whoever may see it gets the origin's answer, and so does a write; another path keeps the origin's own 404.
+    // Whoever may see it gets the origin's answer, to a write too; another path keeps the origin's own 404.
     expect((await run(AI, portalDist(), '/ops/console', { env })).response.headers.get('X-From')).toBe('origin')
-    expect((await run(AI, portalDist(), '/ops/console', { env, method: 'POST', originAnswer: refuse })).response.headers.get('X-From')).toBe('origin')
+    expect((await run(AI, portalDist(), '/ops/console', { env, method: 'POST' })).response.headers.get('X-From')).toBe('origin')
     expect((await run(AI, portalDist(), '/api/nothing', { env, originAnswer: refuse })).response.headers.get('X-From')).toBe('origin')
   })
   it('never gets a security probe, even under an origin path', async () => {
