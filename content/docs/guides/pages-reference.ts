@@ -106,7 +106,7 @@ export const DOCS_REFERENCE = [
       {
         heading: 'Network',
         paragraphs: [
-          'Use a proxy when your network allows internet access only through one. It covers models, sign-in and update checks with every scheme. What the window loads by itself, such as a picture from the web, uses the proxy with HTTP CONNECT and SOCKS5 only. If one address must go direct, add it to the **Bypass list** instead of turning the proxy off.',
+          'Use a proxy when your network allows internet access only through one. It covers models, sign-in and update checks. If one address must go direct, add it to the **Bypass list** instead of turning the proxy off.',
         ],
         steps: [
           'Turn on **Use proxy**.',
@@ -272,7 +272,7 @@ export const DOCS_REFERENCE = [
             ['AI Chat, AI features of kits, AI fields in tables', 'The model provider you chose: Kition Cloud or your own', 'Sends your message, the context you added, and what the agent reads to answer'],
             ['AI Chat with an agent installed on this computer', 'That agent’s own service', 'The agent connects with its own sign-in and under its own terms'],
             ['The agent fetches a web page, saves an article or downloads a picture', 'The site named', 'Loads that page or file. The agent asks first unless you named the site yourself'],
-            ['A reply in AI Chat shows a picture from the web', 'The site in the picture’s address', 'Loads the picture; the site sees the address that was asked for'],
+            ['A reply in AI Chat shows a picture from the web', 'The site in the picture’s address', 'Loads the picture'],
             ['A document needs a font of the kits that is not on this computer yet', 'The npm registry, or a mirror of it', 'Downloads the font once and keeps it for all kits'],
             ['A picture you paste into a kit by its web address', 'That address, public addresses only', 'Downloads the picture into your workspace'],
             ['**Send feedback**', 'kition.ai', 'Sends your message and the email address you give; when you are signed in, it goes with your account'],

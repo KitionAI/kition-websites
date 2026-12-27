@@ -163,7 +163,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
             heading: '4. Your files are yours',
             paragraphs: [
               '**Before**: files were locked in someone’s cloud, or in a format only one app could open.',
-              '**Now**: local-first. Working alone needs no server: your files live in your own folder and work offline. Where a common format exists, the kit works with it directly: Doc with `.docx`, Sheet with `.xlsx`, Photo with `.psd`, CAD with `.dxf`, Note with Markdown. Where none does, the kit saves its own file: a board as `.kboard`, a film as `.kfilm`. Content a kit doesn’t recognize is kept and written back where it can be; each kit’s documentation says what it cannot keep.',
+              '**Now**: local-first. Working alone needs no server: your files live in your own folder and work offline. Where a common format exists, the kit works with it directly: Doc with `.docx`, Sheet with `.xlsx`, Photo with `.psd`, CAD with `.dxf`, Note with Markdown. Where none does, the kit saves its own file: a board as `.kboard`, a film as `.kfilm`. Content a kit doesn’t recognize is kept and written back wherever possible.',
             ],
           },
           {
@@ -247,7 +247,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
             heading: '4. 文件属于你',
             paragraphs: [
               '**过去**：文件锁在某家的云里，或者锁在只有某个软件能打开的格式里。',
-              '**现在**：本地优先。单人使用不需要服务器，文件就在你自己的文件夹里，离线照样能用。有通用格式的就直接用通用格式：Doc 读写 `.docx`，Sheet 读写 `.xlsx`，Photo 读写 `.psd`，CAD 读写 `.dxf`，Note 读写 Markdown；没有的，kit 存自己的文件：白板存成 `.kboard`，视频工程存成 `.kfilm`。认不出的内容尽量原样保留、写回文件；留不住的，kit 的文档里会写明。',
+              '**现在**：本地优先。单人使用不需要服务器，文件就在你自己的文件夹里，离线照样能用。有通用格式的就直接用通用格式：Doc 读写 `.docx`，Sheet 读写 `.xlsx`，Photo 读写 `.psd`，CAD 读写 `.dxf`，Note 读写 Markdown；没有的，kit 存自己的文件：白板存成 `.kboard`，视频工程存成 `.kfilm`。认不出的内容尽量原样保留、写回文件。',
             ],
           },
           {
@@ -556,7 +556,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
             requires: ['D81'],
             bullets: [
               '**Transactions are checked before they apply**: a failed command never leaves a half-applied change.',
-              '**Unrecognized content is kept where it can be**: parts a kit doesn’t understand on import are stored as read-only objects and written back on save. What a kit cannot keep, such as the data other programs attach to a CAD drawing, is listed in its documentation.',
+              '**Unrecognized content is kept wherever possible**: such parts are stored as read-only objects on import and written back on save.',
               '**Unknown fields are kept**: fields added by a newer version are left untouched when an older version opens the file.',
             ],
             links: [{ label: 'The Kit Data Model in detail', href: `${DEV}/docs/kdm` }],
@@ -608,7 +608,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
             requires: ['D81'],
             bullets: [
               '**事务先检查再应用**：命令失败不会留下半截修改。',
-              '**认不出的内容尽量保留**：导入时不认识的部分存成只读对象，保存时写回。留不住的，例如其他程序附在 CAD 图纸上的数据，写在 kit 的文档里。',
+              '**认不出的内容尽量保留**：导入时存成只读对象，保存时写回。',
               '**不认识的字段保留**：新版本加的字段，旧版本打开时不动它。',
             ],
             links: [{ label: 'Kit Data Model 详解（英文）', href: `${DEV}/docs/kdm` }],
