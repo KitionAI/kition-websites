@@ -284,8 +284,8 @@
     "text": "Claude Code、Codex、Cursor、DeepSeek Harness"
   },
   "closing.agentText": {
-    "source": "36194161e8ea",
-    "text": "兩行指令，就能讓你正在用的 Agent 用上這些 kit：它會開啟、編輯並檢查 docx、xlsx、pptx、PDF 和 PSD 檔案，並留下草稿讓你合併。"
+    "source": "53148c9f0d8a",
+    "text": "兩行指令，就能讓你正在用的 Agent 用上這些 kit：它會開啟、編輯並檢查 docx、xlsx、pptx、PDF 和 PSD 檔案，可以直接改檔案，也可以先改草稿，由你來合併。"
   },
   "closing.agentCta": {
     "source": "d9b036b2566e",

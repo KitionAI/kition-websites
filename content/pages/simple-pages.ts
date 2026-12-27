@@ -91,7 +91,7 @@ export const SIMPLE_PAGES: Record<string, SimplePageContent> = {
     sections: [
       {
         title: 'Where your files are',
-        body: 'Your files live in the workspace folder you choose. Version history, drafts, and comments that a file’s format cannot hold are kept beside them, in the folder’s hidden `.kition/data`. Agent history, provider credentials, account sessions, logs, caches, and device preferences live outside the workspace, in Kition’s application data. Nothing is uploaded until you use a feature that needs the network, such as Kition Cloud, another model provider, or web search and fetch; those send the data they need.',
+        body: 'Your files live in the workspace folder you choose. Version history, drafts, and comments that a file’s format cannot hold are kept beside them, in the folder’s hidden `.kition/data`, and your agent chats in its hidden `.kition/agents`: both go along when you share the whole folder. Provider credentials, account sessions, logs, caches, and device preferences live outside the workspace, in Kition’s application data. Nothing is uploaded until you use a feature that needs the network, such as Kition Cloud, another model provider, or web search and fetch; those send the data they need.',
       },
       {
         title: 'Your model keys',

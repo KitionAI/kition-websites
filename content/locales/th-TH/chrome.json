@@ -284,8 +284,8 @@
     "text": "Claude Code, Codex, Cursor, DeepSeek Harness"
   },
   "closing.agentText": {
-    "source": "36194161e8ea",
-    "text": "เพียงสองคำสั่ง เอเจนต์ที่คุณใช้อยู่ก็ได้ kit ไปใช้: เปิด แก้ไข และตรวจสอบไฟล์ docx, xlsx, pptx, PDF และ PSD แล้วทิ้งฉบับร่างไว้ให้คุณผสาน"
+    "source": "53148c9f0d8a",
+    "text": "เพียงสองคำสั่ง เอเจนต์ที่คุณใช้อยู่ก็ได้ kit ไปใช้: เปิด แก้ไข และตรวจสอบไฟล์ docx, xlsx, pptx, PDF และ PSD ทั้งในไฟล์โดยตรงหรือในฉบับร่างที่คุณผสานเอง"
   },
   "closing.agentCta": {
     "source": "d9b036b2566e",

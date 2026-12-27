@@ -284,8 +284,8 @@
     "text": "Claude Code, Codex, Cursor, DeepSeek Harness"
   },
   "closing.agentText": {
-    "source": "36194161e8ea",
-    "text": "Zwei Befehle geben Ihrem gewohnten Agenten die Kits: Er öffnet, bearbeitet und prüft docx-, xlsx-, pptx-, PDF- und PSD-Dateien und hinterlässt Entwürfe, die Sie übernehmen."
+    "source": "53148c9f0d8a",
+    "text": "Zwei Befehle geben Ihrem gewohnten Agenten die Kits: Er öffnet, bearbeitet und prüft docx-, xlsx-, pptx-, PDF- und PSD-Dateien, direkt in der Datei oder in einem Entwurf, den Sie übernehmen."
   },
   "closing.agentCta": {
     "source": "d9b036b2566e",

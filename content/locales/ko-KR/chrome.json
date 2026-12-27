@@ -284,8 +284,8 @@
     "text": "Claude Code, Codex, Cursor, DeepSeek Harness"
   },
   "closing.agentText": {
-    "source": "36194161e8ea",
-    "text": "명령 두 개면 지금 쓰는 에이전트에 kit이 생깁니다. docx, xlsx, pptx, PDF, PSD 파일을 열고 편집하고 검사하며, 병합할 수 있는 초안을 남깁니다."
+    "source": "53148c9f0d8a",
+    "text": "명령 두 개면 지금 쓰는 에이전트에 kit이 생깁니다. docx, xlsx, pptx, PDF, PSD 파일을 열고 편집하고 검사하며, 파일에서 바로 작업하거나 병합할 수 있는 초안에서 작업합니다."
   },
   "closing.agentCta": {
     "source": "d9b036b2566e",

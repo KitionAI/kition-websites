@@ -34,7 +34,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
         heading: 'Before you start',
         paragraphs: [
           'You need an OpenAI API key from the OpenAI platform. OpenAI bills that key and sets its rate limits; Kition credits are not used. A key for a separate project, with a spending limit set at OpenAI, is the safest choice.',
-          'The key is used only for requests from this computer to OpenAI. Kition Cloud and your OpenAI key are separate: you can connect both and switch between their models in AI Chat.',
+          'The key is used only for requests from this computer to OpenAI, or to the address you enter under **Base URL** or **Models endpoint** in its place. Kition Cloud and your OpenAI key are separate: you can connect both and switch between their models in AI Chat.',
           'Kition talks to OpenAI through the Responses API at `https://api.openai.com/v1`, and asks OpenAI not to store the responses. With OpenAI models the agent can use OpenAI\'s hosted web search.',
         ],
       },
@@ -103,7 +103,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
           'Open **Settings › Models & providers** and select **Anthropic**.',
           'Paste the key into **API key** and choose **Save** beside it.',
           'Choose **Sync now**. Kition asks Anthropic for the models the key can use, turns the provider on and makes it the current provider.',
-          'Open AI Chat and check the model in the message box. Kition keeps your earlier choice if Anthropic still lists it; otherwise it picks the first model in the list.',
+          'Open AI Chat and check the model in the message box. Kition keeps your earlier choice if Anthropic still lists it; otherwise it picks `claude-opus-5` when the list has it, or else the first model in the list.',
         ],
       },
       {
@@ -289,7 +289,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
       {
         heading: 'Change it with Sync now',
         paragraphs: [
-          'Choosing **Sync now** on a provider in **Settings › Models & providers** turns that provider on and makes it the current one. If the model you chose for it earlier is still listed, it stays; otherwise Kition picks the first model returned. Check the model in the message box after a sync. For **Kition Cloud** the list is kept up to date by itself, and a sync does not change the current provider.',
+          'Choosing **Sync now** on a provider in **Settings › Models & providers** turns that provider on and makes it the current one. If the model you chose for it earlier is still listed, it stays; otherwise Kition picks the first model returned (for Anthropic, `claude-opus-5` when the list has it). Check the model in the message box after a sync. For **Kition Cloud** the list is kept up to date by itself, and a sync does not change the current provider.',
         ],
       },
       {

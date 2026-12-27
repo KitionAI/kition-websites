@@ -176,7 +176,7 @@ export const DOCS_DESKTOP = [
           'Open Settings › **Account & credits** and click **Sign in to Kition**.',
           'Sign in or create an account in the browser window that opens. Kition waits for the browser sign-in and connects when it finishes.',
           'Back in Settings › Account & credits, check **Plan credits** and **Purchased credits**, and the state of your plan.',
-          'To rent compute by the month, or to cancel the rental, click **Manage plan**; for a one-time credit pack, click **Top up credits**. Both open your account on kition.ai in the browser.',
+          'To rent compute by the month, or to cancel the rental, click **Manage plan**. When your credits are low or used up, **Top up credits** is there too, for a one-time credit pack. Both open your account on kition.ai in the browser.',
           'Open AI Chat (in a kit, click **Ask Agent**) and choose a Kition Cloud model in the model picker.',
         ],
         note: { kind: 'info', body: 'Current prices and plans are on kition.ai/pricing. When credits run out, AI Chat says “Kition credits are used up” and offers **Top up** and **Use your own API key**. Your files and the app keep working; only Kition Cloud models stop until you top up or switch to another provider.' },

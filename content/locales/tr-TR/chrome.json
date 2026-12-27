@@ -284,8 +284,8 @@
     "text": "Claude Code, Codex, Cursor, DeepSeek Harness"
   },
   "closing.agentText": {
-    "source": "36194161e8ea",
-    "text": "İki komut, zaten kullandığınız ajana kitleri kazandırır: docx, xlsx, pptx, PDF ve PSD dosyalarını açar, düzenler, kontrol eder ve sizin birleştireceğiniz taslaklar bırakır."
+    "source": "53148c9f0d8a",
+    "text": "İki komut, zaten kullandığınız ajana kitleri kazandırır: docx, xlsx, pptx, PDF ve PSD dosyalarını doğrudan dosyada ya da sizin birleştireceğiniz bir taslakta açar, düzenler ve kontrol eder."
   },
   "closing.agentCta": {
     "source": "d9b036b2566e",

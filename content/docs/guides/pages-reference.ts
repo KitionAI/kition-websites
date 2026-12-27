@@ -106,14 +106,14 @@ export const DOCS_REFERENCE = [
       {
         heading: 'Network',
         paragraphs: [
-          'Use a proxy when your network allows internet access only through one. It covers every request of the app: models, sign-in, the window and update checks. If one address must go direct, add it to the **Bypass list** instead of turning the proxy off.',
+          'Use a proxy when your network allows internet access only through one. It covers models, sign-in and update checks with every scheme. What the window loads by itself, such as a picture from the web, uses the proxy with HTTP CONNECT and SOCKS5 only. If one address must go direct, add it to the **Bypass list** instead of turning the proxy off.',
         ],
         steps: [
           'Turn on **Use proxy**.',
           'Choose the **Scheme**: HTTP CONNECT, HTTPS CONNECT, SOCKS5 or SOCKS5 (remote DNS). Take the last one if names must be looked up by the proxy rather than by your computer.',
           'Enter the **Host** and **Port**, and a **Username** if the proxy needs one. For a password, type it and click **Save** beside it.',
           'Click **Test**. It reports “Proxy reachable” with the latency, or the error.',
-          'When “Takes effect after restart” shows at the top, click **Restart now**. That restarts Kition’s background service, not the window; do it when no agent is working.',
+          'When “Takes effect after restart” shows at the top, click **Restart now**. That closes and reopens Kition: save your documents first, and do it when no agent is working.',
         ],
         note: { kind: 'warn', body: 'The proxy password is saved unencrypted in Kition’s data folder. **Clear stored password** deletes it.' },
       },
@@ -272,6 +272,8 @@ export const DOCS_REFERENCE = [
             ['AI Chat, AI features of kits, AI fields in tables', 'The model provider you chose: Kition Cloud or your own', 'Sends your message, the context you added, and what the agent reads to answer'],
             ['AI Chat with an agent installed on this computer', 'That agent’s own service', 'The agent connects with its own sign-in and under its own terms'],
             ['The agent fetches a web page, saves an article or downloads a picture', 'The site named', 'Loads that page or file. The agent asks first unless you named the site yourself'],
+            ['A reply in AI Chat shows a picture from the web', 'The site in the picture’s address', 'Loads the picture; the site sees the address that was asked for'],
+            ['A document needs a font of the kits that is not on this computer yet', 'The npm registry, or a mirror of it', 'Downloads the font once and keeps it for all kits'],
             ['A picture you paste into a kit by its web address', 'That address, public addresses only', 'Downloads the picture into your workspace'],
             ['**Send feedback**', 'kition.ai', 'Sends your message and the email address you give; when you are signed in, it goes with your account'],
             ['MCP servers you added', 'Those servers', 'The agent calls their tools'],

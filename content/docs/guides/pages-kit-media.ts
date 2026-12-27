@@ -110,7 +110,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
   guide({
     path: 'kits/film/export', group: 'film',
     title: 'Export a Film sequence to .mp4 (H.264)',
-    summary: 'Film exports a sequence from File › Export: H.264 or HEVC .mp4, .mov and .mxf movies, still frames, sound, and timelines for other editors, with a preset or your own time span, codec, size, frame rate, bitrate, sound and captions.',
+    summary: 'Film exports a sequence from File › Export: H.264 .mp4, .mov and .mxf movies, still frames, sound, and timelines for other editors, with a preset or your own time span, codec, size, frame rate, bitrate, sound and captions.',
     body: [
       {
         heading: 'Formats and where the file goes',
@@ -126,7 +126,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
           'Pick the **Format** and, for a movie, the sequence to export; the active one is listed first, marked "(active)".',
           'Pick a **Preset** if one fits, such as **High Quality 1080p HD** for MP4 or **Apple ProRes 422** for MOV, or set the fields below yourself.',
           'Set the **Time span**: **Entire sequence**, **In to Out** (chosen for you when the sequence has both), **Work area** or **Custom** with a **Start** and **End** in seconds.',
-          'For a movie, pick the **Video codec** and its profile: MP4 offers H.264 and HEVC; MOV offers ProRes, DNxHR, APV, Motion JPEG, H.264 and HEVC; MXF offers DNxHR, ProRes and H.264.',
+          'For a movie, pick the **Video codec** and its profile: MP4 writes H.264; MOV writes ProRes, DNxHR, APV, Motion JPEG and H.264; MXF writes DNxHR, ProRes and H.264. **HEVC** is in the list too, but Film has no encoder for it yet: that export stops with a message.',
           'Set the picture: **Size** (the sequence\'s own, one from the list, or your own) and **Frame rate**; for MP4 the **Bitrate mode**, **Bitrate** in kbit/s and **Quality**. Then the sound and captions: **Sound**, **Loudness** in LUFS, **Burn in captions** or a **Caption file** (SRT or WebVTT).',
           'Choose **Export**. Film shows "Exporting…" with the percentage and the time left in the status bar, with a button to cancel. When it is done, Kition shows "Exported" with the file\'s name and **Show**.',
         ],

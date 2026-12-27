@@ -85,7 +85,7 @@
     "yourselfText": "Sixteen kits and an AI agent in one free app for macOS, Windows and Linux.",
     "agentEyebrow": "In your agent",
     "agentTitle": "Claude Code, Codex, Cursor, DeepSeek Harness",
-    "agentText": "Two commands give the agent you already use the kits: it opens, edits and checks docx, xlsx, pptx, PDF and PSD files, and leaves drafts you merge.",
+    "agentText": "Two commands give the agent you already use the kits: it opens, edits and checks docx, xlsx, pptx, PDF and PSD files, in the file itself or in a draft you merge.",
     "agentCta": "Set up your agent",
     "productEyebrow": "In your product",
     "productTitle": "The Kition SDK",

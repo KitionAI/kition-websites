@@ -100,7 +100,7 @@ export default {
     { ext: 'jpg', open: false, save: true, note: 'Export only, from File › Export… or through your AI: a flattened copy of the image or the selected layer.' },
     { ext: 'tiff', open: false, save: true, note: 'Export only, from File › Export… or through your AI: a flattened copy of the image or the selected layer.' },
     { ext: 'webp', open: false, save: true, note: 'Export only, from File › Export… or through your AI: a flattened copy of the image or the selected layer.' },
-    { ext: 'mp4', open: false, save: true, note: 'Export only, through your AI: an image with a short video clip as a layer, rendered as video with the clip’s sound.' },
+    { ext: 'mp4', open: false, save: true, note: 'Export only, from File › Export… or through your AI: an image with a short video clip as a layer, rendered as video with the clip’s sound.' },
   ],
   prompts: [
     {

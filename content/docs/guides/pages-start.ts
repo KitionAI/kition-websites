@@ -172,7 +172,7 @@ export const DOCS_START: DocPage[] = [
     body: [
       {
         paragraphs: [
-          'A Kition workspace is a folder on your computer. Every file in it shows in the sidebar, and each file opens in the kit that edits its format. There is no special workspace format and no import step: Kition reads and writes the files where they are.',
+          'A Kition workspace is a folder on your computer. The sidebar shows its files that Kition can open, and each opens in the kit that edits its format. Hidden files and files of other kinds stay in the folder and are not listed. There is no special workspace format and no import step: Kition reads and writes the files where they are.',
           'Kition keeps its own data for the workspace in a hidden `.kition` folder inside it: version history, comments that a file cannot hold itself, agent chats and drafts, and the pictures and other attachments your documents use. The sidebar does not show this folder.',
         ],
       },
@@ -271,7 +271,7 @@ export const DOCS_START: DocPage[] = [
         heading: 'AI Chat',
         paragraphs: [
           'Click **Open AI Chat** in the top bar to show the agent beside your document. While a kit document is in front, that button is hidden and the kit\'s own top bar has **Ask Agent**, which opens the same chat. The chat\'s bar has **New chat**, **View history** and **Close chat**. In the history you can search, pin, rename and delete chats.',
-          'Under the message box you choose who answers: **API** is the Kition Agent on a model of your provider, and **Agent** is an agent installed on this computer. **More options** (…) holds **How the agent writes**: **Edit directly** or **Draft first**. Type `@` to mention a document and `/` for commands. See [Agent basics](/docs/agent/agent-basics) and [Use an agent installed on this computer](/docs/agent/local-agents).',
+          'Under the message box one list has who answers: under **Kition Agent** the models of your providers, and under **On this computer** the agents installed here. **More options** (…) holds **How the agent writes**: **Edit directly** or **Draft first**. Type `@` to mention a document and `/` for commands. See [Agent basics](/docs/agent/agent-basics) and [Use an agent installed on this computer](/docs/agent/local-agents).',
         ],
       },
       {

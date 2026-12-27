@@ -86,7 +86,7 @@ export default {
     ...['png', 'tif', 'bmp'].map((ext) => ({ ext, open: false, save: true, note: 'Export only: the sequence as numbered still pictures; your AI writes its first frame.' })),
     { ext: 'gif', open: false, save: true, note: 'Export only: the sequence as an animated GIF.' },
     ...['wav', 'aif'].map((ext) => ({ ext, open: false, save: true, note: 'Export only: the sound of the sequence.' })),
-    ...['edl', 'xml', 'fcpxml', 'otio', 'aaf', 'omf'].map((ext) => ({ ext, open: false, save: true, note: 'Export only: the timeline, to continue in another editor.' })),
+    ...['edl', 'xml', 'fcpxml', 'otio', 'aaf', 'omf'].map((ext) => ({ ext, open: false, save: true, note: 'Export writes the timeline, to continue in another editor; File › Import brings one into a project.' })),
     { ext: 'ale', open: false, save: true, note: 'Export only: an Avid Log Exchange list of chosen media.' },
   ],
   prompts: [

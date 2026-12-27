@@ -348,7 +348,7 @@ export const DOCS_AGENT: DocPage[] = [
         bullets: [
           'Only you can merge or discard a draft. The agent can say a draft is ready, or take it back to keep working, but it has no tool that merges.',
           'Only you see the draft until you merge it.',
-          'The agent does not write over your change. If you edit the file while it is working, its write is refused instead of replacing your edit.',
+          'In a document of a kit, the agent does not write over your change: if you edit it while the agent is working, its write is refused instead of replacing your edit. A plain `.txt` file has no such check: when the agent writes one, its text replaces what is in the file.',
           'The setting is for Kition Agent. Codex, Claude Code, Gemini and Grok in AI Chat are told to edit the document itself. See [Use Codex, Claude Code, Gemini or Grok in AI Chat](/docs/agent/local-agents).',
           'The plan card in the chat is information only. It never pauses the run; drafts and command approvals are what hold changes back.',
         ],

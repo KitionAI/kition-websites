@@ -284,8 +284,8 @@
     "text": "Claude Code、Codex、Cursor、DeepSeek Harness"
   },
   "closing.agentText": {
-    "source": "36194161e8ea",
-    "text": "コマンド 2 つで、いま使っているエージェントに kit が加わります。docx、xlsx、pptx、PDF、PSD を開いて編集・チェックし、あなたがマージする下書きを残します。"
+    "source": "53148c9f0d8a",
+    "text": "コマンド 2 つで、いま使っているエージェントに kit が加わります。docx、xlsx、pptx、PDF、PSD を開いて編集・チェックします。ファイルを直接編集することも、あなたがマージする下書きで作業することもできます。"
   },
   "closing.agentCta": {
     "source": "d9b036b2566e",

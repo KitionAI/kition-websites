@@ -434,12 +434,12 @@ export const URL_SERVER = `import { startEmbedServer } from '@kition/sdk/embed/s
 
 const service = await startEmbedServer({
   id: 'docs-example',                     // the \`aud\` your open tokens name
-  secret: process.env.DOC_SESSION_SECRET!, // at least 32 characters, signs the page's sessions
+  secret: process.env.DOC_SESSION_SECRET, // at least 32 characters, signs the page's sessions
   integrators: [{
     iss: 'acme.app',                       // the \`iss\` your open tokens name
     keys: [{ kid: 'acme-1', publicKey: '<base64url Ed25519>', tenant: 'acme', iss: 'acme.app' }],
     callbackUrl: 'https://app.acme.com/kition',
-    secret: process.env.ACME_CALLBACK_SECRET!, // shared with your server; signs every callback
+    secret: process.env.ACME_CALLBACK_SECRET, // shared with your server; signs every callback
     origins: ['https://app.acme.com'],     // who may frame the editor
   }],
   kits: [{ id: 'kit.note', path: 'note-ui/', extensions: ['.md'] }], // one entry per kit package you serve

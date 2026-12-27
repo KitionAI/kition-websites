@@ -171,7 +171,7 @@ export default function Viewer({ demo }: { demo?: ReactNode }) {
                 <><code>watermark</code>: text drawn faint and repeated over the document, in previews and prints too.</>,
               ]}
             />
-            <p className="dv-small">The kit builds in this page’s demo do not draw the watermark yet, so the demo has no switch for it.</p>
+            <p className="dv-small">This page’s demo has no switch for the watermark.</p>
           </div>
           <Code file="viewer.ts · a contract, previewed" code={VIEWER_DISPLAY} copy />
         </div>

@@ -11,11 +11,11 @@ export const CLI_DOCKER_ROWS = [
   { docker: 'an image', kition: 'a kit', text: 'Its headless engine executable, its kit.json and its editor package.' },
   { docker: 'a registry', kition: 'the kit index', text: 'The npm package @kition/kits lists every kit and version; the kits themselves are npm packages too.' },
   { docker: 'docker pull', kition: 'kition kit install <kit>', text: 'Or nothing at all: kition mcp and the gateway install a kit the first time a file of it is opened.' },
-  { docker: 'the local image store', kition: '~/.kition/kits', text: 'The kit store: one folder per installed version, shared by every kition and by Kition Desktop.' },
+  { docker: 'the local image store', kition: '~/.kition/kits', text: 'The kit store: one folder per installed version, shared by every kition on the machine.' },
   { docker: 'docker run', kition: 'kition mcp · serve · gateway', text: 'The kits in use, running for one workspace folder: for an agent, for a host program, for a browser.' },
   { docker: 'a mounted volume', kition: '--workspace <folder>', text: 'The only folder the kits read and write. Paths outside it, hidden files and links out of it are refused.' },
   { docker: 'the daemon', kition: 'kition gateway', text: 'The one process that holds one workspace’s kits and editors, so an agent’s edit shows live in the editor.' },
-  { docker: 'Docker Desktop', kition: 'Kition Desktop', text: 'The desktop app adds kits to the same store.' },
+  { docker: 'Docker Desktop', kition: 'Kition Desktop', text: 'The app with a window: the kits’ editors and an agent in one place, nothing to type.' },
 ] as const
 
 /** Where the likeness ends (cli.md, after the table). */
@@ -55,7 +55,17 @@ export const CLI_GROUPS = [
       ['kition kit remove <kit>…', 'Remove every version of kits.'],
       ['kition kit info <kit> [--json]', 'A kit’s versions, files, folder, protocol and agent tools.'],
       ['kition kit add <path>', 'Put a kit built or copied here into the store: an archive, a folder or an executable.'],
+      ['kition kit export <kit>… --out <folder>', 'Write the kits’ editors and their fonts as folders for your own web server, for a page that embeds them.'],
       ['kition kit pack <kit> [--out <folder>]', 'Write the kit in use as an archive that kit add installs on another machine, with no network.'],
+    ],
+  },
+  {
+    name: 'Fonts and other resources',
+    anchor: 'the-store',
+    lines: [
+      ['kition resources list', 'The fonts and other files the installed kits use, and which are on this machine.'],
+      ['kition resources fetch <kit>…', 'Download them now, before a machine goes offline; --all takes those of every installed kit.'],
+      ['kition resources clean', 'Delete those no installed kit uses.'],
     ],
   },
   {
@@ -148,6 +158,7 @@ kition serve --workspace <folder>`,
 /** Offline: pack a kit on one machine, add it on another (cli.md, "machines without a network"). */
 export const CLI_OFFLINE = `# on a machine with a network
 kition kit pack note --out ./kits      # kition-note-<version>-<platform>.tar.gz
+kition resources fetch note            # its fonts, in ~/.kition/resources: copy that folder too
 # on the machine without one (same platform)
 kition kit add ./kits/kition-note-<version>-<platform>.tar.gz
 # a kit you built yourself
