@@ -132,8 +132,8 @@
     "text": "申請搶先體驗"
   },
   "calculator.editing": {
-    "source": "9abf591e7a27",
-    "text": "尖峰時段同時編輯的分頁和正在工作的 AI Agent 數"
+    "source": "fd6ba304fb40",
+    "text": "尖峰時段同時開啟的編輯分頁數"
   },
   "calculator.connections": {
     "source": "1e5fac867454",
@@ -160,8 +160,8 @@
     "text": "位即時閱讀者"
   },
   "calculator.note": {
-    "source": "1b67e3aa3cb5",
-    "text": "兩個尖峰值都要填。每個付費連線可增加一個編輯分頁和 10 個即時唯讀分頁。你不必分開付費，只要購買足以同時涵蓋兩者的連線數即可。"
+    "source": "e44d8c510347",
+    "text": "兩個尖峰值都要填。正在工作的 AI Agent 以一個編輯分頁計算。每個付費連線可增加一個編輯分頁和 10 個即時唯讀分頁。你不必分開付費，只要購買足以同時涵蓋兩者的連線數即可。"
   },
   "calculator.yearly": {
     "source": "cf8af01cb1f9",

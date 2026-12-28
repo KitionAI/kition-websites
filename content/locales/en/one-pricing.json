@@ -59,14 +59,14 @@
     "earlyAccess": "Request early access"
   },
   "calculator": {
-    "editing": "Editing tabs and AI agents at work at the same time, at your busiest",
+    "editing": "Editor tabs open at the same time, at your busiest",
     "connections": "connections",
     "range": "Peak concurrent connections",
     "presets": "Common numbers of connections",
     "preset": "{connections} connections",
     "reading": "Live read-only tabs at your busiest",
     "readers": "live readers",
-    "note": "Enter both peaks. Each paid connection adds one editing tab and 10 live read-only tabs. You pay once for enough capacity to cover both.",
+    "note": "Enter both peaks. Count an AI agent at work as an editing tab. Each paid connection adds one editing tab and 10 live read-only tabs. You pay once for enough capacity to cover both.",
     "yearly": "Your yearly price",
     "invalid": "Use whole numbers from 0 to {maxEditing} editing tabs and 0 to {maxReaders} live readers. Contact sales for more.",
     "free": "Free for up to {free} concurrent connections, with every feature.",

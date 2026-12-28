@@ -132,8 +132,8 @@
     "text": "Solicitar acceso anticipado"
   },
   "calculator.editing": {
-    "source": "9abf591e7a27",
-    "text": "Pestañas de edición y agentes de IA trabajando a la vez, en tu momento de más uso"
+    "source": "fd6ba304fb40",
+    "text": "Pestañas de edición abiertas a la vez, en tu momento de más uso"
   },
   "calculator.connections": {
     "source": "1e5fac867454",
@@ -160,8 +160,8 @@
     "text": "lectores en directo"
   },
   "calculator.note": {
-    "source": "1b67e3aa3cb5",
-    "text": "Introduce los dos picos. Cada conexión de pago añade una pestaña de edición y 10 pestañas de solo lectura en directo. Pagas una sola capacidad, suficiente para cubrir ambos picos, sin sumarlos."
+    "source": "e44d8c510347",
+    "text": "Introduce los dos picos. Cuenta un agente de IA que esté trabajando como una pestaña de edición. Cada conexión de pago añade una pestaña de edición y 10 pestañas de solo lectura en directo. Pagas una sola capacidad, suficiente para cubrir ambos picos, sin sumarlos."
   },
   "calculator.yearly": {
     "source": "cf8af01cb1f9",

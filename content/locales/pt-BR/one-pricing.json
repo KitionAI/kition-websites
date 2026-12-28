@@ -132,8 +132,8 @@
     "text": "Peça acesso antecipado"
   },
   "calculator.editing": {
-    "source": "9abf591e7a27",
-    "text": "Abas de edição e agentes de IA trabalhando ao mesmo tempo, no horário de pico"
+    "source": "fd6ba304fb40",
+    "text": "Abas de edição abertas ao mesmo tempo, no horário de pico"
   },
   "calculator.connections": {
     "source": "1e5fac867454",
@@ -160,8 +160,8 @@
     "text": "leitores ao vivo"
   },
   "calculator.note": {
-    "source": "1b67e3aa3cb5",
-    "text": "Informe os dois picos. Cada conexão paga adiciona uma aba de edição e 10 abas de leitura ao vivo. Você paga uma vez pela capacidade suficiente para cobrir os dois."
+    "source": "e44d8c510347",
+    "text": "Informe os dois picos. Conte um agente de IA trabalhando como uma aba de edição. Cada conexão paga adiciona uma aba de edição e 10 abas de leitura ao vivo. Você paga uma vez pela capacidade suficiente para cobrir os dois."
   },
   "calculator.yearly": {
     "source": "cf8af01cb1f9",

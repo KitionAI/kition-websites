@@ -132,8 +132,8 @@
     "text": "Demander un accès anticipé"
   },
   "calculator.editing": {
-    "source": "9abf591e7a27",
-    "text": "Onglets en édition et agents IA au travail en même temps, au plus fort de l’activité"
+    "source": "fd6ba304fb40",
+    "text": "Onglets en édition ouverts en même temps, au plus fort de l’activité"
   },
   "calculator.connections": {
     "source": "1e5fac867454",
@@ -160,8 +160,8 @@
     "text": "lecteurs en direct"
   },
   "calculator.note": {
-    "source": "1b67e3aa3cb5",
-    "text": "Saisissez les deux pics. Chaque connexion payante ajoute un onglet en édition et 10 onglets en lecture seule en direct. Vous payez une seule fois une capacité suffisante pour couvrir les deux."
+    "source": "e44d8c510347",
+    "text": "Saisissez les deux pics. Comptez un agent IA au travail comme un onglet en édition. Chaque connexion payante ajoute un onglet en édition et 10 onglets en lecture seule en direct. Vous payez une seule fois une capacité suffisante pour couvrir les deux."
   },
   "calculator.yearly": {
     "source": "cf8af01cb1f9",

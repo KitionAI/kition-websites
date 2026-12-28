@@ -132,8 +132,8 @@
     "text": "Đăng ký dùng sớm"
   },
   "calculator.editing": {
-    "source": "9abf591e7a27",
-    "text": "Số tab chỉnh sửa và tác tử AI làm việc cùng lúc, vào lúc cao điểm nhất"
+    "source": "fd6ba304fb40",
+    "text": "Số tab chỉnh sửa mở cùng lúc, vào lúc cao điểm nhất"
   },
   "calculator.connections": {
     "source": "1e5fac867454",
@@ -160,8 +160,8 @@
     "text": "người đọc trực tiếp"
   },
   "calculator.note": {
-    "source": "1b67e3aa3cb5",
-    "text": "Nhập cả hai mức cao điểm. Mỗi kết nối trả phí cho bạn thêm một tab chỉnh sửa và 10 tab chỉ đọc trực tiếp. Bạn chỉ cần mua đủ số kết nối để đáp ứng cả hai."
+    "source": "e44d8c510347",
+    "text": "Nhập cả hai mức cao điểm. Tính một tác tử AI đang làm việc như một tab chỉnh sửa. Mỗi kết nối trả phí cho bạn thêm một tab chỉnh sửa và 10 tab chỉ đọc trực tiếp. Bạn chỉ cần mua đủ số kết nối để đáp ứng cả hai."
   },
   "calculator.yearly": {
     "source": "cf8af01cb1f9",

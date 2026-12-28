@@ -132,8 +132,8 @@
     "text": "申请抢先体验"
   },
   "calculator.editing": {
-    "source": "9abf591e7a27",
-    "text": "最繁忙时同时编辑的标签页和正在工作的 AI Agent"
+    "source": "fd6ba304fb40",
+    "text": "最繁忙时同时打开的编辑标签页"
   },
   "calculator.connections": {
     "source": "1e5fac867454",
@@ -160,8 +160,8 @@
     "text": "个实时阅读者"
   },
   "calculator.note": {
-    "source": "1b67e3aa3cb5",
-    "text": "填写两项峰值。每个付费连接增加一个编辑标签页和 10 个实时只读标签页。你只需按同时满足两项峰值所需的连接数付费，不会重复计费。"
+    "source": "e44d8c510347",
+    "text": "填写两项峰值。正在工作的 AI Agent 按一个编辑标签页计算。每个付费连接增加一个编辑标签页和 10 个实时只读标签页。你只需按同时满足两项峰值所需的连接数付费，不会重复计费。"
   },
   "calculator.yearly": {
     "source": "cf8af01cb1f9",

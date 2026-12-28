@@ -132,8 +132,8 @@
     "text": "Early Access anfragen"
   },
   "calculator.editing": {
-    "source": "9abf591e7a27",
-    "text": "Bearbeitungs-Tabs und arbeitende KI-Agenten gleichzeitig zur Spitzenzeit"
+    "source": "fd6ba304fb40",
+    "text": "Gleichzeitig geöffnete Bearbeitungs-Tabs zur Spitzenzeit"
   },
   "calculator.connections": {
     "source": "1e5fac867454",
@@ -160,8 +160,8 @@
     "text": "Live-Lesende"
   },
   "calculator.note": {
-    "source": "1b67e3aa3cb5",
-    "text": "Geben Sie beide Spitzenwerte ein. Jede bezahlte Verbindung fügt einen Bearbeitungs-Tab und 10 schreibgeschützte Live-Tabs hinzu. Sie zahlen einmal für genug Kapazität, um beides abzudecken."
+    "source": "e44d8c510347",
+    "text": "Geben Sie beide Spitzenwerte ein. Zählen Sie einen arbeitenden KI-Agenten als Bearbeitungs-Tab. Jede bezahlte Verbindung fügt einen Bearbeitungs-Tab und 10 schreibgeschützte Live-Tabs hinzu. Sie zahlen einmal für genug Kapazität, um beides abzudecken."
   },
   "calculator.yearly": {
     "source": "cf8af01cb1f9",
