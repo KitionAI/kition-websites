@@ -4,8 +4,10 @@
  * kition-sdk's developer guides (`docs/sdk/*.md`) at the Kition SDK release tag: the public
  * repository github.com/KitionAI/kition-sdk at `sdk-v<version>`, where `<version>` is
  * KITION_SDK_VERSION, else the latest published @kition/cli (the release it was published from); or
- * at the commit DOCS_LATEST pins, which also gives the docs groups (DOC_GROUPS: kition-sdk
- * `docs/architecture/`, `docs/standards/`, `docs/platform/`, each read whole).
+ * at the commit DOCS_LATEST pins, which also gives the docs groups (DOC_GROUPS: `docs/architecture/`,
+ * `docs/standards/`, `docs/platform/`, each read whole). A commit with Kition Base as its submodule
+ * `base/` has most of these pages there: they are read from github.com/KitionPkg/kition-base at the
+ * commit it names, and the paths of both are one tree to this sync.
  *
  *   node tools/sync-sdk-docs.mjs            # write
  *   node tools/sync-sdk-docs.mjs --check    # exit 1 if the group differs (nothing written)
@@ -24,7 +26,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { readFile } from 'node:fs/promises'
 import { join, posix } from 'node:path'
-import { ROOT, SCOPE, isMain, latestVersion, runSync, sdkAt, sdkAtCommit, sdkTag, sha256 } from './lib/sync.mjs'
+import { BASE_REPOSITORY, ROOT, SCOPE, SDK_REPOSITORY, isMain, latestVersion, runSync, sdkAt, sdkAtCommit, sdkTag, sha256 } from './lib/sync.mjs'
 
 /**
  * The docs version /docs shows (owner 2026-12-17: the docs ahead of the release are the default): the
@@ -66,8 +68,11 @@ const DOCS_PATHS = ['docs/sdk/', 'docs/architecture/', 'docs/standards/', 'docs/
 export const GROUP = 'content/generated/sdk-docs'
 export const QUICK_START = 'content/pages/dev/sdk-quick-start.md'
 
-/** The kition-sdk files on GitHub at a tag (`blob` for a file, `tree` for a folder). */
-export const githubAt = (tag, kind = 'blob') => `https://github.com/KitionAI/kition-sdk/${kind}/${tag}`
+/** The kition-sdk files on GitHub at a tag (`blob` for a file, `tree` for a folder); `repository`: another's, such as kition-base's. */
+export const githubAt = (tag, kind = 'blob', repository = SDK_REPOSITORY) => `${repository}/${kind}/${tag}`
+
+/** A file or folder of kition-sdk or kition-base at main, as the pages of one link to the other's: its path in `[1]`. */
+const EITHER_AT_MAIN = /^https:\/\/github\.com\/(?:KitionAI\/kition-sdk|KitionPkg\/kition-base)\/(?:blob|tree)\/main\/([^#]+)(?:#(.*))?$/
 
 /**
  * The docs, in reading order. `source` is the file under kition-sdk `docs/sdk/` (none: written
@@ -431,9 +436,13 @@ const guideFile = (slug) => `docs/sdk/${PAGES.find((p) => p.slug === slug)?.sour
  * synced pages of the version (kition-sdk path → { slug, headings }); `images`, a Map that collects the
  * figures it links (site name → kition-sdk path). A synced page becomes its site address (anchor
  * included), an SVG under docs/ its address under /docs/images/, anything else the file on GitHub at
- * `tag`. Answers { href, target } (`target`: the synced page, if any).
+ * `tag`, or, on a page of kition-base's (`base`, its commit), there. With `split`, a commit whose pages
+ * are in both repositories, a link by address to a page of either is that page here too. Answers { href, target } (`target`: the synced page, if any).
  */
 function resolveLink(href, self, tag, ctx) {
+  const [, other, fragment = ''] = (ctx.split && EITHER_AT_MAIN.exec(href)) || []
+  const there = other && ctx.site.get(other)
+  if (there) return { href: `${docHref(there.slug)}${fragment ? `#${resolveAnchor(there.slug, there.headings, fragment)}` : ''}`, target: other }
   if (/^(https?:|mailto:)/.test(href)) return { href }
   const at = href.indexOf('#')
   const path = at < 0 ? href : href.slice(0, at)
@@ -450,7 +459,8 @@ function resolveLink(href, self, tag, ctx) {
     return { href: `${IMAGES_HREF}${name}` }
   }
   const isDir = !/\.[a-z0-9]+$/i.test(file)
-  return { href: `${githubAt(tag, isDir ? 'tree' : 'blob')}/${file}${hash ? `#${hash}` : ''}` }
+  const github = ctx.base ? githubAt(ctx.base, isDir ? 'tree' : 'blob', BASE_REPOSITORY) : githubAt(tag, isDir ? 'tree' : 'blob')
+  return { href: `${github}/${file}${hash ? `#${hash}` : ''}` }
 }
 
 /** Rewrites one Markdown link target; `self` is the slug of the page it is on, `tag` the ref GitHub links name. */
@@ -580,6 +590,9 @@ const newer = (a, b) => {
   return false
 }
 
+/** The repository a file of a checkout is in: kition-base for one of its submodule's (withBase), else kition-sdk. */
+const repositoryOf = (sdk, file) => (sdk.base?.has(file) ? 'kition-base' : 'kition-sdk')
+
 /**
  * A group's pages at a checkout, in reading order (orderGroup): each with its kition-sdk path, slug,
  * title (its first `# ` heading), nav label (the title up to its first colon) and description (its
@@ -606,7 +619,7 @@ async function groupSources(sdk, group) {
     for (const part of body.split(/(```[\s\S]*?```)/g)) if (!heading && !part.startsWith('```')) heading = part.match(/^# (.+)$/m)?.[1]
     if (!heading) throw new Error(`docs/${key}: no "# " title`)
     const title = headingText(heading)
-    out.push({ file: `docs/${key}`, raw: raw[rel], page: { slug: groupSlug(group.id, rel), group: group.id }, entry: { title, nav: title.split(':')[0].trim(), description, source: `kition-sdk docs/${key}`, group: group.id } })
+    out.push({ file: `docs/${key}`, raw: raw[rel], page: { slug: groupSlug(group.id, rel), group: group.id }, entry: { title, nav: title.split(':')[0].trim(), description, source: `${repositoryOf(sdk, `docs/${key}`)} docs/${key}`, group: group.id } })
   }
   if (missing.length) throw new Error(`pages without a front matter header (layer, summary, read-when; or list a generated page in HEADERLESS):\n${missing.join('\n')}`)
   return out
@@ -645,10 +658,11 @@ export async function buildVersion({ sdk, label, ref, prefix, images, groups = f
   for (const s of sources) {
     const { slug } = s.page
     const shown = new Map()
-    const body = rewriteLinks(s.md, slug, ref, { file: s.file ?? guideFile(slug), site, images: shown }).trim() + '\n'
+    const from = s.file ? repositoryOf(sdk, s.file) : 'kition-sdk'
+    const body = rewriteLinks(s.md, slug, ref, { file: s.file ?? guideFile(slug), site, images: shown, split: !!sdk.base, base: from === 'kition-base' ? sdk.base.commit : null }).trim() + '\n'
     const entry = { slug, ...s.entry }
     if (s.file) {
-      files[`${slug}.md`] = `<!-- Generated by ${TOOL} from kition-sdk ${s.file} (${label}). Do not edit; edit kition-sdk and re-run. -->\n\n${versionLinks(body, prefix)}`
+      files[`${slug}.md`] = `<!-- Generated by ${TOOL} from ${from} ${s.file} (${label}). Do not edit; edit ${from} and re-run. -->\n\n${versionLinks(body, prefix)}`
       const list = []
       for (const [name, file] of shown) {
         const svg = await sdk.read(file)
@@ -782,9 +796,10 @@ async function build() {
   const latest = await buildVersion({ sdk: latestSdk, label: latestLabel, ref: pin ? pin.commit : tag, prefix: '/docs', images: true, groups: true })
   const latestSource = pin ? `kition-sdk@${pin.commit.slice(0, 7)} (${pin.version}, after ${tag})` : releasedSource
   const files = { ...latest.files, 'index.json': JSON.stringify({ source: latestSource, ...(pin ? { released: releasedSource } : {}), pages: latest.index }, null, 2) + '\n' }
+  const sharedFrom = latestSdk.base ? [`github.com/KitionPkg/kition-base at ${latestSdk.base.commit}: ${DOCS_PATHS.join(', ')}`] : []
   const upstream = pin
-    ? [`github.com/KitionAI/kition-sdk at ${tag} (${sdk.commit}) and its descendant ${pin.commit} (docs ${pin.version}): ${DOCS_PATHS.join(', ')}`, `this repository: ${QUICK_START} (as quick-start.md)`]
-    : [`github.com/KitionAI/kition-sdk at ${tag} (${sdk.commit}): ${DOCS_PATHS.join(', ')}`, `this repository: ${QUICK_START} (as quick-start.md)`]
+    ? [`github.com/KitionAI/kition-sdk at ${tag} (${sdk.commit}) and its descendant ${pin.commit} (docs ${pin.version}): ${DOCS_PATHS.join(', ')}`, ...sharedFrom, `this repository: ${QUICK_START} (as quick-start.md)`]
+    : [`github.com/KitionAI/kition-sdk at ${tag} (${sdk.commit}): ${DOCS_PATHS.join(', ')}`, ...sharedFrom, `this repository: ${QUICK_START} (as quick-start.md)`]
   // The older versions: the release, when /docs shows a later commit.
   const versions = [{ id: latestId, label: latestId, released: !pin, latest: true, source: latestSource }]
   const vfiles = {}

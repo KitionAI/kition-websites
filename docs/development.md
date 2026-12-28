@@ -172,7 +172,9 @@ What developer.kition.ai and the docs say about the kits and the SDK (the kit co
 the SDK guides, the agent skills, the viewer's file table, and every version and system the sites
 name for `@kition/cli`, `@kition/sdk`, `@kition/dsh-kits` and the kit index) is synced into
 `content/generated/` from what is published: the npm packages (`npm pack` checks their integrity) and
-github.com/KitionAI/kition-sdk at the release tag (`sdk-v<version>`, a shallow clone). No local
+github.com/KitionAI/kition-sdk at the release tag (`sdk-v<version>`, a shallow clone); what a release
+has in its submodule `base/`, most of the architecture, standards and platform pages among it, is read
+from github.com/KitionPkg/kition-base at the commit the release names. No local
 checkout of another repository is read.
 
 ```sh

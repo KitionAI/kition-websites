@@ -277,7 +277,7 @@ other steps than the page lists), so after the samples change (their command ids
 
 Make them in a folder of their own, with fresh clones of the 16 kit repositories at `origin/main`, so
 the release builds of the kits' examples run outside any checkout someone is working in. The tools
-read the kits and `kition-fonts/fonts` under `KITION_ROOT`; Cargo reads kition-sdk through git.
+read the kits and `kition-fonts/fonts` under `KITION_ROOT`; Cargo reads kition-base through git.
 
 ```sh
 mkdir -p "$TRACE_ROOT" && cd "$TRACE_ROOT"

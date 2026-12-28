@@ -6,7 +6,8 @@
  *
  * Nothing here reads a local checkout of another repository: npm packages are fetched with
  * `npm pack` (which checks the registry's integrity), kition-sdk with a shallow, sparse `git clone`
- * of github.com/KitionAI/kition-sdk at the tag. Both are kept in a cache folder
+ * of github.com/KitionAI/kition-sdk at the tag, and what that commit has in its submodule base/ with
+ * another of github.com/KitionPkg/kition-base at the commit it names. All are kept in a cache folder
  * (KITION_SYNC_CACHE, else a folder in the system's temp folder), so a second run reads them again
  * without the network.
  */
@@ -24,6 +25,8 @@ export const CACHE = resolve(process.env.KITION_SYNC_CACHE ?? join(tmpdir(), 'ki
 export const GIT = process.env.GIT || (existsSync('/usr/bin/git') ? '/usr/bin/git' : 'git')
 /** The public repository the SDK docs and skills are read from. */
 export const SDK_REPOSITORY = 'https://github.com/KitionAI/kition-sdk'
+/** The public repository of what the kits are built on: kition-sdk's submodule `base/` from 2026-12-28 on. */
+export const BASE_REPOSITORY = 'https://github.com/KitionPkg/kition-base'
 
 export const sha256 = (data) => createHash('sha256').update(data).digest('hex')
 
@@ -83,7 +86,46 @@ export async function sdkAt(tag, paths) {
   }
   execFileSync(GIT, ['-C', dir, 'sparse-checkout', 'set', '--no-cone', ...paths.map((p) => `/${p.replace(/^\//, '')}`)], { stdio: 'ignore' })
   const commit = execFileSync(GIT, ['-C', dir, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim()
-  return { dir, commit, read: (rel) => readFile(join(dir, rel), 'utf8'), list: (rel) => filesIn(dir, rel) }
+  return { dir, commit, ...(await withBase(dir, paths)) }
+}
+
+/** A sparse, shallow checkout of `paths` at one commit of a public repository, in the cache (`name`: its folder there). */
+async function checkoutAt(repository, name, commit, paths) {
+  const dir = join(CACHE, name, commit)
+  if (!existsSync(join(dir, '.git'))) {
+    await rm(dir, { recursive: true, force: true })
+    await mkdir(dir, { recursive: true })
+    const git = (args) => execFileSync(GIT, ['-C', dir, ...args], { stdio: ['ignore', 'ignore', 'inherit'] })
+    git(['init', '--quiet'])
+    git(['remote', 'add', 'origin', repository])
+    git(['sparse-checkout', 'set', '--no-cone', ...paths.map((p) => `/${p.replace(/^\//, '')}`)])
+    git(['fetch', '--quiet', '--depth', '1', '--filter=blob:none', 'origin', commit])
+    git(['-c', 'advice.detachedHead=false', 'checkout', '--quiet', 'FETCH_HEAD'])
+  }
+  execFileSync(GIT, ['-C', dir, 'sparse-checkout', 'set', '--no-cone', ...paths.map((p) => `/${p.replace(/^\//, '')}`)], { stdio: 'ignore' })
+  return dir
+}
+
+/** The kition-base commit a listing of kition-sdk's tree (`git ls-tree <commit> base`) names as its submodule, or null. */
+export const submoduleCommit = (tree) => /^160000 commit ([0-9a-f]{40})\tbase$/m.exec(tree)?.[1] ?? null
+
+/**
+ * What a kition-sdk checkout (`dir`) and the kition-base commit it has as its submodule `base/` hold
+ * together: `read(rel)` a file of either, `list(rel)` the files both have under a folder, and `base`,
+ * null when that commit has no submodule, else the kition-base `commit` and `has(rel)`, whether a file
+ * is kition-base's (both keep the same folders, `docs/platform/` among them, and no file is in both).
+ */
+export async function withBase(dir, paths) {
+  const commit = submoduleCommit(execFileSync(GIT, ['-C', dir, 'ls-tree', 'HEAD', 'base'], { encoding: 'utf8' }))
+  const own = { read: (rel) => readFile(join(dir, rel), 'utf8'), list: (rel) => filesIn(dir, rel), base: null }
+  if (!commit) return own
+  const shared = await checkoutAt(BASE_REPOSITORY, 'kition-base', commit, paths)
+  const has = (rel) => !existsSync(join(dir, rel)) && existsSync(join(shared, rel))
+  return {
+    read: (rel) => readFile(join(has(rel) ? shared : dir, rel), 'utf8'),
+    list: async (rel) => [...new Set([...(await filesIn(dir, rel)), ...(await filesIn(shared, rel))])].sort(),
+    base: { commit, has },
+  }
 }
 
 /**
@@ -92,18 +134,7 @@ export async function sdkAt(tag, paths) {
  */
 export async function sdkAtCommit(commit, paths) {
   if (!/^[0-9a-f]{40}$/.test(commit)) throw new Error(`sdkAtCommit: not a full commit sha: ${commit}`)
-  const dir = join(CACHE, 'kition-sdk', commit)
-  if (!existsSync(join(dir, '.git'))) {
-    await rm(dir, { recursive: true, force: true })
-    await mkdir(dir, { recursive: true })
-    const git = (args) => execFileSync(GIT, ['-C', dir, ...args], { stdio: ['ignore', 'ignore', 'inherit'] })
-    git(['init', '--quiet'])
-    git(['remote', 'add', 'origin', SDK_REPOSITORY])
-    git(['sparse-checkout', 'set', '--no-cone', ...paths.map((p) => `/${p.replace(/^\//, '')}`)])
-    git(['fetch', '--quiet', '--depth', '1', '--filter=blob:none', 'origin', commit])
-    git(['-c', 'advice.detachedHead=false', 'checkout', '--quiet', 'FETCH_HEAD'])
-  }
-  execFileSync(GIT, ['-C', dir, 'sparse-checkout', 'set', '--no-cone', ...paths.map((p) => `/${p.replace(/^\//, '')}`)], { stdio: 'ignore' })
+  const dir = await checkoutAt(SDK_REPOSITORY, 'kition-sdk', commit, paths)
   const head = execFileSync(GIT, ['-C', dir, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim()
   if (head !== commit) throw new Error(`sdkAtCommit: checkout is at ${head}, not ${commit}`)
   /** Whether the commit descends from the tag (fetches their commits, no file contents). */
@@ -117,7 +148,7 @@ export async function sdkAtCommit(commit, paths) {
       return false
     }
   }
-  return { dir, commit, read: (rel) => readFile(join(dir, rel), 'utf8'), list: (rel) => filesIn(dir, rel), descends }
+  return { dir, commit, ...(await withBase(dir, paths)), descends }
 }
 
 /** The files under a folder of a checkout (`rel`), as paths relative to it ('/'-separated, sorted); none when it has no such folder. */
