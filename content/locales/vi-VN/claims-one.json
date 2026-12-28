@@ -160,8 +160,8 @@
     "text": "Mời thành viên từng người một hoặc từ tệp CSV."
   },
   "O55": {
-    "source": "49b4002274f2",
-    "text": "Bản xem trước đã lưu, tác tử AI và các lệnh gọi API thông thường không tính vào hạn mức nào trong hai hạn mức trên."
+    "source": "a4086a1d575e",
+    "text": "Bản xem trước đã lưu và các lệnh gọi API thông thường không tính vào hạn mức nào trong hai hạn mức trên."
   },
   "O56": {
     "source": "144219889d12",
@@ -244,7 +244,7 @@
     "text": "Người chỉ có quyền xem theo dõi tệp trực tiếp, và thấy từng thay đổi ngay khi nó diễn ra."
   },
   "O86": {
-    "source": "d040f3860710",
-    "text": "Một tab chỉnh sửa dùng một kết nối. 10 tab chỉnh sửa và 10 tab chỉ đọc trực tiếp đầu tiên là miễn phí. Mỗi kết nối trả phí cho bạn thêm một tab chỉnh sửa và 10 tab chỉ đọc trực tiếp."
+    "source": "1b9daa86e1b6",
+    "text": "Một tab chỉnh sửa dùng một kết nối, và tác tử AI cũng dùng một kết nối khi đang làm việc. 10 kết nối và 10 tab chỉ đọc trực tiếp đầu tiên là miễn phí. Mỗi kết nối trả phí còn cho bạn thêm 10 tab chỉ đọc trực tiếp."
   }
 }

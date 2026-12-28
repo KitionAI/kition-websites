@@ -64,16 +64,16 @@
     "text": "Was zählt als Verbindung?"
   },
   "faq.items.0.a": {
-    "source": "63d1eff9bd01",
-    "text": "Jeder Browser-Tab, in dem eine Datei bearbeitet wird, belegt eine Verbindung, auch wenn dieselbe Person mehrere Tabs öffnet. Schreibgeschützte Live-Tabs haben ein eigenes Limit. Wer einen Tab schließt, gibt seinen Platz frei."
+    "source": "b2686153fb19",
+    "text": "Jeder Browser-Tab, in dem eine Datei bearbeitet wird, belegt eine Verbindung, auch wenn dieselbe Person mehrere Tabs öffnet. Ein KI-Agent belegt eine, solange er an einer Datei arbeitet oder eine Frage beantwortet. Schreibgeschützte Live-Tabs haben ein eigenes Limit. Wer einen Tab schließt, gibt seinen Platz frei."
   },
   "faq.items.1.q": {
     "source": "2914f300a7e6",
     "text": "Zählen KI-Agenten, Lesende oder inaktive Konten?"
   },
   "faq.items.1.a": {
-    "source": "e0211334715c",
-    "text": "Das kostenlose Kontingent deckt 10 Live-Lesende ab. Jede bezahlte Verbindung fügt 10 weitere hinzu. Eine bearbeitende Person und 100 Live-Lesende brauchen zum Beispiel neun bezahlte Verbindungen für 2.160 $ pro Jahr. Gespeicherte Vorschauen, inaktive Konten, KI-Agenten und gewöhnliche API-Aufrufe verbrauchen keines der beiden Kontingente."
+    "source": "14bffdb56ae8",
+    "text": "Ein KI-Agent zählt nur, solange er arbeitet, und gibt seine Verbindung danach frei. Live-Lesende haben ein eigenes Kontingent: 10 sind kostenlos, und jede bezahlte Verbindung fügt 10 weitere hinzu. Eine bearbeitende Person und 100 Live-Lesende brauchen zum Beispiel neun bezahlte Verbindungen für 2.160 $ pro Jahr. Gespeicherte Vorschauen, inaktive Konten und gewöhnliche API-Aufrufe verbrauchen keines der beiden Kontingente."
   },
   "faq.items.2.q": {
     "source": "f96c0eaf3a57",
@@ -98,6 +98,14 @@
   "faq.items.4.a": {
     "source": "996657166a5a",
     "text": "Ja. Bezahlte Lizenzen werden jährlich per Rechnung abgerechnet. Enterprise-Verträge können Ihrem Beschaffungsprozess, Ihren Bestellungen und Zahlungsbedingungen folgen."
+  },
+  "faq.items.5.q": {
+    "source": "3a37e083cb81",
+    "text": "Ist eine Lizenz an unsere Domain gebunden?"
+  },
+  "faq.items.5.a": {
+    "source": "482921acb5fe",
+    "text": "Ja. Eine Lizenz nennt bis zu 10 Adressen, unter denen Sie Kition One öffnen, einen Testserver eingeschlossen. Ändert sich Ihre Adresse, funktioniert die Lizenz noch 14 Tage, und wir ersetzen sie kostenlos für die restliche Laufzeit."
   },
   "faq.credits": {
     "source": "d92529e7b145",
@@ -124,8 +132,8 @@
     "text": "Early Access anfragen"
   },
   "calculator.editing": {
-    "source": "fd6ba304fb40",
-    "text": "Gleichzeitig geöffnete Bearbeitungs-Tabs zur Spitzenzeit"
+    "source": "9abf591e7a27",
+    "text": "Bearbeitungs-Tabs und arbeitende KI-Agenten gleichzeitig zur Spitzenzeit"
   },
   "calculator.connections": {
     "source": "1e5fac867454",

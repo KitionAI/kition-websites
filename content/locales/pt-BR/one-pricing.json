@@ -64,16 +64,16 @@
     "text": "O que conta como uma conexão?"
   },
   "faq.items.0.a": {
-    "source": "63d1eff9bd01",
-    "text": "Cada aba do navegador editando um arquivo usa uma conexão, mesmo quando a mesma pessoa abre várias abas. Abas de leitura ao vivo têm um limite à parte. Fechar uma aba libera a vaga."
+    "source": "b2686153fb19",
+    "text": "Cada aba do navegador editando um arquivo usa uma conexão, mesmo quando a mesma pessoa abre várias abas. Um agente de IA usa uma enquanto trabalha em um arquivo ou responde a uma pergunta. Abas de leitura ao vivo têm um limite à parte. Fechar uma aba libera a vaga."
   },
   "faq.items.1.q": {
     "source": "2914f300a7e6",
     "text": "Agentes de IA, leitores ou contas inativas contam?"
   },
   "faq.items.1.a": {
-    "source": "e0211334715c",
-    "text": "A cota gratuita cobre 10 leitores ao vivo. Cada conexão paga adiciona mais 10. Por exemplo, uma pessoa editando e 100 leitores ao vivo precisam de nove conexões pagas, por US$ 2.160 por ano. Prévias salvas, contas inativas, agentes de IA e chamadas comuns à API não consomem nenhuma das duas cotas."
+    "source": "14bffdb56ae8",
+    "text": "Um agente de IA só conta enquanto trabalha e libera a conexão quando termina. Leitores ao vivo têm uma cota própria: 10 são gratuitos, e cada conexão paga adiciona mais 10. Por exemplo, uma pessoa editando e 100 leitores ao vivo precisam de nove conexões pagas, por US$ 2.160 por ano. Prévias salvas, contas inativas e chamadas comuns à API não consomem nenhuma das duas cotas."
   },
   "faq.items.2.q": {
     "source": "f96c0eaf3a57",
@@ -98,6 +98,14 @@
   "faq.items.4.a": {
     "source": "996657166a5a",
     "text": "Sim. As licenças pagas são cobradas anualmente com fatura. Contratos Enterprise podem seguir o seu processo de compras, ordens de compra e condições de pagamento."
+  },
+  "faq.items.5.q": {
+    "source": "3a37e083cb81",
+    "text": "A licença fica vinculada ao nosso domínio?"
+  },
+  "faq.items.5.a": {
+    "source": "482921acb5fe",
+    "text": "Sim. Uma licença indica até 10 endereços em que você abre o Kition One, incluindo um servidor de testes. Se o seu endereço mudar, a licença continua funcionando por 14 dias, e nós a substituímos de graça pelo restante do prazo."
   },
   "faq.credits": {
     "source": "d92529e7b145",
@@ -124,8 +132,8 @@
     "text": "Peça acesso antecipado"
   },
   "calculator.editing": {
-    "source": "fd6ba304fb40",
-    "text": "Abas de edição abertas ao mesmo tempo, no horário de pico"
+    "source": "9abf591e7a27",
+    "text": "Abas de edição e agentes de IA trabalhando ao mesmo tempo, no horário de pico"
   },
   "calculator.connections": {
     "source": "1e5fac867454",

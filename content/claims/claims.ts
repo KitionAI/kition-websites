@@ -55,7 +55,7 @@ export const CLAIMS: Record<string, Claim> = Object.fromEntries(
       ['O19', 'Comparison facts are dated and sourced from public pages.', 'now'],
       ['O20', 'Built only on the Kition SDK.', 'now'],
       ['O21', '$240 per connection per year beyond the first 10.', 'now'],
-      ['O86', 'One editing tab uses one connection. The first 10 editing tabs and 10 live read-only tabs are free. Each paid connection adds one editing tab and 10 live read-only tabs.', 'now'],
+      ['O86', 'An editing tab uses one connection, and so does an AI agent while it works. The first 10 connections and 10 live read-only tabs are free. Each paid connection also adds 10 live read-only tabs.', 'now'],
 
       // one.kition.ai module, security, self-hosting and pricing pages (Tasks 6–7)
       ['O22', 'Real .docx files: opened, edited and saved as Word, with no conversion.', 'now'],
@@ -92,7 +92,7 @@ export const CLAIMS: Record<string, Claim> = Object.fromEntries(
       ['O52', 'An install script that installs, upgrades, backs up and restores.', 'hidden'],
       ['O53', 'Invite members one by one or from a CSV.', 'now'],
       ['O54', 'Storage quotas per team space.', 'now'],
-      ['O55', 'Saved previews, AI agents and ordinary API calls use neither allowance.', 'now'],
+      ['O55', 'Saved previews and ordinary API calls use neither allowance.', 'now'],
       ['O56', 'Every feature is in every plan.', 'now'],
       ['O57', 'Enterprise: contracts, invoices, security questionnaires and a support SLA.', 'now'],
       ['O58', 'Design partners get a discounted first year, a direct line to the founder and a say in the roadmap.', 'now'],

@@ -64,16 +64,16 @@
     "text": "¿Qué cuenta como conexión?"
   },
   "faq.items.0.a": {
-    "source": "63d1eff9bd01",
-    "text": "Cada pestaña del navegador que edita un archivo usa una conexión, aunque sea la misma persona la que abre varias pestañas. Las pestañas de solo lectura en directo tienen un límite aparte. Al cerrar una pestaña se libera su plaza."
+    "source": "b2686153fb19",
+    "text": "Cada pestaña del navegador que edita un archivo usa una conexión, aunque sea la misma persona la que abre varias pestañas. Un agente de IA usa una mientras trabaja en un archivo o responde a una pregunta. Las pestañas de solo lectura en directo tienen un límite aparte. Al cerrar una pestaña se libera su plaza."
   },
   "faq.items.1.q": {
     "source": "2914f300a7e6",
     "text": "¿Cuentan los agentes de IA, los lectores o las cuentas inactivas?"
   },
   "faq.items.1.a": {
-    "source": "e0211334715c",
-    "text": "La asignación gratuita cubre 10 lectores en directo. Cada conexión de pago añade 10 más. Por ejemplo, una persona editando y 100 lectores en directo necesitan nueve conexiones de pago, $2,160 al año. Las vistas previas guardadas, las cuentas inactivas, los agentes de IA y las llamadas normales a la API no consumen ninguna de las dos asignaciones."
+    "source": "14bffdb56ae8",
+    "text": "Un agente de IA solo cuenta mientras trabaja, y libera su conexión al terminar. Los lectores en directo tienen su propia asignación: 10 son gratis y cada conexión de pago añade 10 más. Por ejemplo, una persona editando y 100 lectores en directo necesitan nueve conexiones de pago, $2,160 al año. Las vistas previas guardadas, las cuentas inactivas y las llamadas normales a la API no consumen ninguna de las dos asignaciones."
   },
   "faq.items.2.q": {
     "source": "f96c0eaf3a57",
@@ -98,6 +98,14 @@
   "faq.items.4.a": {
     "source": "996657166a5a",
     "text": "Sí. Las licencias de pago se cobran una vez al año, mediante factura. Los contratos Enterprise pueden seguir tu proceso de compras, órdenes de compra y condiciones de pago."
+  },
+  "faq.items.5.q": {
+    "source": "3a37e083cb81",
+    "text": "¿La licencia está vinculada a nuestro dominio?"
+  },
+  "faq.items.5.a": {
+    "source": "482921acb5fe",
+    "text": "Sí. Una licencia indica hasta 10 direcciones en las que abres Kition One, incluido un servidor de pruebas. Si cambia tu dirección, la licencia sigue funcionando 14 días y la sustituimos gratis por el resto de su plazo."
   },
   "faq.credits": {
     "source": "d92529e7b145",
@@ -124,8 +132,8 @@
     "text": "Solicitar acceso anticipado"
   },
   "calculator.editing": {
-    "source": "fd6ba304fb40",
-    "text": "Pestañas de edición abiertas a la vez, en tu momento de más uso"
+    "source": "9abf591e7a27",
+    "text": "Pestañas de edición y agentes de IA trabajando a la vez, en tu momento de más uso"
   },
   "calculator.connections": {
     "source": "1e5fac867454",

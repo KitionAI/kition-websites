@@ -64,16 +64,16 @@
     "text": "Qu’est-ce qui compte comme une connexion ?"
   },
   "faq.items.0.a": {
-    "source": "63d1eff9bd01",
-    "text": "Chaque onglet de navigateur qui modifie un fichier utilise une connexion, même quand la même personne ouvre plusieurs onglets. Les onglets en lecture seule en direct ont une limite distincte. Fermer un onglet libère sa place."
+    "source": "b2686153fb19",
+    "text": "Chaque onglet de navigateur qui modifie un fichier utilise une connexion, même quand la même personne ouvre plusieurs onglets. Un agent IA en utilise une pendant qu’il travaille sur un fichier ou répond à une question. Les onglets en lecture seule en direct ont une limite distincte. Fermer un onglet libère sa place."
   },
   "faq.items.1.q": {
     "source": "2914f300a7e6",
     "text": "Les agents IA, les lecteurs ou les comptes inactifs comptent-ils ?"
   },
   "faq.items.1.a": {
-    "source": "e0211334715c",
-    "text": "Le quota gratuit couvre 10 lecteurs en direct. Chaque connexion payante en ajoute 10. Par exemple, une personne qui modifie et 100 lecteurs en direct demandent neuf connexions payantes, soit 2 160 $ par an. Les aperçus enregistrés, les comptes inactifs, les agents IA et les appels d’API ordinaires ne consomment aucun des deux quotas."
+    "source": "14bffdb56ae8",
+    "text": "Un agent IA ne compte que pendant qu’il travaille, puis libère sa connexion. Les lecteurs en direct ont leur propre quota : 10 sont gratuits, et chaque connexion payante en ajoute 10. Par exemple, une personne qui modifie et 100 lecteurs en direct demandent neuf connexions payantes, soit 2 160 $ par an. Les aperçus enregistrés, les comptes inactifs et les appels d’API ordinaires ne consomment aucun des deux quotas."
   },
   "faq.items.2.q": {
     "source": "f96c0eaf3a57",
@@ -98,6 +98,14 @@
   "faq.items.4.a": {
     "source": "996657166a5a",
     "text": "Oui. Les licences payantes sont facturées à l’année, sur facture. Les contrats Entreprise peuvent suivre votre processus d’achat, vos bons de commande et vos conditions de paiement."
+  },
+  "faq.items.5.q": {
+    "source": "3a37e083cb81",
+    "text": "Une licence est-elle liée à notre domaine ?"
+  },
+  "faq.items.5.a": {
+    "source": "482921acb5fe",
+    "text": "Oui. Une licence indique jusqu’à 10 adresses où vous ouvrez Kition One, serveur de test compris. Si votre adresse change, la licence fonctionne encore 14 jours, et nous la remplaçons gratuitement pour le reste de sa durée."
   },
   "faq.credits": {
     "source": "d92529e7b145",
@@ -124,8 +132,8 @@
     "text": "Demander un accès anticipé"
   },
   "calculator.editing": {
-    "source": "fd6ba304fb40",
-    "text": "Onglets en édition ouverts en même temps, au plus fort de l’activité"
+    "source": "9abf591e7a27",
+    "text": "Onglets en édition et agents IA au travail en même temps, au plus fort de l’activité"
   },
   "calculator.connections": {
     "source": "1e5fac867454",

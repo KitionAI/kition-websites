@@ -64,16 +64,16 @@
     "text": "Bağlantı olarak ne sayılır?"
   },
   "faq.items.0.a": {
-    "source": "63d1eff9bd01",
-    "text": "Bir dosyayı düzenleyen her tarayıcı sekmesi, aynı kişi birkaç sekme açsa bile, bir bağlantı kullanır. Canlı salt okunur sekmelerin ayrı bir sınırı vardır. Bir sekmeyi kapatmak yerini boşaltır."
+    "source": "b2686153fb19",
+    "text": "Bir dosyayı düzenleyen her tarayıcı sekmesi, aynı kişi birkaç sekme açsa bile, bir bağlantı kullanır. Bir yapay zekâ ajanı, bir dosya üzerinde çalışırken veya bir soruyu yanıtlarken bir bağlantı kullanır. Canlı salt okunur sekmelerin ayrı bir sınırı vardır. Bir sekmeyi kapatmak yerini boşaltır."
   },
   "faq.items.1.q": {
     "source": "2914f300a7e6",
     "text": "Yapay zekâ ajanları, okuyucular veya boştaki hesaplar sayılır mı?"
   },
   "faq.items.1.a": {
-    "source": "e0211334715c",
-    "text": "Ücretsiz kota 10 canlı okuyucuyu kapsar. Her ücretli bağlantı 10 tane daha ekler. Örneğin düzenleme yapan bir kişi ve 100 canlı okuyucu için yılda 2.160 $ tutarında dokuz ücretli bağlantı gerekir. Kaydedilmiş önizlemeler, boştaki hesaplar, yapay zekâ ajanları ve sıradan API çağrıları iki kotadan hiçbirini kullanmaz."
+    "source": "14bffdb56ae8",
+    "text": "Bir yapay zekâ ajanı yalnızca çalışırken sayılır ve işi bitince bağlantısını bırakır. Canlı okuyucuların kendi kotası vardır: 10 tanesi ücretsizdir ve her ücretli bağlantı 10 tane daha ekler. Örneğin düzenleme yapan bir kişi ve 100 canlı okuyucu için yılda 2.160 $ tutarında dokuz ücretli bağlantı gerekir. Kaydedilmiş önizlemeler, boştaki hesaplar ve sıradan API çağrıları iki kotadan hiçbirini kullanmaz."
   },
   "faq.items.2.q": {
     "source": "f96c0eaf3a57",
@@ -98,6 +98,14 @@
   "faq.items.4.a": {
     "source": "996657166a5a",
     "text": "Evet. Ücretli lisanslar yıllık olarak faturayla ücretlendirilir. Kurumsal sözleşmeler satın alma sürecinize, satın alma siparişlerinize ve ödeme koşullarınıza uyabilir."
+  },
+  "faq.items.5.q": {
+    "source": "3a37e083cb81",
+    "text": "Lisans alan adımıza bağlı mı?"
+  },
+  "faq.items.5.a": {
+    "source": "482921acb5fe",
+    "text": "Evet. Bir lisans, test sunucusu dahil, Kition One’ı açtığınız en fazla 10 adresi belirtir. Adresiniz değişirse lisans 14 gün daha çalışır ve kalan süre için onu ücretsiz değiştiririz."
   },
   "faq.credits": {
     "source": "d92529e7b145",
@@ -124,8 +132,8 @@
     "text": "Erken erişim isteyin"
   },
   "calculator.editing": {
-    "source": "fd6ba304fb40",
-    "text": "En yoğun anınızda aynı anda açık düzenleme sekmeleri"
+    "source": "9abf591e7a27",
+    "text": "En yoğun anınızda aynı anda açık düzenleme sekmeleri ve çalışan yapay zekâ ajanları"
   },
   "calculator.connections": {
     "source": "1e5fac867454",

@@ -24,11 +24,11 @@
     "items": [
       {
         "q": "What counts as a connection?",
-        "a": "Each browser tab editing a file uses one connection, even when the same person opens several tabs. Live read-only tabs have a separate limit. Closing a tab frees its slot."
+        "a": "Each browser tab editing a file uses one connection, even when the same person opens several tabs. An AI agent uses one while it works on a file or answers a question. Live read-only tabs have a separate limit. Closing a tab frees its slot."
       },
       {
         "q": "Do AI agents, readers or idle accounts count?",
-        "a": "The free allowance covers 10 live readers. Each paid connection adds 10 more. For example, one editor and 100 live readers need nine paid connections at $2,160 per year. Saved previews, idle accounts, AI agents and ordinary API calls use neither allowance."
+        "a": "An AI agent counts only while it works, and frees its connection when it is done. Live readers have their own allowance: 10 are free, and each paid connection adds 10 more. For example, one editor and 100 live readers need nine paid connections at $2,160 per year. Saved previews, idle accounts and ordinary API calls use neither allowance."
       },
       {
         "q": "What happens past our connections?",
@@ -41,6 +41,10 @@
       {
         "q": "Can we pay by invoice?",
         "a": "Yes. Paid licences are billed yearly with an invoice. Enterprise contracts can follow your procurement process, purchase orders and payment terms."
+      },
+      {
+        "q": "Is a licence tied to our domain?",
+        "a": "Yes. A licence names up to 10 addresses that you open Kition One at, a test server included. If your address changes, the licence keeps working for 14 days, and we replace it free of charge for the rest of its term."
       }
     ],
     "credits": "Hosted AI in Kition Desktop is billed in credits; see <a1>personal pricing</a1>."
@@ -55,7 +59,7 @@
     "earlyAccess": "Request early access"
   },
   "calculator": {
-    "editing": "Editor tabs open at the same time, at your busiest",
+    "editing": "Editing tabs and AI agents at work at the same time, at your busiest",
     "connections": "connections",
     "range": "Peak concurrent connections",
     "presets": "Common numbers of connections",

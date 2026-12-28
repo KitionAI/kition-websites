@@ -160,8 +160,8 @@
     "text": "Mitglieder einzeln oder aus einer CSV einladen."
   },
   "O55": {
-    "source": "49b4002274f2",
-    "text": "Gespeicherte Vorschauen, KI-Agenten und gewöhnliche API-Aufrufe verbrauchen keines der beiden Kontingente."
+    "source": "a4086a1d575e",
+    "text": "Gespeicherte Vorschauen und gewöhnliche API-Aufrufe verbrauchen keines der beiden Kontingente."
   },
   "O56": {
     "source": "144219889d12",
@@ -244,7 +244,7 @@
     "text": "Wer eine Datei nur ansehen darf, verfolgt sie live und sieht jede Änderung, sobald sie passiert."
   },
   "O86": {
-    "source": "d040f3860710",
-    "text": "Ein Bearbeitungs-Tab belegt eine Verbindung. Die ersten 10 Bearbeitungs-Tabs und 10 schreibgeschützte Live-Tabs sind kostenlos. Jede bezahlte Verbindung fügt einen Bearbeitungs-Tab und 10 schreibgeschützte Live-Tabs hinzu."
+    "source": "1b9daa86e1b6",
+    "text": "Ein Bearbeitungs-Tab belegt eine Verbindung, ein KI-Agent ebenso, solange er arbeitet. Die ersten 10 Verbindungen und 10 schreibgeschützte Live-Tabs sind kostenlos. Jede bezahlte Verbindung bringt außerdem 10 schreibgeschützte Live-Tabs mit."
   }
 }

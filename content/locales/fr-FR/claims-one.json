@@ -160,8 +160,8 @@
     "text": "Invitez les membres un par un ou à partir d’un CSV."
   },
   "O55": {
-    "source": "49b4002274f2",
-    "text": "Les aperçus enregistrés, les agents IA et les appels d’API ordinaires ne consomment aucun des deux quotas."
+    "source": "a4086a1d575e",
+    "text": "Les aperçus enregistrés et les appels d’API ordinaires ne consomment aucun des deux quotas."
   },
   "O56": {
     "source": "144219889d12",
@@ -244,7 +244,7 @@
     "text": "Les personnes qui ne peuvent que consulter un fichier le suivent en direct et voient chaque changement au moment où il se produit."
   },
   "O86": {
-    "source": "d040f3860710",
-    "text": "Un onglet en édition utilise une connexion. Les 10 premiers onglets en édition et 10 onglets en lecture seule en direct sont gratuits. Chaque connexion payante ajoute un onglet en édition et 10 onglets en lecture seule en direct."
+    "source": "1b9daa86e1b6",
+    "text": "Un onglet en édition utilise une connexion, et un agent IA aussi pendant qu’il travaille. Les 10 premières connexions et 10 onglets en lecture seule en direct sont gratuits. Chaque connexion payante ajoute aussi 10 onglets en lecture seule en direct."
   }
 }

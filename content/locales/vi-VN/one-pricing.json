@@ -64,16 +64,16 @@
     "text": "Thế nào được tính là một kết nối?"
   },
   "faq.items.0.a": {
-    "source": "63d1eff9bd01",
-    "text": "Mỗi tab trình duyệt đang chỉnh sửa một tệp dùng một kết nối, kể cả khi cùng một người mở nhiều tab. Tab chỉ đọc trực tiếp có giới hạn riêng. Đóng tab sẽ giải phóng chỗ của nó."
+    "source": "b2686153fb19",
+    "text": "Mỗi tab trình duyệt đang chỉnh sửa một tệp dùng một kết nối, kể cả khi cùng một người mở nhiều tab. Tác tử AI dùng một kết nối khi đang làm việc trên tệp hoặc trả lời câu hỏi. Tab chỉ đọc trực tiếp có giới hạn riêng. Đóng tab sẽ giải phóng chỗ của nó."
   },
   "faq.items.1.q": {
     "source": "2914f300a7e6",
     "text": "Tác tử AI, người đọc hay tài khoản không hoạt động có được tính không?"
   },
   "faq.items.1.a": {
-    "source": "e0211334715c",
-    "text": "Hạn mức miễn phí gồm 10 người đọc trực tiếp. Mỗi kết nối trả phí cho thêm 10 người nữa. Ví dụ, một người chỉnh sửa và 100 người đọc trực tiếp cần chín kết nối trả phí, tổng 2.160 USD mỗi năm. Bản xem trước đã lưu, tài khoản không hoạt động, tác tử AI và các lệnh gọi API thông thường không tính vào hạn mức nào trong hai hạn mức trên."
+    "source": "14bffdb56ae8",
+    "text": "Tác tử AI chỉ được tính khi đang làm việc và trả lại kết nối khi xong. Người đọc trực tiếp có hạn mức riêng: miễn phí 10 người, và mỗi kết nối trả phí cho thêm 10 người nữa. Ví dụ, một người chỉnh sửa và 100 người đọc trực tiếp cần chín kết nối trả phí, tổng 2.160 USD mỗi năm. Bản xem trước đã lưu, tài khoản không hoạt động và các lệnh gọi API thông thường không tính vào hạn mức nào trong hai hạn mức trên."
   },
   "faq.items.2.q": {
     "source": "f96c0eaf3a57",
@@ -98,6 +98,14 @@
   "faq.items.4.a": {
     "source": "996657166a5a",
     "text": "Có. Giấy phép trả phí được tính tiền hằng năm kèm hóa đơn. Hợp đồng doanh nghiệp có thể theo quy trình mua sắm, đơn đặt hàng và điều khoản thanh toán của bạn."
+  },
+  "faq.items.5.q": {
+    "source": "3a37e083cb81",
+    "text": "Giấy phép có gắn với tên miền của chúng tôi không?"
+  },
+  "faq.items.5.a": {
+    "source": "482921acb5fe",
+    "text": "Có. Một giấy phép ghi tối đa 10 địa chỉ mà bạn dùng để mở Kition One, kể cả máy chủ thử nghiệm. Nếu địa chỉ thay đổi, giấy phép vẫn hoạt động thêm 14 ngày, và chúng tôi thay miễn phí cho thời hạn còn lại."
   },
   "faq.credits": {
     "source": "d92529e7b145",
@@ -124,8 +132,8 @@
     "text": "Đăng ký dùng sớm"
   },
   "calculator.editing": {
-    "source": "fd6ba304fb40",
-    "text": "Số tab chỉnh sửa mở cùng lúc, vào lúc cao điểm nhất"
+    "source": "9abf591e7a27",
+    "text": "Số tab chỉnh sửa và tác tử AI làm việc cùng lúc, vào lúc cao điểm nhất"
   },
   "calculator.connections": {
     "source": "1e5fac867454",
