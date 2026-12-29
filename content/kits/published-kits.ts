@@ -1,19 +1,25 @@
 import { KIT_ORDER } from './kit-groups.mjs'
-import { NAMES, RELEASED_AS, UNRELEASED } from './next-release.mjs'
+import { NAMES, NPM_AHEAD, RELEASED_AS, UNRELEASED, onNpm } from './next-release.mjs'
 import { KIT_VERSIONS } from './sdk-release'
 
 /**
- * The sites' kits whose packages are published, after kition-sdk `published-kits.json` (read by
- * kition-sdk tools/published-kits.mjs), each under its name here (next-release.mjs: Mockup is
- * published as `design`; Design and Music are not published yet). Every kit is open source
- * (Apache-2.0, KitionAI/kition-<kit> on GitHub), and a published one is on npm (@kition/<kit>, the
- * editor, and @kition/<kit>-<platform>, the headless executable; kition-sdk
- * docs/sdk/distribution.md). tests/next-release.test.mjs holds this list to the synced releases.
+ * The sites' kits in the released kit index (@kition/kits), which `kition` installs from, each under
+ * its name here (next-release.mjs: the index has Mockup as `design`, and neither Design nor Music).
+ * Every kit is open source (Apache-2.0, KitionAI/kition-<kit> on GitHub), and one in the index is on
+ * npm (@kition/<kit>, the editor, and @kition/<kit>-<platform>, the headless executable; kition-sdk
+ * docs/sdk/distribution.md); the packages of some are there before the index has them (NPM_AHEAD).
+ * tests/next-release.test.mjs holds this list to the synced releases.
  */
 export const PUBLISHED_KITS: readonly string[] = KIT_ORDER.filter((id) => !UNRELEASED.includes(id))
 
-/** The kits without a published package, in words: "Design and Music" (none after their release). */
-const UNPUBLISHED = UNRELEASED.map((id) => NAMES[id as keyof typeof NAMES]).join(' and ')
+const names = (kits: readonly string[]) => kits.map((id) => NAMES[id as keyof typeof NAMES]).join(' and ')
+
+/** The kits the index does not have, in words: "Design and Music" (none after their release). */
+const UNPUBLISHED = names(UNRELEASED)
+
+/** The kits with no package on npm, and those of UNPUBLISHED whose packages are there. */
+const NOT_ON_NPM = names(KIT_ORDER.filter((id) => !onNpm(id)))
+const AHEAD = names(UNRELEASED.filter((id) => NPM_AHEAD.includes(id)))
 
 /** Which kits are published, for the texts that tell an AI: all of them, or all but which. */
 export const PUBLISHED_LINE = UNPUBLISHED
@@ -21,18 +27,19 @@ export const PUBLISHED_LINE = UNPUBLISHED
   : `All ${KIT_ORDER.length} Kition kits are published.`
 
 /**
- * Where the published kits are on npm and which are, for the texts that tell a developer or an AI
- * what to install: a kit the sites name otherwise than its package is named with it.
+ * Which kits are on npm and which `kition` installs, for the texts that tell a developer or an AI
+ * what to install: a kit the index lacks, or has under another id, is named.
  */
 export const NPM_KITS = [
-  UNPUBLISHED ? `every kit but ${UNPUBLISHED} is on npm` : 'every kit is on npm',
+  NOT_ON_NPM ? `every kit but ${NOT_ON_NPM} is on npm` : 'every kit is on npm',
   ' (its editor as @kition/<kit>, its headless executable as @kition/<kit>-<platform>)',
-  ...Object.entries(RELEASED_AS).map(([kit, id]) => `; ${NAMES[kit as keyof typeof NAMES]} is there as ${id}: @kition/${id}, kition kit install ${id}, and tools that start with ${id}_`),
+  ...Object.entries(RELEASED_AS).map(([kit, id]) => `; the kit index that kition installs from has ${NAMES[kit as keyof typeof NAMES]} as ${id} (kition kit install ${id}, and tools that start with ${id}_)`),
+  AHEAD ? `; ${AHEAD} is not in the index` : '',
 ].join('')
 
-/** The same as claim D35 says it. */
+/** The same as claim D35 says it: published is on GitHub, on npm and in the kit index. */
 export const PUBLISHED_CLAIM = UNPUBLISHED
-  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} kits are published, on GitHub and on npm: all but ${UNPUBLISHED}.`
+  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} kits are published, on GitHub and on npm: all but ${UNPUBLISHED}.${AHEAD ? ` The packages of ${AHEAD} are on npm already, but the kit index that kition installs from does not list them.` : ''}`
   : `All ${KIT_ORDER.length} kits are published, on GitHub and on npm.`
 
 /** @kition/sdk exports a script/kits/<kit> module with typings for every published kit. */

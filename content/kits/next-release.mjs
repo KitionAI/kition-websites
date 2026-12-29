@@ -5,14 +5,22 @@
 // pages mark no kit as one to come (owner, 2026-12-28).
 //
 // When @kition/kits lists `mockup`, `music` and the new `design`, run the sync tools and empty the
-// first four constants: tests/next-release.test.mjs fails until that is done. ONE_LATER waits for Kition
+// constants but ONE_LATER: tests/next-release.test.mjs fails until that is done. ONE_LATER waits for Kition
 // One's own release. A plain module, so the build scripts read it in Node as it is.
 
-/** A kit's id on the sites to the id the released packages have it under. */
+/** A kit's id on the sites to the id the released packages (the kit index @kition/kits, and what is synced from it) have it under. */
 export const RELEASED_AS = { mockup: 'design' }
 
-/** Kits on the sites that no release has: they have no package on npm and no command reference. */
+/** Kits on the sites that the released kit index does not list: `kition` installs none of them, and they have no command reference. */
 export const UNRELEASED = ['design', 'music']
+
+/**
+ * The kits above whose own packages (`@kition/<kit>` and `@kition/<kit>-<platform>`) are on npm already,
+ * ahead of the kit index. `npm view @kition/<kit>` on 2026-12-28: Mockup and Music are there;
+ * `@kition/design` is still the earlier editor, which is Mockup now. The other thirteen are at npm
+ * under their id. `pnpm check:fresh` names a kit npm has another answer for.
+ */
+export const NPM_AHEAD = ['mockup', 'music']
 
 /** Kits the released packages have and the sites do not name. */
 export const RETIRED = ['vector', 'layout']
@@ -37,6 +45,9 @@ export const ONE_LATER = { design: ['.kdesign'], mockup: ['.kmockup'], music: ['
 
 /** The id the released packages have a site's kit under, or null when no release has it. */
 export const releasedId = (kit) => (UNRELEASED.includes(kit) ? null : (RELEASED_AS[kit] ?? kit))
+
+/** Whether npm has a site's kit as `@kition/<kit>`. */
+export const onNpm = (kit) => NPM_AHEAD.includes(kit) || releasedId(kit) === kit
 
 /** The site's kit for an id of the released packages, or null for one the sites do not name. */
 export const siteKit = (id) => (RETIRED.includes(id) ? null : (Object.keys(RELEASED_AS).find((kit) => RELEASED_AS[kit] === id) ?? id))

@@ -5,8 +5,8 @@ import { BLOG_POSTS } from '../content/docs/articles/index.ts'
 import { DOC_PAGES } from '../content/docs/guides/index.ts'
 import { KIT_ORDER } from '../content/kits/kit-groups.mjs'
 import { KITS } from '../content/kits/kits.ts'
-import { MANIFESTS, ONE_LATER, RELEASED_AS, RETIRED, UNRELEASED, siteKit } from '../content/kits/next-release.mjs'
-import { PUBLISHED_KITS } from '../content/kits/published-kits.ts'
+import { MANIFESTS, NAMES, NPM_AHEAD, ONE_LATER, RELEASED_AS, RETIRED, UNRELEASED, onNpm, siteKit } from '../content/kits/next-release.mjs'
+import { NPM_KITS, PUBLISHED_CLAIM, PUBLISHED_KITS } from '../content/kits/published-kits.ts'
 import { VIEWER_FORMATS, kitsAtLevel } from '../content/kits/viewer.ts'
 import { ONE_KINDS, shownOneKinds } from '../content/pages/one/one-modules.ts'
 import { KIT_INFO } from '../content/showcase/kit-info/index.mjs'
@@ -65,5 +65,21 @@ test('launch-fix-1228: the One page lists no file type that Kition One does not 
   // .idml opened in Layout, which the next release does not have.
   for (const locale of readdirSync(new URL('../content/locales', import.meta.url), { withFileTypes: true }).filter((d) => d.isDirectory())) {
     expect(readFileSync(new URL(`../content/locales/${locale.name}/one-home.json`, import.meta.url), 'utf8'), locale.name).not.toMatch(/InDesign/)
+  }
+})
+
+test('launch-fix-1228: the texts say which kits npm has and which the kit index that kition installs from does not list', () => {
+  // A kit of the index is not ahead of it.
+  for (const kit of NPM_AHEAD) expect([...UNRELEASED, ...Object.keys(RELEASED_AS)], `${kit} is in the kit index: remove it from NPM_AHEAD`).toContain(kit)
+  const missing = KIT_ORDER.filter((kit) => !onNpm(kit)).map((kit) => NAMES[kit])
+  expect(NPM_KITS.startsWith(missing.length ? `every kit but ${missing.join(' and ')} is on npm (` : 'every kit is on npm (')).toBe(true)
+  for (const kit of UNRELEASED.filter((id) => NPM_AHEAD.includes(id))) {
+    expect(NPM_KITS).toContain(`${NAMES[kit]} is not in the index`)
+    expect(PUBLISHED_CLAIM).toContain(`The packages of ${NAMES[kit]} are on npm already`)
+  }
+  for (const [kit, id] of Object.entries(RELEASED_AS)) {
+    expect(NPM_KITS).toContain(`has ${NAMES[kit]} as ${id} (kition kit install ${id},`)
+    // Its package on npm has its own name.
+    if (onNpm(kit)) expect(NPM_KITS).not.toContain(`@kition/${id}`)
   }
 })
