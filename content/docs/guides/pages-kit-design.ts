@@ -1,6 +1,5 @@
 import type { DocPage, DocSection } from './types'
 import { guide } from './guide'
-import { releaseNote } from '../../kits/next-release.mjs'
 
 // The design kits as Kition Desktop ships them (kits/kits.lock.json). Every statement below
 // describes the release commits named here.
@@ -16,11 +15,6 @@ const desktopAgent = [
   { label: 'Agent strings (How the agent writes, change card)', path: 'src/i18n/locales/en-US/agent.json' },
   { label: 'Draft review strings', path: 'src/i18n/locales/en-US/workspace.json' },
 ]
-
-/** What each Mockup guide says first until the app has the kit under this name. */
-const MOCKUP_NOTE: DocSection[] = releaseNote('mockup')
-  ? [{ note: { kind: 'info', body: `${releaseNote('mockup')} Until then, read Design for Mockup and \`.kdesign\` for \`.kmockup\` in this guide.` } }]
-  : []
 
 export const DOCS_KIT_DESIGN: DocPage[] = [
   // ---------------------------------------------------------------- HTML
@@ -303,7 +297,6 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
     path: 'kits/mockup/get-started', group: 'mockup', title: 'Design websites and apps in .kmockup files and import .fig and .sketch',
     summary: 'The Mockup kit builds website and app designs with frames, auto layout, components, styles, variables and prototypes in .kmockup files, and imports .fig and .sketch files into them.',
     body: [
-      ...MOCKUP_NOTE,
       { heading: 'What the Mockup kit is for', paragraphs: [
         'Mockup is an interface design editor for websites and apps: screens as frames, auto layout, components and variants, styles and variables, prototyping, and an **Inspect** mode for handing designs to developers. Its format is `.kmockup`, the only format it saves.',
         'Mockup reads `.fig` and `.sketch` files but never writes over them. Click one in the file tree and it opens in Mockup as a best-effort import: layers, auto layout, components, styles, variables and prototype links come across. Choose **File › Save as Kition mockup** to write it as a `.kmockup` beside it and go on editing that file in the same tab. To add a file\'s pages to a design you already have, choose **File › Import…**: the import shows an **Import report** with the counts of pages, layers and images and any **Compatibility notes**, and the original file is unchanged. `.sketch` files are read from Sketch 48 on; an older one is refused with a message.',
@@ -325,7 +318,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         ['Menus', 'File, Edit, View, Object, Text, Arrange, Vector, Preferences, Libraries, Help'],
       ] } },
       { heading: 'What it does not do yet', bullets: [
-        ...(MOCKUP_NOTE.length ? ['Mockup does not open the `.kdesign` files of the current release. Export what you want to keep as SVG, PNG or PDF as well.'] : []),
+        'Mockup does not open the `.kdesign` files made when this kit was called Design. Export what you want to keep as SVG, PNG or PDF as well.',
         'There is no **Share** button and no live sharing from the editor.',
         'No plug-ins or widgets and no spell check.',
         'HEIC pictures cannot be placed. A video fill plays without sound when you present.',
@@ -354,7 +347,6 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
     path: 'kits/mockup/export', group: 'mockup', title: 'Export a .kmockup as PNG, JPG, SVG, PDF, MP4 or .fig',
     summary: 'Mockup exports layers and frames as PNG, JPG, WebP, SVG, PDF or XML, a prototype as MP4 and the whole file as .fig, from per-layer export settings or the Export dialog.',
     body: [
-      ...MOCKUP_NOTE,
       { heading: 'Two ways to export', paragraphs: [
         'Every layer can carry **export settings**: in the **Design** panel\'s **Export** section, **Add export setting** adds a row with a **Size** (0.5x to 4x, 512w or 512h), a **Suffix** and a **Format** (PNG, JPG, SVG, PDF, WebP, XML). The row\'s **Export settings** menu adds **Ignore overlapping layers**, and for SVG **Outline text**, **Include id attribute** and **Simplify stroke**. PDF rows have **PDF print settings**: **Bleed** in millimetres, **Crop marks**, **Bleed marks** and **CMYK colour**.',
         '**File › Export** and a format, or **More Export Options…**, opens the **Export** dialog. Under **Range**, choose **Selection**, **This page**, or **Frames** by number (a PDF gives each frame its own page). The formats are PNG, JPG, WebP, SVG, PDF, **XML (Android Vector Drawable)**, **MP4 (prototype)** and **.fig (experimental)**, which is always the whole file and which other apps may not open completely. For pictures, **Size by** is **Scale** or **Fit within frame size**; JPG and WebP have a quality; PDF has a **Bleed** in points with **Crop marks**, **Bleed marks** and **CMYK colour**.',
@@ -403,7 +395,6 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
     path: 'kits/mockup/agent', group: 'mockup', title: 'Ask the agent to build screens and components in .kmockup files',
     summary: 'In the Mockup kit the agent adds frames, auto layout, components, styles and text, runs design checks, and exports frames as PNG, JPG, WebP, SVG, PDF or XML, a prototype as MP4, or the whole file as .fig.',
     body: [
-      ...MOCKUP_NOTE,
       { heading: 'How the agent works in Mockup', paragraphs: [
         'The agent edits a `.kmockup` file with the kit\'s own commands: `node.add` makes frames, text and shapes; `node.set` changes any property of a layer (words, fills, corner radius, auto layout with its padding and gap); `node.reparent` and `node.transform` move layers; `component.*` and `instance.*` work with components; `style.*`, `text.style`, `arrange.*` and `page.*` do what their names say. It reads the pages and layers first, makes its changes, renders the result to look at it, and can export to a new file in any of the kit\'s formats.',
         'Every page and layer has an id, so the agent does not depend on what you have selected. To space things out it sets the padding and gap of an auto layout frame instead of moving its children. The design check reports, among others, missing components or images, broken prototype links, text that overflows and low contrast.',

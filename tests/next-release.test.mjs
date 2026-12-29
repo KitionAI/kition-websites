@@ -1,9 +1,14 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
+import { CLAIMS } from '../content/claims/claims.ts'
+import { BLOG_POSTS } from '../content/docs/articles/index.ts'
+import { DOC_PAGES } from '../content/docs/guides/index.ts'
 import { KIT_ORDER } from '../content/kits/kit-groups.mjs'
 import { KITS } from '../content/kits/kits.ts'
-import { NAMES, RELEASED_AS, RETIRED, UNRELEASED, releaseNote, siteKit } from '../content/kits/next-release.mjs'
+import { RELEASED_AS, RETIRED, UNRELEASED, siteKit } from '../content/kits/next-release.mjs'
 import { PUBLISHED_KITS } from '../content/kits/published-kits.ts'
+import { ONE_KINDS } from '../content/pages/one/one-modules.ts'
+import { KIT_INFO } from '../content/showcase/kit-info/index.mjs'
 
 // The sites name the kits as the next release has them (owner, 2026-12-28), and next-release.mjs says
 // how the released data differs. A sync that brings the released data nearer makes a line of that file
@@ -21,15 +26,15 @@ test('every difference next-release.mjs states is still one: remove the ones the
   for (const kit of RETIRED) expect(released, `${kit} is no longer released: remove it from RETIRED`).toContain(kit)
 })
 
-test('the released kits under their names here, with the ones to come, are the sites\' kits', () => {
+test('the released kits under their names here, with the unreleased ones, are the sites\' kits', () => {
   const published = released.map(siteKit).filter(Boolean)
   expect([...published, ...UNRELEASED].sort()).toEqual([...KIT_ORDER].sort())
   expect([...PUBLISHED_KITS].sort()).toEqual(published.sort())
 })
 
-test('a kit no release has under its name here is marked "soon", with a note, and no other is', () => {
-  const differs = [...Object.keys(RELEASED_AS), ...UNRELEASED].sort()
-  expect(KITS.filter((k) => k.status === 'soon').map((k) => k.id).sort()).toEqual(differs)
-  expect(KIT_ORDER.filter((kit) => releaseNote(kit)).sort()).toEqual(differs)
-  for (const kit of differs) expect(releaseNote(kit)).toMatch(new RegExp(`^${NAMES[kit]} comes with the next release of Kition Desktop\\.`))
+test('no page marks a kit as one to come (owner, 2026-12-28)', () => {
+  expect(KITS.map((k) => k.id)).toEqual(KIT_ORDER)
+  for (const kit of KITS) expect(kit, kit.id).not.toHaveProperty('status')
+  const texts = JSON.stringify([KITS, KIT_INFO, CLAIMS, ONE_KINDS, DOC_PAGES, BLOG_POSTS])
+  expect(texts.match(/.{40}(?:(?<!what )[Cc]om(?:e|es|ing) (?:next|soon)|with the next release|before its first release).{0,40}/g) ?? []).toEqual([])
 })

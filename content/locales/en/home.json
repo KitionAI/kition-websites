@@ -78,8 +78,7 @@
     "label": "(02) The kits",
     "title": "{kits} pro tools.<br/><span>One</span> suite.",
     "lede": "Each kit is a real professional editor with its own engine. Open one, or let your AI open five. Doc, Sheet, Slide and PDF open with a classic ribbon; Photo, Film and the other creative kits with menus.",
-    "dealt": "/ {kits} kits<br/>dealt",
-    "soon": "Soon"
+    "dealt": "/ {kits} kits<br/>dealt"
   },
   "compact": {
     "compact-kits": "Every kit, on your desktop. Free.",

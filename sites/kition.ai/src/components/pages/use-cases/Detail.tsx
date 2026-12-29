@@ -11,7 +11,6 @@ import { Seo, breadcrumbJsonLd } from '@kition-websites/ui/routed/seo'
 import NotFound from '@kition-websites/ui/routed/NotFound'
 import { downloadLinkLabel } from '@kition-websites/content/site/desktop-release'
 import { kitName, kitPath } from '@kition-websites/content/kits/kits'
-import { releaseNote } from '@kition-websites/content/kits/next-release.mjs'
 import { mediaSize } from '../../../lib/media-size'
 
 /** A guide link: a portal route through the router, another site (a kit's showcase page) as a plain <a>. */
@@ -69,7 +68,7 @@ const USE_CASE_GUIDES: Record<string, Array<{ label: string; description: string
     },
     {
       label: downloadLinkLabel('Download Kition'),
-      description: releaseNote('design') ?? 'The Design kit ships inside the desktop app, with nothing else to install.',
+      description: 'The Design kit ships inside the desktop app, with nothing else to install.',
       href: '/download',
     },
   ],
@@ -86,7 +85,7 @@ const USE_CASE_GUIDES: Record<string, Array<{ label: string; description: string
     },
     {
       label: downloadLinkLabel('Download Kition'),
-      description: releaseNote('mockup') ?? 'The Mockup kit ships inside the desktop app, with nothing else to install.',
+      description: 'The Mockup kit ships inside the desktop app, with nothing else to install.',
       href: '/download',
     },
   ],
@@ -103,7 +102,7 @@ const USE_CASE_GUIDES: Record<string, Array<{ label: string; description: string
     },
     {
       label: downloadLinkLabel('Download Kition'),
-      description: releaseNote('music') ?? 'The Music kit ships inside the desktop app, with nothing else to install.',
+      description: 'The Music kit ships inside the desktop app, with nothing else to install.',
       href: '/download',
     },
   ],
@@ -328,7 +327,6 @@ export default function UseCaseDetail() {
   ].slice(0, 3)
   const kitLabel = kitName(useCase.kit)
   const guides = USE_CASE_GUIDES[useCase.slug] ?? []
-  const soonNote = releaseNote(useCase.kit)
 
   return (
     <>
@@ -365,7 +363,6 @@ export default function UseCaseDetail() {
                 {copy.title}
               </h1>
               <p className="mt-5 text-lg leading-relaxed text-white/75">{copy.hero}</p>
-              {soonNote && <p className="mt-4 text-sm leading-relaxed text-white/60">{soonNote}</p>}
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link to={path('/download')} className="btn-primary">
                   {downloadLinkLabel('Download Kition')}

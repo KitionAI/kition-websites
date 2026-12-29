@@ -143,13 +143,13 @@ async function verbMap() {
 
 /**
  * The verb the hero starts on and keeps under reduced motion: the first kit of content/kits/kits.ts
- * that is not marked 'soon' (verbCycle in sites/kition.ai/src/lib/kit-layout.ts; the hero's reel
- * starts at position 0).
+ * (verbCycle in sites/kition.ai/src/lib/kit-layout.ts; the hero's reel starts at position 0).
  */
 async function firstVerb() {
   const src = await readFile(join(CONTENT, 'kits/kits.ts'), 'utf8')
-  for (const m of src.matchAll(/\{\s*id:\s*'[^']+',\s*verb:\s*'([^']+)'[^\n]*?status:\s*'([^']+)'/g)) if (m[2] !== 'soon') return m[1]
-  throw new Error('could not read the first kit verb from content/kits/kits.ts')
+  const first = src.match(/\{\s*id:\s*'[^']+',\s*verb:\s*'([^']+)'/)
+  if (!first) throw new Error('could not read the first kit verb from content/kits/kits.ts')
+  return first[1]
 }
 
 /**

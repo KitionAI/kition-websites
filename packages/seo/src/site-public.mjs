@@ -15,7 +15,7 @@ const oneLlms = (origin) => `# Kition One\n\n> A team workspace you host yoursel
 /** Which kits are published: claim D35 (content/claims/claims.ts), from the same command index. */
 const publishedText = ({ kits, published, unpublished }) =>
   unpublished.length
-    ? `${published.length} of the ${kits.length} kits are published, on GitHub and on npm; ${unpublished.map((k) => k.name).join(' and ')} come next.`
+    ? `${published.length} of the ${kits.length} kits are published, on GitHub and on npm: all but ${unpublished.map((k) => k.name).join(' and ')}.`
     : `All ${kits.length} kits are published, on GitHub and on npm.`
 
 /** developer.kition.ai's summary: the blockquote of llms.txt and llms-full.txt. */
@@ -154,7 +154,6 @@ export function devLlms({ origin, pages, docs, commands, skill, skills = loadAge
     `- [Kit command reference](${md(REFERENCE_HREF)}): the agent commands of ${commands.unpublished.length ? commands.published.map((k) => k.name).join(', ') : `all ${commands.published.length} kits`}; each command has a page with its parameters, result and call shape`,
     ...commands.published.map((k) => `- [${k.name} kit commands](${md(kitHref(k.kit))}): ${kitDescription(k)}`),
     `- [commands.jsonl](${origin}/commands.jsonl): one JSON object per command (kit, id, title, description, mutates, params and result JSON Schema, page URL)`,
-    ...(commands.unpublished.length ? [`- Coming next, not released yet: ${commands.unpublished.map((k) => k.name).join(', ')}`] : []),
     '',
     '## Pages',
     '',

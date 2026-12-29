@@ -278,7 +278,6 @@ function schemaTable(schema) {
 }
 
 const fileTypes = (kit) => kit.fileTypes ?? kit.extensions.join(', ')
-const names = (list) => list.map((k) => k.name).join(', ')
 
 /** The kit reference's one-line description (same as content/kits/dev-commands.ts kitReferenceDescription). */
 export const kitDescription = (k) =>
@@ -295,12 +294,6 @@ export function referenceIndexMarkdown(commands, { origin, head }) {
     '',
     ...commands.published.map((k) => `- [${k.name} kit](${origin}${markdownHref(kitHref(k.kit))}): ${k.commands} commands for ${fileTypes(k)}, through \`${k.prefix}_run\`. Version ${k.version}.`),
     '',
-    ...(commands.unpublished.length ? [
-      '## Coming next',
-      '',
-      `${names(commands.unpublished)}. These kits are not released yet; their commands are listed here with their first release.`,
-      '',
-    ] : []),
     '## For agents and tools',
     '',
     `- [commands.jsonl](${origin}/commands.jsonl): every command above, one JSON object a line (kit, id, title, description, parameter and result schemas, page URL).`,

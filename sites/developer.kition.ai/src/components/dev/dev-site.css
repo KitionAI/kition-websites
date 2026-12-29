@@ -256,7 +256,6 @@
 .kl .dv-kit-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .kl .dv-kit-name { font-weight: 800; font-size: 17px; color: var(--ink); }
 .kl .dv-kit-live { font-family: var(--mono); font-size: 10.5px; letter-spacing: .04em; text-transform: uppercase; color: #7bdb9a; }
-.kl .dv-kit-soon { font-family: var(--mono); font-size: 10.5px; letter-spacing: .04em; text-transform: uppercase; color: rgba(255,255,255,.6); }
 .kl .dv-kits-note { margin-top: 14px; }
 .kl .dv-kit[data-state="live"] { background: radial-gradient(120% 120% at 100% 0%, rgba(123,219,154,.14), transparent 55%), linear-gradient(180deg, var(--s2), var(--s1)); box-shadow: inset 0 0 0 1px rgba(123,219,154,.45); }
 .kl .dv-kit-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; list-style: none; font-size: 13px; color: var(--body); }

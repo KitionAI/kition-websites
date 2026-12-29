@@ -80,12 +80,9 @@
 .kl-kcard .kl-kc-n { font-family: var(--mono); font-size: 10px; line-height: 1.1; opacity: .82; white-space: nowrap; }
 .kl-kcard .kl-kc-name { display: block; font-family: var(--display); font-weight: 900; font-variation-settings: "wght" 900, "wdth" 86; font-size: var(--kc-fs); line-height: .88; letter-spacing: -.04em; white-space: nowrap; }
 .kl-kcard .kl-kc-blurb { display: block; font-weight: 600; font-size: 13px; line-height: 1.2; margin-top: 6px; opacity: .92; }
-.kl-kcard .kl-kc-badge { flex: none; font-family: var(--mono); font-size: 9px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; padding: 3px 5px; border-radius: 4px; background: rgba(7,7,12,.85); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line2); }
 .kl-kcard svg { color: inherit; }
 /* Inside .kl the base `.kl a { color: inherit }` outranks .kl-kcard, so restate the card's text colour there. */
 .kl .kl-kcard { color: var(--kc-on); }
-.kl-kcard.is-soon { --kc-on: var(--ink); background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--c) 26%, var(--s2)) 0 7px, color-mix(in srgb, var(--c) 12%, var(--s2)) 7px 14px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 40%, transparent); }
-.kl-kcard.is-soon .kl-kc-name { opacity: .7; }
 
 /* Hero */
 .kl .hero { padding-top: clamp(20px, 3vw, 40px); position: relative; }
@@ -151,11 +148,8 @@
 .kl .blk .kl-kcard { height: 100%; border-radius: 6px; transform-origin: 50% 100%; transition: opacity .5s, transform .6s var(--spring); }
 .kl .blocks.lit .blk .kl-kcard { opacity: 1; transform: scaleY(.82); }
 .kl .blocks.lit .blk.on .kl-kcard { opacity: 1; transform: scaleY(1); }
-.kl .blk .kl-kc-badge, .kl .blk .kl-kc-blurb { display: none; }
+.kl .blk .kl-kc-blurb { display: none; }
 .kl .blk .kl-kc-name { font-variation-settings: "wght" 900, "wdth" 90; font-size: clamp(11px, 1.05vw, 16px); letter-spacing: -.02em; line-height: 1; writing-mode: vertical-rl; transform: rotate(180deg); align-self: flex-start; }
-/* The hero row shows every kit in full colour: coming-soon cards drop the stripes and dimming */
-.kl .blocks .kl-kcard.is-soon { --kc-on: var(--on); background: var(--c); box-shadow: var(--kc-shadow); }
-.kl .blocks .kl-kcard.is-soon .kl-kc-name { opacity: 1; }
 .kl .blocks.two .blk .kl-kcard { padding: 6px; }
 .kl .blocks.two .blk .kl-kc-name { font-size: clamp(10px, .9vw, 14px); }
 @keyframes kl-slideIn { to { opacity: 1; transform: translateY(0); } }
@@ -225,10 +219,7 @@
 .kl .ft .kl-kc-name { line-height: .85; letter-spacing: -.05em; }
 .kl .ft .kl-kc-blurb { font-size: clamp(12px, .95vw, 14px); max-width: 24ch; }
 .kl .fan-grid.dense .kl-kc-blurb { display: none; }
-.kl .fan-grid.tiny .ft svg, .kl .fan-grid.tiny .ft .kl-kc-badge { display: none; }
-/* Coming-soon kits stay full colour in the fan, as in the hero row. */
-.kl .fan-grid .kl-kcard.is-soon { --kc-on: var(--on); background: var(--c); }
-.kl .fan-grid .kl-kcard.is-soon .kl-kc-name { opacity: 1; }
+.kl .fan-grid.tiny .ft svg { display: none; }
 /* The entrance (KitFan.tsx): .deal stacks the cards on a deck mid-grid, .go deals them out in turn. */
 .kl .fan-grid.deal .ft { opacity: 0; transform: translate(var(--dx, 0), var(--dy, 0)) rotate(var(--rot, 0deg)) scale(.6); will-change: transform, opacity; }
 .kl .fan-grid.deal.go .ft { opacity: 1; transform: none; transition: transform var(--deal-dur, .56s) cubic-bezier(.2, .8, .2, 1) calc(var(--i, 0) * var(--deal-step, 32ms)), opacity .18s linear calc(var(--i, 0) * var(--deal-step, 32ms)); }
@@ -461,9 +452,7 @@
 .kl .uni-stage svg.rings ellipse { fill: none; stroke: rgba(255,255,255,.16); stroke-width: 1; stroke-dasharray: 3 7; }
 .kl .uni-stage .kl-kcard { position: absolute; left: 0; top: 0; width: var(--uw, 64px); height: var(--uh, 40px); padding: 5px 6px; --kc-fs: var(--ufs, 13px); will-change: transform; box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 10px 22px -12px rgba(0,0,0,.8), 0 0 22px -6px color-mix(in srgb, var(--c) 60%, transparent); }
 .kl .uni-stage .kl-kcard .kl-kc-n { font-size: 8px; }
-.kl .uni-stage .kl-kcard .kl-kc-badge, .kl .uni-stage .kl-kcard .kl-kc-blurb { display: none; }
-.kl .uni-stage .kl-kcard.is-soon { --kc-on: var(--on); background: var(--c); }
-.kl .uni-stage .kl-kcard.is-soon .kl-kc-name { opacity: 1; }
+.kl .uni-stage .kl-kcard .kl-kc-blurb { display: none; }
 .kl .uni-stage .kl-kcard.star { --c: #ff7a1a; width: var(--sw, 88px); height: var(--sw, 88px); padding: 8px; --kc-fs: calc(var(--sw, 88px) * .26); z-index: 200; transition: transform .5s var(--spring); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 0 50px -6px rgba(255,122,26,.7); }
 .kl .uni-stage .kl-kcard.star svg { width: 42%; height: auto; align-self: flex-end; animation: kl-spin 14s linear infinite; }
 .kl .uni-stage:hover .kl-kcard.star { transform: var(--st) scale(1.08) rotate(-4deg); }
@@ -578,7 +567,6 @@
 .kl .pg-sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: clamp(16px, 2vw, 28px); }
 .kl .pg-sec-head h2 { font-size: clamp(34px, 4.6vw, 76px); }
 .kl .pg-sec-head .label { color: var(--mute); white-space: nowrap; }
-/* Coming-soon cards stay full colour here; the badge says what they are */
 .kl .crumbs { padding-top: clamp(20px, 3vw, 36px); color: var(--mute); }
 .kl .crumbs a { color: var(--ink); }
 .kl .crumbs a:hover { color: var(--accent); }

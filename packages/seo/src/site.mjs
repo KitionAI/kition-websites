@@ -64,12 +64,13 @@ export const DIST = process.env.KITION_DIST || 'dist'
  *
  * 2026-12-28: Vector and Layout left the sites (owner), and Mockup, the new Design and Music came
  * (content/kits/next-release.mjs). kition.ai's showcase is 376 pages: the home page, 14 kits' pages of
- * samples, 16 Info pages and 345 samples (Vector's 11 and Layout's 10 went). developer.kition.ai is 4,836:
+ * samples, 16 Info pages and 345 samples (Vector's 11 and Layout's 10 went); with the first samples of
+ * Design (7) and Music (6) and their two pages of samples it is 391. developer.kition.ai is 4,836:
  * Vector's and Layout's two pages of the reference in each of its two languages, their two skills and
  * their commands' pages went. Every address that went is sent on with a 301 (content/site/edge.yaml).
  */
 export const KITION_AI_PAGES = 246
-export const SHOWCASE_PAGES = 376
+export const SHOWCASE_PAGES = 391
 export const PAGE_FLOORS = { ai: KITION_AI_PAGES + SHOWCASE_PAGES, one: 2, dev: 4836 }
 /**
  * The fewest kits whose stage (kition.ai's home page frame and the showcase's embed of the kit)
@@ -78,11 +79,11 @@ export const PAGE_FLOORS = { ai: KITION_AI_PAGES + SHOWCASE_PAGES, one: 2, dev: 
  * could ship still pictures unnoticed (2026-12-04: 2 of 16 kits, after the samples' command ids
  * were renamed). deploy/cloudflare/prepare.mjs fails below the floor unless run with
  * --allow-few-replays. kition.ai's is the count of the build of 2026-12-04 with every trace remade:
- * 15 of 16, every kit but layout, and later all 16. Since 2026-12-28 it is 14: Vector and Layout left
- * the sites, and Design and Music have no samples yet. The other sites have no stages. Raise it when
- * they have; lower it only when a kit has no sample that can be traced.
+ * 15 of 16, every kit but layout, and later all 16. On 2026-12-28 it was 14: Vector and Layout left
+ * the sites, and since Design and Music have samples it is 16 again: every kit (owner). The other
+ * sites have no stages. Lower it only when a kit has no sample that can be traced.
  */
-export const REPLAY_STAGE_FLOORS = { ai: 14, one: 0, dev: 0 }
+export const REPLAY_STAGE_FLOORS = { ai: 16, one: 0, dev: 0 }
 /**
  * Indexable pages a site's sitemap leaves out: the second and later pages of kition.ai's Blog feeds
  * (/blog/2, /blog/type/<type>/2). They are pages of their own (canonical to themselves, indexable,

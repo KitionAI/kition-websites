@@ -3,7 +3,6 @@ import { MemoryRouter } from '@kition-websites/ui/routed/router'
 import { describe, expect, it } from 'vitest'
 import { KitCard } from './KitCard'
 import { findKit, KITS } from '@kition-websites/content/kits/kits'
-import { releaseNote } from '@kition-websites/content/kits/next-release.mjs'
 
 describe('KitCard', () => {
   it('links to the kit\'s Info tab on the showcase and paints the kit colour', () => {
@@ -16,22 +15,14 @@ describe('KitCard', () => {
     expect(screen.queryByText('Beta')).toBeNull()
     expect(link.querySelector('.kl-kc-badge')).toBeNull()
   })
-  it('gives no kit of the app a maturity label: HTML, Photo and Scene included', () => {
-    for (const kit of KITS.filter((k) => !releaseNote(k.id))) {
+  it('gives no kit a label: neither a maturity nor that it is to come', () => {
+    for (const kit of KITS) {
       const { unmount } = render(<MemoryRouter><KitCard kit={kit} index={0} /></MemoryRouter>)
       const link = screen.getByRole('link', { name: `${kit.id} kit` })
       expect(link.querySelector('.kl-kc-badge'), kit.id).toBeNull()
-      expect(link.textContent, kit.id).not.toMatch(/Preview|Beta/)
+      expect(link.textContent, kit.id).not.toMatch(/Preview|Beta|Soon/i)
       unmount()
     }
-  })
-  it('labels every kit the released app does not have under this name, and only those', () => {
-    expect(KITS.filter((k) => k.status === 'soon').map((k) => k.id)).toEqual(KITS.filter((k) => releaseNote(k.id)).map((k) => k.id))
-  })
-  it('labels kits that are not released yet', () => {
-    render(<MemoryRouter><KitCard kit={{ ...findKit('design')!, status: 'soon' }} index={11} /></MemoryRouter>)
-    expect(screen.getByRole('link', { name: /design kit \(not released yet\)/i })).toBeInTheDocument()
-    expect(screen.getByText('Soon')).toBeInTheDocument()
   })
   it('renders a plain <a> to the href when given one', () => {
     render(<MemoryRouter><KitCard kit={findKit('photo')!} index={8} href="https://kition.ai/showcase/photo" /></MemoryRouter>)

@@ -149,7 +149,7 @@ export default {
     },
   ],
   limits: [
-    'A .kdesign file of the current Kition Desktop does not open in Mockup: save what you want to keep as .svg, .png or .pdf too.',
+    'A .kdesign file made when this kit was called Design does not open in Mockup: save what you want to keep as .svg, .png or .pdf too.',
     'Prototype links, variables, libraries and Dev Mode code are yours to make in the editor; the AI does not. It works on .kmockup files, not on a .fig or .sketch.',
     '.fig and .sketch files open read-only, best effort; save them as a .kmockup file to edit. Export to .fig is experimental.',
     'Text is laid out again on open, and a font the kit does not have is drawn with a substitute, so text can wrap differently; the check reports substituted fonts.',

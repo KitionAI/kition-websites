@@ -150,7 +150,7 @@ export function UniverseSection({ copy = HOME.universe }: { copy?: UniverseCopy 
               <span
                 key={kit.id}
                 ref={(el) => { cardRefs.current[i] = el }}
-                className={`kl-kcard${kit.status === 'soon' ? ' is-soon' : ''}`}
+                className="kl-kcard"
                 style={{
                   '--c': kit.color,
                   left: pct(FIRST_POS[i].x, FIRST.W),

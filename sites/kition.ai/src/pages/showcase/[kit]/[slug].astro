@@ -33,6 +33,7 @@ const jsonLd = sampleLd({
     title: s.title, summary: s.summary, tags: s.tags, category: s.category, since: s.since, url, image,
     preview: s.previewUrl && u.abs(s.previewUrl), format: s.format, ext: s.ext, kitTitle: `${kit.title}`, kitUrl: u.abs(kit.path),
     document: s.documentUrl && u.abs(s.documentUrl), documentName: s.documentName,
+    sound: s.sound && { ...s.sound, url: u.abs(s.sound.url) },
   },
 })
 const prev = own[(at - 1 + own.length) % own.length]

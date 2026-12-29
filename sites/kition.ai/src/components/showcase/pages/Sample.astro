@@ -1,7 +1,7 @@
 ---
 /**
- * One sample: its picture (with its animated preview or the replay of its build), what it is and
- * its files, the steps that build it, the checks every build makes, and related samples.
+ * One sample: its sound when it has one, its picture (with its animated preview or the replay of its
+ * build), what it is and its files, the steps that build it, the checks every build makes, and related samples.
  */
 import Card from '../Card.astro'
 import Code from '../Code.astro'
@@ -10,7 +10,7 @@ import NextStep from '../NextStep.astro'
 import SampleView from '../SampleView.astro'
 import type { Showcase } from '../../../lib/showcase/showcase'
 import { PLAIN_LINE } from '../../../lib/showcase/showcase-data.mjs'
-import { fmt, kb, plural, playgroundUrl, yamlHtml } from '../../../lib/showcase/text.mjs'
+import { clock, fmt, kb, plural, playgroundUrl, yamlHtml } from '../../../lib/showcase/text.mjs'
 
 type Sample = Showcase['samples'][number]
 interface Props {
@@ -42,6 +42,7 @@ const checkCount = values.length + 2
 <Crumbs items={[['Showcase', u.home], [kit.title, kit.path], [s.title, null]]} />
 <header class="dhead" style={style}><div class="meta"><span class="kchip">{s.kit}</span><span class="cat">{s.category}</span>{s.featured ? <span>&middot; featured</span> : null}</div>
 <h1 class="d" id="dtitle">{s.title}</h1><p class="sum">{s.summary}</p></header>
+{s.sound ? <figure class="listen" style={style}><figcaption><b>Listen</b> <span>{clock(s.sound.seconds)}, played by the kit&rsquo;s own instruments</span></figcaption><audio controls preload="none" src={s.sound.url} aria-label={`${s.title}, the song`}></audio></figure> : null}
 <div class="dgrid">{s.replayUrl ? <div class="vcol" style={style}><div class="vbar" id="vbar"></div><SampleView s={s} style={style} /><div class="vdock" id="vdock"></div></div> : <SampleView s={s} style={style} />}
 <aside class="spec" id="spec" style={style} aria-label="About this sample"><dl><div><dt class="label">Contents</dt><dd>{s.stats}</dd></div><div><dt class="label">Features</dt><dd class="pills">{s.features.map((f: string) => <span class="pill">{f}</span>)}</dd></div><div><dt class="label">Tags</dt><dd class="pills">{s.tags.map((t: string) => <a class="pill" href={`${u.home}?tag=${encodeURIComponent(t)}`} rel="nofollow" data-tag={t}>{t}</a>)}</dd></div><div><dt class="label">Built by</dt><dd><code>{s.built.repo}</code><br><b>{plural(s.built.commands, 'step')}</b> in {fmt(s.built.ms)} ms</dd></div><div><dt class="label">Format</dt><dd><b>{ext}</b> &middot; <code>{s.documentName}</code> &middot; {kb(s.documentBytes)}</dd></div></dl><div id="dl"><a class="btn btn-primary btn-glow dl" href={s.documentUrl} download><span>Download {ext}</span><span class="arr" aria-hidden="true">&darr;</span></a><p class="dl-meta">{s.documentName} &middot; {kb(s.documentBytes)} &middot; opens in <a class="em" href="/download">Kition Desktop, free</a></p>{play ? <Fragment><a class="btn btn-ghost dl dl-play" href={play}><span>Open in Playground</span><span class="arr" aria-hidden="true">&rarr;</span></a><p class="dl-meta">Edit it in the real {kit.title} editor in your browser, on developer.kition.ai</p></Fragment> : null}<a class="btn btn-ghost dl dl-play dl-yaml" href={s.yamlUrl} download="showcase.yaml"><span>Download steps (YAML)</span><span class="arr" aria-hidden="true">&darr;</span></a><p class="dl-meta">showcase.yaml &middot; {kb(s.yamlBytes)} &middot; the kit commands that build this sample, and its checks</p></div></aside></div>
 {s.description ? <p class="desc"><Code text={s.description} ticks /></p> : null}

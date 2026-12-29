@@ -4,7 +4,7 @@
 
 import { describe, expect, it } from 'vitest'
 import { acceptsMarkdown, markdownPathFor, pageForMarkdown } from './markdown'
-import { cacheControlFor, contentTypeFor } from './headers'
+import { byteRange, cacheControlFor, contentTypeFor } from './headers'
 import { cleanPath, extOf, matchesPattern } from './paths'
 import { isSecurityProbe } from './probes'
 import { edgeFile, hostRules, portalDist, run } from './fixtures'
@@ -279,6 +279,36 @@ describe('headers', () => {
     const embed = await run(AI, showcase(), '/showcase/embed/doc')
     expect([embed.response.headers.get('Content-Security-Policy'), embed.response.headers.get('X-Frame-Options')]).toEqual(["frame-ancestors 'self'", 'SAMEORIGIN'])
     expect((await run(AI, showcase(), '/showcase/doc')).response.headers.get('X-Frame-Options')).toBeNull()
+  })
+})
+
+describe('a sound in parts', () => {
+  const files = { ...showcase(), '/showcase/music/song/sound.mp3': '0123456789' }
+  const get = (headers: Record<string, string> = {}, method = 'GET', path = '/showcase/music/song/sound.mp3') => run(AI, files, path, { method, headers })
+  it('is whole without a Range, and says that parts can be asked for', async () => {
+    const { response, body } = await get()
+    expect([response.status, body, response.headers.get('Accept-Ranges'), response.headers.get('Content-Type')]).toEqual([200, '0123456789', 'bytes', 'audio/mpeg'])
+  })
+  it('answers one range with that part (206)', async () => {
+    const of = async (range: string) => {
+      const { response, body } = await get({ Range: range })
+      return [response.status, body, response.headers.get('Content-Range'), response.headers.get('Content-Length')]
+    }
+    expect(await of('bytes=0-1')).toEqual([206, '01', 'bytes 0-1/10', '2'])
+    expect(await of('bytes=4-')).toEqual([206, '456789', 'bytes 4-9/10', '6'])
+    expect(await of('bytes=-3')).toEqual([206, '789', 'bytes 7-9/10', '3'])
+    expect(await of('bytes=8-99')).toEqual([206, '89', 'bytes 8-9/10', '2'])
+  })
+  it('answers 416 for bytes the file does not have, and the whole file for several ranges or another version', async () => {
+    const beyond = (await get({ Range: 'bytes=10-' })).response
+    expect([beyond.status, beyond.headers.get('Content-Range')]).toEqual([416, 'bytes */10'])
+    expect((await get({ Range: 'bytes=0-1,4-5' })).response.status).toBe(200)
+    expect((await get({ Range: 'bytes=0-1', 'If-Range': '"another"' })).body).toBe('0123456789')
+    expect(byteRange('bytes=-', 10)).toBeNull()
+  })
+  it('leaves every other file whole', async () => {
+    const { response, body } = await get({ Range: 'bytes=0-1' }, 'GET', '/showcase/doc/memo/memo.docx')
+    expect([response.status, body, response.headers.get('Accept-Ranges')]).toEqual([200, 'DOCX', null])
   })
 })
 

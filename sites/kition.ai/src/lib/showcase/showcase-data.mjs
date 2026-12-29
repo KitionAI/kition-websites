@@ -15,7 +15,7 @@ import YAML from 'yaml'
 import OG_RECORD from '@kition-websites/seo/og-images.json' with { type: 'json' }
 import { KIT_INFO } from '@kition-websites/content/showcase/kit-info/index.mjs'
 import { CREATE_MENU, KIT_ORDER } from '@kition-websites/content/kits/kit-groups.mjs'
-import { NAMES, UNRELEASED, siteKit } from '@kition-websites/content/kits/next-release.mjs'
+import { NAMES, siteKit } from '@kition-websites/content/kits/next-release.mjs'
 import { HERO_CALLS, KIT_REEL, MIME, extOf, hashName, newest, pickHero, rankReplays, urls } from './text.mjs'
 
 export const SAMPLES_REPOSITORY = 'https://github.com/KitionAI/kition-showcase'
@@ -361,6 +361,8 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
       thumbUrl: u.file(sample, 'thumb.png'),
       thumbSize: pngSize(path.join(sample.dir, 'thumb.png')),
       previewUrl: sample.preview ? u.file(sample, 'preview.webp') : null,
+      // What a sample of a kit that makes sound sounds like (kition-showcase renders it with the kit).
+      sound: sample.build.sound ? { url: u.file(sample, sample.build.sound.file), seconds: sample.build.sound.seconds, bytes: sample.build.sound.bytes } : null,
       // The replay the pages play, under its content's hash (immutable), and the folder beside the
       // sample's page that has always had it (its public address, revalidated).
       replayUrl: replay ? `${u.asset(`assets/replay/${replayHash(replayDir)}`)}/` : null,
@@ -420,12 +422,7 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
   const kitList = sources
     .filter((kit) => loaded.some((sample) => sample.kit === kit.id))
     .map(({ id, title, tagline }, index) => ({ id, index, title, tagline, ...look(id, title), path: u.kit(id) }))
-  // The kits no release has yet and no sample is built with: an Info page and a card in the kit row
-  // that says so, and no samples page, stage or embed.
-  const upcoming = UNRELEASED.filter((id) => !kitList.some((k) => k.id === id)).map((id) => ({
-    id, title: NAMES[id], ...look(id, NAMES[id]), path: u.kitInfo(id), soon: true, count: 0, og: assets.homeOg,
-  }))
-  const missing = [...kitList, ...upcoming].filter((k) => !KIT_INFO[k.id]).map((k) => k.id)
+  const missing = kitList.filter((k) => !KIT_INFO[k.id]).map((k) => k.id)
   if (missing.length) throw new Error(`no Info page for ${missing.join(', ')}: add content/showcase/kit-info/<kit>.mjs`)
   const listed = Object.fromEntries(kitList.map((k) => [k.id, k]))
   const samples = loaded.sort((a, b) => byKitOrder(a.kit, b.kit) || a.slug.localeCompare(b.slug)).map((sample) => view(sample, listed[sample.kit]))
@@ -434,7 +431,6 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
     const hero = heroOf(own)
     return {
       ...kit,
-      soon: false,
       own,
       count: own.length,
       ext: [...new Set(own.map((s) => s.ext))].join('/'),
@@ -445,9 +441,8 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
     }
   })
   const kitById = Object.fromEntries(kits.map((k) => [k.id, k]))
-  // Every kit with an Info page, and the create menu's groups with them, for the kit row.
-  const listedKits = [...kits, ...upcoming].sort((a, b) => byKitOrder(a.id, b.id))
-  const groups = CREATE_MENU.map((g) => ({ id: g.id, label: g.label, kits: listedKits.filter((k) => g.kits.includes(k.id)) })).filter((g) => g.kits.length)
+  // The create menu's groups with the kits, for the kit row.
+  const groups = CREATE_MENU.map((g) => ({ id: g.id, label: g.label, kits: kits.filter((k) => g.kits.includes(k.id)) })).filter((g) => g.kits.length)
   const totals = {
     samples: samples.length,
     kits: kits.length,
@@ -467,5 +462,5 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
     return [...others].sort((a, b) => (b.category === s.category) - (a.category === s.category) || shared(b) - shared(a) || a.slug.localeCompare(b.slug)).slice(0, RELATED)
   }
 
-  return { dir, traces, u, kits, upcoming, listedKits, groups, kitById, samples, totals, heroData, colors, assets, posters: [...posters.values()], kitInfo: KIT_INFO, relatedOf }
+  return { dir, traces, u, kits, groups, kitById, samples, totals, heroData, colors, assets, posters: [...posters.values()], kitInfo: KIT_INFO, relatedOf }
 }

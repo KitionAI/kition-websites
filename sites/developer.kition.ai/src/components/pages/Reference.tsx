@@ -2,7 +2,7 @@ import { Link } from '@kition-websites/ui/routed/router'
 import { SITE_URL } from '@kition-websites/ui/site'
 import { ogImage } from '@kition-websites/seo/og'
 import { Seo, breadcrumbJsonLd } from '@kition-websites/ui/routed/seo'
-import { DEV_COMMANDS_SOURCE, MACHINE_FILES, PUBLISHED_COMMAND_KITS, REFERENCE_HREF, UNPUBLISHED_COMMAND_KITS, kitReferenceHref } from '@kition-websites/content/kits/dev-commands'
+import { DEV_COMMANDS_SOURCE, MACHINE_FILES, PUBLISHED_COMMAND_KITS, REFERENCE_HREF, kitReferenceHref } from '@kition-websites/content/kits/dev-commands'
 import { ReferenceSection, ReferenceShell } from '../dev/Reference'
 import { useDocsPath, useDocsText } from '../dev/docs-text'
 
@@ -13,8 +13,8 @@ export default function Reference() {
   const here = useDocsPath()
   const published = names(PUBLISHED_COMMAND_KITS)
   const description = t(
-    `Every command an AI agent can run on a Kition kit through <prefix>_run, with its parameters, result and call shape, for ${published}.${UNPUBLISHED_COMMAND_KITS.length ? ` The commands of ${names(UNPUBLISHED_COMMAND_KITS)} follow with their first release.` : ''}`,
-    `AI agent 可以通过 <prefix>_run 在 Kition kit 上执行的每个命令，及其参数、结果和调用形式，覆盖 ${published}。${UNPUBLISHED_COMMAND_KITS.length ? `${names(UNPUBLISHED_COMMAND_KITS)} 的命令会随首次发布加入。` : ''}`,
+    `Every command an AI agent can run on a Kition kit through <prefix>_run, with its parameters, result and call shape, for ${published}.`,
+    `AI agent 可以通过 <prefix>_run 在 Kition kit 上执行的每个命令，及其参数、结果和调用形式，覆盖 ${published}。`,
   )
   return (
     <>
@@ -58,14 +58,6 @@ export default function Reference() {
             ))}
           </div>
         </ReferenceSection>
-
-        {UNPUBLISHED_COMMAND_KITS.length > 0 && (
-          <ReferenceSection id="not-published" title={t('Coming next', '即将推出')}>
-            <p className="mt-4 text-base leading-relaxed text-white/70">
-              {names(UNPUBLISHED_COMMAND_KITS)}{t('. These kits are not released yet; their commands are listed here with their first release.', '。这些 kit 还没有发布；它们的命令会随首次发布列在这里。')}
-            </p>
-          </ReferenceSection>
-        )}
 
         <ReferenceSection id="machine-readable" title={t('For agents and tools', '给 agent 和工具')}>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-base leading-relaxed text-white/70 marker:text-primary">

@@ -50,9 +50,50 @@ export function contentTypeFor(name: string): string | null {
       return 'application/manifest+json'
     case '.html':
       return 'text/html; charset=utf-8'
+    case '.mp3':
+      return 'audio/mpeg'
     default:
       return null
   }
+}
+
+/** The files a player reads in parts: some browsers play a sound only when the server answers ranges. */
+const RANGED = new Set(['.mp3'])
+
+/** The first and last byte of a `Range` header with one range, null when it is not one, 'none' when the file has no such bytes. */
+export function byteRange(range: string, size: number): [number, number] | 'none' | null {
+  const m = /^bytes=(\d*)-(\d*)$/.exec(range.trim())
+  if (!m || (!m[1] && !m[2])) return null
+  // `bytes=-500`: the last 500 bytes.
+  const first = m[1] ? Number(m[1]) : Math.max(0, size - Number(m[2]))
+  const last = m[1] && m[2] ? Math.min(Number(m[2]), size - 1) : size - 1
+  return first > last ? 'none' : [first, last]
+}
+
+/**
+ * A media file's answer: Workers Static Assets gives the whole file whatever the request's `Range`,
+ * so the part is cut here (206, or 416 for bytes the file does not have). The files are a few
+ * megabytes at most. Any other file, and a request without `Range`, is answered as it is.
+ */
+export async function ranged(request: Request, name: string, file: Response): Promise<Response> {
+  if (!RANGED.has(extOf(name).toLowerCase())) return file
+  file.headers.set('Accept-Ranges', 'bytes')
+  const range = request.headers.get('Range')
+  const tag = request.headers.get('If-Range')
+  if (!range || request.method !== 'GET' || file.status !== 200 || (tag && tag !== file.headers.get('ETag'))) return file
+  const bytes = await file.arrayBuffer()
+  const headers = new Headers(file.headers)
+  const part = byteRange(range, bytes.byteLength)
+  if (part === null) return new Response(bytes, { status: 200, headers })
+  if (part === 'none') {
+    headers.set('Content-Range', `bytes */${bytes.byteLength}`)
+    headers.delete('Content-Length')
+    return new Response(null, { status: 416, headers })
+  }
+  const [first, last] = part
+  headers.set('Content-Range', `bytes ${first}-${last}/${bytes.byteLength}`)
+  headers.set('Content-Length', String(last - first + 1))
+  return new Response(bytes.slice(first, last + 1), { status: 206, headers })
 }
 
 export { BASELINE } from './baseline'

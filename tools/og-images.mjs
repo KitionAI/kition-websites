@@ -83,8 +83,7 @@ export async function loadOgData(load, { showcase = showcaseDir() } = {}) {
  * everything it is made from (the pictures by sample id); `card` the design's input (og-cards.mjs).
  */
 export function ogCards(d) {
-  // A kit with no sample yet (content/kits/next-release.mjs) says so in its tile.
-  const tiles = (kits) => kits.map((k) => ({ name: k.name, color: k.color, ...(d.heroes[k.id] ? { sample: d.heroes[k.id] } : { text: 'Soon' }) }))
+  const tiles = (kits) => kits.map((k) => ({ name: k.name, color: k.color, sample: d.heroes[k.id] }))
   const strip = d.kits.map((k) => k.color)
   const kitNames = d.kits.map((k) => [k.name, k.color])
   const n = d.kits.length

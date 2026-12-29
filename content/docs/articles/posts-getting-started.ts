@@ -139,7 +139,7 @@ export const POSTS_GETTING_STARTED: BlogPost[] = [
         heading: 'In one sentence',
         paragraphs: [
           'Kition Desktop is **the open pro suite for AI**: sixteen professional editors in one free desktop app, used by you and your AI agent on the same files.',
-          'Each editor is a **kit**: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Design, Mockup, Film, Motion, Music, CAD and Scene (3D). Design (posters and covers), Mockup and Music come with the next release; the current one has Mockup under its old name, Design. A kit opens a real file, such as a `.docx`, `.xlsx`, `.pptx`, `.pdf`, `.psd` or `.dxf`, edits it, and saves it in the same format, so the file still opens everywhere else. Kition Desktop is free and open source under the Apache License 2.0, and it is in beta.',
+          'Each editor is a **kit**: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Design, Mockup, Film, Motion, Music, CAD and Scene (3D). A kit opens a real file, such as a `.docx`, `.xlsx`, `.pptx`, `.pdf`, `.psd` or `.dxf`, edits it, and saves it in the same format, so the file still opens everywhere else. Kition Desktop is free and open source under the Apache License 2.0, and it is in beta.',
         ],
       },
       {

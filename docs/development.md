@@ -38,7 +38,7 @@ after its address (`/pricing` is `pricing/index.html`), its Markdown copy beside
 `assets/`. The build ends with the static SEO audit; it fails if the audit finds an error.
 
 kition.ai's `dist/showcase/` is the showcase: `index.html`, a folder per kit, sample and embed, each
-sample's files beside its page (`thumb.png`, `preview.webp`, `showcase.yaml`, the document,
+sample's files beside its page (`thumb.png`, `preview.webp`, `sound.mp3`, `showcase.yaml`, the document,
 `replay/`), each page's Markdown copy (`doc.md`, `doc/memo.md`; `index.md` for the front page),
 `sitemap.xml`, `llms.txt`, `fonts/`, `assets/` (its share images) and `404.html`. kition.ai's
 `sitemap.xml` lists the showcase's pages too. kition.ai's build, with the showcase's 413 pages and

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
-  DESCRIPTION_MAX, KIT_REEL, catId, clip, esc, hashName, homeDescription, homeLd, homeTitle, kitDescription, kitLd, kitTitle, llmsTxt, newest,
+  DESCRIPTION_MAX, KIT_REEL, catId, clip, clock, esc, hashName, homeDescription, homeLd, homeTitle, kitDescription, kitLd, kitTitle, llmsTxt, newest,
   orList, pickHero, playgroundUrl, PLAYGROUND_KITS, rankReplays, sampleDescription, sampleFiles, sampleLd, sampleTitle, scriptJson, sitemap,
   sitemapEntry, urls, yamlHtml,
 } from './text.mjs'
@@ -130,6 +130,12 @@ describe('choosing samples', () => {
   it("copies a sample's thumbnail, preview when animated, showcase.yaml and document", () => {
     expect(sampleFiles({ build: { document: { name: 'cv.docx' } } })).toEqual(['thumb.png', 'showcase.yaml', 'cv.docx'])
     expect(sampleFiles({ preview: { from: 0 }, build: { document: { name: 'a.kfilm' } } })).toEqual(['thumb.png', 'preview.webp', 'showcase.yaml', 'a.kfilm'])
+    expect(sampleFiles({ build: { document: { name: 'a.kmusic' }, sound: { file: 'sound.mp3' } } })).toEqual(['thumb.png', 'sound.mp3', 'showcase.yaml', 'a.kmusic'])
+  })
+  it("shows a sound's length and describes it", () => {
+    expect([clock(53.8), clock(59.6), clock(125)]).toEqual(['0:54', '1:00', '2:05'])
+    const [, song] = sampleLd({ crumbs: [], sample: { title: 'Song', url: 'u', tags: [], image: {}, sound: { url: 'https://kition.ai/showcase/music/song/sound.mp3', seconds: 53.8 } } })['@graph']
+    expect(song.audio).toEqual({ '@type': 'AudioObject', name: 'Song', contentUrl: 'https://kition.ai/showcase/music/song/sound.mp3', encodingFormat: 'audio/mpeg', duration: 'PT54S' })
   })
 })
 

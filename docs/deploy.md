@@ -208,7 +208,8 @@ kition.ai's `/site/assets/*` and its showcase assets and fonts, which Cloudflare
 assets directory" counts folders too: 3,587, 344 and 17,658 for the builds above; the uploaded files
 are the table's.) The Free plan's 10 ms of CPU per request is ample for the script (reading files
 through the binding is not CPU time). Range requests to the assets get the whole file (a Workers
-Static Assets limitation); the origin did not answer ranges either. The Workers bundle is 26 to 38
+Static Assets limitation; the origin did not answer ranges either), but for an `.mp3`, whose parts the Worker cuts itself:
+some browsers play a sound only from a server that answers ranges. The Workers bundle is 26 to 38
 KiB (7 to 10 KiB gzipped; kition.ai's holds its 142 redirects).
 
 ## Variables and secrets (names only)
@@ -275,14 +276,15 @@ made on the machine that builds, by kition-showcase's `tools/trace.mjs`, which r
 other steps than the page lists), so after the samples change (their command ids were renamed on
 2026-12-01, for one) every trace must be made again, or the stages show still pictures.
 
-Make them in a folder of their own, with fresh clones of the 14 kit repositories that have samples, at `origin/main`, so
+Make them in a folder of their own, with fresh clones of the 16 kit repositories, at `origin/main`, so
 the release builds of the kits' examples run outside any checkout someone is working in. The tools
 read the kits and `kition-fonts/fonts` under `KITION_ROOT`; Cargo reads kition-base through git.
 
 ```sh
 mkdir -p "$TRACE_ROOT" && cd "$TRACE_ROOT"
 ln -s <path of a kition-fonts checkout> kition-fonts
-for kit in motion photo pdf slide scene sheet note table board doc html mockup film cad; do
+ln -s <path of a kition-resources checkout> kition-resources   # Design
+for kit in note table board doc sheet slide pdf html photo design mockup film motion music cad scene; do
   git clone --depth 1 https://github.com/KitionAI/kition-$kit.git
 done
 cd <kition-showcase checkout>
@@ -292,7 +294,7 @@ KITION_ROOT="$TRACE_ROOT" node tools/trace.mjs     # each kit's hero sample and 
 `trace.mjs` builds each kit's runner (`cargo build --release -p kition-<kit>-kit --example
 showcase`) when it is missing, then traces the default set; it writes only `.trace/`, and a sample
 that fails to run is left out (no replay) without stopping the others. Then `pnpm build:ai` prints
-`replays: <n> of <m> samples; <k> of 14 kits' stages play one`, naming each kit whose stage has none
+`replays: <n> of <m> samples; <k> of 16 kits' stages play one`, naming each kit whose stage has none
 and why (`no trace`, `a trace made from an earlier showcase.yaml`, ...).
 `node deploy/cloudflare/prepare.mjs kition.ai` counts the stages in the build (an embed page,
 `showcase/embed/<kit>/index.html`, that names a replay) and fails below `REPLAY_STAGE_FLOORS.ai` in

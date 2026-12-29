@@ -300,7 +300,7 @@ pages and are never committed here. Since 2026-12-04 the showcase is a section o
 | What | Where (under `sites/kition.ai/`) |
 | --- | --- |
 | The checkout | `KITION_SHOWCASE_DIR`, else `../kition-showcase` beside this repository; `astro build` stops, saying what to do, when there is none or its PSD documents are Git LFS pointers. `astro dev` and `astro check` start without one: the pages under /showcase then fail with the same message, every other page works |
-| What is read from it | every `<kit>/<slug>/showcase.yaml` with its `build.json`, `thumb.png`, `preview.webp` and document; the kits' names and taglines (`tools/kits.mjs`); the replays (`.trace/`, made by its `tools/trace.mjs`, not committed there) and their format (`tools/trace-core.mjs`) |
+| What is read from it | every `<kit>/<slug>/showcase.yaml` with its `build.json`, `thumb.png`, `preview.webp`, `sound.mp3` and document; the kits' names and taglines (`tools/kits.mjs`); the replays (`.trace/`, made by its `tools/trace.mjs`, not committed there) and their format (`tools/trace-core.mjs`) |
 | The data the pages use | `src/lib/showcase/showcase-data.mjs` (loads it once per build), `src/lib/showcase/text.mjs` (addresses, titles, JSON-LD, sitemap, llms.txt) |
 | The kits' Info pages | `content/showcase/kit-info/<kit>.mjs` |
 | Pages | `src/pages/showcase/index.astro` (`/showcase`), `[kit]/index.astro` (a kit's samples), `[kit]/info.astro` (what the kit is), `[kit]/[slug].astro` (a sample), `embed/[kit].astro` (a kit's stage alone, for kition.ai's home page to frame; not indexed), `404.astro` (`/showcase/404.html`, the page for an unknown address under /showcase) |

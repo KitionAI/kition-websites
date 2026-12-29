@@ -6,7 +6,7 @@
 import { isSecurityProbe } from './probes'
 import { cleanPath, extOf, isUnder } from './paths'
 
-const IGNORED_EXTENSIONS = new Set(['.avif', '.css', '.gif', '.ico', '.jpeg', '.jpg', '.js', '.map', '.png', '.svg', '.webmanifest', '.webp', '.woff', '.woff2'])
+const IGNORED_EXTENSIONS = new Set(['.avif', '.css', '.gif', '.ico', '.jpeg', '.jpg', '.js', '.map', '.mp3', '.png', '.svg', '.webmanifest', '.webp', '.woff', '.woff2'])
 
 /**
  * Whether a request is recorded: GET and HEAD of public content. Security probes are recorded;

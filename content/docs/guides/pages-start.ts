@@ -16,7 +16,7 @@ export const DOCS_START: DocPage[] = [
     body: [
       {
         paragraphs: [
-          'Kition Desktop is a free desktop app for macOS, Windows and Linux. It holds sixteen editors in one window. Each editor is called a **kit**: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Design, Mockup, Film, Motion, Music, CAD and Scene (3D). Design (posters and covers), Mockup and Music come with the next release; the current one has Mockup under its old name, Design. The app and its kits are open source under the Apache-2.0 licence.',
+          'Kition Desktop is a free desktop app for macOS, Windows and Linux. It holds sixteen editors in one window. Each editor is called a **kit**: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Design, Mockup, Film, Motion, Music, CAD and Scene (3D). The app and its kits are open source under the Apache-2.0 licence.',
           'Your work stays in ordinary files in a folder you choose, called a **workspace**. A `.docx` file opens in Doc, a `.pdf` in PDF, a `.md` note in Note, and so on. Kition does not move your files to a server.',
           'Kition Desktop is in beta, and the Linux build is experimental. Keep a copy of important work (see [Back up a workspace](/docs/back-up-a-workspace)).',
         ],

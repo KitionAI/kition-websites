@@ -15,17 +15,17 @@ export const PUBLISHED_KITS: readonly string[] = [
   'note', 'pdf', 'photo', 'scene', 'sheet', 'slide', 'table',
 ]
 
-/** The kits that are published next, in words: "Design and Music" (none after their release). */
-const NEXT = UNRELEASED.map((id) => NAMES[id as keyof typeof NAMES]).join(' and ')
+/** The kits without a published package, in words: "Design and Music" (none after their release). */
+const UNPUBLISHED = UNRELEASED.map((id) => NAMES[id as keyof typeof NAMES]).join(' and ')
 
-/** Which kits are published, for the texts that tell an AI: all of them, or how many and which come next. */
-export const PUBLISHED_LINE = NEXT
-  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} Kition kits are published; ${NEXT} come next.`
+/** Which kits are published, for the texts that tell an AI: all of them, or all but which. */
+export const PUBLISHED_LINE = UNPUBLISHED
+  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} Kition kits are published, all but ${UNPUBLISHED}.`
   : `All ${KIT_ORDER.length} Kition kits are published.`
 
 /** The same as claim D35 says it. */
-export const PUBLISHED_CLAIM = NEXT
-  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} kits are published, on GitHub and on npm. ${NEXT} come next.`
+export const PUBLISHED_CLAIM = UNPUBLISHED
+  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} kits are published, on GitHub and on npm: all but ${UNPUBLISHED}.`
   : `All ${KIT_ORDER.length} kits are published, on GitHub and on npm.`
 
 /** @kition/sdk exports a script/kits/<kit> module with typings for every published kit. */

@@ -139,7 +139,7 @@ export function kitInfoLd({ url, title, description, crumbs, faq, homeUrl }) {
 /**
  * A sample page. `sample`: title, summary, tags, category, since, url, image {url, width, height},
  * preview (url or null), format (MIME type or null), ext, kitTitle, kitUrl, document (url or null),
- * documentName.
+ * documentName; `sound`: { url, seconds } of a sample one can hear.
  */
 export function sampleLd({ sample, crumbs }) {
   const work = {
@@ -164,6 +164,7 @@ export function sampleLd({ sample, crumbs }) {
   if (sample.since) work.dateCreated = sample.since
   if (sample.document) work.associatedMedia = { '@type': 'MediaObject', contentUrl: sample.document, encodingFormat: sample.format ?? sample.ext, name: sample.documentName }
   if (sample.preview) work.image = [work.image, { '@type': 'ImageObject', url: sample.preview, encodingFormat: 'image/webp', description: 'Animated preview' }]
+  if (sample.sound) work.audio = { '@type': 'AudioObject', name: sample.title, contentUrl: sample.sound.url, encodingFormat: 'audio/mpeg', duration: `PT${Math.round(sample.sound.seconds)}S` }
   return { '@context': 'https://schema.org', '@graph': [breadcrumbLd(crumbs), work] }
 }
 
@@ -179,10 +180,9 @@ export function sitemap(entries) {
 /**
  * The site's /llms.txt (llms.txt convention: H1, summary, sections of links with notes). `kits`:
  * { id, title, path, infoPath } in the site's order; `samples`: { kit, title, summary, path, yamlUrl };
- * `upcoming`: the kits with an Info page and no samples yet, { title, infoPath }; `totals`:
- * { samples, kits }. Every URL is absolute.
+ * `totals`: { samples, kits }. Every URL is absolute.
  */
-export function llmsTxt({ u, kits, upcoming = [], samples, totals }) {
+export function llmsTxt({ u, kits, samples, totals }) {
   const line = (text) => String(text ?? '').replace(/\s+/g, ' ').trim()
   const out = [
     `# ${SITE_NAME}`,
@@ -201,11 +201,6 @@ export function llmsTxt({ u, kits, upcoming = [], samples, totals }) {
     out.push(`- [${kit.title} samples](${u.abs(kit.path)}): the kit's samples, by category`)
     out.push(`- [${kit.title} kit](${u.abs(kit.infoPath)}): what the kit is, its file formats and its commands`)
     for (const s of own) out.push(`- [${line(s.title)}](${u.abs(s.path)}): ${line(s.summary)} Steps: [showcase.yaml](${u.abs(s.yamlUrl)})`)
-    out.push('')
-  }
-  if (upcoming.length) {
-    out.push('## Coming next', '')
-    for (const kit of upcoming) out.push(`- [${kit.title} kit](${u.abs(kit.infoPath)}): what the kit is; its samples come with its first release`)
     out.push('')
   }
   return out.join('\n')
@@ -229,6 +224,9 @@ export const MIME = {
   '.md': 'text/markdown',
   '.dxf': 'image/vnd.dxf',
 }
+
+/** A length in seconds as a player shows it: 0:54. */
+export const clock = (seconds) => `${Math.floor(Math.round(seconds) / 60)}:${String(Math.round(seconds) % 60).padStart(2, '0')}`
 
 /** The newest of some ISO dates (YYYY-MM-DD), or undefined. */
 export const newest = (dates) => dates.filter(Boolean).sort().at(-1)
@@ -260,10 +258,11 @@ export function rankReplays(own, max = Infinity) {
 
 /**
  * The files copied beside a sample's page, by name, from its folder: the thumbnail, the animated
- * preview when it has one, its showcase.yaml (the steps and checks, byte for byte) and the document.
+ * preview and the sound when it has one, its showcase.yaml (the steps and checks, byte for byte) and
+ * the document.
  * `sample` is a loaded sample with its build.
  */
-export const sampleFiles = (sample) => ['thumb.png', ...(sample.preview ? ['preview.webp'] : []), 'showcase.yaml', sample.build.document.name]
+export const sampleFiles = (sample) => ['thumb.png', ...(sample.preview ? ['preview.webp'] : []), ...(sample.build.sound ? [sample.build.sound.file] : []), 'showcase.yaml', sample.build.document.name]
 
 /**
  * The developer.kition.ai playground runs these kits in the browser (its LIVE_KITS), and opens

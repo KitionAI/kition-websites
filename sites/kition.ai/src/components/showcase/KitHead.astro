@@ -3,19 +3,17 @@
  * The head of a kit's two pages: the kit's name, its tabs (Cases, its samples, and Info, what
  * the kit is: plain links, each tab a page of its own; and Use cases, the kit's workflows on
  * kition.ai/use-cases/<kit>, when it has any) and its stage of replays. The `lede` slot
- * goes right after the title, then the note of a kit whose release is still to come. A kit that is coming next has no samples yet: only its Info tab, and
- * no stage.
+ * goes right after the title.
  */
 import Crumbs from './Crumbs.astro'
 import Stage from './Stage.astro'
 import Strip from './Strip.astro'
 import type { Showcase } from '../../lib/showcase/showcase'
-import { releaseNote } from '@kition-websites/content/kits/next-release.mjs'
 import { useCaseKitPath, useCasesForKit } from '@kition-websites/content/pages/use-cases'
 
 interface Props {
   data: Showcase
-  kit: Showcase['listedKits'][number]
+  kit: Showcase['kits'][number]
   tab: 'cases' | 'info'
   /** The line above the title (HTML: it has entities). */
   label: string
@@ -23,19 +21,17 @@ interface Props {
   title: string
 }
 const { data, kit, tab, label, title } = Astro.props
-// What Kition Desktop has of the kit today, while it does not have it under this name.
-const note = releaseNote(kit.id)
-const reel = !('reel' in kit) ? [] : kit.reel?.length ? kit.reel : [kit.hero]
+const reel = kit.reel.length ? kit.reel : [kit.hero]
 // The kit's use cases (kition.ai/use-cases/<kit>), a third tab when the kit has any: how-to workflows next to the samples.
 const useCases = useCasesForKit(kit.id).length
-const crumbs: Array<[string, string | null]> = tab === 'info' && !kit.soon ? [['Showcase', data.u.home], [kit.title, kit.path], ['Info', null]] : [['Showcase', data.u.home], [kit.title, null]]
+const crumbs: Array<[string, string | null]> = tab === 'info' ? [['Showcase', data.u.home], [kit.title, kit.path], ['Info', null]] : [['Showcase', data.u.home], [kit.title, null]]
 ---
-<section class:list={['khead', 'wrap', { solo: !reel.length }]} id="khead" style={`--c:${kit.color}`}><div class="khead-in"><div class="khead-copy">
+<section class="khead wrap" id="khead" style={`--c:${kit.color}`}><div class="khead-in"><div class="khead-copy">
 <Crumbs items={crumbs} />
 <p class="label" set:html={label} />
-<h1 class="d"><i aria-hidden="true"></i>{kit.title}<span class="sr"> {title}</span></h1><slot name="lede" />{note && <p class="inote">{note}</p>}
-<nav class="ktabs" aria-label={`${kit.title} kit`}>{!kit.soon && <a class="ktab" href={kit.path} aria-current={tab === 'cases' ? 'page' : undefined}>Cases <small>{kit.count}</small></a>}<a class="ktab" href={kit.infoPath} aria-current={tab === 'info' ? 'page' : undefined}>Info</a>{useCases > 0 && <a class="ktab" href={useCaseKitPath(kit.id)}>Use cases <small>{useCases}</small></a>}</nav>
+<h1 class="d"><i aria-hidden="true"></i>{kit.title}<span class="sr"> {title}</span></h1><slot name="lede" />
+<nav class="ktabs" aria-label={`${kit.title} kit`}><a class="ktab" href={kit.path} aria-current={tab === 'cases' ? 'page' : undefined}>Cases <small>{kit.count}</small></a><a class="ktab" href={kit.infoPath} aria-current={tab === 'info' ? 'page' : undefined}>Info</a>{useCases > 0 && <a class="ktab" href={useCaseKitPath(kit.id)}>Use cases <small>{useCases}</small></a>}</nav>
 </div>
-{reel.length > 0 && <Stage kit={kit} h={reel[0]} of={reel.length} />}
-{reel.length > 0 && <Strip kit={kit} h={reel[0]} />}
+<Stage kit={kit} h={reel[0]} of={reel.length} />
+<Strip kit={kit} h={reel[0]} />
 </div></section>

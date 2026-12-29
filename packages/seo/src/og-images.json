@@ -73,7 +73,7 @@
             {
               "name": "Design",
               "color": "#f9a8d4",
-              "text": "Soon"
+              "sample": "design/autumn-market-poster"
             },
             {
               "name": "Mockup",
@@ -93,7 +93,7 @@
             {
               "name": "Music",
               "color": "#5eead4",
-              "text": "Soon"
+              "sample": "music/thirty-second-launch-track"
             },
             {
               "name": "CAD",
@@ -734,13 +734,13 @@
     ],
     "h1": null,
     "sub": null,
-    "alt": "Kition Showcase: 345 sample documents built by the kits' own commands, with one of each kit that has samples",
+    "alt": "Kition Showcase: 358 sample documents built by the kits' own commands, with one of each kit that has samples",
     "inputs": {
       "design": 1,
       "card": {
         "site": "Showcase",
         "eyebrow": "kition.ai/showcase",
-        "headline": "345 sample documents built by the kits' own **commands.**",
+        "headline": "358 sample documents built by the kits' own **commands.**",
         "size": "l",
         "sub": "Explore the build steps, download the files and watch selected samples play back.",
         "visual": {
@@ -794,7 +794,7 @@
             {
               "name": "Design",
               "color": "#f9a8d4",
-              "text": "Soon"
+              "sample": "design/autumn-market-poster"
             },
             {
               "name": "Mockup",
@@ -814,7 +814,7 @@
             {
               "name": "Music",
               "color": "#5eead4",
-              "text": "Soon"
+              "sample": "music/thirty-second-launch-track"
             },
             {
               "name": "CAD",
@@ -2283,6 +2283,160 @@
       ]
     }
   },
+  "sites/kition.ai/src/assets/showcase/og/design.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/design.<hash>.jpg",
+    "pages": [
+      "/showcase/design"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Design samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Posters. built by commands.",
+        "kit": {
+          "id": "design",
+          "name": "Design",
+          "color": "#f9a8d4",
+          "word": "Posters."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
   "sites/kition.ai/src/assets/showcase/og/mockup.jpg": {
     "site": "ai",
     "url": "/showcase/assets/mockup.<hash>.jpg",
@@ -2609,6 +2763,160 @@
           "name": "Motion",
           "color": "#d27cf0",
           "word": "Titles."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/music.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/music.<hash>.jpg",
+    "pages": [
+      "/showcase/music"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Music samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Songs. built by commands.",
+        "kit": {
+          "id": "music",
+          "name": "Music",
+          "color": "#5eead4",
+          "word": "Songs."
         },
         "kits": [
           {
@@ -3133,7 +3441,7 @@
             {
               "name": "Design",
               "color": "#f9a8d4",
-              "text": "Soon"
+              "sample": "design/autumn-market-poster"
             },
             {
               "name": "Mockup",
@@ -3153,7 +3461,7 @@
             {
               "name": "Music",
               "color": "#5eead4",
-              "text": "Soon"
+              "sample": "music/thirty-second-launch-track"
             },
             {
               "name": "CAD",

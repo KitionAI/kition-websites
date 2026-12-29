@@ -46,7 +46,7 @@ function KitReference({ kit, commands, editor }: { kit: PublishedCommandKit; com
           <p className="mt-4 text-lg leading-relaxed text-white/70">{t(kitReferenceDescription(kit), zhKitDescription(kit))}</p>
           {kit.prefix !== kit.kit && (
             <p className="mt-4 text-base leading-relaxed text-white/70">
-              {t(`Until its next release ${kit.name} is published under its old name: the package is `, `在下一次发布之前，${kit.name} 仍以旧名字发布：包名是 `)}<code className="dref-inline">@kition/{kit.prefix}</code>
+              {t(`On npm the ${kit.name} kit is the package `, `在 npm 上，${kit.name} kit 的包名是 `)}<code className="dref-inline">@kition/{kit.prefix}</code>
               {t(', and its tools begin with ', '，工具名以 ')}<code className="dref-inline">{kit.prefix}_</code>{t('.', ' 开头。')}
             </p>
           )}

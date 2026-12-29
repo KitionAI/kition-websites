@@ -23,9 +23,9 @@ export function pickFanGrid(n: number, width: number, height: number, targetRati
   return { cols: picked.cols, rows: picked.rows, cellW: picked.cellW, cellH: picked.cellH }
 }
 
-/** Available (beta or preview) kits' verbs in catalogue order, so the cycle starts on the first available kit. */
+/** Every kit's verb in catalogue order. */
 export function verbCycle(kits: Kit[]) {
-  return kits.filter((k) => k.status !== 'soon').map((k) => ({ verb: k.verb, id: k.id }))
+  return kits.map((k) => ({ verb: k.verb, id: k.id }))
 }
 
 const ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen']

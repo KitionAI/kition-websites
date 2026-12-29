@@ -35,7 +35,7 @@ export const CLAIMS: Record<string, Claim> = Object.fromEntries(
       ['O1', 'Self-hosted: runs on your own servers.', 'now'],
       ['O2', 'Free for up to 10 concurrent connections.', 'now'],
       ['O3', 'No telemetry: nothing phones home.', 'now'],
-      ['O4', '14 kinds of professional file open natively. Design and Music come next.', 'now'],
+      ['O4', 'All 16 kinds of professional file open natively.', 'now'],
       ['O5', 'New files are created with each kit’s own engine.', 'now'],
       ['O6', 'Several people edit the same file at once, in every kind that opens today, each in their own colour. Typing merges; the cell, shape or layer someone is changing stays theirs until they finish.', 'now'],
       ['O83', 'People who can only view a file follow it live, and see each change as it happens.', 'now'],

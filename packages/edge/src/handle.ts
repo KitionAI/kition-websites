@@ -11,7 +11,7 @@
 // After answering, a public GET or HEAD is recorded (pageviews.ts). The build is read through
 // `Assets` (the Worker's ASSETS binding; a map in the tests).
 
-import { BASELINE, addVary, cacheControlFor, contentTypeFor, extraHeaders } from './headers'
+import { BASELINE, addVary, cacheControlFor, contentTypeFor, extraHeaders, ranged } from './headers'
 import { stateLatest, statesLatest, type DesktopRelease } from './latest'
 import { acceptsMarkdown, markdownPathFor, pageFileFor, pageForMarkdown } from './markdown'
 import { pageViewRequest, recordedPath, shouldRecord, type PageViewSink } from './pageviews'
@@ -145,7 +145,7 @@ async function serveBuild(request: Request, rules: HostRules, assets: Assets, pa
     if (file) {
       const pagePath = pageForMarkdown(cleaned, rules.markdown)
       if (pagePath && (await assets.has(pageFileFor(pagePath)))) return markdownResponse(file, cleaned, pagePath, false)
-      return fileResponse(file, cleaned)
+      return ranged(request, cleaned, fileResponse(file, cleaned))
     }
   }
   // A page; its last segment may have a dot (/docs/kits/slide/commands/chart.data).

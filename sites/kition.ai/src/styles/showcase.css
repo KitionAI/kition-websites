@@ -197,6 +197,13 @@ html.js:not([data-fx="off"]) body[data-stage] .hs-foot { display: none; }
 .fx-tabs [aria-selected="true"] { color: var(--on); background: var(--c, var(--sc-accent)); box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 0 18px -6px var(--c, var(--sc-accent)); }
 .fx-tabs [data-fx="off"][aria-selected="true"] { color: var(--ink); background: var(--s2); box-shadow: inset 0 0 0 1px rgba(255,255,255,.22); }
 
+/* A song's player, over the picture */
+.listen { --c: var(--sc-accent); display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px 22px; margin: clamp(18px, 2vw, 28px) 0 0; padding: 12px 14px 12px 18px; border-radius: 14px; background: linear-gradient(180deg, var(--s2), var(--s1)); box-shadow: inset 3px 0 0 var(--c), inset 0 0 0 1px var(--line2); }
+.listen figcaption { color: var(--mute); font-size: 14px; }
+.listen b { color: var(--ink); font-size: 16px; margin-right: 6px; }
+.listen audio { width: 100%; height: 44px; color-scheme: dark; accent-color: var(--c); }
+@media (max-width: 760px) { .listen { grid-template-columns: minmax(0, 1fr); } }
+
 /* A sample's replay: the bar over the picture and the status under it */
 .vcol { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
 .vbar { --c: var(--sc-accent); display: none; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 14px; min-height: 34px; }
@@ -271,8 +278,6 @@ html[data-fx="off"] .watchbtn { display: none; }
 .hs-n { flex: none; color: var(--mute); font-size: 11px; font-variant-numeric: tabular-nums; }
 .khead-copy > p:not(.label) { margin-top: clamp(14px, 1.6vw, 22px); max-width: 64ch; font-size: clamp(16px, 1.3vw, 19px); color: var(--body); }
 .khead-copy > p.ifor { margin-top: 10px; font-size: 15px; color: var(--mute); }
-.khead-copy > p.inote { margin-top: 12px; padding: 10px 14px; border-radius: 8px; background: var(--s1); box-shadow: inset 0 0 0 1px var(--line2); font-size: 14px; }
-.khead.solo .khead-in { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy"; }
 .khead-copy > p.ifor b { color: var(--ink); font-weight: 600; }
 .khead-copy > p.icta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 13px; }
 

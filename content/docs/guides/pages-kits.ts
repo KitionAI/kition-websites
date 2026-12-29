@@ -1,5 +1,4 @@
 import { guide } from './guide'
-import { releaseNote } from '../../kits/next-release.mjs'
 import type { DocPage } from './types'
 
 const kitsDoc = { label: 'Kits in Kition (docs/kits.md)', path: 'docs/kits.md' }
@@ -19,7 +18,6 @@ export const DOCS_KITS: DocPage[] = [
           'A kit is one editor. Kition Desktop ships sixteen of them, and each opens the file formats it knows. When you open a file from the sidebar, Kition picks the kit by the file\'s extension. A kit **edits** a format when it opens and saves it in place; it opens some other formats **read-only**, so you can look at them but not save changes to them.',
           'To make a new file, click **New page** (+) in the sidebar. The create menu lists the kits in four groups (Office, Design, Media and Engineering) and makes an empty file, such as "Untitled sheet.xlsx", under a name that is not taken yet.',
         ],
-        ...(releaseNote('design') ? { note: { kind: 'info' as const, body: `The table lists the kits as the next release has them. ${releaseNote('design')} ${releaseNote('music')} Until then Mockup saves \`.kdesign\` files.` } } : {}),
       },
       {
         heading: 'Kits and formats',

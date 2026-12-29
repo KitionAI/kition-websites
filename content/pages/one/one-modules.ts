@@ -340,8 +340,8 @@ export const ONE_MODULE_CONTENT: OneModuleContent[] = [
 
 export const ONE_PAGE_MOVED: Record<string, string> = { drive: 'docs' }
 
-/** `soon`: a kind Kition One does not open under this name yet; it comes with the kit's next release. */
-export const ONE_KINDS: { kit: string; name: string; opens: string[]; page?: string; soon?: boolean }[] = [
+/** The kinds of file the home page lists, in the kit order of the sites. */
+export const ONE_KINDS: { kit: string; name: string; opens: string[]; page?: string }[] = [
   { kit: 'note', name: 'Note', opens: ['.md', '.markdown'] },
   { kit: 'doc', name: 'Doc', opens: ['.docx', '.html', '.htm'] },
   { kit: 'sheet', name: 'Sheet', opens: ['.xlsx', '.xlsm', '.xls', '.ods', '.csv'], page: 'sheets' },
@@ -350,11 +350,11 @@ export const ONE_KINDS: { kit: string; name: string; opens: string[]; page?: str
   { kit: 'table', name: 'Table', opens: ['.ktable'], page: 'bases' },
   { kit: 'board', name: 'Board', opens: ['.kboard'], page: 'whiteboards' },
   { kit: 'photo', name: 'Photo', opens: ['.psd', '.psb', '.kphoto'] },
-  { kit: 'design', name: 'Design', opens: ['.kdesign', '.svg'], soon: true },
-  { kit: 'mockup', name: 'Mockup', opens: ['.kmockup', '.fig', '.sketch'], soon: true },
+  { kit: 'design', name: 'Design', opens: ['.kdesign', '.svg'] },
+  { kit: 'mockup', name: 'Mockup', opens: ['.kmockup', '.fig', '.sketch'] },
   { kit: 'film', name: 'Film', opens: ['.kfilm'] },
   { kit: 'motion', name: 'Motion', opens: ['.kmotion'] },
-  { kit: 'music', name: 'Music', opens: ['.kmusic'], soon: true },
+  { kit: 'music', name: 'Music', opens: ['.kmusic'] },
   { kit: 'cad', name: 'CAD', opens: ['.dxf'] },
   { kit: 'html', name: 'HTML', opens: ['.html', '.htm'] },
   { kit: 'scene', name: 'Scene (3D)', opens: ['.kscene'] },
@@ -375,13 +375,12 @@ export const oneModulePath = (slug: string) => `/product/${slug}`
 
 /**
  * The words of the apps and kinds of file as the home page shows them (the `one-modules` namespace,
- * content/locales/computed.ts): the group headings, each kind's name, the badge of a kind that comes later, and each page's name, line,
+ * content/locales/computed.ts): the group headings, each kind's name, and each page's name, line,
  * lede and screenshot caption.
  */
 export const oneModulesText = () => ({
   groups: { ...ONE_GROUP_LABEL },
   kinds: Object.fromEntries(ONE_KINDS.map((k) => [k.kit, k.name])),
-  soon: 'Soon',
   modules: Object.fromEntries(ONE_MODULE_CONTENT.map((m) => [m.slug, { name: m.name, line: m.line, lede: m.lede, caption: m.shot.caption }])),
 })
 export type OneModulesText = ReturnType<typeof oneModulesText>

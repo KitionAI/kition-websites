@@ -119,7 +119,7 @@ export default {
     },
     {
       q: 'How much does it cost?',
-      a: 'Music is free in the Kition desktop app, from the next release on.',
+      a: 'Music is free in the Kition desktop app.',
     },
   ],
   sources: [

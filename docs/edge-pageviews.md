@@ -15,7 +15,7 @@ The same ones the origin recorded:
 - every security probe (`packages/edge/src/probes.ts`), with the 404 it got;
 - not `/healthz`, `/__manifest`, `/api` and below, `/app` and below, `/mxdp` and below, the paths of
   the Worker variable `ORIGIN_PATHS` and below (the admin console), `/assets/` and below;
-- not files ending in `.avif`, `.css`, `.gif`, `.ico`, `.jpeg`, `.jpg`, `.js`, `.map`, `.png`,
+- not files ending in `.avif`, `.css`, `.gif`, `.ico`, `.jpeg`, `.jpg`, `.js`, `.map`, `.mp3`, `.png`,
   `.svg`, `.webmanifest`, `.webp`, `.woff` or `.woff2`.
 
 Requests the Worker passes to the origin (the API, the console, the admin console, forms, One's

@@ -164,27 +164,22 @@ export const KitFan = memo(function KitFan({ copy = KIT_FAN_EN }: { copy?: KitFa
           </div>
         </div>
         <div className="fan-grid" ref={gridRef} style={GRID_STYLE}>
-          {KITS.map((kit, i) => {
-            const soon = kit.status === 'soon'
-            return (
-              <article
-                key={kit.id}
-                className={`kl-kcard ft${soon ? ' is-soon' : ''}`}
-                style={{ '--c': kit.color, '--i': i, zIndex: i + 1 } as CSSProperties}
-              >
-                <div className="kl-kc-top">
-                  <span className="kl-kc-n">N°{pad(i + 1)}</span>
-                  {soon
-                    ? <span className="kl-kc-badge">{f.soon}</span>
-                    : <svg viewBox="0 0 100 100" aria-hidden="true" dangerouslySetInnerHTML={{ __html: GLYPHS[kit.id] ?? PLUS }} />}
-                </div>
-                <div>
-                  <h3 className="kl-kc-name"><a href={kitPath(kit.id)}>{kit.id}</a></h3>
-                  <span className="kl-kc-blurb">{copy.blurbs?.[kit.id] ?? kit.blurb}{copy.blurbs ? '' : '.'}</span>
-                </div>
-              </article>
-            )
-          })}
+          {KITS.map((kit, i) => (
+            <article
+              key={kit.id}
+              className="kl-kcard ft"
+              style={{ '--c': kit.color, '--i': i, zIndex: i + 1 } as CSSProperties}
+            >
+              <div className="kl-kc-top">
+                <span className="kl-kc-n">N°{pad(i + 1)}</span>
+                <svg viewBox="0 0 100 100" aria-hidden="true" dangerouslySetInnerHTML={{ __html: GLYPHS[kit.id] ?? PLUS }} />
+              </div>
+              <div>
+                <h3 className="kl-kc-name"><a href={kitPath(kit.id)}>{kit.id}</a></h3>
+                <span className="kl-kc-blurb">{copy.blurbs?.[kit.id] ?? kit.blurb}{copy.blurbs ? '' : '.'}</span>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>

@@ -1,8 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { countWord, heroRows, pickFanGrid, verbCycle } from './kit-layout'
-import type { Kit } from '@kition-websites/content/kits/kits'
 import { KITS } from '@kition-websites/content/kits/kits'
-import { releaseNote } from '@kition-websites/content/kits/next-release.mjs'
 
 describe('heroRows', () => {
   it('keeps one desktop row up to 20 kits, then two balanced rows', () => {
@@ -29,22 +27,11 @@ describe('pickFanGrid', () => {
 })
 
 describe('verbCycle', () => {
-  it('starts on the first shipped kit and contains each shipped kit once, including html', () => {
+  it('starts on the first kit and contains every kit once, in catalogue order', () => {
     const cycle = verbCycle(KITS)
     expect(cycle[0]).toEqual({ verb: 'Write.', id: 'note' })
     expect(cycle).toContainEqual({ verb: 'Publish.', id: 'html' })
-    // Every kit the released app has under the name the sites give it, and no other.
-    expect(cycle.map((c) => c.id)).toEqual(KITS.map((k) => k.id).filter((id) => !releaseNote(id)))
-  })
-
-  it('excludes a soon kit via a test-only entry', () => {
-    const soonKit: Kit = {
-      id: 'test-soon', verb: 'Preview.', blurb: 'Test-only kit', color: '#8b7cf0',
-      status: 'soon', group: 'office', summary: 'A test-only kit used to exercise soon handling.', formats: ['test'], opens: ['test'],
-    }
-    const cycle = verbCycle([...KITS, soonKit])
-    expect(cycle.map((c) => c.id)).not.toContain('test-soon')
-    expect(cycle).toEqual(verbCycle(KITS))
+    expect(cycle.map((c) => c.id)).toEqual(KITS.map((k) => k.id))
   })
 })
 

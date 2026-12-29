@@ -11,7 +11,7 @@ import { LIVE_KITS, LIVE_KIT_IDS } from '@kition-websites/content/kits/kits-orig
 import { COMMAND_API, REVIEW_SCRIPT, SAME_SCRIPT, SCRIPT_API } from '@kition-websites/content/kits/dev-snippets'
 import { VIEWER_FORMATS } from '@kition-websites/content/kits/viewer'
 import { agentSteps } from '@kition-websites/content/pages/dev/dev-home'
-import { NOTE_PACKAGE, isPublishedKit } from '@kition-websites/content/kits/published-kits'
+import { NOTE_PACKAGE } from '@kition-websites/content/kits/published-kits'
 import { ClaimText } from '@kition-websites/ui/components/sites/ClaimText'
 import { Faq, type FaqItem } from '@kition-websites/ui/components/sites/Faq'
 import { CollabArt } from '../dev/CollabArt'
@@ -95,18 +95,8 @@ function homeFaq(): FaqItem[] {
   ]
 }
 
-/**
- * A kit's state in the grid: the kits whose editor runs live on this site, and those that are not
- * published yet (D35). No kit carries a maturity label: Kition Desktop and the kits give none.
- */
-type KitState = 'live' | 'ready' | 'soon'
-const kitState = (id: string): KitState => (id in LIVE_KITS ? 'live' : isPublishedKit(id) ? 'ready' : 'soon')
-
-function kitStatus(id: string) {
-  const state = kitState(id)
-  if (state === 'live') return <span className="dv-kit-live">Live here</span>
-  return state === 'soon' ? <span className="dv-kit-soon">Soon</span> : null
-}
+/** What a kit's card says beside its name: the kits whose editor runs live on this site. No kit carries a maturity label. */
+const kitStatus = (id: string) => (id in LIVE_KITS ? <span className="dv-kit-live">Live here</span> : null)
 
 /** The formats a kit opens and saves (its manifest's `edit` formats). */
 const savedFormats = (id: string) => VIEWER_FORMATS.find((row) => row.kit === id)?.edit ?? []
@@ -116,7 +106,7 @@ function KitCounts() {
   return (
     <div className="dv-kits">
       {KITS.map((k) => (
-        <a key={k.id} className="dv-kit" data-state={kitState(k.id)} href={mainSiteKitHref(k.id)} style={{ '--c': k.color } as CSSProperties}>
+        <a key={k.id} className="dv-kit" data-state={k.id in LIVE_KITS ? 'live' : 'ready'} href={mainSiteKitHref(k.id)} style={{ '--c': k.color } as CSSProperties}>
           <div className="dv-kit-head">
             <span className="dv-kit-name">{kitName(k.id)}</span>
             {kitStatus(k.id)}

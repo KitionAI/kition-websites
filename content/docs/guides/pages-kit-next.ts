@@ -1,7 +1,7 @@
 import type { DocPage } from './types'
 import { nextGuide } from './guide'
 
-// Design and Music, which come with the next release of Kition Desktop (content/kits/next-release.mjs).
+// Design and Music, written from the kits' own sources (content/kits/next-release.mjs).
 // Every statement below describes the kits' sources named here. Design is still named Visual there.
 
 const design = { kit: 'design', repo: 'KitionAI/kition-design', sha: 'ecff414' }

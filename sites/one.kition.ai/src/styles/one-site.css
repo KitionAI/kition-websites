@@ -73,7 +73,6 @@
 .kl .op-kinds { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .kl .op-kinds .op-type { display: inline-flex; align-items: baseline; gap: 7px; }
 .kl .op-kinds .op-type b { font-weight: 700; letter-spacing: 0; }
-.kl .op-kinds .op-soon { font-style: normal; font-size: 10px; opacity: .75; }
 .kl .op-kinds a.op-type:hover { box-shadow: inset 0 0 0 1px var(--c); }
 .kl .op-oss { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .kl .op-type { font-family: var(--mono); font-size: 11.5px; letter-spacing: .02em; padding: 5px 9px; border-radius: 6px; color: var(--c); background: color-mix(in srgb, var(--c) 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 30%, transparent); }

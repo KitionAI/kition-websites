@@ -2,8 +2,7 @@
 /**
  * The row of kit cards, under Kition Desktop's create-menu groups (Office, Design, Media,
  * Engineering) in its order. `current`: the kit whose page this is; `tab`: the page its cards open
- * (a kit's samples, or its Info page); `allCurrent`: whether "All kits" is the current page. A kit
- * that is coming next has only its Info page, and its card says "Soon" for the number of samples.
+ * (a kit's samples, or its Info page); `allCurrent`: whether "All kits" is the current page.
  */
 import type { Showcase } from '../../lib/showcase/showcase'
 import { fmt, pad, plural } from '../../lib/showcase/text.mjs'
@@ -16,11 +15,11 @@ interface Props {
 }
 const { data, current = null, tab = 'cases' } = Astro.props
 const allCurrent = Astro.props.allCurrent ?? !current
-const { listedKits, groups, u } = data
-const step = Math.min(0.05, 0.8 / listedKits.length)
-const at = (id: string) => listedKits.findIndex((k) => k.id === id)
+const { kits, groups, u } = data
+const step = Math.min(0.05, 0.8 / kits.length)
+const at = (id: string) => kits.findIndex((k) => k.id === id)
 ---
 <section class="kits wrap" aria-labelledby="kits-h"><h2 class="sr" id="kits-h">Kits</h2>
-  <div class={`blocks${current ? ' picked' : ''}`} id="blocks">{groups.map((g) => <div class="kgrp" role="group" aria-labelledby={`kgrp-${g.id}`} style={`--n:${g.kits.length}`}><h3 class="kgrp-h label" id={`kgrp-${g.id}`}>{g.label}</h3><div class="kgrp-cards">{g.kits.map((k) => <div class="blk" style={`--d:${(0.35 + at(k.id) * step).toFixed(3)}s`}><a class="kcard" data-kit={k.id} href={tab === 'info' || k.soon ? k.infoPath : k.path} style={`--c:${k.color}`} aria-label={`${k.title}: ${k.soon ? 'coming soon' : tab === 'info' ? 'about the kit' : plural(k.count, 'sample')}`} aria-current={current === k.id ? 'page' : undefined}><span class="top2"><span>{pad(at(k.id) + 1)}</span><span>{k.soon ? 'Soon' : k.count}</span></span><span class="nm">{k.id}</span></a></div>)}</div></div>)}</div>
+  <div class={`blocks${current ? ' picked' : ''}`} id="blocks">{groups.map((g) => <div class="kgrp" role="group" aria-labelledby={`kgrp-${g.id}`} style={`--n:${g.kits.length}`}><h3 class="kgrp-h label" id={`kgrp-${g.id}`}>{g.label}</h3><div class="kgrp-cards">{g.kits.map((k) => <div class="blk" style={`--d:${(0.35 + at(k.id) * step).toFixed(3)}s`}><a class="kcard" data-kit={k.id} href={tab === 'info' ? k.infoPath : k.path} style={`--c:${k.color}`} aria-label={`${k.title}: ${tab === 'info' ? 'about the kit' : plural(k.count, 'sample')}`} aria-current={current === k.id ? 'page' : undefined}><span class="top2"><span>{pad(at(k.id) + 1)}</span><span>{k.count}</span></span><span class="nm">{k.id}</span></a></div>)}</div></div>)}</div>
   <div class="blocks-cap label"><a class="all" id="all" href={u.home} aria-current={allCurrent ? 'page' : undefined}>All kits &middot; {fmt(data.totals.samples)}</a><span class="sync" id="sync" aria-hidden="true"></span></div>
 </section>
