@@ -5,8 +5,8 @@
 // pages mark no kit as one to come (owner, 2026-12-28).
 //
 // When @kition/kits lists `mockup`, `music` and the new `design`, run the sync tools and empty the
-// four constants: tests/next-release.test.mjs fails until that is done. A plain module, so the
-// build scripts read it in Node as it is.
+// first four constants: tests/next-release.test.mjs fails until that is done. ONE_LATER waits for Kition
+// One's own release. A plain module, so the build scripts read it in Node as it is.
 
 /** A kit's id on the sites to the id the released packages have it under. */
 export const RELEASED_AS = { mockup: 'design' }
@@ -26,6 +26,14 @@ export const MANIFESTS = {
   design: { edit: ['kdesign', 'svg'], view: [], exports: ['png', 'jpg', 'svg', 'pdf'], level: 'agent-ready', source: 'kition-design@3d785cd' },
   music: { edit: ['kmusic'], view: [], exports: ['wav', 'mid'], level: 'agent-ready', source: 'kition-music@11a24f3' },
 }
+
+/**
+ * The file types in the One pages' list of kinds (ONE_KINDS, content/pages/one/one-modules.ts) that
+ * Kition One's current release does not open as that kind: it has the kits of the old list, where
+ * `.kdesign` is the earlier format of Mockup. The pages leave them out, and a kind with nothing else.
+ * Empty it when Kition One is released with the new kits, which comes after the kits' own release.
+ */
+export const ONE_LATER = { design: ['.kdesign'], mockup: ['.kmockup'], music: ['.kmusic'] }
 
 /** The id the released packages have a site's kit under, or null when no release has it. */
 export const releasedId = (kit) => (UNRELEASED.includes(kit) ? null : (RELEASED_AS[kit] ?? kit))

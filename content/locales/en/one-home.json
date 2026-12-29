@@ -29,7 +29,7 @@
   "files": {
     "title": "Every pro file, one workspace",
     "label": "Files",
-    "body": "A Photoshop file is not an attachment and a spreadsheet is not a preview. Every file lives in Docs, and each kind opens in the editor built for it, in its own browser tab, and saves back in its own format; a few imported formats, such as Figma, Sketch, InDesign and older Excel files, open read-only.",
+    "body": "A Photoshop file is not an attachment and a spreadsheet is not a preview. Every file lives in Docs, and each kind opens in the editor built for it, in its own browser tab, and saves back in its own format; a few imported formats, such as Figma, Sketch and older Excel files, open read-only.",
     "kinds": "The 16 kinds of file",
     "more": "See Docs"
   },

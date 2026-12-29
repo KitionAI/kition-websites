@@ -68,8 +68,8 @@
     "text": "檔案"
   },
   "files.body": {
-    "source": "10edaa610d63",
-    "text": "Photoshop 檔案不是附件，試算表也不是預覽畫面。每個檔案都存放在 Docs 中，每一種都在專為它打造的編輯器裡、在自己的瀏覽器分頁中開啟，並以原本的格式存回；少數匯入的格式，例如 Figma、Sketch、InDesign 和舊版 Excel 檔案，則以唯讀方式開啟。"
+    "source": "bea7503de793",
+    "text": "Photoshop 檔案不是附件，試算表也不是預覽畫面。每個檔案都存放在 Docs 中，每一種都在專為它打造的編輯器裡、在自己的瀏覽器分頁中開啟，並以原本的格式存回；少數匯入的格式，例如 Figma、Sketch 和舊版 Excel 檔案，則以唯讀方式開啟。"
   },
   "files.kinds": {
     "source": "122d143f8ea8",

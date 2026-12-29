@@ -1,14 +1,14 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { CLAIMS } from '../content/claims/claims.ts'
 import { BLOG_POSTS } from '../content/docs/articles/index.ts'
 import { DOC_PAGES } from '../content/docs/guides/index.ts'
 import { KIT_ORDER } from '../content/kits/kit-groups.mjs'
 import { KITS } from '../content/kits/kits.ts'
-import { MANIFESTS, RELEASED_AS, RETIRED, UNRELEASED, siteKit } from '../content/kits/next-release.mjs'
+import { MANIFESTS, ONE_LATER, RELEASED_AS, RETIRED, UNRELEASED, siteKit } from '../content/kits/next-release.mjs'
 import { PUBLISHED_KITS } from '../content/kits/published-kits.ts'
 import { VIEWER_FORMATS, kitsAtLevel } from '../content/kits/viewer.ts'
-import { ONE_KINDS } from '../content/pages/one/one-modules.ts'
+import { ONE_KINDS, shownOneKinds } from '../content/pages/one/one-modules.ts'
 import { KIT_INFO } from '../content/showcase/kit-info/index.mjs'
 
 // The sites name the kits as the next release has them (owner, 2026-12-28), and next-release.mjs says
@@ -52,4 +52,18 @@ test('no page marks a kit as one to come (owner, 2026-12-28)', () => {
   for (const kit of KITS) expect(kit, kit.id).not.toHaveProperty('status')
   const texts = JSON.stringify([KITS, KIT_INFO, CLAIMS, ONE_KINDS, DOC_PAGES, BLOG_POSTS])
   expect(texts.match(/.{40}(?:(?<!what )[Cc]om(?:e|es|ing) (?:next|soon)|with the next release|before its first release).{0,40}/g) ?? []).toEqual([])
+})
+
+test('launch-fix-1228: the One page lists no file type that Kition One does not open yet, and names no InDesign file', () => {
+  const shown = Object.fromEntries(shownOneKinds().map((k) => [k.kit, k.opens]))
+  for (const [kit, types] of Object.entries(ONE_LATER)) {
+    // A type the list no longer has is one to remove from ONE_LATER.
+    expect(ONE_KINDS.find((k) => k.kit === kit)?.opens, kit).toEqual(expect.arrayContaining(types))
+    for (const type of types) expect(shown[kit] ?? [], kit).not.toContain(type)
+  }
+  for (const k of ONE_KINDS) if (!ONE_LATER[k.kit]) expect(shown[k.kit], k.kit).toEqual(k.opens)
+  // .idml opened in Layout, which the next release does not have.
+  for (const locale of readdirSync(new URL('../content/locales', import.meta.url), { withFileTypes: true }).filter((d) => d.isDirectory())) {
+    expect(readFileSync(new URL(`../content/locales/${locale.name}/one-home.json`, import.meta.url), 'utf8'), locale.name).not.toMatch(/InDesign/)
+  }
 })

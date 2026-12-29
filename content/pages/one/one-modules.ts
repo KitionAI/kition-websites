@@ -1,5 +1,6 @@
 import type { OneShotPlacement } from '../../../sites/one.kition.ai/src/components/OneShot'
 import { claim, isShown } from '../../claims/claims'
+import { ONE_LATER } from '../../kits/next-release.mjs'
 
 export interface OneScenario {
   title: string
@@ -340,7 +341,7 @@ export const ONE_MODULE_CONTENT: OneModuleContent[] = [
 
 export const ONE_PAGE_MOVED: Record<string, string> = { drive: 'docs' }
 
-/** The kinds of file the home page lists, in the kit order of the sites. */
+/** The kinds of file, in the kit order of the sites; the home page lists `shownOneKinds()`. */
 export const ONE_KINDS: { kit: string; name: string; opens: string[]; page?: string }[] = [
   { kit: 'note', name: 'Note', opens: ['.md', '.markdown'] },
   { kit: 'table', name: 'Table', opens: ['.ktable'], page: 'bases' },
@@ -359,6 +360,12 @@ export const ONE_KINDS: { kit: string; name: string; opens: string[]; page?: str
   { kit: 'cad', name: 'CAD', opens: ['.dxf'] },
   { kit: 'scene', name: 'Scene (3D)', opens: ['.kscene'] },
 ]
+
+const later: Record<string, string[]> = ONE_LATER
+
+/** The kinds the home page lists: with the file types Kition One's current release opens (ONE_LATER, next-release.mjs). */
+export const shownOneKinds = () =>
+  ONE_KINDS.map((k) => ({ ...k, opens: k.opens.filter((ext) => !later[k.kit]?.includes(ext)) })).filter((k) => k.opens.length > 0)
 
 /** The group headings, as the pages show them. */
 export const ONE_GROUP_LABEL: Record<OnePageGroup, string> = { app: 'Apps', kind: 'Kinds of file' }

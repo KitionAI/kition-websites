@@ -68,8 +68,8 @@
     "text": "Archivos"
   },
   "files.body": {
-    "source": "10edaa610d63",
-    "text": "Un archivo de Photoshop no es un adjunto y una hoja de cálculo no es una vista previa. Todos los archivos viven en Docs, y cada tipo se abre en el editor hecho para él, en su propia pestaña del navegador, y se guarda en su propio formato; algunos formatos importados, como Figma, Sketch, InDesign y los archivos antiguos de Excel, se abren en solo lectura."
+    "source": "bea7503de793",
+    "text": "Un archivo de Photoshop no es un adjunto y una hoja de cálculo no es una vista previa. Todos los archivos viven en Docs, y cada tipo se abre en el editor hecho para él, en su propia pestaña del navegador, y se guarda en su propio formato; algunos formatos importados, como Figma, Sketch y los archivos antiguos de Excel, se abren en solo lectura."
   },
   "files.kinds": {
     "source": "122d143f8ea8",
