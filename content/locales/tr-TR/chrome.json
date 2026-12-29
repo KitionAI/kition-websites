@@ -247,6 +247,10 @@
     "source": "65aae3f13428",
     "text": "Ücretsiz · macOS, Windows ve Linux"
   },
+  "download.whichMac": {
+    "source": "c783933730da",
+    "text": "Hangi Mac? <a1>Apple silicon (M1 ve sonrası)</a1> · <a2>Intel</a2>"
+  },
   "download.alsoFor": {
     "source": "3bf23d72cfe3",
     "text": "<os/> için de →"

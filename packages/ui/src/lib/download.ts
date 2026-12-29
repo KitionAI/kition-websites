@@ -7,7 +7,9 @@
 // macOS"), a click opens that OS's installer and goes on to /download/thanks. The installer is the
 // latest release's file when GitHub's API names it, else the file of the release the site was built
 // with (releases.ts BUILD_ASSET_MAP), so a button always downloads. On a Mac the Apple silicon build,
-// unless the browser says the Mac has an Intel processor (detectMacArch). A visitor whose OS has no
+// unless the browser says the Mac has an Intel processor (detectMacArch); where it does not say (Safari,
+// Firefox), both Mac installers are also links beside the main buttons and on /download/thanks
+// (data-mac-downloads). A visitor whose OS has no
 // installer (a phone or a tablet) is sent to the list of installers on /download instead.
 //
 // The markup: a button carries data-download="<placement>" and data-download-os="detected" (the
@@ -181,7 +183,11 @@ export async function initDownloads(root: ParentNode = document, platform: Platf
     a.addEventListener('click', () => trackEvent('download_click', { surface: 'site', platform: a.dataset.downloadAsset ?? 'unknown', placement: a.dataset.downloadPlacement ?? 'installer-list', content_id: window.location.pathname }))
   }
   const manual = [...root.querySelectorAll<HTMLAnchorElement>('[data-download-manual]')]
-  if (platform === 'mac') arch = await archOf()
+  if (platform === 'mac') {
+    arch = await archOf()
+    // The browser does not say which Mac it is: both installers, side by side (MacDownloads.tsx).
+    if (!arch) root.querySelectorAll<HTMLElement>('[data-mac-downloads]').forEach((el) => { if (!inIsland(el)) el.hidden = false })
+  }
   // Only a page with a download of its own asks GitHub for the latest release (the home page,
   // /download, /download/thanks): the header's link alone downloads the build's release, so the
   // other pages make no request (GitHub allows 60 an hour to a visitor's address).

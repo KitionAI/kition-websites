@@ -74,6 +74,7 @@
     "noAccount": "no account",
     "meta": "Free · macOS, Windows and Linux · {note}",
     "platforms": "Free · macOS, Windows and Linux",
+    "whichMac": "Which Mac? <a1>Apple silicon (M1 and later)</a1> · <a2>Intel</a2>",
     "alsoFor": "Also for <os/> →",
     "orOther": "or <os/>",
     "downloadForOther": "Download for {os}",

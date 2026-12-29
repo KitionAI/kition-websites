@@ -247,6 +247,10 @@
     "source": "65aae3f13428",
     "text": "免費 · macOS、Windows 與 Linux"
   },
+  "download.whichMac": {
+    "source": "c783933730da",
+    "text": "哪種 Mac？<a1>Apple 晶片（M1 及更新機型）</a1> · <a2>Intel</a2>"
+  },
   "download.alsoFor": {
     "source": "3bf23d72cfe3",
     "text": "也有 <os/> 版 →"

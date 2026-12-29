@@ -247,6 +247,10 @@
     "source": "65aae3f13428",
     "text": "Gratis · macOS, Windows y Linux"
   },
+  "download.whichMac": {
+    "source": "c783933730da",
+    "text": "¿Qué Mac tienes? <a1>Apple silicon (M1 y posteriores)</a1> · <a2>Intel</a2>"
+  },
   "download.alsoFor": {
     "source": "3bf23d72cfe3",
     "text": "También para <os/> →"

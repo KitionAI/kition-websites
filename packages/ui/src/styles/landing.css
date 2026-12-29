@@ -139,6 +139,8 @@
 .kl .dl-meta { color: var(--mute); font-size: 11px; line-height: 1.5; }
 .kl .cta-row { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; flex-wrap: wrap; }
 .kl .alt-os { font-weight: 600; font-size: 14px; color: #c9c9d6; text-decoration: underline; text-decoration-color: var(--line2); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.kl .dl-mac { font-weight: 600; font-size: 14px; line-height: 1.5; color: #c9c9d6; }
+.kl .dl-mac a:hover { color: var(--accent); }
 .kl .alt-os:hover { color: var(--accent); text-decoration-color: currentColor; }
 
 /* Hero block row: columns and rows come from the kit count (set by JS as --cols / --rows) */
@@ -364,6 +366,8 @@
 .kl .dl-after ul { list-style: none; display: flex; gap: 8px 22px; flex-wrap: wrap; font-weight: 700; }
 .kl .dl-after li::before { content: "→ "; color: var(--pink); }
 .kl .dl-after .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.kl .dl-after .dl-mac { flex: 1 1 100%; color: inherit; }
+.kl .dl-after .dl-mac a:hover { color: inherit; text-decoration-thickness: 2px; }
 
 /* Pricing */
 .kl .prices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gut); }

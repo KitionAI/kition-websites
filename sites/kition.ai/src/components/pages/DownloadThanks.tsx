@@ -1,6 +1,7 @@
 import { Section } from '../marketing/Section'
 import type { ReactNode } from 'react'
 import { SocialCard } from '../marketing/SocialCard'
+import { MacDownloads } from '../marketing/MacDownloads'
 import { GITHUB_STARS_BUILD, formatStars } from '@kition-websites/content/site/github'
 import { GITHUB_STAR_SVG } from '@kition-websites/ui/lib/github-stars'
 import { Seo } from '@kition-websites/ui/routed/seo'
@@ -80,6 +81,7 @@ export default function DownloadThanks() {
                 </a>
                 .
               </p>
+              <MacDownloads placement="thanks" className="mt-4 text-white/80" />
               <p className="mt-2 text-sm text-white/40">
                 Another system:{' '}
                 {DESKTOP_INSTALLERS.map((i, n) => (

@@ -247,6 +247,10 @@
     "source": "65aae3f13428",
     "text": "ฟรี · macOS, Windows และ Linux"
   },
+  "download.whichMac": {
+    "source": "c783933730da",
+    "text": "Mac รุ่นไหน? <a1>Apple silicon (M1 ขึ้นไป)</a1> · <a2>Intel</a2>"
+  },
   "download.alsoFor": {
     "source": "3bf23d72cfe3",
     "text": "มีสำหรับ <os/> ด้วย →"

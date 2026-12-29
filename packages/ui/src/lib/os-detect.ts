@@ -32,8 +32,8 @@ interface UserAgentDataLike {
  * The Mac's processor where the browser tells it: Chromium browsers (Chrome, Edge, Brave, Opera)
  * answer `navigator.userAgentData`'s architecture hint ('arm' or 'x86'). Safari and Firefox do
  * not, and their user agent says "Intel Mac OS X" on every Mac, so there it is null: the buttons
- * then download the Apple silicon build, and the Intel one is a click away on /download and
- * /download/thanks.
+ * then download the Apple silicon build, with links to both Mac builds side by side below the main
+ * buttons and on /download/thanks (`data-mac-downloads`).
  */
 export async function detectMacArch(nav: { userAgentData?: UserAgentDataLike } | undefined = typeof navigator === 'undefined' ? undefined : (navigator as { userAgentData?: UserAgentDataLike })): Promise<MacArch> {
   const uad = nav?.userAgentData
