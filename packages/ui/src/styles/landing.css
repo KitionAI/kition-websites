@@ -140,6 +140,7 @@
 .kl .cta-row { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; flex-wrap: wrap; }
 .kl .alt-os { font-weight: 600; font-size: 14px; color: #c9c9d6; text-decoration: underline; text-decoration-color: var(--line2); text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .kl .dl-mac { font-weight: 600; font-size: 14px; line-height: 1.5; color: #c9c9d6; }
+.kl .dl-mac a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .kl .dl-mac a:hover { color: var(--accent); }
 .kl .alt-os:hover { color: var(--accent); text-decoration-color: currentColor; }
 
