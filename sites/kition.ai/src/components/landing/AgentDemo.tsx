@@ -15,12 +15,13 @@ const PROMPT_EN = HOME.agent.prompt
  * The calls an agent sends (kition-sdk docs/sdk/agent.md): `<kit>_run` with steps, each a command id
  * from the kit's catalogue (content/generated/commands/<kit>.json), then `film_check` and `film_export`
  * (film exports mp4 through file.export, kition-film kit.json). Shown short: the tool, then the
- * command ids of its steps or the file it writes.
+ * command ids of its steps or the file it writes. packages/checks/src/shown-commands.test.mjs reads
+ * them here and fails on one the released kits do not have.
  */
 const STEPS: { kit: string; c: string; chip: string; call: ReactNode }[] = [
-  { kit: 'photo', c: colour('photo'), chip: 'photo', call: <>photo_run <i>paint.spotHealing, image.autoTone</i></> },
-  { kit: 'motion', c: colour('motion'), chip: 'motion', call: <>motion_run <i>file.import, prop.addKey</i></> },
-  { kit: 'film', c: colour('film'), chip: 'film', call: <>film_run <i>timeline.razor, graphics.newText</i></> },
+  { kit: 'photo', c: colour('photo'), chip: 'photo', call: <>photo_run <i>layer.removeBackground, filter.apply</i></> },
+  { kit: 'motion', c: colour('motion'), chip: 'motion', call: <>motion_run <i>file.import, prop.set</i></> },
+  { kit: 'film', c: colour('film'), chip: 'film', call: <>film_run <i>timeline.razor, graphics.add</i></> },
   { kit: 'verify', c: VERIFY, chip: 'khp', call: <>film_check</> },
   { kit: 'export', c: SAVE, chip: 'local', call: <>film_export <i>launch.mp4</i></> },
 ]
