@@ -1,0 +1,323 @@
+{
+ "format": 1,
+ "id": "film/two-host-podcast-mixer",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 36,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 16,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place",
+    "mixer.setStrip",
+    "mixer.setStrip",
+    "mixer.setStrip",
+    "mixer.addSubmix",
+    "mixer.setStrip",
+    "mixer.setStrip",
+    "mixer.addInsert",
+    "mixer.addInsert",
+    "mixer.setInsert",
+    "mixer.inspect",
+    "item.newColorMatte",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +15"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      960,
+      129,
+      768,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      420,
+      129,
+      1308,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      240,
+      330,
+      642,
+      420
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1038,
+      330,
+      642,
+      420
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      291,
+      387,
+      81,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      291,
+      387,
+      111,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      294,
+      459,
+      381,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      291,
+      663,
+      339,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1092,
+      387,
+      99,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1092,
+      387,
+      135,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1092,
+      459,
+      483,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1089,
+      663,
+      384,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      960,
+      873,
+      957,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      375,
+      873,
+      1542,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Set graphics"
+  }
+ ],
+ "bytes": 69514,
+ "quality": 80,
+ "renders": 37,
+ "source": "ae460957495009c931bb67e112646f84f809d22fbe8f3beb87e0b2a0b748736d",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

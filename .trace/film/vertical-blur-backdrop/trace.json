@@ -1,0 +1,184 @@
+{
+ "format": 1,
+ "id": "film/vertical-blur-backdrop",
+ "size": [
+  1080,
+  1920
+ ],
+ "frameSize": [
+  360,
+  640
+ ],
+ "commands": 14,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      420,
+      1080,
+      1080
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "effect.apply",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      741,
+      1080,
+      1179
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "effect.setParam",
+    "effect.apply",
+    "effect.setParam"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/04.webp",
+   "caption": "Set param effect +2"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "timeline.place",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      657,
+      1080,
+      609
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Place timeline +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      543,
+      510,
+      516,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      129,
+      510,
+      930,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      540,
+      1407,
+      507,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      288,
+      1407,
+      759,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set graphics"
+  }
+ ],
+ "bytes": 40176,
+ "quality": 80,
+ "renders": 15,
+ "source": "d2b76a088bacbc97e546c1230ff70f80924f4040db2f3639b67f4eec904974e9",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

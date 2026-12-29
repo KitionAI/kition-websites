@@ -1,0 +1,300 @@
+{
+ "format": 1,
+ "id": "motion/liquid-gradient-hero-loop",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 24,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid",
+    "effect.apply"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      84,
+      258,
+      344,
+      146
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add key prop"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      202,
+      0,
+      562,
+      574
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add key prop"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      684,
+      118,
+      552,
+      416
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add key prop +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      66,
+      50,
+      652,
+      390
+     ]
+    },
+    {
+     "rect": [
+      882,
+      366,
+      296,
+      136
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Apply effect"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "prop.setExpression"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      870,
+      340,
+      310,
+      176
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set expression prop"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "effect.apply",
+    "prop.setExpression",
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      476,
+      720
+     ]
+    },
+    {
+     "rect": [
+      828,
+      0,
+      452,
+      452
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Apply effect +2"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      264,
+      286,
+      750,
+      76
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New text layer"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      280,
+      304,
+      704,
+      62
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add style layer"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "layer.applyTextPreset",
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      354,
+      396,
+      574,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Apply text preset layer +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "layer.applyTextPreset",
+    "layer.newShape"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      524,
+      468,
+      232,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Apply text preset layer +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      532,
+      484,
+      232,
+      62
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add style layer"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/13.webp",
+   "caption": "Add key prop +1"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "layer.newText",
+    "layer.applyTextPreset",
+    "layer.timing"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      580,
+      490,
+      120,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "New text layer +2"
+  }
+ ],
+ "bytes": 66232,
+ "quality": 80,
+ "renders": 25,
+ "source": "b5bfcbfc0dc2d7b16a5e059491bdfa0763ac41ff2f15bcfe6eb49788cb8d34b0",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "ce440d2ab7"
+ },
+ "version": 3
+}

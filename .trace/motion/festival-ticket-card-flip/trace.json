@@ -1,0 +1,239 @@
+{
+ "format": 1,
+ "id": "motion/festival-ticket-card-flip",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 24,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      266,
+      0,
+      748,
+      674
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "layer.newNull",
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      320,
+      190,
+      640,
+      340
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New null layer +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      838,
+      210,
+      4,
+      300
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New shape layer"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      338,
+      310,
+      484,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New text layer"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      392,
+      386,
+      372,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text layer"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      822,
+      348,
+      164,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text layer"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "prop.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      822,
+      288,
+      164,
+      164
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set prop"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "layer.setSwitch",
+    "prop.set",
+    "layer.setParent",
+    "prop.addKey",
+    "prop.addKey",
+    "prop.addKey",
+    "keyframe.applyEase",
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      314,
+      184,
+      646,
+      348
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set switch layer +8"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "layer.newCamera"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      278,
+      168,
+      702,
+      380
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "New camera layer"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "layer.applyTextPreset",
+    "layer.applyTextPreset",
+    "layer.applyTextPreset",
+    "layer.style.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      340,
+      256,
+      640,
+      302
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Apply text preset layer +3"
+  }
+ ],
+ "bytes": 48600,
+ "quality": 80,
+ "renders": 25,
+ "source": "39649ff274f4e5ea43bd3b248c120075aa01636260e6f6597e9af063c3260a32",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "ce440d2ab7"
+ },
+ "version": 3
+}

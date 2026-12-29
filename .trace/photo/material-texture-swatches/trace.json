@@ -1,0 +1,407 @@
+{
+ "format": 1,
+ "id": "photo/material-texture-swatches",
+ "size": [
+  1600,
+  1000
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 78,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "edit.fill",
+    "text.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Fill edit +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "text.add",
+    "shape.add",
+    "layer.layerStyle.dropShadow",
+    "layer.new.layer",
+    "select.rect",
+    "filter.render.fibers",
+    "filter.blur.motionBlur",
+    "edit.deselectAll"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      70,
+      150,
+      445,
+      308
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add text +7"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "layer.addClippingMask",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      70,
+      440,
+      90,
+      50
+     ]
+    },
+    {
+     "rect": [
+      70,
+      150,
+      10,
+      10
+     ]
+    },
+    {
+     "rect": [
+      498,
+      150,
+      13,
+      10
+     ]
+    },
+    {
+     "rect": [
+      500,
+      440,
+      10,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add clipping mask layer +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add",
+    "shape.add",
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      338,
+      150,
+      688,
+      343
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "layer.new.layer",
+    "select.rect",
+    "tool.setColors",
+    "filter.render.clouds",
+    "filter.render.differenceClouds",
+    "filter.render.differenceClouds",
+    "image.adjustments.invert",
+    "image.adjustments.levels",
+    "image.adjustments.invert",
+    "image.adjustments.gradientMap",
+    "edit.deselectAll",
+    "layer.addClippingMask"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      580,
+      150,
+      440,
+      300
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Layer new layer +11"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      580,
+      468,
+      440,
+      23
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.dropShadow",
+    "layer.new.layer",
+    "select.rect",
+    "edit.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      1090,
+      150,
+      445,
+      308
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add shape +4"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "filter.noise.addNoise",
+    "filter.gallery.texturizer",
+    "edit.deselectAll",
+    "layer.addClippingMask",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1090,
+      440,
+      145,
+      55
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add noise noise filter +4"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "text.add",
+    "shape.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      70,
+      540,
+      440,
+      300
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "layer.layerStyle.dropShadow",
+    "layer.new.layer",
+    "select.rect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      80,
+      560,
+      435,
+      288
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Drop shadow layer style layer +2"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "edit.fill",
+    "filter.noise.addNoise",
+    "filter.blur.motionBlur",
+    "edit.deselectAll",
+    "layer.addClippingMask",
+    "gradient.fill.add",
+    "layer.setProps"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      70,
+      540,
+      440,
+      300
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Fill edit +6"
+  },
+  {
+   "at": 54,
+   "commands": [
+    "text.add",
+    "text.add",
+    "shape.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      73,
+      540,
+      948,
+      340
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 66,
+   "commands": [
+    "layer.layerStyle.dropShadow",
+    "layer.new.layer",
+    "select.rect",
+    "tool.setColors",
+    "filter.render.clouds",
+    "filter.noise.addNoise",
+    "filter.gallery.grain",
+    "edit.deselectAll",
+    "layer.addClippingMask",
+    "text.add",
+    "text.add",
+    "shape.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      580,
+      540,
+      950,
+      343
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Drop shadow layer style layer +11"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "layer.layerStyle.dropShadow",
+    "layer.new.layer"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      1098,
+      560,
+      438,
+      288
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Drop shadow layer style layer +1"
+  },
+  {
+   "at": 73,
+   "commands": [
+    "select.rect",
+    "edit.fill",
+    "filter.noise.addNoise",
+    "filter.gallery.craquelure",
+    "edit.deselectAll"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      1090,
+      540,
+      440,
+      300
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Rect select +4"
+  },
+  {
+   "at": 78,
+   "commands": [
+    "layer.addClippingMask",
+    "text.add",
+    "text.add",
+    "file.sampleColor",
+    "file.sampleColor"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1090,
+      828,
+      440,
+      53
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add clipping mask layer +4"
+  }
+ ],
+ "bytes": 138362,
+ "quality": 80,
+ "renders": 33,
+ "source": "3dcbc7d73f9e97a7bdb6fef501849a06d3231b4b92c44a71bfc606e2c926068f",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

@@ -1,0 +1,80 @@
+{
+ "format": 1,
+ "id": "film/waves-first-j-and-l-cuts",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 9,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +2"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "timeline.place",
+    "sequence.addTracks",
+    "graphics.newText"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      644,
+      148,
+      300,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Place timeline +2"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.set",
+    "timeline.roll",
+    "timeline.roll"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      336,
+      148,
+      608,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics +2"
+  }
+ ],
+ "bytes": 13460,
+ "quality": 80,
+ "renders": 10,
+ "source": "61db8704206d5cc83959c01e3c68e2810d64c08eb6e3fb2a381935523a1a3afc",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

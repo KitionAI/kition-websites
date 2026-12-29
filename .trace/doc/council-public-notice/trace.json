@@ -1,0 +1,403 @@
+{
+ "format": 1,
+ "id": "doc/council-public-notice",
+ "size": [
+  595,
+  842
+ ],
+ "frameSize": [
+  453,
+  640
+ ],
+ "commands": 89,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 25,
+   "commands": [
+    "spelling.proofing",
+    "page.pageSetup",
+    "page.size",
+    "page.margins",
+    "theme.fonts",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "footer.insert",
+    "format.alignCenter",
+    "format.fontSize",
+    "text.insert",
+    "pageNumber.insert",
+    "text.insert",
+    "header.close"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      288,
+      793,
+      24,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "A4 with a line grid of 20 pt"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      100,
+      89,
+      398,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Masthead"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "paragraph.style",
+    "text.insert",
+    "paragraph.borders",
+    "text.newParagraph",
+    "paragraph.style",
+    "paragraph.borders"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      81,
+      142,
+      438,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Masthead · style paragraph +5"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      84,
+      183,
+      431,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Masthead · insert text +1"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      84,
+      220,
+      357,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Masthead · style paragraph +2"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      239,
+      434,
+      70
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Masthead · insert text"
+  },
+  {
+   "at": 47,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      325,
+      434,
+      53
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Masthead · new paragraph text +6"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      391,
+      88,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Masthead · style paragraph +2"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      412,
+      435,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Masthead · style paragraph +2"
+  },
+  {
+   "at": 54,
+   "commands": [
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      451,
+      434,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Masthead · insert text"
+  },
+  {
+   "at": 61,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      491,
+      434,
+      59
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Masthead · new paragraph text +6"
+  },
+  {
+   "at": 62,
+   "commands": [
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      558,
+      434,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Masthead · insert text"
+  },
+  {
+   "at": 64,
+   "commands": [
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      597,
+      434,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Masthead · new paragraph text +1"
+  },
+  {
+   "at": 75,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "format.alignRight",
+    "paragraph.indents",
+    "paragraph.spacing",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.spacing",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      350,
+      662,
+      143,
+      29
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Masthead · new paragraph text +10"
+  },
+  {
+   "at": 81,
+   "commands": [
+    "format.alignLeft",
+    "paragraph.indents",
+    "paragraph.spacing",
+    "format.fontSize",
+    "text.insert",
+    "paragraph.borders"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      89,
+      713,
+      421,
+      25
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The distribution record between… · align left format +5"
+  },
+  {
+   "at": 89,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.spacing",
+    "paragraph.tabs",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "paragraph.borders",
+    "file.wordCount"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      89,
+      743,
+      421,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The distribution record between… · new paragraph text +7"
+  }
+ ],
+ "bytes": 248944,
+ "quality": 80,
+ "renders": 37,
+ "source": "b09d1820b07b7da826d057778fd0179ed89dceaf505ea6293c8223e3d45792b7",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

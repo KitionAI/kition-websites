@@ -1,0 +1,61 @@
+{
+ "format": 1,
+ "id": "film/sunset-singalong-karaoke",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 8,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "timeline.place",
+    "caption.newTrack",
+    "caption.setStyle",
+    "caption.add",
+    "caption.add",
+    "caption.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      352,
+      608,
+      576,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Place timeline +5"
+  }
+ ],
+ "bytes": 9892,
+ "quality": 80,
+ "renders": 9,
+ "source": "05d88dba8579f45f38afb3c5b8b8ce75943602b6761a30fe051ad02a95e0f783",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

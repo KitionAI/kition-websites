@@ -1,0 +1,389 @@
+{
+ "format": 1,
+ "id": "sheet/print-shop-invoice",
+ "size": [
+  790,
+  530
+ ],
+ "frameSize": [
+  640,
+  429
+ ],
+ "commands": 60,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "range.setValues",
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      48,
+      23,
+      436,
+      451
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set values range +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "view.gridlines",
+    "format.fontSize"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Gridlines view +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      27,
+      177,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Bold format +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "format.color",
+    "cell.merge"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      54,
+      138,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Color format +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "format.alignRight",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "row.setHeight"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      21,
+      484,
+      508
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Align right format +4"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "format.alignMiddle",
+    "format.color"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      326,
+      21,
+      132,
+      124
+     ]
+    },
+    {
+     "rect": [
+      49,
+      31,
+      177,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Align middle format +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "format.alignRight",
+    "format.bold",
+    "format.numberFormat",
+    "format.fillColor"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      315,
+      77,
+      169,
+      68
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Align right format +3"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      152,
+      33,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Bold format +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "format.borders",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      47,
+      169,
+      138,
+      1
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Borders format +1"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      190,
+      222,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Color format"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "format.fillColor",
+    "format.color",
+    "format.bold",
+    "format.alignRight"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      47,
+      246,
+      414,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Fill color format +3"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "format.color",
+    "format.numberFormat",
+    "format.numberFormat",
+    "format.numberFormat",
+    "format.numberFormat",
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      47,
+      267,
+      415,
+      182
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Color format +5"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "format.borders",
+    "format.alignRight",
+    "format.color",
+    "format.bold",
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      47,
+      378,
+      415,
+      93
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Borders format +4"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "format.fillColor",
+    "format.color",
+    "format.bold",
+    "format.fontSize",
+    "format.numberFormat",
+    "row.setHeight",
+    "format.alignMiddle",
+    "cell.merge",
+    "format.wrapText",
+    "format.fontSize",
+    "format.color",
+    "format.italic"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      456,
+      460,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Fill color format +11"
+  },
+  {
+   "at": 54,
+   "commands": [
+    "format.color",
+    "column.setWidth",
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      49,
+      246,
+      663,
+      248
+     ]
+    },
+    {
+     "rect": [
+      77,
+      0,
+      706,
+      170
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Color format +2"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "column.setWidth",
+    "column.setWidth",
+    "column.setWidth",
+    "page.pageSetup",
+    "sheet.read",
+    "sheet.read"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      452,
+      246,
+      286,
+      232
+     ]
+    },
+    {
+     "rect": [
+      453,
+      0,
+      330,
+      145
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Set width column +5"
+  }
+ ],
+ "bytes": 351790,
+ "quality": 80,
+ "renders": 33,
+ "source": "4b2b79368894bf0d1adf615c851bbc71f11a4e20fa843c34c3232e95c8fb0139",
+ "kit": {
+  "repo": "kition-sheet",
+  "commit": "80abda9d7a"
+ },
+ "version": 3
+}

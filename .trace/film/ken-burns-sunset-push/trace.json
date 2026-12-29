@@ -1,0 +1,186 @@
+{
+ "format": 1,
+ "id": "film/ken-burns-sunset-push",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 16,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +3"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      219,
+      1920,
+      861
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set param effect +1"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "effect.setInterpolation"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      720,
+      1920,
+      360
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "mediaTime is the clip's own time in ticks (254 016 000…"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "effect.setInterpolation",
+    "effect.setInterpolation",
+    "effect.setInterpolation"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      450,
+      1920,
+      630
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "mediaTime is the clip's own… · set interpolation effect +2"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      960,
+      828,
+      327,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "mediaTime is the clip's own… · new text graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      666,
+      828,
+      621,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "mediaTime is the clip's own… · set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      963,
+      888,
+      789,
+      81
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "mediaTime is the clip's own… · new text graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      555,
+      888,
+      1197,
+      81
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "mediaTime is the clip's own… · set graphics"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/09.webp",
+   "caption": "mediaTime is the clip's own… · set param effect +1"
+  }
+ ],
+ "bytes": 42116,
+ "quality": 80,
+ "renders": 17,
+ "source": "7e5933347fdca0f1021e1c3753a92a5b5312f7145365290fd008de3892fc64c5",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "dcf0f7ab74"
+ },
+ "version": 3
+}

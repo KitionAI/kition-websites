@@ -1,0 +1,384 @@
+{
+ "format": 1,
+ "id": "sheet/support-kpi-scorecard",
+ "size": [
+  820,
+  380
+ ],
+ "frameSize": [
+  640,
+  297
+ ],
+ "commands": 56,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "range.setValues",
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      49,
+      23,
+      547,
+      223
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set values range +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "range.setValues",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      214,
+      99,
+      105,
+      31
+     ]
+    },
+    {
+     "rect": [
+      49,
+      270,
+      133,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "number formats per row"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      422,
+      99,
+      36,
+      31
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "number formats per row · number format format"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "format.numberFormat",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      226,
+      137,
+      94,
+      31
+     ]
+    },
+    {
+     "rect": [
+      432,
+      137,
+      26,
+      31
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "number formats per row · number format format +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "format.numberFormat",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      218,
+      175,
+      79,
+      13
+     ]
+    },
+    {
+     "rect": [
+      425,
+      175,
+      10,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "number formats per row · number format format +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "format.numberFormat",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      223,
+      214,
+      96,
+      10
+     ]
+    },
+    {
+     "rect": [
+      424,
+      214,
+      33,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "number formats per row · number format format +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "format.numberFormat",
+    "format.numberFormat",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      333,
+      100,
+      55,
+      143
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "number formats per row · number format format +2"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "format.numberFormat",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      472,
+      100,
+      124,
+      146
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "number formats per row · number format format +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "format.numberFormat",
+    "conditionalFormat.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      324,
+      99,
+      65,
+      148
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "number formats per row · number format format +1"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "conditionalFormat.apply",
+    "conditionalFormat.apply",
+    "conditionalFormat.apply",
+    "conditionalFormat.apply",
+    "conditionalFormat.apply",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "format.color",
+    "format.italic",
+    "format.fillColor",
+    "format.color",
+    "format.bold",
+    "format.alignCenter",
+    "format.alignCenter",
+    "format.alignCenter",
+    "format.color",
+    "format.borders",
+    "format.borders",
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/10.webp",
+   "caption": "conditional formats · apply conditional format +20"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "format.bold",
+    "format.alignRight",
+    "format.fillColor",
+    "column.setWidth",
+    "column.setWidth"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      77,
+      0,
+      732,
+      380
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "styling · bold format +4"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "column.setWidth",
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      302,
+      0,
+      506,
+      380
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "styling · set width column +1"
+  },
+  {
+   "at": 47,
+   "commands": [
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      532,
+      0,
+      281,
+      380
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "styling · set width column"
+  },
+  {
+   "at": 49,
+   "commands": [
+    "column.setWidth",
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      616,
+      0,
+      200,
+      380
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "styling · set width column +1"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "row.setHeight",
+    "row.setHeight"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/15.webp",
+   "caption": "styling · set height row +1"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "format.alignMiddle",
+    "sheet.read",
+    "sheet.read",
+    "sheet.read",
+    "sheet.read"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      50,
+      92,
+      709,
+      256
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "styling · align middle format +4"
+  }
+ ],
+ "bytes": 345414,
+ "quality": 80,
+ "renders": 33,
+ "source": "a393f838e382b8ce412c4448c305f3435724941de5df310882f622728b8aa732",
+ "kit": {
+  "repo": "kition-sheet",
+  "commit": "80abda9d7a"
+ },
+ "version": 3
+}

@@ -1,0 +1,371 @@
+{
+ "format": 1,
+ "id": "photo/bistro-menu",
+ "size": [
+  1000,
+  1414
+ ],
+ "frameSize": [
+  453,
+  640
+ ],
+ "commands": 66,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "layer.newFillLayer.solidColor",
+    "layer.setProps",
+    "tool.setColors",
+    "layer.new.layer",
+    "filter.render.fibers",
+    "layer.setProps"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Solid color new fill layer layer +5"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "layer.new.group",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "text.add",
+    "layer.new.group",
+    "layer.moveTo",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "layer.translate",
+    "text.add",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "layer.translate",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      40,
+      40,
+      921,
+      1337
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape +22"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "shape.add",
+    "layer.translate",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      599,
+      740,
+      57
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape +3"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "layer.new.group",
+    "layer.moveTo",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      700,
+      428,
+      91
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Group new layer +3"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "shape.add",
+    "layer.translate",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      769,
+      740,
+      57
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape +3"
+  },
+  {
+   "at": 43,
+   "commands": [
+    "text.add",
+    "shape.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      853,
+      558,
+      31
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "layer.translate",
+    "text.add"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      318,
+      853,
+      552,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Translate layer +1"
+  },
+  {
+   "at": 47,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      893,
+      309,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "shape.add",
+    "layer.translate",
+    "text.add"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      464,
+      939,
+      406,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add shape +2"
+  },
+  {
+   "at": 52,
+   "commands": [
+    "text.add",
+    "layer.new.group"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      977,
+      265,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 54,
+   "commands": [
+    "layer.moveTo",
+    "text.add"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      419,
+      1043,
+      166,
+      29
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Move to layer +1"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "text.add",
+    "shape.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      1109,
+      556,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 58,
+   "commands": [
+    "layer.translate",
+    "text.add"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      181,
+      1109,
+      689,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Translate layer +1"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      1149,
+      252,
+      73
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 64,
+   "commands": [
+    "shape.add",
+    "layer.translate",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      130,
+      1193,
+      740,
+      57
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add shape +3"
+  },
+  {
+   "at": 66,
+   "commands": [
+    "text.add",
+    "layer.moveTo"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      174,
+      1304,
+      653,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +1"
+  }
+ ],
+ "bytes": 289850,
+ "quality": 80,
+ "renders": 33,
+ "source": "21587e8a2007438a8686632b70c70c48ddeaecafff581d14a3d46d6bc12ac929",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

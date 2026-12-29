@@ -1,0 +1,215 @@
+{
+ "format": 1,
+ "id": "motion/ringed-planet-3d-title",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 18,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid",
+    "effect.apply"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      578,
+      168,
+      92,
+      214
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "layer.new3dPrimitive"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      788,
+      188,
+      350,
+      344
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New3d primitive layer"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.new3dPrimitive",
+    "prop.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      678,
+      352,
+      580,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New3d primitive layer +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "prop.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      678,
+      298,
+      580,
+      158
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set prop"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "prop.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      678,
+      252,
+      580,
+      238
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set prop"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey",
+    "layer.newLight",
+    "layer.newLight"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      690,
+      190,
+      564,
+      342
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add key prop +3"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      98,
+      294,
+      640,
+      58
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New text layer"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "layer.applyTextPreset",
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      104,
+      390,
+      574,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Apply text preset layer +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "layer.applyTextPreset",
+    "layer.style.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      88,
+      284,
+      656,
+      76
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Apply text preset layer +1"
+  }
+ ],
+ "bytes": 46238,
+ "quality": 80,
+ "renders": 19,
+ "source": "d337dcc3568e2e75dd74bd2b4f52abca8fdfd80b84613cfec1c8ce0086791621",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "ce440d2ab7"
+ },
+ "version": 3
+}

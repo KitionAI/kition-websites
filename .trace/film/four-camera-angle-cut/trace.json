@@ -1,0 +1,72 @@
+{
+ "format": 1,
+ "id": "film/four-camera-angle-cut",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 10,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "clip.addMulticam",
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Add multicam clip +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "multicam.switchAngle"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Switch angle multicam"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "multicam.recordStart",
+    "multicam.cut"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "Record start multicam +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "multicam.cut",
+    "multicam.cut",
+    "multicam.cut",
+    "multicam.recordStop"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/04.webp",
+   "caption": "Cut multicam +3"
+  }
+ ],
+ "bytes": 26850,
+ "quality": 80,
+ "renders": 11,
+ "source": "51837559b05b84ad5f7399ebf1b77acb6fb458380f2c8b9222fe41897eb5a6ff",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

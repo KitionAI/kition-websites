@@ -1,0 +1,367 @@
+{
+ "format": 1,
+ "id": "doc/project-kickoff-memo",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 53,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "theme.fonts",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      73,
+      78,
+      310,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Fonts every machine has (kition-fonts), so the page…"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      73,
+      113,
+      314,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Fonts every machine has… · new paragraph text +2"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      151,
+      204,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Fonts every machine has… · new paragraph text +2"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.normal",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      179,
+      444,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Fonts every machine has… · new paragraph text +2"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      250,
+      131,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Fonts every machine has… · new paragraph text +2"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.normal",
+    "paragraph.bullets"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      90,
+      281,
+      4,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Fonts every machine has… · new paragraph text +2"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      109,
+      278,
+      313,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Fonts every machine has… · insert text"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      90,
+      296,
+      282,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Fonts every machine has… · new paragraph text +2"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      109,
+      312,
+      284,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Fonts every machine has… · insert text"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.bullets",
+    "paragraph.heading1",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      349,
+      90,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Fonts every machine has… · new paragraph text +3"
+  },
+  {
+   "at": 43,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.normal",
+    "table.insert",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      67,
+      375,
+      469,
+      62
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Fonts every machine has… · new paragraph text +15"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "text.tab",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      227,
+      408,
+      53,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Fonts every machine has… · tab text +1"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "text.tab",
+    "text.insert",
+    "text.tab"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      385,
+      408,
+      52,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Fonts every machine has… · tab text +2"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "text.insert",
+    "text.tab"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      73,
+      423,
+      109,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Fonts every machine has… · insert text +1"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      229,
+      423,
+      57,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Fonts every machine has… · insert text"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "text.tab",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      385,
+      423,
+      57,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Fonts every machine has… · tab text +1"
+  }
+ ],
+ "bytes": 175166,
+ "quality": 80,
+ "renders": 38,
+ "source": "841497e90bce8938820a8b9e6d8d517241324698bbf30b6006487a9b875b7200",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

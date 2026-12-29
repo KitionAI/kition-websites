@@ -1,0 +1,350 @@
+{
+ "format": 1,
+ "id": "scene/glazed-donut-sprinkles",
+ "size": [
+  1024,
+  576
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 46,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "edit.delete"
+   ],
+   "kind": "delete",
+   "targets": [
+    {
+     "rect": [
+      418,
+      194,
+      181,
+      202
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Delete edit"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "material.delete",
+    "render.set",
+    "object.addPlane"
+   ],
+   "kind": "delete",
+   "targets": [
+    {
+     "rect": [
+      0,
+      37,
+      1024,
+      91
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Delete material +2"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "material.new",
+    "object.addCylinder"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      386,
+      229,
+      254,
+      134
+     ]
+    },
+    {
+     "rect": [
+      0,
+      37,
+      1024,
+      91
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New material +1"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "modifier.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      386,
+      232,
+      253,
+      131
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add modifier"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "material.new",
+    "object.addTorus"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      386,
+      198,
+      254,
+      165
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New material +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "object.transform",
+    "modifier.add",
+    "material.new",
+    "object.addTorus",
+    "object.transform",
+    "mode.set",
+    "edit.selectAll",
+    "mesh.bisect"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      410,
+      198,
+      205,
+      131
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Transform object +7"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "mode.set",
+    "modifier.add",
+    "modifier.add",
+    "object.shadeSmooth",
+    "material.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      410,
+      198,
+      206,
+      112
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set mode +4"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "object.addCylinder",
+    "material.new",
+    "object.addCylinder",
+    "material.new",
+    "object.addCylinder",
+    "material.new",
+    "particle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      410,
+      198,
+      202,
+      102
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add cylinder object +6"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "particle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      410,
+      206,
+      189,
+      101
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add particle"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "particle.add",
+    "object.hide"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      418,
+      206,
+      194,
+      96
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add particle +1"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "object.addLight",
+    "object.lookAt",
+    "light.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/11.webp",
+   "caption": "Add light object +2"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "object.addLight",
+    "object.lookAt"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      435,
+      206,
+      451,
+      334
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add light object +1"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "light.set",
+    "world.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1024,
+      486
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Set light +1"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "object.transform"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      14,
+      118,
+      141,
+      91
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Transform object"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "object.lookAt",
+    "camera.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      14,
+      118,
+      232,
+      104
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Look at object +1"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "frame.set",
+    "edit.deselectAll",
+    "view.overlays",
+    "view.camera"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/16.webp",
+   "caption": "Set frame +3"
+  }
+ ],
+ "bytes": 401586,
+ "quality": 72,
+ "renders": 33,
+ "source": "4595d2b230bc8e8dbfd050935de2d36c9e9b2bcd92984ddaa0ec33c749fbf794",
+ "kit": {
+  "repo": "kition-scene",
+  "commit": "cf8434ee5e"
+ },
+ "version": 3
+}

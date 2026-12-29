@@ -1,0 +1,197 @@
+{
+ "format": 1,
+ "id": "photo/neon-noodle-bar-sign",
+ "size": [
+  1400,
+  900
+ ],
+ "frameSize": [
+  640,
+  411
+ ],
+ "commands": 18,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "layer.newFillLayer.solidColor",
+    "shape.add",
+    "layer.layerStyle.bevelEmboss",
+    "layer.layerStyle.innerShadow",
+    "layer.newFillLayer.gradient",
+    "layer.setProps"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Solid color new fill layer layer +5"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      245,
+      166,
+      910,
+      569
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "layer.layerStyle.outerGlow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      225,
+      147,
+      949,
+      609
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Outer glow layer style layer"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "layer.layerStyle.innerGlow",
+    "shape.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      575,
+      195,
+      249,
+      171
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Inner glow layer style layer +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "layer.layerStyle.outerGlow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      562,
+      186,
+      276,
+      197
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Outer glow layer style layer"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "layer.layerStyle.innerGlow",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      409,
+      438,
+      586,
+      105
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Inner glow layer style layer +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "layer.layerStyle.outerGlow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      381,
+      412,
+      639,
+      158
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Outer glow layer style layer"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "layer.layerStyle.innerGlow",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      477,
+      613,
+      433,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Inner glow layer style layer +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "layer.layerStyle.outerGlow",
+    "layer.layerStyle.innerGlow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      459,
+      596,
+      466,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Outer glow layer style layer +1"
+  }
+ ],
+ "bytes": 124624,
+ "quality": 80,
+ "renders": 19,
+ "source": "8e9ea8157597904058bf43551e192d7c073d7fe2dbc25712fc7f4ae95ff623b6",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

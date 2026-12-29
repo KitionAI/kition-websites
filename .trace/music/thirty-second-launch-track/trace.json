@@ -1,0 +1,355 @@
+{
+ "format": 1,
+ "id": "music/thirty-second-launch-track",
+ "size": [
+  528,
+  264
+ ],
+ "frameSize": [
+  1056,
+  528
+ ],
+ "commands": 41,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "song.setTempo",
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      528,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Tempo"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      16,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Start, lift, peak, end · add section"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      16,
+      0,
+      448,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Start, lift, peak, end · add section"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      464,
+      0,
+      64,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Start, lift, peak, end · add section"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "track.add",
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      25,
+      464,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Guitar"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      72,
+      528,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Tambourine and kit"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "pattern.add",
+    "clip.add",
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      73,
+      463,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Tambourine and kit · add pattern +4"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      120,
+      528,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Bass"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      121,
+      463,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Bass · add pattern +2"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      168,
+      528,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Piano and the hook"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      16,
+      169,
+      448,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Piano and the hook · add pattern +2"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      216,
+      528,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Piano and the hook · add track"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      16,
+      217,
+      447,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Piano and the hook · add pattern +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      464,
+      73,
+      63,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The last hit"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      464,
+      121,
+      63,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The last hit · add pattern +1"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "pattern.add",
+    "clip.add",
+    "track.add",
+    "effect.apply",
+    "send.add",
+    "send.add",
+    "send.add",
+    "send.add",
+    "effect.apply",
+    "effect.apply",
+    "song.fit"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      16,
+      169,
+      511,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The last hit · add pattern +10"
+  }
+ ],
+ "bytes": 123744,
+ "quality": 80,
+ "renders": 38,
+ "source": "1d52e642c4b3734327579d066c50e922aea8bb0bbb29a2e3603698845dbf6dc9",
+ "kit": {
+  "repo": "kition-music",
+  "commit": "c075457fbc"
+ },
+ "version": 3
+}

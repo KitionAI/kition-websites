@@ -1,0 +1,383 @@
+{
+ "format": 1,
+ "id": "scene/isometric-study-room",
+ "size": [
+  1024,
+  576
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 62,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "edit.delete",
+    "material.delete"
+   ],
+   "kind": "delete",
+   "targets": [
+    {
+     "rect": [
+      418,
+      194,
+      181,
+      202
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Delete edit +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "render.set",
+    "object.addCube"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      326,
+      216,
+      344,
+      192
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "shell"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "material.new",
+    "object.addCube"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      326,
+      42,
+      368,
+      366
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "shell · new material +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "object.addCube",
+    "material.new",
+    "material.assign",
+    "object.addCube"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      270,
+      42,
+      424,
+      299
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "shell · add cube object +3"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "material.new",
+    "material.set",
+    "object.addCylinder",
+    "material.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      368,
+      48,
+      261,
+      309
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "shell · new material +3"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "object.addCube",
+    "object.addCube",
+    "object.addCube",
+    "material.new",
+    "material.assign"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      446,
+      190,
+      194,
+      160
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "desk"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "object.addCube",
+    "object.addCube",
+    "material.new",
+    "material.assign"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      547,
+      179,
+      67,
+      93
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "desk · add cube object +3"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "object.addCylinder",
+    "material.assign",
+    "object.addCone",
+    "material.new",
+    "material.set",
+    "object.addCube"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      422,
+      106,
+      165,
+      155
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "lamp"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "object.addCube",
+    "object.addCylinder",
+    "material.new",
+    "material.assign"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      523,
+      213,
+      48,
+      59
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "chair · add cube object +3"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "material.assign",
+    "object.addCube",
+    "material.assign",
+    "object.addCube"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      336,
+      168,
+      91,
+      178
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "chair · assign material +3"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "modifier.add",
+    "object.addCube",
+    "modifier.add",
+    "material.new",
+    "material.assign",
+    "material.new",
+    "material.assign",
+    "object.addCylinder"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      558,
+      322,
+      40,
+      50
+     ]
+    },
+    {
+     "rect": [
+      370,
+      205,
+      37,
+      91
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "bookshelf · add modifier +7"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "material.new",
+    "object.addIcoSphere",
+    "material.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      550,
+      278,
+      61,
+      93
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "plant · new material +2"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "object.addCube",
+    "material.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      550,
+      278,
+      61,
+      69
+     ]
+    },
+    {
+     "rect": [
+      552,
+      102,
+      61,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "frame on wall"
+  },
+  {
+   "at": 52,
+   "commands": [
+    "modifier.add",
+    "modifier.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      363,
+      168,
+      56,
+      112
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "frame on wall · add modifier +1"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "modifier.add",
+    "modifier.add",
+    "object.shadeSmooth",
+    "object.addLight"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      269,
+      42,
+      424,
+      366
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "frame on wall · add modifier +3"
+  },
+  {
+   "at": 62,
+   "commands": [
+    "world.set",
+    "object.transform",
+    "camera.set",
+    "edit.deselectAll",
+    "view.overlays",
+    "view.camera"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/16.webp",
+   "caption": "light and camera · set world +5"
+  }
+ ],
+ "bytes": 399650,
+ "quality": 72,
+ "renders": 33,
+ "source": "d4e585c0c236dfcdfb18b7f26e09071d8d3aae54b31fb4b57a87d8d98f33d1bf",
+ "kit": {
+  "repo": "kition-scene",
+  "commit": "cf8434ee5e"
+ },
+ "version": 3
+}

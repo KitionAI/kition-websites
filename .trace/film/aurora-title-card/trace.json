@@ -1,0 +1,133 @@
+{
+ "format": 1,
+ "id": "film/aurora-title-card",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 8,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1280,
+      658
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set param effect +1"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      648,
+      308,
+      624,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      102,
+      308,
+      1170,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      102,
+      308,
+      1066,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      102,
+      308,
+      1066,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set param effect"
+  }
+ ],
+ "bytes": 42008,
+ "quality": 80,
+ "renders": 9,
+ "source": "a2bdb7c2c9a4e96524a26b2b5cf1c76b25b7a7db8fd593c9e8f02b33f5b38b52",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "dcf0f7ab74"
+ },
+ "version": 3
+}

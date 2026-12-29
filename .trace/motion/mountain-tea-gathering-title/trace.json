@@ -1,0 +1,235 @@
+{
+ "format": 1,
+ "id": "motion/mountain-tea-gathering-title",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 20,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid",
+    "effect.apply"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +2"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "layer.newShape",
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      730,
+      184,
+      300,
+      300
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New shape layer +2"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.newPath"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      66,
+      330,
+      1132,
+      332
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New path shape"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "shape.newPath"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      450,
+      1280,
+      270
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New path shape"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "shape.newPath"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      580,
+      1280,
+      140
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New path shape"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      64,
+      330,
+      1134,
+      110
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add key prop +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      450,
+      1280,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add key prop +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      580,
+      1280,
+      76
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add key prop +1"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      68,
+      232,
+      604,
+      70
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "New text layer"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      588,
+      274,
+      6,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add style layer"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "layer.applyTextPreset",
+    "layer.newText",
+    "layer.applyTextPreset"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      120,
+      352,
+      496,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Apply text preset layer +2"
+  }
+ ],
+ "bytes": 43700,
+ "quality": 80,
+ "renders": 21,
+ "source": "a2853d3c6398731d4e2c4973a56561ad31d3d56301e43b8f60a1a3928c7439e0",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "1edddbbc71"
+ },
+ "version": 3
+}

@@ -1,0 +1,189 @@
+{
+ "format": 1,
+ "id": "photo/autumn-sale-poster",
+ "size": [
+  1200,
+  800
+ ],
+ "frameSize": [
+  640,
+  427
+ ],
+ "commands": 10,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "layer.newFillLayer.gradient"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Gradient new fill layer layer"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      111,
+      129,
+      561,
+      541
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      128,
+      163,
+      555,
+      525
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Drop shadow layer style layer"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.stroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      793,
+      144,
+      294,
+      292
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      859,
+      264,
+      161,
+      49
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      167,
+      247,
+      443,
+      84
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      165,
+      399,
+      456,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      163,
+      478,
+      358,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      167,
+      577,
+      379,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add text"
+  }
+ ],
+ "bytes": 48548,
+ "quality": 80,
+ "renders": 11,
+ "source": "7f9ad80dd0d9c4eda94eb9fb2f6024efaa41eaa9017c1811b9d740c6ad919706",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

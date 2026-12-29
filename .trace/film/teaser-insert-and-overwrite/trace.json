@@ -1,0 +1,58 @@
+{
+ "format": 1,
+ "id": "film/teaser-insert-and-overwrite",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 14,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 9,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place",
+    "source.open",
+    "marker.markIn",
+    "marker.markOut",
+    "playhead.set",
+    "source.insert"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +8"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "source.open",
+    "marker.markIn",
+    "marker.markOut",
+    "playhead.set",
+    "source.overwrite"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Open source +4"
+  }
+ ],
+ "bytes": 14310,
+ "quality": 80,
+ "renders": 15,
+ "source": "98ce2a8db020a76288a6d0313076d9589ef89e29cde1c786fbd6f4db725f5f8a",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

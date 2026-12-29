@@ -1,0 +1,386 @@
+{
+ "format": 1,
+ "id": "board/cafe-launch-mind-map",
+ "size": [
+  1310,
+  900
+ ],
+ "frameSize": [
+  640,
+  440
+ ],
+ "commands": 72,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "element.add",
+    "mindmap.setDirection"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      520,
+      413,
+      278,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Add element +1"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "mindmap.addChild",
+    "mindmap.addChild",
+    "element.transform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      76,
+      983,
+      413
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add child mindmap +2"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "element.style",
+    "mindmap.addChild",
+    "element.transform",
+    "element.style",
+    "mindmap.addChild",
+    "element.transform"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      983,
+      331,
+      293,
+      162
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Style element +5"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "element.style",
+    "element.transform",
+    "element.style"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1044,
+      489
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Style element +2"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "mindmap.addChild",
+    "mindmap.addChild",
+    "element.transform",
+    "element.style"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1275,
+      634
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add child mindmap +3"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "mindmap.addChild",
+    "element.transform",
+    "element.style",
+    "mindmap.addChild",
+    "element.transform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      800,
+      186,
+      475,
+      452
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add child mindmap +4"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "element.style",
+    "element.transform"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      20,
+      1042,
+      614
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Style element +1"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "element.style",
+    "mindmap.addChild"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      20,
+      1275,
+      757
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Style element +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "mindmap.addChild",
+    "element.transform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      149,
+      980,
+      599
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add child mindmap +1"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "element.style",
+    "mindmap.addChild",
+    "element.transform"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      800,
+      90,
+      475,
+      659
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Style element +2"
+  },
+  {
+   "at": 54,
+   "commands": [
+    "element.style",
+    "element.transform",
+    "element.style",
+    "mindmap.addChild",
+    "mindmap.addChild",
+    "element.transform",
+    "element.style",
+    "mindmap.addChild",
+    "element.transform",
+    "element.style",
+    "mindmap.addChild",
+    "element.transform",
+    "element.style",
+    "element.transform",
+    "element.style",
+    "mindmap.addChild",
+    "mindmap.addChild",
+    "element.transform",
+    "element.style",
+    "mindmap.addChild",
+    "element.transform",
+    "element.style"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      102,
+      1275,
+      726
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Style element +21"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "mindmap.addChild",
+    "element.transform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      43,
+      186,
+      475,
+      452
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add child mindmap +1"
+  },
+  {
+   "at": 63,
+   "commands": [
+    "element.style",
+    "element.transform",
+    "element.style",
+    "mindmap.addChild",
+    "mindmap.addChild",
+    "element.transform",
+    "element.style"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      102,
+      520,
+      675
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Style element +6"
+  },
+  {
+   "at": 65,
+   "commands": [
+    "mindmap.addChild",
+    "element.transform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      43,
+      90,
+      475,
+      659
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add child mindmap +1"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "element.style",
+    "mindmap.addChild",
+    "element.transform"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      43,
+      43,
+      475,
+      738
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Style element +2"
+  },
+  {
+   "at": 72,
+   "commands": [
+    "element.style",
+    "element.transform",
+    "element.style",
+    "layout.mindmap"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      137,
+      520,
+      740
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Style element +3"
+  }
+ ],
+ "bytes": 164288,
+ "quality": 80,
+ "renders": 33,
+ "source": "4a4bd997d560b8b990e09de13943b5700c6d4f7052411037442ef4b192770adc",
+ "kit": {
+  "repo": "kition-board",
+  "commit": "9097a3d7b3"
+ },
+ "version": 3
+}

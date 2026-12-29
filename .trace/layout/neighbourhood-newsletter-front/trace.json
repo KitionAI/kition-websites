@@ -1,0 +1,432 @@
+{
+ "format": 1,
+ "id": "layout/neighbourhood-newsletter-front",
+ "size": [
+  595,
+  842
+ ],
+ "frameSize": [
+  452,
+  640
+ ],
+ "commands": 118,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 18,
+   "commands": [
+    "layout.documentSetup",
+    "layout.marginsAndColumns",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      595,
+      129
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Masthead"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "frame.add",
+    "text.select",
+    "text.para",
+    "text.select",
+    "text.char",
+    "text.exitToFrame",
+    "frame.add",
+    "text.select"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      74,
+      45,
+      448,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Masthead · add frame +7"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "style.paragraph.apply",
+    "text.para",
+    "text.select",
+    "text.char"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      66,
+      103,
+      461,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Masthead · apply paragraph style +3"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "edit.find"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      41,
+      150,
+      387,
+      113
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Masthead · exit to frame text +6"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame",
+    "frame.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      39,
+      235,
+      388,
+      422
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Lead story heading across three… · select text +3"
+  },
+  {
+   "at": 52,
+   "commands": [
+    "object.textFrameOptions",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame",
+    "frame.add",
+    "object.gradient",
+    "object.stroke",
+    "object.textWrap"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      41,
+      299,
+      394,
+      368
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Lead story heading across three… · text frame options object +10"
+  },
+  {
+   "at": 55,
+   "commands": [
+    "tool.polygonSettings",
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      196,
+      405,
+      70,
+      68
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Lead story heading across three… · polygon settings tool +2"
+  },
+  {
+   "at": 59,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "path.add",
+    "object.stroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      219,
+      426,
+      26,
+      114
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Lead story heading across three… · add frame +3"
+  },
+  {
+   "at": 77,
+   "commands": [
+    "path.add",
+    "object.stroke",
+    "frame.add",
+    "object.textFrameOptions",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "edit.find",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      41,
+      681,
+      392,
+      84
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Lead story heading across three… · add path +17"
+  },
+  {
+   "at": 85,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.textFrameOptions",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      457,
+      159,
+      90,
+      308
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Lead story heading across three… · exit to frame text +7"
+  },
+  {
+   "at": 89,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "edit.find",
+    "text.select"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      457,
+      159,
+      88,
+      339
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Sidebar · select text +3"
+  },
+  {
+   "at": 92,
+   "commands": [
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      457,
+      204,
+      88,
+      308
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Sidebar · apply paragraph style +2"
+  },
+  {
+   "at": 96,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      457,
+      297,
+      88,
+      226
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Sidebar · select text +3"
+  },
+  {
+   "at": 100,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      457,
+      401,
+      87,
+      134
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Sidebar · select text +3"
+  },
+  {
+   "at": 103,
+   "commands": [
+    "edit.find",
+    "text.select",
+    "text.para"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      457,
+      493,
+      87,
+      61
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Sidebar · find edit +2"
+  },
+  {
+   "at": 118,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "object.fill",
+    "object.textFrameOptions",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "text.char",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "text.char",
+    "text.exitToFrame",
+    "story.get",
+    "font.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      448,
+      633,
+      108,
+      170
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Sidebar · exit to frame text +14"
+  }
+ ],
+ "bytes": 403844,
+ "quality": 72,
+ "renders": 33,
+ "source": "79c97e13512479fd5e5b33fcbb7c34d7cefcc19b909dbd4380e687367cc07373",
+ "kit": {
+  "repo": "kition-layout",
+  "commit": "f0d4323cff"
+ },
+ "version": 3
+}

@@ -1,0 +1,328 @@
+{
+ "format": 1,
+ "id": "photo/die-cut-sticker-sheet",
+ "size": [
+  1200,
+  900
+ ],
+ "frameSize": [
+  640,
+  480
+ ],
+ "commands": 23,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "layer.newFillLayer.solidColor"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Solid color new fill layer layer"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      111,
+      111,
+      381,
+      219
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.stroke",
+    "layer.layerStyle.dropShadow",
+    "text.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      98,
+      98,
+      407,
+      296
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape +3"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      566,
+      154,
+      268,
+      218
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "shape.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      900,
+      90,
+      231,
+      231
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      176,
+      478,
+      246,
+      283
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      801,
+      699,
+      300,
+      101
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      523,
+      683,
+      180,
+      178
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      561,
+      506,
+      441,
+      101
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.warpText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      559,
+      506,
+      443,
+      129
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Warp text text"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "layer.layerStyle.copyLayerStyle",
+    "layer.layerStyle.pasteLayerStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      553,
+      141,
+      294,
+      244
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Copy layer style layer style layer +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "layer.layerStyle.pasteLayerStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      887,
+      77,
+      257,
+      257
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Paste layer style layer style layer"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "layer.layerStyle.pasteLayerStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      163,
+      465,
+      272,
+      309
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Paste layer style layer style layer"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "layer.layerStyle.pasteLayerStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      788,
+      686,
+      326,
+      128
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Paste layer style layer style layer"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "layer.layerStyle.pasteLayerStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      544,
+      499,
+      469,
+      150
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Paste layer style layer style layer"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "layer.layerStyle.pasteLayerStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      510,
+      669,
+      206,
+      204
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Paste layer style layer style layer"
+  }
+ ],
+ "bytes": 134340,
+ "quality": 80,
+ "renders": 24,
+ "source": "49250c171b3cf597f69142294d6df2309d84486c2a9311612868e9da72b0e11c",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

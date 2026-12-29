@@ -1,0 +1,353 @@
+{
+ "format": 1,
+ "id": "sheet/cash-flow-forecast",
+ "size": [
+  918,
+  560
+ ],
+ "frameSize": [
+  640,
+  390
+ ],
+ "commands": 48,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "range.setValues",
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      49,
+      23,
+      869,
+      376
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set values range +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      49,
+      422,
+      133,
+      69
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set values range"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "format.fontSize",
+    "format.bold"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "Font size format +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      30,
+      271,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Color format"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "format.color",
+    "format.fillColor",
+    "format.color",
+    "format.bold",
+    "format.alignRight"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      47,
+      62,
+      871,
+      56
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Color format +4"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "format.numberFormat",
+    "format.color",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      141,
+      119,
+      777,
+      297
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Number format format +2"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "format.color",
+    "format.color",
+    "format.italic",
+    "format.bold",
+    "format.bold",
+    "format.color",
+    "format.color",
+    "format.increaseIndent",
+    "format.increaseIndent"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      119,
+      869,
+      241
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Color format +8"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "format.bold",
+    "format.bold",
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      47,
+      194,
+      871,
+      1
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Bold format +2"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      47,
+      365,
+      871,
+      1
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Borders format"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "format.fillColor",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      47,
+      385,
+      871,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Fill color format +1"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      46,
+      402,
+      872,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Borders format"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "format.fillColor",
+    "format.fillColor",
+    "format.fillColor",
+    "conditionalFormat.apply",
+    "conditionalFormat.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      116,
+      385,
+      802,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Fill color format +4"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "format.numberFormat",
+    "format.color",
+    "format.fillColor",
+    "format.borders",
+    "format.alignRight",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      46,
+      441,
+      139,
+      78
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Number format format +5"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      76,
+      0,
+      842,
+      560
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Set width column"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "column.setWidth",
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      208,
+      0,
+      710,
+      560
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Set width column +1"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "view.freezePanes",
+    "sheet.read",
+    "sheet.read",
+    "sheet.read"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      46,
+      23,
+      872,
+      537
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Freeze panes view +3"
+  }
+ ],
+ "bytes": 284906,
+ "quality": 40,
+ "renders": 33,
+ "source": "d6508e54d1a99870cde74d3642308e0934042b8fcc28690ae3ec8b47a7f9cbf9",
+ "kit": {
+  "repo": "kition-sheet",
+  "commit": "80abda9d7a"
+ },
+ "version": 3
+}

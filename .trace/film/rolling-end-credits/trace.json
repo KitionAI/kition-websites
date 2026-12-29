@@ -1,0 +1,186 @@
+{
+ "format": 1,
+ "id": "film/rolling-end-credits",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 18,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "sequence.settings",
+    "item.newColorMatte",
+    "timeline.place",
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      640,
+      94,
+      392,
+      626
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Settings sequence +3"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      448,
+      94,
+      584,
+      626
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.setCharStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      520,
+      264,
+      238,
+      440
+     ]
+    },
+    {
+     "rect": [
+      260,
+      80,
+      752,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set char style graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.setCharStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      550,
+      270,
+      182,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set char style graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.setCharStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      556,
+      440,
+      166,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set char style graphics"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.setCharStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      540,
+      670,
+      200,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set char style graphics"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "graphics.setCharStyle",
+    "graphics.setCharStyle",
+    "graphics.setCharStyle",
+    "graphics.setCharStyle",
+    "graphics.setCharStyle",
+    "graphics.setCharStyle",
+    "graphics.setCharStyle",
+    "graphics.setRoll",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      260,
+      276,
+      752,
+      444
+     ]
+    },
+    {
+     "rect": [
+      260,
+      80,
+      752,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set char style graphics +8"
+  }
+ ],
+ "bytes": 45422,
+ "quality": 80,
+ "renders": 19,
+ "source": "bacfdb1683694878811de65d46a54760d8af894f97afc7f98835b9da857db852",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

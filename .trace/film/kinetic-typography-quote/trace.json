@@ -1,0 +1,271 @@
+{
+ "format": 1,
+ "id": "film/kinetic-typography-quote",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 29,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.settings",
+    "item.newColorMatte",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings sequence +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      646,
+      198,
+      634,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      240,
+      198,
+      1040,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      646,
+      318,
+      632,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      216,
+      318,
+      1062,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      646,
+      438,
+      634,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      272,
+      438,
+      1008,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newRectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      580,
+      586,
+      120,
+      8
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New rectangle graphics"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      580,
+      588,
+      120,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/10.webp",
+   "caption": "each line: opacity 0 -> 100 and scale 160 -> 100 over…"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/11.webp",
+   "caption": "each line: opacity 0 -> 100 and… · set param effect +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/12.webp",
+   "caption": "each line: opacity 0 -> 100 and… · set param effect +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/13.webp",
+   "caption": "each line: opacity 0 -> 100 and… · set param effect +1"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/14.webp",
+   "caption": "each line: opacity 0 -> 100 and… · set param effect +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/15.webp",
+   "caption": "each line: opacity 0 -> 100 and… · set param effect +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setInterpolation",
+    "effect.setInterpolation",
+    "effect.setInterpolation",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/16.webp",
+   "caption": "each line: opacity 0 -> 100 and… · set param effect +5"
+  }
+ ],
+ "bytes": 110612,
+ "quality": 80,
+ "renders": 30,
+ "source": "2293d77eccab15fdf07d0ece8630927d872e10f3821e32d291f62c646fa144db",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

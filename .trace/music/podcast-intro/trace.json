@@ -1,0 +1,275 @@
+{
+ "format": 1,
+ "id": "music/podcast-intro",
+ "size": [
+  384,
+  216
+ ],
+ "frameSize": [
+  768,
+  432
+ ],
+ "commands": 33,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "song.setTempo",
+    "song.set",
+    "section.add"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      384,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Tempo and swing"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      256,
+      0,
+      128,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Two parts · add section"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "track.add",
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      25,
+      255,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Walking bass"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      72,
+      384,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Drums"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      73,
+      255,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Drums · add pattern +2"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      120,
+      384,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Short chords"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      121,
+      255,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Short chords · add pattern +2"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      168,
+      384,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The call"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      169,
+      255,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "The call · add pattern +2"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      201,
+      121,
+      182,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The last chord"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      256,
+      25,
+      127,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The last chord · add pattern +1"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "pattern.add",
+    "clip.add",
+    "track.add",
+    "effect.apply",
+    "send.add",
+    "send.add",
+    "send.add",
+    "effect.apply",
+    "effect.apply"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      256,
+      73,
+      127,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The last chord · add pattern +8"
+  }
+ ],
+ "bytes": 50704,
+ "quality": 80,
+ "renders": 34,
+ "source": "12fe8d70b5b7194297010d7c28b91d123fd915cb1622d9b229f23c50fbd563fa",
+ "kit": {
+  "repo": "kition-music",
+  "commit": "c075457fbc"
+ },
+ "version": 3
+}

@@ -1,0 +1,323 @@
+{
+ "format": 1,
+ "id": "photo/coffee-roaster-arc-badge",
+ "size": [
+  1000,
+  1000
+ ],
+ "frameSize": [
+  640,
+  640
+ ],
+ "commands": 18,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "layer.newFillLayer.gradient"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Gradient new fill layer layer"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      150,
+      150,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      200,
+      350,
+      656,
+      511
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Drop shadow layer style layer"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      291,
+      291,
+      420,
+      420
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      170,
+      170,
+      661,
+      661
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      173,
+      216,
+      652,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "text.warpText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      173,
+      216,
+      652,
+      173
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Warp text text"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      202,
+      766,
+      592,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "text.warpText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      202,
+      652,
+      592,
+      141
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Warp text text"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      200,
+      478,
+      39,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      763,
+      478,
+      41,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      455,
+      341,
+      91,
+      123
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      491,
+      345,
+      20,
+      114
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      348,
+      511,
+      305,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      350,
+      580,
+      303,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "text.add",
+    "text.info",
+    "text.info"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      366,
+      638,
+      266,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +2"
+  }
+ ],
+ "bytes": 197924,
+ "quality": 80,
+ "renders": 19,
+ "source": "579db28eb8071d9946f211403387750bee1352e17588a64e1ca1127f44c83350",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

@@ -1,0 +1,339 @@
+{
+ "format": 1,
+ "id": "motion/milestone-confetti-burst",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 44,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid",
+    "effect.apply"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      634,
+      294,
+      12,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "rays"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.addShapeItem",
+    "prop.set",
+    "prop.set"
+   ],
+   "kind": "modify",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "rays · add shape item layer +2"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "prop.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      604,
+      296,
+      72,
+      68
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "rays · set prop"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey",
+    "keyframe.applyEase",
+    "prop.addKey",
+    "prop.addKey",
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      382,
+      72,
+      516,
+      516
+     ]
+    },
+    {
+     "rect": [
+      604,
+      294,
+      72,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "rays · add key prop +5"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "layer.addShapeItem"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      730,
+      320,
+      120,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "dot rings · add shape item layer"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "prop.set",
+    "prop.set",
+    "prop.set",
+    "prop.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      630,
+      320,
+      220,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "dot rings · set prop +3"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      418,
+      108,
+      444,
+      444
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "dot rings · add key prop +1"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "keyframe.applyEase"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      362,
+      52,
+      556,
+      556
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "dot rings · apply ease keyframe"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey",
+    "layer.newShape",
+    "layer.addShapeItem",
+    "prop.set",
+    "prop.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      634,
+      324,
+      12,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "dot rings · add key prop +5"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "prop.set",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      464,
+      154,
+      352,
+      352
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "dot rings · set prop +1"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "prop.addKey",
+    "keyframe.applyEase",
+    "prop.addKey",
+    "prop.addKey",
+    "layer.style.add",
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      296,
+      0,
+      688,
+      674
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "dot rings · add key prop +5"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey",
+    "keyframe.applyEase"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/13.webp",
+   "caption": "badge · add key prop +2"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      456,
+      146,
+      368,
+      368
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "badge · add style layer"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      514,
+      284,
+      254,
+      80
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "badge · new text layer"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "layer.applyTextPreset",
+    "layer.newText",
+    "layer.applyTextPreset"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      366,
+      654,
+      540,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "badge · apply text preset layer +2"
+  }
+ ],
+ "bytes": 77504,
+ "quality": 80,
+ "renders": 33,
+ "source": "b2cc986ccee3f37677373eeadee3d37c54dd51660548a9335c3f193237278f96",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "ce440d2ab7"
+ },
+ "version": 3
+}

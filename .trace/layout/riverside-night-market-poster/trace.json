@@ -1,0 +1,361 @@
+{
+ "format": 1,
+ "id": "layout/riverside-night-market-poster",
+ "size": [
+  600,
+  850
+ ],
+ "frameSize": [
+  452,
+  640
+ ],
+ "commands": 56,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 7,
+   "commands": [
+    "layout.documentSetup",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "frame.add",
+    "object.gradient"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Document setup layout +6"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "path.add",
+    "object.stroke",
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.fill",
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      120,
+      600,
+      100
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add path +6"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "object.fill",
+    "frame.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      153,
+      205,
+      24,
+      23
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Fill object +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "object.fill",
+    "frame.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      222,
+      215,
+      19,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Fill object +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      288,
+      219,
+      23,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Fill object"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.fill",
+    "object.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      27,
+      153,
+      540,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add frame +8"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "path.add",
+    "text.onPath",
+    "story.get",
+    "text.select",
+    "text.char",
+    "format.alignCenter"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      106,
+      275,
+      421,
+      54
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add path +5"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "text.exitToFrame",
+    "object.stroke",
+    "frame.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      33,
+      279,
+      494,
+      93
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Exit to frame text +2"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "text.select",
+    "style.paragraph.add",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      33,
+      347,
+      469,
+      239
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Select text +3"
+  },
+  {
+   "at": 43,
+   "commands": [
+    "text.exitToFrame",
+    "path.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      12,
+      685,
+      576,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Exit to frame text +1"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "object.stroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      684,
+      600,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Stroke object"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "transform.move"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      0,
+      700,
+      600,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Move transform"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "transform.again"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      716,
+      600,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Again transform"
+  },
+  {
+   "at": 47,
+   "commands": [
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      42,
+      745,
+      289,
+      23
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add frame"
+  },
+  {
+   "at": 52,
+   "commands": [
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      42,
+      742,
+      422,
+      25
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add paragraph style +4"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame",
+    "font.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      135,
+      742,
+      331,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Select text +3"
+  }
+ ],
+ "bytes": 132762,
+ "quality": 80,
+ "renders": 41,
+ "source": "c21374d6d1e97d4c83b5858d331b5fc64b3b3acaa00e9b4aea7ff8572dafaa56",
+ "kit": {
+  "repo": "kition-layout",
+  "commit": "f0d4323cff"
+ },
+ "version": 3
+}

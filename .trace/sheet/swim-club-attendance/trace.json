@@ -1,0 +1,330 @@
+{
+ "format": 1,
+ "id": "sheet/swim-club-attendance",
+ "size": [
+  928,
+  470
+ ],
+ "frameSize": [
+  640,
+  324
+ ],
+ "commands": 43,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      48,
+      23,
+      328,
+      55
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set values range"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "range.setValues",
+    "data.validation"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      49,
+      80,
+      879,
+      390
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set values range +1"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "conditionalFormat.apply",
+    "conditionalFormat.apply",
+    "conditionalFormat.apply",
+    "conditionalFormat.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      186,
+      118,
+      742,
+      353
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Apply conditional format +3"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "conditionalFormat.apply",
+    "conditionalFormat.apply",
+    "format.fontSize"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/04.webp",
+   "caption": "Apply conditional format +2"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      29,
+      251,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Bold format +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "format.italic",
+    "format.color",
+    "format.fillColor"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      48,
+      62,
+      880,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Italic format +2"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "format.color",
+    "format.bold",
+    "format.numberFormat",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      100,
+      879,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Color format +3"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      219,
+      119,
+      709,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Font size format"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "format.numberFormat",
+    "format.alignCenter"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      187,
+      100,
+      741,
+      370
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Number format format +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      119,
+      139,
+      65,
+      331
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Color format"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      184,
+      136,
+      744,
+      334
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Borders format"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "format.borders",
+    "format.borders",
+    "format.borders",
+    "format.borders",
+    "format.bold",
+    "format.bold",
+    "format.borders",
+    "column.setWidth"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/12.webp",
+   "caption": "Borders format +7"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "column.setWidth",
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      186,
+      0,
+      742,
+      470
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Set width column +1"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      737,
+      0,
+      191,
+      470
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Set width column"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      860,
+      99,
+      62,
+      371
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Set width column"
+  },
+  {
+   "at": 43,
+   "commands": [
+    "row.setHeight",
+    "view.freezePanes",
+    "data.validate",
+    "sheet.read",
+    "sheet.read",
+    "formula.evaluate",
+    "file.inspect"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/16.webp",
+   "caption": "Set height row +6"
+  }
+ ],
+ "bytes": 388650,
+ "quality": 72,
+ "renders": 36,
+ "source": "49321550e1a8e9c21d166325a24dc6b794b3d38371f91017be856817a93959e0",
+ "kit": {
+  "repo": "kition-sheet",
+  "commit": "80abda9d7a"
+ },
+ "version": 3
+}

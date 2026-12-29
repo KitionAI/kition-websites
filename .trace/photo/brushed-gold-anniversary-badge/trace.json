@@ -1,0 +1,328 @@
+{
+ "format": 1,
+ "id": "photo/brushed-gold-anniversary-badge",
+ "size": [
+  1000,
+  1000
+ ],
+ "frameSize": [
+  640,
+  640
+ ],
+ "commands": 23,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "layer.newFillLayer.gradient"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Gradient new fill layer layer"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.gradientOverlay",
+    "layer.layerStyle.bevelEmboss"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      191,
+      150,
+      620,
+      619
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "layer.layerStyle.satin"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      225,
+      152,
+      550,
+      597
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Satin layer style layer"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      292,
+      481,
+      505,
+      284
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Drop shadow layer style layer"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      291,
+      250,
+      420,
+      420
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "layer.layerStyle.gradientOverlay"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      350,
+      250,
+      303,
+      69
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Gradient overlay layer style layer"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "layer.layerStyle.innerShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      291,
+      250,
+      381,
+      214
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Inner shadow layer style layer"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "layer.layerStyle.stroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      284,
+      244,
+      431,
+      372
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Stroke layer style layer"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      386,
+      317,
+      225,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "text.add",
+    "layer.layerStyle.gradientOverlay",
+    "layer.layerStyle.bevelEmboss"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      391,
+      372,
+      219,
+      167
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      403,
+      383,
+      208,
+      158
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Drop shadow layer style layer"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      402,
+      575,
+      180,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.bevelEmboss"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      150,
+      650,
+      700,
+      150
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "layer.layerStyle.gradientOverlay"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      275,
+      655,
+      450,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Gradient overlay layer style layer"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "layer.layerStyle.dropShadow",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      264,
+      703,
+      470,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Drop shadow layer style layer +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "text.warpText",
+    "layer.layerStyle.bevelEmboss"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      263,
+      703,
+      473,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Warp text text +1"
+  }
+ ],
+ "bytes": 153144,
+ "quality": 80,
+ "renders": 24,
+ "source": "b65eaef327a46ef05f0aefc11379f673ba2c380120a0853fbf6c036723a25a8f",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

@@ -1,0 +1,213 @@
+{
+ "format": 1,
+ "id": "motion/lumen-studio-logo-reveal",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 25,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      442,
+      102,
+      396,
+      396
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "layer.newShape",
+    "layer.addShapeItem",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "New shape layer +2"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      514,
+      154,
+      252,
+      252
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add key prop"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey",
+    "keyframe.applyEase",
+    "layer.style.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      494,
+      134,
+      292,
+      292
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add key prop +3"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "layer.newShape",
+    "prop.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      576,
+      218,
+      128,
+      112
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New shape layer +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/07.webp",
+   "caption": "Add key prop +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "keyframe.applyEase",
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      516,
+      156,
+      248,
+      248
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Apply ease keyframe +1"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "layer.newText",
+    "layer.style.add",
+    "effect.apply",
+    "prop.addKey"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/09.webp",
+   "caption": "New text layer +3"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      224,
+      462,
+      814,
+      60
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add key prop"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "light.sheen",
+    "layer.newText",
+    "layer.applyTextPreset"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      400,
+      570,
+      468,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Sheen light +2"
+  }
+ ],
+ "bytes": 35976,
+ "quality": 80,
+ "renders": 26,
+ "source": "62a05a33e902084ccf8b2b99950de2ba9c7f7411c96b10ca6e73fd50237a0376",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "1edddbbc71"
+ },
+ "version": 3
+}

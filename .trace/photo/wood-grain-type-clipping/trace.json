@@ -1,0 +1,178 @@
+{
+ "format": 1,
+ "id": "photo/wood-grain-type-clipping",
+ "size": [
+  1600,
+  900
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 17,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "edit.fill"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Fill edit"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "gradient.fill.add",
+    "layer.renameLayer",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      243,
+      343,
+      1113,
+      218
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add fill gradient +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "layer.layerStyle.bevelEmboss"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      243,
+      343,
+      1083,
+      210
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Bevel emboss layer style layer"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "layer.layerStyle.dropShadow",
+    "layer.new.layer",
+    "select.rect",
+    "filter.render.fibers"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      220,
+      300,
+      1160,
+      300
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Drop shadow layer style layer +3"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "edit.deselectAll",
+    "layer.objectLayers.convertToObjectLayer",
+    "filter.distort.wave"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      215,
+      288,
+      1170,
+      330
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Deselect all edit +2"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "filter.blur.motionBlur",
+    "filter.noise.addNoise",
+    "layer.addClippingMask"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      215,
+      288,
+      1170,
+      330
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Motion blur blur filter +2"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      295,
+      673,
+      1000,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      420,
+      758,
+      760,
+      5
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add shape"
+  }
+ ],
+ "bytes": 43542,
+ "quality": 80,
+ "renders": 18,
+ "source": "59b3baebf24511ea9ad7753584b9508bfa53fd28bb1ac37410a8b2c457fe4c97",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

@@ -1,0 +1,400 @@
+{
+ "format": 1,
+ "id": "pdf/swim-club-registration-form",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 62,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "comment.add",
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      612,
+      110
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Header band and section rules, drawn as comments and…"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "comment.add",
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      53,
+      156,
+      506,
+      1
+     ]
+    },
+    {
+     "rect": [
+      53,
+      329,
+      506,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Header band and section rules,… · add comment +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "comment.add",
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      53,
+      505,
+      506,
+      2
+     ]
+    },
+    {
+     "rect": [
+      53,
+      609,
+      506,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Header band and section rules,… · add comment +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "file.flatten",
+    "page.addText",
+    "page.addText",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      56,
+      36,
+      268,
+      43
+     ]
+    },
+    {
+     "rect": [
+      465,
+      42,
+      93,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Header band and section rules,… · flatten file +3"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "form.addField"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      140,
+      341,
+      61
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "1 Member details"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "form.addField",
+    "page.addText",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      350,
+      181,
+      208,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "1 Member details · add field form +2"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "form.addField",
+    "form.addField"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      54,
+      224,
+      503,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "1 Member details · add field form +1"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "page.addText",
+    "form.addField"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      259,
+      503,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "1 Member details · add text page +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "page.addText",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      313,
+      87,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "2 Membership"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "form.addField",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      356,
+      40,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "2 Membership · add field form +1"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "form.addField",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      124,
+      356,
+      48,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "2 Membership · add field form +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "form.addField",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      197,
+      356,
+      43,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "2 Membership · add field form +1"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "form.addField",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      266,
+      356,
+      46,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "2 Membership · add field form +1"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "page.addText",
+    "form.addField"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      350,
+      344,
+      208,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "2 Membership · add text page +1"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "page.addText",
+    "form.addField"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      390,
+      246,
+      89
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "2 Membership · add text page +1"
+  },
+  {
+   "at": 62,
+   "commands": [
+    "form.addField",
+    "page.addText",
+    "form.addField",
+    "page.addText",
+    "form.addField",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "form.addField",
+    "form.addField",
+    "form.addField",
+    "page.addText",
+    "form.addField",
+    "page.addText",
+    "form.addField",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "form.addField",
+    "form.addField",
+    "page.addText",
+    "form.setProps",
+    "form.setProps",
+    "form.fill",
+    "form.listFields"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      181,
+      503,
+      575
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "2 Membership · add field form +26"
+  }
+ ],
+ "bytes": 98478,
+ "quality": 80,
+ "renders": 33,
+ "source": "e9caf3ba38ed64c143bc46d0045933a003257f69ed24e78d407742661284d1a2",
+ "kit": {
+  "repo": "kition-pdf",
+  "commit": "a7bc99ae7a"
+ },
+ "version": 3
+}

@@ -1,0 +1,341 @@
+{
+ "format": 1,
+ "id": "design/reading-list-cover",
+ "size": [
+  1200,
+  630
+ ],
+ "frameSize": [
+  640,
+  336
+ ],
+ "commands": 36,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "page.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set page"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      600,
+      0,
+      600,
+      630
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "The wall and the shelf"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      600,
+      572,
+      600,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "The wall and the shelf · add shape"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      628,
+      176,
+      43,
+      373
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The books"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      673,
+      116,
+      56,
+      433
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The books · add shape +2"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      731,
+      216,
+      36,
+      334
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "The books · add shape +2"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      771,
+      146,
+      49,
+      403
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "The books · add shape +2"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      821,
+      86,
+      41,
+      463
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The books · add shape +2"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      866,
+      197,
+      56,
+      353
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "The books · add shape +2"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      926,
+      131,
+      38,
+      418
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The books · add shape +2"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      966,
+      161,
+      49,
+      388
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The books · add shape +2"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1018,
+      144,
+      39,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The books · add shape +1"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1026,
+      158,
+      109,
+      390
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "The books · add shape +2"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      64,
+      84,
+      306,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The title"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      60,
+      165,
+      482,
+      298
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The title · add text"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      62,
+      523,
+      433,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The title · add text"
+  }
+ ],
+ "bytes": 54604,
+ "quality": 80,
+ "renders": 37,
+ "source": "40a7f59d382984af3941b341109e9a17a277f2895c0d65d68f6bd3ebd6f26739",
+ "kit": {
+  "repo": "kition-design",
+  "commit": "a141eff002"
+ },
+ "version": 3
+}

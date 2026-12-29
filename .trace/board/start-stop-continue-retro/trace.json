@@ -1,0 +1,178 @@
+{
+ "format": 1,
+ "id": "board/start-stop-continue-retro",
+ "size": [
+  1540,
+  910
+ ],
+ "frameSize": [
+  640,
+  378
+ ],
+ "commands": 8,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      43,
+      48,
+      727,
+      87
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      39,
+      188,
+      1444,
+      474
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      63,
+      217,
+      416,
+      402
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      551,
+      217,
+      419,
+      402
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1042,
+      217,
+      416,
+      402
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "stroke.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      257,
+      255,
+      243,
+      197
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add stroke"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      39,
+      689,
+      1444,
+      214
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add frame"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      65,
+      715,
+      565,
+      161
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add element"
+  }
+ ],
+ "bytes": 69428,
+ "quality": 80,
+ "renders": 9,
+ "source": "9513be2b6c738ab3230e3883073c55ae6b78afdac8973f3023e2c328422b564a",
+ "kit": {
+  "repo": "kition-board",
+  "commit": "9097a3d7b3"
+ },
+ "version": 3
+}

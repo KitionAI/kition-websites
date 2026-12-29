@@ -1,0 +1,128 @@
+{
+ "format": 1,
+ "id": "film/six-places-beat-montage",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 21,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 15,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "marker.add",
+    "marker.add",
+    "marker.add",
+    "marker.add",
+    "marker.add",
+    "marker.add",
+    "marker.add",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +14"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "timeline.razor",
+    "edit.delete",
+    "graphics.newText"
+   ],
+   "kind": "delete",
+   "targets": [
+    {
+     "rect": [
+      642,
+      300,
+      242,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Razor timeline +2"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      426,
+      300,
+      458,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      646,
+      346,
+      492,
+      82
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      384,
+      344,
+      754,
+      84
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics"
+  }
+ ],
+ "bytes": 51934,
+ "quality": 80,
+ "renders": 22,
+ "source": "2a091a94f6090a467d3d798d02e5ffb66824adca61c14e3acfdaa3185d1b266e",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "dcf0f7ab74"
+ },
+ "version": 3
+}

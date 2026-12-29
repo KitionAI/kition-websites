@@ -1,0 +1,121 @@
+{
+ "format": 1,
+ "id": "board/field-app-feature-brainstorm",
+ "size": [
+  1700,
+  1010
+ ],
+ "frameSize": [
+  640,
+  380
+ ],
+ "commands": 5,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      43,
+      48,
+      943,
+      85
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      40,
+      189,
+      1583,
+      784
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      77,
+      226,
+      425,
+      707
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      619,
+      226,
+      425,
+      707
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add element"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "element.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1158,
+      226,
+      425,
+      707
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add element"
+  }
+ ],
+ "bytes": 44122,
+ "quality": 80,
+ "renders": 6,
+ "source": "9cdc013c81a969033bad61b5e411e8e73bc74cf37eac27dd14ec5ba79cd813bd",
+ "kit": {
+  "repo": "kition-board",
+  "commit": "9097a3d7b3"
+ },
+ "version": 3
+}

@@ -1,0 +1,342 @@
+{
+ "format": 1,
+ "id": "photo/recipe-card-fractions",
+ "size": [
+  1200,
+  900
+ ],
+ "frameSize": [
+  640,
+  480
+ ],
+ "commands": 28,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "layer.newFillLayer.solidColor",
+    "shape.add",
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1200,
+      900
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Solid color new fill layer layer +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      761,
+      60,
+      379,
+      780
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      60,
+      60,
+      701,
+      780
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      801,
+      281,
+      300,
+      298
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      855,
+      390,
+      248,
+      197
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Drop shadow layer style layer"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      827,
+      306,
+      248,
+      249
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add shape +5"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      846,
+      643,
+      212,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      111,
+      129,
+      278,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      113,
+      171,
+      581,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      111,
+      240,
+      589,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      111,
+      274,
+      120,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "text.add",
+    "text.openType.fractions"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      111,
+      300,
+      195,
+      311
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      401,
+      274,
+      73,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      399,
+      300,
+      306,
+      306
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "text.openType.fractions",
+    "shape.add",
+    "text.add",
+    "text.openType.fractions"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      133,
+      701,
+      533,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Fractions open type text +3"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "text.setStyle",
+    "text.info"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      135,
+      701,
+      534,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Set style text +1"
+  }
+ ],
+ "bytes": 114710,
+ "quality": 80,
+ "renders": 29,
+ "source": "4a1faec1ade7a8e2005c55c1662e2f7b21bf78d7dc26c11e3606da2f305f33d6",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

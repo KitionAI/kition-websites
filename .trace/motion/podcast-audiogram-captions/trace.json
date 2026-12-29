@@ -1,0 +1,360 @@
+{
+ "format": 1,
+ "id": "motion/podcast-audiogram-captions",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 55,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      270,
+      30,
+      460,
+      460
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "layer.newShape",
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      130,
+      170,
+      260,
+      260
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New shape layer +1"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.newText",
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      142,
+      250,
+      234,
+      96
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text layer +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "layer.applyTextPreset",
+    "layer.applyTextPreset",
+    "shape.newShape"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      532,
+      270,
+      14,
+      60
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Apply text preset layer +2"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape",
+    "shape.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      534,
+      212,
+      324,
+      176
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New shape shape +11"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "shape.newShape",
+    "shape.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      870,
+      234,
+      40,
+      132
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New shape shape +1"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "shape.newShape",
+    "shape.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      922,
+      244,
+      40,
+      112
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New shape shape +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "shape.newShape",
+    "prop.setExpression"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      974,
+      272,
+      14,
+      56
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "New shape shape +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "prop.setExpression"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      948,
+      244,
+      14,
+      112
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Set expression prop"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "prop.setExpression",
+    "prop.setExpression"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      896,
+      234,
+      40,
+      132
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set expression prop +1"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      662,
+      212,
+      222,
+      176
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Set expression prop +8"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "prop.setExpression",
+    "layer.style.add"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      520,
+      208,
+      482,
+      184
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Set expression prop +5"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "layer.newText",
+    "layer.applyTextPreset"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      530,
+      154,
+      568,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "New text layer +1"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "layer.newText",
+    "layer.addTextAnimator",
+    "prop.set",
+    "prop.set",
+    "prop.addKey"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      154,
+      528,
+      970,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "New text layer +4"
+  },
+  {
+   "at": 55,
+   "commands": [
+    "prop.addKey",
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      154,
+      528,
+      546,
+      76
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add key prop +1"
+  }
+ ],
+ "bytes": 74580,
+ "quality": 80,
+ "renders": 33,
+ "source": "f2489e23cfa40c11edfc6ae1a3d2745a70dd531136db91c8aa782b08d741f570",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "ce440d2ab7"
+ },
+ "version": 3
+}

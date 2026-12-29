@@ -1,0 +1,175 @@
+{
+ "format": 1,
+ "id": "music/quiet-morning-waltz",
+ "size": [
+  384,
+  168
+ ],
+ "frameSize": [
+  768,
+  336
+ ],
+ "commands": 23,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "song.setMeter",
+    "song.setTempo",
+    "song.set",
+    "section.add"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      384,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Three beats to the bar"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      144,
+      0,
+      240,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Two halves · add section"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "track.add",
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      25,
+      384,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "The left hand"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      72,
+      384,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The tune"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      73,
+      384,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The tune · add pattern +2"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      120,
+      384,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Strings underneath"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "pattern.add",
+    "clip.add",
+    "track.add",
+    "effect.apply",
+    "send.add",
+    "send.add",
+    "send.add",
+    "effect.apply",
+    "effect.apply"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      144,
+      121,
+      240,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Strings underneath · add pattern +8"
+  }
+ ],
+ "bytes": 18372,
+ "quality": 80,
+ "renders": 24,
+ "source": "47fcc00336222d1472d088c539af88beacf53a8151b37970b289d3dea37c348c",
+ "kit": {
+  "repo": "kition-music",
+  "commit": "c075457fbc"
+ },
+ "version": 3
+}

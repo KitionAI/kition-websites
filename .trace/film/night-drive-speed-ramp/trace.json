@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "id": "film/night-drive-speed-ramp",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 6,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "timeline.razor",
+    "timeline.razor",
+    "clip.speedDuration"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "each razor answers the right-hand pieces it made…"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "clip.speedDuration"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "each razor answers the… · speed duration clip"
+  }
+ ],
+ "bytes": 21872,
+ "quality": 80,
+ "renders": 7,
+ "source": "ec995326e694e9fba15caca45ebefd0c69e4da1dba420e2ee3df7d56b96bf415",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

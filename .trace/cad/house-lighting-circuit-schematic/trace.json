@@ -1,0 +1,523 @@
+{
+ "format": 1,
+ "id": "cad/house-lighting-circuit-schematic",
+ "size": [
+  1307,
+  924
+ ],
+ "frameSize": [
+  640,
+  452
+ ],
+ "commands": 161,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 35,
+   "commands": [
+    "drafting.grid",
+    "drafting.lineweightDisplay",
+    "file.setLimits",
+    "property.linetype",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.setCurrent",
+    "circle.add",
+    "line.add",
+    "line.add",
+    "attribute.define",
+    "block.addDialog",
+    "circle.add",
+    "line.add",
+    "line.add",
+    "attribute.define",
+    "block.addDialog",
+    "arc.add",
+    "line.add",
+    "line.add",
+    "attribute.define",
+    "block.addDialog",
+    "rectangle.add",
+    "line.add",
+    "attribute.define",
+    "block.addDialog",
+    "layer.setCurrent",
+    "rectangle.add",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      170,
+      84,
+      125,
+      601
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Grid drafting +34"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "layer.setCurrent",
+    "text.add",
+    "layer.setCurrent",
+    "line.add",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      249,
+      106,
+      253,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set current layer +4"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      498,
+      170,
+      84,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set current layer +4"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      580,
+      200,
+      265,
+      35
+     ]
+    },
+    {
+     "rect": [
+      357,
+      172,
+      33,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add line +4"
+  },
+  {
+   "at": 65,
+   "commands": [
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "text.add",
+    "layer.setCurrent",
+    "line.add",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      633,
+      194,
+      523,
+      96
+     ]
+    },
+    {
+     "rect": [
+      294,
+      339,
+      208,
+      6
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set current layer +14"
+  },
+  {
+   "at": 70,
+   "commands": [
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      498,
+      311,
+      84,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set current layer +4"
+  },
+  {
+   "at": 75,
+   "commands": [
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      580,
+      339,
+      170,
+      37
+     ]
+    },
+    {
+     "rect": [
+      357,
+      313,
+      35,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add line +4"
+  },
+  {
+   "at": 86,
+   "commands": [
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "text.add",
+    "layer.setCurrent",
+    "line.add",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      294,
+      333,
+      741,
+      151
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set current layer +10"
+  },
+  {
+   "at": 91,
+   "commands": [
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      539,
+      480,
+      268,
+      4
+     ]
+    },
+    {
+     "rect": [
+      357,
+      452,
+      35,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set current layer +4"
+  },
+  {
+   "at": 106,
+   "commands": [
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "text.add",
+    "layer.setCurrent",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      594,
+      474,
+      468,
+      82
+     ]
+    },
+    {
+     "rect": [
+      294,
+      619,
+      65,
+      6
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add line +14"
+  },
+  {
+   "at": 111,
+   "commands": [
+    "line.add",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      357,
+      593,
+      545,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add line +4"
+  },
+  {
+   "at": 131,
+   "commands": [
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "line.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "text.add",
+    "layer.setCurrent",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      594,
+      613,
+      598,
+      82
+     ]
+    },
+    {
+     "rect": [
+      165,
+      63,
+      133,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Set current layer +19"
+  },
+  {
+   "at": 136,
+   "commands": [
+    "text.add",
+    "layer.setCurrent",
+    "rectangle.add",
+    "layer.setCurrent",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      202,
+      697,
+      517,
+      147
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text +4"
+  },
+  {
+   "at": 151,
+   "commands": [
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "text.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "text.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent",
+    "text.add",
+    "layer.setCurrent",
+    "block.insert",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      337,
+      769,
+      374,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Set current layer +14"
+  },
+  {
+   "at": 156,
+   "commands": [
+    "text.add",
+    "layer.setCurrent",
+    "layer.setCurrent",
+    "rectangle.add",
+    "rectangle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      96,
+      59,
+      1115,
+      785
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text +4"
+  },
+  {
+   "at": 161,
+   "commands": [
+    "layer.setCurrent",
+    "text.add",
+    "text.add",
+    "object.count",
+    "file.inspect"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      741,
+      777,
+      335,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Set current layer +4"
+  }
+ ],
+ "bytes": 101914,
+ "quality": 80,
+ "renders": 33,
+ "source": "57a7b4cde8d5441a7a2095bc6996167140ba3942bc83789b73217b1de802f4f9",
+ "kit": {
+  "repo": "kition-cad",
+  "commit": "4c02279f53"
+ },
+ "version": 3
+}

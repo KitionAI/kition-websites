@@ -1,0 +1,198 @@
+{
+ "format": 1,
+ "id": "music/rainy-window-lofi",
+ "size": [
+  480,
+  216
+ ],
+ "frameSize": [
+  960,
+  432
+ ],
+ "commands": 28,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "song.setTempo",
+    "song.set",
+    "section.add",
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      2,
+      480,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Tempo and swing"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "section.add",
+    "track.add",
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      25,
+      480,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Three sections · add section +4"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      72,
+      480,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Warm bass"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      32,
+      73,
+      448,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Warm bass · add pattern +2"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      120,
+      480,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "A soft kit"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      32,
+      121,
+      448,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "A soft kit · add pattern +2"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      168,
+      480,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "The flute, eight bars"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add",
+    "track.add",
+    "effect.apply",
+    "send.add",
+    "send.add",
+    "send.add",
+    "effect.apply",
+    "effect.apply"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      32,
+      169,
+      448,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The flute, eight bars · add pattern +9"
+  }
+ ],
+ "bytes": 49954,
+ "quality": 80,
+ "renders": 29,
+ "source": "c3f6d0154a1e9457358c1f6ba5f44b2c4a4d1533139c320ed8b0389dcee8bb09",
+ "kit": {
+  "repo": "kition-music",
+  "commit": "c075457fbc"
+ },
+ "version": 3
+}

@@ -1,0 +1,294 @@
+{
+ "format": 1,
+ "id": "note/lakeside-camping-checklist",
+ "size": [
+  816,
+  1056
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 16,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "note.write"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      58,
+      38,
+      676,
+      990
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Write note"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "task.list",
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      233,
+      183,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "List task +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      101,
+      259,
+      257,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      312,
+      279,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      338,
+      252,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      483,
+      269,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      510,
+      237,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      535,
+      244,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      680,
+      305,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      706,
+      221,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      931,
+      358,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      957,
+      232,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      64,
+      1010,
+      204,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Set task"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "section.move",
+    "outline.read"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      59,
+      180,
+      374,
+      848
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Move section +1"
+  }
+ ],
+ "bytes": 276448,
+ "quality": 80,
+ "renders": 17,
+ "source": "43e24e23a21941ec38cc5c05f76bf94a17ed567efe8b47164da3194ee85a1e2a",
+ "kit": {
+  "repo": "kition-note",
+  "commit": "724b1c4d05"
+ },
+ "version": 3
+}

@@ -1,0 +1,176 @@
+{
+ "format": 1,
+ "id": "film/bars-and-tone-lineup",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 15,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.settings",
+    "item.newBarsAndTone",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings sequence +2"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "clip.audioGain",
+    "clip.audioPeak",
+    "item.newCountingLeader",
+    "timeline.place",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      468,
+      408,
+      984,
+      303
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Audio gain clip +5"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      963,
+      480,
+      762,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      495,
+      480,
+      1230,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      960,
+      564,
+      690,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      615,
+      564,
+      1035,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      960,
+      624,
+      657,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      630,
+      624,
+      987,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set graphics"
+  }
+ ],
+ "bytes": 36744,
+ "quality": 80,
+ "renders": 16,
+ "source": "0aee985a99b10626984b8465f39579116cee48bad9d0fbcbbc614d013aacf90a",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

@@ -1,0 +1,227 @@
+{
+ "format": 1,
+ "id": "film/news-ticker-crawl",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 16,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      32,
+      640,
+      896,
+      50
+     ]
+    },
+    {
+     "rect": [
+      1046,
+      644,
+      208,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      518,
+      1280,
+      116
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.newRectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      632,
+      1280,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New rectangle graphics"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      216,
+      562,
+      954,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics +2"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      48,
+      540,
+      124,
+      80
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      0,
+      652,
+      1280,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      40,
+      654,
+      430,
+      16
+     ]
+    },
+    {
+     "rect": [
+      928,
+      654,
+      298,
+      16
+     ]
+    },
+    {
+     "rect": [
+      736,
+      658,
+      96,
+      12
+     ]
+    },
+    {
+     "rect": [
+      594,
+      658,
+      42,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "graphics.setRoll",
+    "graphics.list"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      652,
+      1280,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set roll graphics +1"
+  }
+ ],
+ "bytes": 109690,
+ "quality": 80,
+ "renders": 17,
+ "source": "350afd89b342970a13eef946d5c0f24a9c18fa9ec0a9be90a858ce432a01a051",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

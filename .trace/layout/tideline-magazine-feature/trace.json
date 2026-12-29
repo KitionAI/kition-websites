@@ -1,0 +1,436 @@
+{
+ "format": 1,
+ "id": "layout/tideline-magazine-feature",
+ "size": [
+  1224,
+  792
+ ],
+ "frameSize": [
+  640,
+  414
+ ],
+ "commands": 114,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 32,
+   "commands": [
+    "layout.documentSetup",
+    "layout.marginsAndColumns",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.character.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "layout.parents.new",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "format.alignRight",
+    "text.exitToFrame",
+    "layout.pages.applyParent",
+    "layout.pages.applyParent"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      44,
+      750,
+      145,
+      6
+     ]
+    },
+    {
+     "rect": [
+      1082,
+      750,
+      99,
+      6
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Parent B (a two-page parent)"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "frame.add",
+    "object.gradient",
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame",
+    "frame.add",
+    "object.gradient",
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      350,
+      612,
+      210
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Page 1: the cover"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "object.gradient",
+    "frame.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      561,
+      612,
+      231
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Pages 2–3: the feature spread · gradient object +1"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "object.fill",
+    "object.arrange",
+    "frame.add"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      430,
+      499,
+      71,
+      61
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Pages 2–3: the feature spread · fill object +2"
+  },
+  {
+   "at": 57,
+   "commands": [
+    "object.fill",
+    "edit.stepAndRepeat",
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      19,
+      585,
+      579,
+      52
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Pages 2–3: the feature spread · fill object +3"
+  },
+  {
+   "at": 61,
+   "commands": [
+    "edit.stepAndRepeat",
+    "frame.add",
+    "object.fill",
+    "edit.stepAndRepeat"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      626,
+      608,
+      67
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Pages 2–3: the feature spread · step and repeat edit +3"
+  },
+  {
+   "at": 64,
+   "commands": [
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      42,
+      712,
+      279,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Pages 2–3: the feature spread · add frame +2"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      42,
+      55,
+      448,
+      61
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Pages 2–3: the feature spread · add frame +3"
+  },
+  {
+   "at": 71,
+   "commands": [
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      42,
+      75,
+      465,
+      226
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Pages 2–3: the feature spread · apply paragraph style +2"
+  },
+  {
+   "at": 73,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      660,
+      57,
+      164,
+      658
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Pages 2–3: the feature spread · exit to frame text +1"
+  },
+  {
+   "at": 74,
+   "commands": [
+    "frame.thread"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      840,
+      57,
+      340,
+      561
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Pages 2–3: the feature spread · thread frame"
+  },
+  {
+   "at": 82,
+   "commands": [
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.character.apply",
+    "edit.find"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      660,
+      55,
+      524,
+      662
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Pages 2–3: the feature spread · get story +7"
+  },
+  {
+   "at": 86,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "edit.find",
+    "text.select"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      660,
+      578,
+      166,
+      151
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Pages 2–3: the feature spread · select text +3"
+  },
+  {
+   "at": 89,
+   "commands": [
+    "style.paragraph.apply",
+    "text.exitToFrame",
+    "object.textFrameOptions"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      840,
+      55,
+      344,
+      673
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Pages 2–3: the feature spread · apply paragraph style +2"
+  },
+  {
+   "at": 93,
+   "commands": [
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      838,
+      289,
+      346,
+      67
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Pages 2–3: the feature spread · add frame +3"
+  },
+  {
+   "at": 114,
+   "commands": [
+    "object.textWrap",
+    "frame.add",
+    "object.fill",
+    "object.textFrameOptions",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "edit.find",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame",
+    "story.get",
+    "font.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      840,
+      55,
+      344,
+      673
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Pages 2–3: the feature spread · text wrap object +20"
+  }
+ ],
+ "bytes": 232698,
+ "quality": 80,
+ "renders": 41,
+ "source": "4437398a84b6ab10fa42ece85e8414632c827f7aca740bb1145ead448288c19c",
+ "kit": {
+  "repo": "kition-layout",
+  "commit": "f0d4323cff"
+ },
+ "version": 3
+}

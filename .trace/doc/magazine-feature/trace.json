@@ -1,0 +1,373 @@
+{
+ "format": 1,
+ "id": "doc/magazine-feature",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 68,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 19,
+   "commands": [
+    "spelling.proofing",
+    "theme.fonts",
+    "page.margins",
+    "page.hyphenation",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      61,
+      57,
+      145,
+      6
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Proofing spelling +18"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      61,
+      82,
+      453,
+      88
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New paragraph text +2"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      62,
+      193,
+      470,
+      61
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New paragraph text +2"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "paragraph.borders"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      59,
+      278,
+      493,
+      1
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New paragraph text +2"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      61,
+      269,
+      293,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Insert text"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.borders"
+   ],
+   "kind": "text",
+   "targets": [],
+   "frame": "frames/06.webp",
+   "caption": "New paragraph text +1"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "page.break",
+    "page.columns",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      61,
+      297,
+      234,
+      79
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Break page +3"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.normal",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      59,
+      379,
+      235,
+      89
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New paragraph text +2"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      59,
+      474,
+      235,
+      77
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "New paragraph text +1"
+  },
+  {
+   "at": 43,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      61,
+      566,
+      89,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "New paragraph text +2"
+  },
+  {
+   "at": 49,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.normal",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      61,
+      585,
+      234,
+      132
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "New paragraph text +5"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      318,
+      324,
+      234,
+      92
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "New paragraph text +1"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      317,
+      420,
+      235,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "New paragraph text +1"
+  },
+  {
+   "at": 55,
+   "commands": [
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      318,
+      486,
+      234,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "New paragraph text +1"
+  },
+  {
+   "at": 61,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "format.alignRight",
+    "text.insert",
+    "drawing.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      317,
+      432,
+      235,
+      293
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Pull quote in the second column"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "header.close",
+    "select.objects",
+    "arrange.wrap",
+    "select.text",
+    "select.collapse",
+    "dropCap.set",
+    "drawing.describe"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      59,
+      297,
+      235,
+      434
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Pull quote in the second column · close header +6"
+  }
+ ],
+ "bytes": 398302,
+ "quality": 80,
+ "renders": 55,
+ "source": "52097d29e3e69b903752c1b13c8cd41341b63262d01a3c57f2cdf019883a0415",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

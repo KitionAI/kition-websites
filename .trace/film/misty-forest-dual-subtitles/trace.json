@@ -1,0 +1,84 @@
+{
+ "format": 1,
+ "id": "film/misty-forest-dual-subtitles",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 13,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "caption.newTrack",
+    "caption.setStyle",
+    "caption.add",
+    "caption.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      284,
+      586,
+      710,
+      38
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New track caption +3"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "caption.add",
+    "caption.newTrack",
+    "caption.setStyle",
+    "caption.add",
+    "caption.add",
+    "caption.add",
+    "caption.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      420,
+      652,
+      440,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add caption +6"
+  }
+ ],
+ "bytes": 14772,
+ "quality": 80,
+ "renders": 14,
+ "source": "e852875e6996117eaca27f21b87ac699d3d8accda148ca3248353dd4152e0f8d",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

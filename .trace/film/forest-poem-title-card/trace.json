@@ -1,0 +1,241 @@
+{
+ "format": 1,
+ "id": "film/forest-poem-title-card",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 17,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      750,
+      110,
+      420,
+      500
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      962,
+      238,
+      318,
+      96
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      760,
+      238,
+      520,
+      96
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      962,
+      388,
+      318,
+      88
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      778,
+      388,
+      502,
+      88
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1084,
+      526,
+      52,
+      52
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1110,
+      538,
+      34,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1092,
+      538,
+      52,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      962,
+      162,
+      126,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      848,
+      160,
+      240,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/12.webp",
+   "caption": "Set param effect +2"
+  }
+ ],
+ "bytes": 69426,
+ "quality": 80,
+ "renders": 18,
+ "source": "924a33998cc4db0673493fa7460fd9b142e021eebf24928a5c0b5ff882b55847",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

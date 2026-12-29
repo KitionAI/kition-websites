@@ -1,0 +1,319 @@
+{
+ "format": 1,
+ "id": "design/meetup-invite-qr-code",
+ "size": [
+  1080,
+  1350
+ ],
+ "frameSize": [
+  512,
+  640
+ ],
+ "commands": 23,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "page.set",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      639,
+      0,
+      441,
+      451
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Paper shapes"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      837,
+      213,
+      243,
+      251
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Paper shapes · add shape"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      68,
+      91,
+      375,
+      439
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "The heading"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "frame.add",
+    "frame.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      108,
+      591,
+      120,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The program"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "frame.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      266,
+      591,
+      557,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The program · add frame +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      108,
+      591,
+      715,
+      84
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "The program · add text"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "frame.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      108,
+      759,
+      120,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "The program · add frame +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "frame.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      268,
+      759,
+      432,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The program · add frame +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      108,
+      759,
+      593,
+      80
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "The program · add text"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "frame.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      108,
+      930,
+      120,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The program · add frame +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "frame.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      268,
+      930,
+      428,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The program · add frame +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      105,
+      928,
+      591,
+      82
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The program · add text"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "code.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      91,
+      1110,
+      160,
+      162
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "The sign-up"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      312,
+      1103,
+      561,
+      93
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The sign-up · add text"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      314,
+      1240,
+      525,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The sign-up · add text"
+  }
+ ],
+ "bytes": 184222,
+ "quality": 80,
+ "renders": 24,
+ "source": "c8afc198d42a3eef0201fec7f4d69aa6b4e7a9a1a7be0553fac4197c7e9450c4",
+ "kit": {
+  "repo": "kition-design",
+  "commit": "a141eff002"
+ },
+ "version": 3
+}

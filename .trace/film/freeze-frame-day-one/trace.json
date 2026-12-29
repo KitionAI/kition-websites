@@ -1,0 +1,170 @@
+{
+ "format": 1,
+ "id": "film/freeze-frame-day-one",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 9,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "clip.insertFrameHoldSegment"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      90,
+      1280,
+      630
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Insert frame hold segment clip"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "graphics.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      460,
+      1280,
+      260
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New shape graphics"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      460,
+      1280,
+      260
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      98,
+      530,
+      172,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      98,
+      530,
+      270,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      100,
+      576,
+      540,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      98,
+      576,
+      562,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set graphics"
+  }
+ ],
+ "bytes": 79158,
+ "quality": 80,
+ "renders": 10,
+ "source": "80b6317bd32939494e001e40280e2afd706689f6b578b79f68b071715e344bcf",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

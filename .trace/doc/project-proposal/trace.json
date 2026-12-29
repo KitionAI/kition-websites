@@ -1,0 +1,564 @@
+{
+ "format": 1,
+ "id": "doc/project-proposal",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 149,
+ "frame0": "frames/00.webp",
+ "paged": true,
+ "pages": 4,
+ "pageKind": "page",
+ "beats": [
+  {
+   "at": 28,
+   "commands": [
+    "spelling.proofing",
+    "theme.fonts",
+    "style.set",
+    "style.set",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.set",
+    "paragraph.style",
+    "drawing.insert",
+    "arrange.wrap",
+    "select.collapse",
+    "caret.docEnd",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      612,
+      401
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Cover styles, so none of their formatting follows the…",
+   "page": 0
+  },
+  {
+   "at": 33,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "paragraph.spacing",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      75,
+      77,
+      6
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Cover: a full-width band behind… · new paragraph text +4",
+   "page": 1,
+   "base": "frames/02.webp"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "paragraph.style",
+    "paragraph.spacing",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      583,
+      314,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Cover: a full-width band behind… · style paragraph +3",
+   "page": 0,
+   "base": "frames/04.webp"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      630,
+      281,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Cover: a full-width band behind… · style paragraph +4",
+   "page": 0
+  },
+  {
+   "at": 47,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "toc.insert",
+    "caret.docEnd",
+    "paragraph.heading1"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      88,
+      72,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Cover: a full-width band behind… · new paragraph text +4",
+   "page": 1,
+   "base": "frames/07.webp"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "paragraph.pageBreakBefore",
+    "list.define",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      77,
+      188,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Body, with headings numbered by… · page break before paragraph +3",
+   "page": 2,
+   "base": "frames/09.webp"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "paragraph.pageBreakBefore",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      109,
+      469,
+      111
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Body, with headings numbered by… · page break before paragraph +4",
+   "page": 2
+  },
+  {
+   "at": 61,
+   "commands": [
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading2",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      234,
+      126,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Body, with headings numbered by… · heading1 paragraph +4",
+   "page": 2
+  },
+  {
+   "at": 65,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading2"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      291,
+      462,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Body, with headings numbered by… · new paragraph text +3",
+   "page": 2
+  },
+  {
+   "at": 70,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      344,
+      454,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Body, with headings numbered by… · insert text +4",
+   "page": 2
+  },
+  {
+   "at": 75,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading2",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      423,
+      174,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Body, with headings numbered by… · insert text +4",
+   "page": 2
+  },
+  {
+   "at": 79,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading2",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      479,
+      462,
+      68
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Body, with headings numbered by… · insert text +3",
+   "page": 2
+  },
+  {
+   "at": 84,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1",
+    "paragraph.pageBreakBefore"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      556,
+      453,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/17.webp",
+   "caption": "Body, with headings numbered by… · new paragraph text +4",
+   "page": 2
+  },
+  {
+   "at": 88,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.pageBreakBefore",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      77,
+      467,
+      58
+     ]
+    }
+   ],
+   "frame": "frames/19.webp",
+   "caption": "Body, with headings numbered by… · insert text +3",
+   "page": 3,
+   "base": "frames/18.webp"
+  },
+  {
+   "at": 130,
+   "commands": [
+    "text.newParagraph",
+    "table.insert",
+    "table.newStyle",
+    "table.look",
+    "table.cellInsets",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "format.alignRight",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "format.alignRight",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "format.alignRight",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "format.alignRight",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "format.alignRight",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "format.alignRight",
+    "paragraph.spacing",
+    "paragraph.lineSpacing",
+    "table.selectTable",
+    "paragraph.spacing",
+    "paragraph.lineSpacing",
+    "table.rowHeight",
+    "select.collapse",
+    "table.properties"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      64,
+      145,
+      467,
+      181
+     ]
+    }
+   ],
+   "frame": "frames/20.webp",
+   "caption": "Body, with headings numbered by… · new paragraph text +41",
+   "page": 3
+  },
+  {
+   "at": 135,
+   "commands": [
+    "caret.docEnd",
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.numbering"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      330,
+      113,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/21.webp",
+   "caption": "Body, with headings numbered by… · doc end caret +4",
+   "page": 3
+  },
+  {
+   "at": 140,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      90,
+      363,
+      309,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/22.webp",
+   "caption": "Body, with headings numbered by… · insert text +4",
+   "page": 3
+  },
+  {
+   "at": 144,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "caret.docStart",
+    "page.differentFirstPage"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      90,
+      410,
+      293,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/23.webp",
+   "caption": "Body, with headings numbered by… · new paragraph text +3",
+   "page": 3
+  },
+  {
+   "at": 146,
+   "commands": [
+    "footer.insert",
+    "header.close"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      303,
+      746,
+      6,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/25.webp",
+   "caption": "Footer page numbers on every… · insert footer +1",
+   "page": 2,
+   "base": "frames/24.webp"
+  },
+  {
+   "at": 149,
+   "commands": [
+    "toc.update",
+    "page.section",
+    "file.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      72,
+      121,
+      467,
+      174
+     ]
+    }
+   ],
+   "frame": "frames/27.webp",
+   "caption": "Footer page numbers on every… · update toc +2",
+   "page": 1,
+   "base": "frames/26.webp"
+  }
+ ],
+ "bytes": 302490,
+ "quality": 80,
+ "renders": 37,
+ "source": "779d21b0959a8db9fcf3e4cb6b38b148ac463135f6b5490bdbcd18d0579adcb2",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

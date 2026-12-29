@@ -1,0 +1,213 @@
+{
+ "format": 1,
+ "id": "motion/neon-sign-flicker",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 16,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid",
+    "effect.apply"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "effect.apply",
+    "layer.newShape"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      146,
+      140,
+      988,
+      440
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      120,
+      116,
+      1040,
+      488
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add style layer"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      266,
+      258,
+      748,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text layer"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      230,
+      226,
+      800,
+      156
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add style layer"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      262,
+      432,
+      750,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text layer"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      250,
+      420,
+      772,
+      54
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add style layer"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      118,
+      114,
+      1044,
+      492
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Apply effect"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "prop.setExpression",
+    "prop.setExpression",
+    "layer.applyTextPreset",
+    "prop.addKey"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      224,
+      234,
+      812,
+      138
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set expression prop +3"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      240,
+      252,
+      776,
+      100
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add key prop"
+  }
+ ],
+ "bytes": 58812,
+ "quality": 80,
+ "renders": 17,
+ "source": "51d6f4c3e5d494412f3b5cc520f914be61109d202df197c2988810b009012eaf",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "ce440d2ab7"
+ },
+ "version": 3
+}

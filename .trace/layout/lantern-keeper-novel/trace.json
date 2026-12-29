@@ -1,0 +1,392 @@
+{
+ "format": 1,
+ "id": "layout/lantern-keeper-novel",
+ "size": [
+  792,
+  612
+ ],
+ "frameSize": [
+  640,
+  495
+ ],
+ "commands": 96,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "layout.documentSetup"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      396,
+      611,
+      4,
+      1
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Document setup layout"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "layout.marginsAndColumns",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.character.add",
+    "layout.parents.new",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "format.alignRight",
+    "text.exitToFrame",
+    "layout.parents.new",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "format.alignCenter",
+    "text.exitToFrame",
+    "layout.pages.applyParent",
+    "layout.pages.applyParent",
+    "layout.pages.applyParent",
+    "layout.section"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      600,
+      571,
+      4,
+      6
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Parents, made after the switch to facing pages so both…"
+  },
+  {
+   "at": 65,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.fill",
+    "object.opacity",
+    "frame.add",
+    "object.fill",
+    "object.opacity",
+    "frame.add",
+    "object.fill",
+    "object.cornerOptions",
+    "path.add",
+    "object.fill",
+    "frame.add",
+    "text.select",
+    "text.para",
+    "text.select",
+    "text.char",
+    "text.select",
+    "text.para",
+    "text.char",
+    "edit.find",
+    "text.select",
+    "text.para",
+    "text.char",
+    "text.exitToFrame",
+    "frame.add",
+    "object.gradient"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      396,
+      612
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Page 1: the cover"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "path.add",
+    "object.fill",
+    "object.opacity"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      208,
+      218,
+      90
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Page 2: frontispiece · add path +2"
+  },
+  {
+   "at": 70,
+   "commands": [
+    "path.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      186,
+      270,
+      66,
+      202
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Page 2: frontispiece · add path +1"
+  },
+  {
+   "at": 72,
+   "commands": [
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      204,
+      237,
+      28,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Page 2: frontispiece · add frame +1"
+  },
+  {
+   "at": 73,
+   "commands": [
+    "path.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      198,
+      223,
+      40,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Page 2: frontispiece · add path"
+  },
+  {
+   "at": 74,
+   "commands": [
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      200,
+      224,
+      36,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Page 2: frontispiece · fill object"
+  },
+  {
+   "at": 76,
+   "commands": [
+    "path.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      449,
+      397,
+      163
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Page 2: frontispiece · add path +1"
+  },
+  {
+   "at": 77,
+   "commands": [
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      450,
+      100,
+      83,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Page 3: the chapter opener"
+  },
+  {
+   "at": 79,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      450,
+      98,
+      162,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Page 3: the chapter opener · select text +1"
+  },
+  {
+   "at": 81,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      450,
+      120,
+      245,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Page 3: the chapter opener · select text +1"
+  },
+  {
+   "at": 84,
+   "commands": [
+    "text.exitToFrame",
+    "path.add",
+    "object.stroke"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      587,
+      195,
+      30,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Page 3: the chapter opener · exit to frame text +2"
+  },
+  {
+   "at": 88,
+   "commands": [
+    "frame.add",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      450,
+      232,
+      302,
+      314
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Page 3: the chapter opener · add frame +3"
+  },
+  {
+   "at": 96,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.character.apply",
+    "text.exitToFrame",
+    "frame.thread",
+    "story.get",
+    "font.list"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      450,
+      232,
+      248,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Page 3: the chapter opener · select text +7"
+  }
+ ],
+ "bytes": 76230,
+ "quality": 80,
+ "renders": 56,
+ "source": "95b56ee585dcb818ebeb91b0a1acd4cd1f2c9b7886b08203d364c5dea44b6a1f",
+ "kit": {
+  "repo": "kition-layout",
+  "commit": "f0d4323cff"
+ },
+ "version": 3
+}

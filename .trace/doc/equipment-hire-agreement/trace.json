@@ -1,0 +1,554 @@
+{
+ "format": 1,
+ "id": "doc/equipment-hire-agreement",
+ "size": [
+  595,
+  842
+ ],
+ "frameSize": [
+  453,
+  640
+ ],
+ "commands": 136,
+ "frame0": "frames/00.webp",
+ "paged": true,
+ "pages": 2,
+ "pageKind": "page",
+ "beats": [
+  {
+   "at": 30,
+   "commands": [
+    "spelling.proofing",
+    "page.size",
+    "page.margins",
+    "theme.fonts",
+    "style.set",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "list.define",
+    "footer.insert",
+    "format.alignCenter",
+    "format.fontSize",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "header.close",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      129,
+      86,
+      390,
+      36
+     ]
+    },
+    {
+     "rect": [
+      280,
+      797,
+      39,
+      8
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Footer: Page X of Y",
+   "page": 0
+  },
+  {
+   "at": 34,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      141,
+      279,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +3",
+   "page": 0
+  },
+  {
+   "at": 43,
+   "commands": [
+    "text.tab",
+    "text.newParagraph",
+    "text.insert",
+    "text.insert",
+    "text.tab",
+    "text.newParagraph",
+    "text.insert",
+    "text.insert",
+    "text.tab"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      159,
+      230,
+      29
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Footer: Page X of Y · tab text +8",
+   "page": 0
+  },
+  {
+   "at": 47,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.insert",
+    "text.tab"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      197,
+      214,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +3",
+   "page": 0
+  },
+  {
+   "at": 51,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "paragraph.spacing",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      221,
+      439,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +3",
+   "page": 0
+  },
+  {
+   "at": 55,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.spacing",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      258,
+      125,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +3",
+   "page": 0
+  },
+  {
+   "at": 64,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      276,
+      439,
+      99
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +8",
+   "page": 0
+  },
+  {
+   "at": 70,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      383,
+      439,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +5",
+   "page": 0
+  },
+  {
+   "at": 72,
+   "commands": [
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      439,
+      439,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +1",
+   "page": 0
+  },
+  {
+   "at": 77,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      475,
+      439,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +4",
+   "page": 0
+  },
+  {
+   "at": 81,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      530,
+      439,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +3",
+   "page": 0
+  },
+  {
+   "at": 85,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      566,
+      439,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Footer: Page X of Y · insert text +3",
+   "page": 0
+  },
+  {
+   "at": 89,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      621,
+      439,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +3",
+   "page": 0
+  },
+  {
+   "at": 94,
+   "commands": [
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      658,
+      439,
+      62
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Footer: Page X of Y · style paragraph +4",
+   "page": 0
+  },
+  {
+   "at": 98,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      729,
+      87,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Footer: Page X of Y · new paragraph text +3",
+   "page": 0
+  },
+  {
+   "at": 102,
+   "commands": [
+    "paragraph.style",
+    "text.insert",
+    "paragraph.spacing",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      75,
+      439,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/17.webp",
+   "caption": "Footer: Page X of Y · style paragraph +3",
+   "page": 1,
+   "base": "frames/16.webp"
+  },
+  {
+   "at": 122,
+   "commands": [
+    "paragraph.normal",
+    "paragraph.spacing",
+    "table.insert",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "table.selectTable",
+    "table.rowHeight"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      158,
+      423,
+      110
+     ]
+    }
+   ],
+   "frame": "frames/18.webp",
+   "caption": "Footer: Page X of Y · normal paragraph +19",
+   "page": 1
+  },
+  {
+   "at": 128,
+   "commands": [
+    "select.text",
+    "format.bold",
+    "select.text",
+    "format.bold",
+    "select.text",
+    "format.set"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      113,
+      149,
+      406,
+      3
+     ]
+    }
+   ],
+   "frame": "frames/20.webp",
+   "caption": "Footer: Page X of Y · text select +5",
+   "page": 0,
+   "base": "frames/19.webp"
+  },
+  {
+   "at": 132,
+   "commands": [
+    "select.text",
+    "format.set",
+    "select.text",
+    "format.set"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      105,
+      167,
+      414,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/21.webp",
+   "caption": "The parties' details are… · text select +3",
+   "page": 0
+  },
+  {
+   "at": 136,
+   "commands": [
+    "select.text",
+    "format.set",
+    "caret.docEnd",
+    "file.wordCount"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      117,
+      207,
+      402,
+      1
+     ]
+    }
+   ],
+   "frame": "frames/22.webp",
+   "caption": "The parties' details are… · text select +3",
+   "page": 0
+  }
+ ],
+ "bytes": 392772,
+ "quality": 80,
+ "renders": 36,
+ "source": "cd1a05642a2780b45afa848d625bf829c02eee1e93e0788b3d4daa6a7ff19a48",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

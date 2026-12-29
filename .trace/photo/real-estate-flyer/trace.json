@@ -1,0 +1,363 @@
+{
+ "format": 1,
+ "id": "photo/real-estate-flyer",
+ "size": [
+  1000,
+  1300
+ ],
+ "frameSize": [
+  492,
+  640
+ ],
+ "commands": 49,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 9,
+   "commands": [
+    "layer.new.group",
+    "shape.add",
+    "layer.new.layer",
+    "tool.setColors",
+    "select.rect",
+    "filter.render.clouds",
+    "edit.deselectAll",
+    "layer.setProps",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1000,
+      642
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Group new layer +8"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      189,
+      301,
+      630,
+      236
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      470,
+      209,
+      382,
+      112
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      175,
+      195,
+      691,
+      114
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      209,
+      329,
+      122,
+      201
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      350,
+      232,
+      472,
+      270
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      699,
+      380,
+      81,
+      150
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      850,
+      329,
+      142,
+      221
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "shape.add",
+    "layer.moveTo",
+    "text.add"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      61,
+      599,
+      250,
+      77
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add shape +2"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      61,
+      739,
+      563,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      687,
+      739,
+      252,
+      49
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "layer.new.group",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      106,
+      924,
+      126,
+      77
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Group new layer +7"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      317,
+      924,
+      358,
+      77
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      530,
+      987,
+      157,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      748,
+      924,
+      163,
+      77
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 49,
+   "commands": [
+    "layer.new.group",
+    "layer.moveTo",
+    "shape.add",
+    "shape.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      0,
+      1091,
+      1000,
+      209
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Group new layer +8"
+  }
+ ],
+ "bytes": 101264,
+ "quality": 80,
+ "renders": 33,
+ "source": "408f37c6dd638c99da980e5fb8e259e38f50091a2ebca5f3b52c3332f9108cc4",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

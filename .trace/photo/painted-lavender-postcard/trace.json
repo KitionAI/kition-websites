@@ -1,0 +1,343 @@
+{
+ "format": 1,
+ "id": "photo/painted-lavender-postcard",
+ "size": [
+  1500,
+  1000
+ ],
+ "frameSize": [
+  640,
+  427
+ ],
+ "commands": 47,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "gradient.fill.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Add fill gradient"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "layer.renameLayer",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1020,
+      230,
+      171,
+      171
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Rename layer layer +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      438,
+      1500,
+      562
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      539,
+      1500,
+      461
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape +13"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      792,
+      564,
+      703,
+      436
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      804,
+      567,
+      696,
+      400
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add shape +4"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      255,
+      468,
+      110,
+      131
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      305,
+      590,
+      12,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "layer.new.layer",
+    "tool.setColors",
+    "select.rect",
+    "filter.render.clouds",
+    "filter.noise.addNoise"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1500,
+      600
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Layer new layer +4"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "filter.blur.gaussianBlur"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      605,
+      597,
+      893,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Gaussian blur blur filter"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "edit.deselectAll",
+    "layer.setProps"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1500,
+      600
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Deselect all edit +1"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "select.allLayers",
+    "layer.objectLayers.convertToObjectLayer",
+    "layer.renameLayer",
+    "filter.gallery.spatter"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      225,
+      1500,
+      775
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "All layers select +3"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "filter.gallery.fresco",
+    "filter.gallery.texturizer",
+    "shape.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/13.webp",
+   "caption": "Fresco gallery filter +2"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.dropShadow",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1287,
+      77,
+      138,
+      169
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add shape +2"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      105,
+      126,
+      391,
+      59
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 47,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      110,
+      206,
+      769,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text"
+  }
+ ],
+ "bytes": 303486,
+ "quality": 80,
+ "renders": 33,
+ "source": "ffe36a72ab4f200045c426c376b02edb269796cb5ff6d37cefdb2a2f44420703",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

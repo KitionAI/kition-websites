@@ -1,0 +1,334 @@
+{
+ "format": 1,
+ "id": "scene/material-study-spheres",
+ "size": [
+  1024,
+  576
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 30,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "edit.delete"
+   ],
+   "kind": "delete",
+   "targets": [
+    {
+     "rect": [
+      418,
+      194,
+      181,
+      202
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Delete edit"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "render.set",
+    "object.addBackdrop"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1024,
+      278
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set render +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "material.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      170,
+      0,
+      854,
+      365
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New material"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "object.addUvSphere"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      254,
+      238
+     ]
+    },
+    {
+     "rect": [
+      341,
+      202,
+      67,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add uv sphere object"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "material.new",
+    "object.addUvSphere",
+    "material.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      341,
+      202,
+      134,
+      78
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New material +2"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "object.addUvSphere"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      406,
+      213,
+      141,
+      82
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add uv sphere object"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "material.new",
+    "material.set"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/07.webp",
+   "caption": "New material +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "object.addUvSphere",
+    "material.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      477,
+      224,
+      149,
+      86
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add uv sphere object +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "object.addUvSphere",
+    "material.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      552,
+      237,
+      158,
+      91
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add uv sphere object +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "object.shadeSmooth",
+    "object.transform",
+    "object.lookAt",
+    "camera.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      166,
+      462,
+      83,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Shade smooth object +3"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "object.addLight"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/11.webp",
+   "caption": "Add light object"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "object.lookAt"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      819,
+      0,
+      205,
+      56
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Look at object"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "light.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      352,
+      216,
+      395,
+      125
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Set light"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "object.addLight",
+    "object.lookAt",
+    "light.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      354,
+      229,
+      638,
+      347
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add light object +2"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "world.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      254,
+      238
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Set world"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "material.delete",
+    "edit.deselectAll",
+    "view.overlays",
+    "view.camera"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1024,
+      576
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Delete material +3"
+  }
+ ],
+ "bytes": 305774,
+ "quality": 80,
+ "renders": 31,
+ "source": "542b16a01ae62d542ecfb6e3f20afc59e9bfdcd8955d3983dd3d5e818faafe0d",
+ "kit": {
+  "repo": "kition-scene",
+  "commit": "cf8434ee5e"
+ },
+ "version": 3
+}

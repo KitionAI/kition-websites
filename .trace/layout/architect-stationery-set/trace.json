@@ -1,0 +1,389 @@
+{
+ "format": 1,
+ "id": "layout/architect-stationery-set",
+ "size": [
+  1099,
+  842
+ ],
+ "frameSize": [
+  640,
+  490
+ ],
+ "commands": 75,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 5,
+   "commands": [
+    "layout.documentSetup",
+    "layout.pageSize",
+    "layout.pages.toSpread",
+    "layout.pages.toSpread",
+    "file.inspect"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      596,
+      0,
+      503,
+      149
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Document setup layout +4"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      57,
+      57,
+      24,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Letterhead (page 1)"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "object.opacity",
+    "frame.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      69,
+      62,
+      168,
+      31
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Letterhead (page 1) · add frame +3"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      105,
+      62,
+      175,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Letterhead (page 1) · select text +4"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "frame.add",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      450,
+      60,
+      89,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Letterhead (page 1) · add frame +4"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "path.add",
+    "object.stroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      57,
+      129,
+      483,
+      3
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Letterhead (page 1) · add path +1"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "frame.add",
+    "story.get",
+    "text.select"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      57,
+      165,
+      483,
+      270
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Letterhead (page 1) · add frame +2"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "style.paragraph.apply",
+    "edit.find"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      57,
+      162,
+      483,
+      351
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Letterhead (page 1) · apply paragraph style +1"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      57,
+      199,
+      476,
+      313
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Letterhead (page 1) · select text +1"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      0,
+      790,
+      596,
+      52
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Letterhead (page 1) · exit to frame text +2"
+  },
+  {
+   "at": 49,
+   "commands": [
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      57,
+      808,
+      414,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Letterhead (page 1) · add frame +3"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.fill",
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      596,
+      0,
+      252,
+      155
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Business card front (page 2)"
+  },
+  {
+   "at": 59,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      649,
+      93,
+      144,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Business card front (page 2) · select text +2"
+  },
+  {
+   "at": 61,
+   "commands": [
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      847,
+      0,
+      252,
+      149
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Business card back (page 3)"
+  },
+  {
+   "at": 70,
+   "commands": [
+    "frame.add",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "text.para",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      867,
+      26,
+      127,
+      53
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Business card back (page 3) · add frame +8"
+  },
+  {
+   "at": 75,
+   "commands": [
+    "text.para",
+    "text.exitToFrame",
+    "path.add",
+    "object.stroke",
+    "font.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      867,
+      50,
+      127,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Business card back (page 3) · para text +4"
+  }
+ ],
+ "bytes": 102106,
+ "quality": 80,
+ "renders": 33,
+ "source": "9e89317bd1ef93b565fc2eafff15e404e4ace7dba1e13cbba5cd48f404cfb3b7",
+ "kit": {
+  "repo": "kition-layout",
+  "commit": "f0d4323cff"
+ },
+ "version": 3
+}

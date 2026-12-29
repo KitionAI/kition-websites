@@ -1,0 +1,250 @@
+{
+ "format": 1,
+ "id": "design/coffee-shop-opening",
+ "size": [
+  1080,
+  1080
+ ],
+ "frameSize": [
+  640,
+  640
+ ],
+ "commands": 17,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "page.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "The shop's colors"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      440,
+      373,
+      640,
+      707
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "The table"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      440,
+      440,
+      599,
+      608
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Saucer and cup"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      489,
+      488,
+      425,
+      322
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Saucer and cup · add shape"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      891,
+      545,
+      122,
+      116
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Saucer and cup · add shape"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      552,
+      594,
+      371,
+      334
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Saucer and cup · add shape"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      575,
+      575,
+      309,
+      309
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Saucer and cup · add shape"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      618,
+      618,
+      224,
+      224
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Saucer and cup · add shape"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      646,
+      656,
+      157,
+      147
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Saucer and cup · add shape"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      79,
+      98,
+      599,
+      327
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The news"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      73,
+      466,
+      351,
+      96
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The news · add text"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      74,
+      967,
+      297,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The news · add text"
+  }
+ ],
+ "bytes": 93866,
+ "quality": 80,
+ "renders": 18,
+ "source": "e524a0f83b9c974b8743e81a26ba1fd9514789eed14e32ca0fa66f7c7b33ebb0",
+ "kit": {
+  "repo": "kition-design",
+  "commit": "a141eff002"
+ },
+ "version": 3
+}

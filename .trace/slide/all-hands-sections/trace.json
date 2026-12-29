@@ -1,0 +1,513 @@
+{
+ "format": 1,
+ "id": "slide/all-hands-sections",
+ "size": [
+  960,
+  540
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 77,
+ "frame0": "frames/00.webp",
+ "paged": true,
+ "pages": 5,
+ "pageKind": "slide",
+ "beats": [
+  {
+   "at": 5,
+   "commands": [
+    "theme.set",
+    "theme.fonts",
+    "slide.inspect",
+    "text.set",
+    "text.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      120,
+      87,
+      722,
+      329
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set theme +4",
+   "page": 0
+  },
+  {
+   "at": 7,
+   "commands": [
+    "format.bold",
+    "slide.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      65,
+      135,
+      831,
+      347
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Bold format +1",
+   "page": 1,
+   "base": "frames/02.webp"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "slide.inspect",
+    "slide.background",
+    "text.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/04.webp",
+   "caption": "Inspect slide +2",
+   "page": 1
+  },
+  {
+   "at": 17,
+   "commands": [
+    "text.set",
+    "format.bold",
+    "format.fontSize",
+    "format.color",
+    "format.color",
+    "format.fontSize",
+    "textBox.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      65,
+      299,
+      833,
+      183
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set text +6",
+   "page": 1
+  },
+  {
+   "at": 19,
+   "commands": [
+    "format.fontName",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      569,
+      27,
+      191,
+      206
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Font name format +1",
+   "page": 1
+  },
+  {
+   "at": 22,
+   "commands": [
+    "format.bold",
+    "format.align",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      581,
+      80,
+      336,
+      153
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Bold format +2",
+   "page": 1
+  },
+  {
+   "at": 26,
+   "commands": [
+    "arrange.sendToBack",
+    "shape.insert",
+    "shape.fill",
+    "shape.line"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      65,
+      120,
+      65,
+      6
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Send to back arrange +3",
+   "page": 1
+  },
+  {
+   "at": 31,
+   "commands": [
+    "slide.new",
+    "slide.inspect",
+    "text.set",
+    "text.set",
+    "text.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      69,
+      63,
+      813,
+      251
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "New slide +4",
+   "page": 2,
+   "base": "frames/09.webp"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "format.bold",
+    "slide.new",
+    "slide.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      65,
+      135,
+      831,
+      347
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Bold format +2",
+   "page": 3,
+   "base": "frames/11.webp"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "slide.background",
+    "text.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/13.webp",
+   "caption": "Background slide +1",
+   "page": 3
+  },
+  {
+   "at": 43,
+   "commands": [
+    "text.set",
+    "format.bold",
+    "format.fontSize",
+    "format.color",
+    "format.color",
+    "format.fontSize",
+    "textBox.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      65,
+      300,
+      833,
+      182
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Set text +6",
+   "page": 3
+  },
+  {
+   "at": 46,
+   "commands": [
+    "format.fontName",
+    "format.fontSize",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      569,
+      29,
+      269,
+      203
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Font name format +2",
+   "page": 3
+  },
+  {
+   "at": 48,
+   "commands": [
+    "format.align",
+    "format.color"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      578,
+      80,
+      345,
+      152
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Align format +1",
+   "page": 3
+  },
+  {
+   "at": 51,
+   "commands": [
+    "arrange.sendToBack",
+    "shape.insert",
+    "shape.fill"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      65,
+      120,
+      66,
+      8
+     ]
+    }
+   ],
+   "frame": "frames/17.webp",
+   "caption": "Send to back arrange +2",
+   "page": 3
+  },
+  {
+   "at": 58,
+   "commands": [
+    "shape.line",
+    "slide.new",
+    "slide.inspect",
+    "text.set",
+    "text.set",
+    "text.set",
+    "text.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      69,
+      63,
+      833,
+      425
+     ]
+    }
+   ],
+   "frame": "frames/19.webp",
+   "caption": "Line shape +6",
+   "page": 4,
+   "base": "frames/18.webp"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "text.set",
+    "format.bold"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      488,
+      198,
+      414,
+      290
+     ]
+    },
+    {
+     "rect": [
+      71,
+      62,
+      485,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/20.webp",
+   "caption": "Set text +1",
+   "page": 4
+  },
+  {
+   "at": 63,
+   "commands": [
+    "format.color",
+    "format.color",
+    "file.inspect"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      69,
+      170,
+      57,
+      23
+     ]
+    },
+    {
+     "rect": [
+      497,
+      168,
+      53,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/21.webp",
+   "caption": "Color format +2",
+   "page": 4
+  },
+  {
+   "at": 67,
+   "commands": [
+    "section.add",
+    "section.add",
+    "section.add",
+    "slide.headerFooter"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      390,
+      509,
+      182,
+      14
+     ]
+    },
+    {
+     "rect": [
+      887,
+      509,
+      6,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/22.webp",
+   "caption": "Add section +3",
+   "page": 4
+  },
+  {
+   "at": 70,
+   "commands": [
+    "slide.inspect",
+    "format.color",
+    "slide.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      390,
+      509,
+      182,
+      14
+     ]
+    },
+    {
+     "rect": [
+      887,
+      509,
+      6,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/24.webp",
+   "caption": "Inspect slide +2",
+   "page": 1,
+   "base": "frames/23.webp"
+  },
+  {
+   "at": 77,
+   "commands": [
+    "format.color",
+    "slide.inspect",
+    "format.color",
+    "slide.inspect",
+    "format.color",
+    "slide.go",
+    "file.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      390,
+      509,
+      182,
+      14
+     ]
+    },
+    {
+     "rect": [
+      887,
+      509,
+      6,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/26.webp",
+   "caption": "Color format +6",
+   "page": 3,
+   "base": "frames/25.webp"
+  }
+ ],
+ "bytes": 154878,
+ "quality": 80,
+ "renders": 35,
+ "source": "ce6dea5a3a6f4086ae816b4c86ebfe09aa0c076a94922a0a174c0d81cd60d646",
+ "kit": {
+  "repo": "kition-slide",
+  "commit": "ed73b00c0e"
+ },
+ "version": 3
+}

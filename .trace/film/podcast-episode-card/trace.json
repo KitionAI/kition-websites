@@ -1,0 +1,516 @@
+{
+ "format": 1,
+ "id": "film/podcast-episode-card",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 211,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 13,
+   "commands": [
+    "sequence.new",
+    "item.newColorMatte",
+    "timeline.place",
+    "timeline.place",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newEllipse",
+    "graphics.set",
+    "graphics.newEllipse",
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newText"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      202,
+      214,
+      252,
+      238
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +12"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      554,
+      202,
+      506,
+      318
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set graphics +6"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      576,
+      458,
+      56,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New rectangle graphics +5"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      642,
+      444,
+      78,
+      122
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New rectangle graphics +6"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      708,
+      434,
+      78,
+      142
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics +6"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      796,
+      448,
+      56,
+      114
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New rectangle graphics +5"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      862,
+      440,
+      78,
+      130
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New rectangle graphics +6"
+  },
+  {
+   "at": 59,
+   "commands": [
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      928,
+      456,
+      78,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set graphics +5"
+  },
+  {
+   "at": 66,
+   "commands": [
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      994,
+      450,
+      78,
+      110
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set graphics +6"
+  },
+  {
+   "at": 99,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      664,
+      440,
+      12,
+      130
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "the waveform"
+  },
+  {
+   "at": 106,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      664,
+      440,
+      34,
+      130
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "the waveform · set param effect +6"
+  },
+  {
+   "at": 112,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      686,
+      434,
+      34,
+      142
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "the waveform · set param effect +5"
+  },
+  {
+   "at": 119,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      708,
+      434,
+      34,
+      142
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "the waveform · set param effect +6"
+  },
+  {
+   "at": 125,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      730,
+      434,
+      34,
+      142
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "the waveform · set param effect +5"
+  },
+  {
+   "at": 132,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      752,
+      456,
+      12,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "the waveform · set param effect +6"
+  },
+  {
+   "at": 211,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/16.webp",
+   "caption": "the waveform · set param effect +78"
+  }
+ ],
+ "bytes": 152060,
+ "quality": 80,
+ "renders": 33,
+ "source": "7704d16d4dd734022b6488579624702673de122651a33b00fb90e672d781ae53",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

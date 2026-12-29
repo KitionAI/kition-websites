@@ -1,0 +1,48 @@
+{
+ "format": 1,
+ "id": "film/sunset-to-aurora-dissolve",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 4,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "sequence.applyVideoTransition"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Apply video transition sequence"
+  }
+ ],
+ "bytes": 10106,
+ "quality": 80,
+ "renders": 5,
+ "source": "bcbd0c6d7eea8dbc478ca7c07e34c151f015a45e14094210314400b7bae092cb",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "dcf0f7ab74"
+ },
+ "version": 3
+}

@@ -1,0 +1,447 @@
+{
+ "format": 1,
+ "id": "slide/water-cycle-lesson",
+ "size": [
+  960,
+  540
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 101,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "theme.fonts",
+    "slide.layout",
+    "slide.background"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      960,
+      416
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Fonts theme +2"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "textBox.insert",
+    "format.fontSize",
+    "format.bold",
+    "format.spacing",
+    "format.color",
+    "textBox.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      56,
+      59,
+      195,
+      44
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "left column"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "format.fontName",
+    "format.fontSize",
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      56,
+      83,
+      315,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "left column · font name format +3"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "textBox.insert",
+    "format.fontSize",
+    "format.color",
+    "format.lineSpacing",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "shape.adjust",
+    "textBox.insert",
+    "format.fontSize",
+    "format.bold",
+    "format.spacing",
+    "format.color",
+    "textBox.insert",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      48,
+      149,
+      332,
+      303
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "left column · insert text box +14"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "format.color",
+    "format.bullets",
+    "format.paragraph",
+    "shape.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      519,
+      110,
+      342,
+      342
+     ]
+    },
+    {
+     "rect": [
+      77,
+      299,
+      281,
+      107
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "left column · color format +3"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "shape.fill",
+    "shape.line",
+    "shape.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      519,
+      110,
+      342,
+      342
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "cycle ring and sun · fill shape +2"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.fontSize",
+    "format.italic",
+    "format.color",
+    "format.align",
+    "shape.insert",
+    "shape.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      636,
+      225,
+      306,
+      128
+     ]
+    },
+    {
+     "rect": [
+      614,
+      51,
+      153,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "cycle ring and sun · fill shape +8"
+  },
+  {
+   "at": 47,
+   "commands": [
+    "shape.insert",
+    "shape.insert",
+    "shape.fill"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      440,
+      248,
+      152,
+      66
+     ]
+    },
+    {
+     "rect": [
+      614,
+      443,
+      153,
+      68
+     ]
+    },
+    {
+     "rect": [
+      615,
+      53,
+      150,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "stage cards · insert shape +2"
+  },
+  {
+   "at": 63,
+   "commands": [
+    "shape.fill",
+    "shape.fill",
+    "shape.fill",
+    "shape.line",
+    "shape.effects",
+    "format.fontSize",
+    "format.color",
+    "shape.connect",
+    "shape.connect",
+    "shape.connect",
+    "shape.connect",
+    "shape.line",
+    "text.edit",
+    "text.select",
+    "format.bold",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      434,
+      50,
+      513,
+      468
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "stage cards · fill shape +15"
+  },
+  {
+   "at": 69,
+   "commands": [
+    "text.exit",
+    "text.edit",
+    "text.select",
+    "format.bold",
+    "format.fontSize",
+    "text.exit"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      801,
+      269,
+      129,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "stage cards · exit text +5"
+  },
+  {
+   "at": 73,
+   "commands": [
+    "text.edit",
+    "text.select",
+    "format.bold",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      644,
+      464,
+      95,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "stage cards · edit text +3"
+  },
+  {
+   "at": 79,
+   "commands": [
+    "text.exit",
+    "text.edit",
+    "text.select",
+    "format.bold",
+    "format.fontSize",
+    "text.exit"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      453,
+      269,
+      125,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "stage cards · exit text +5"
+  },
+  {
+   "at": 85,
+   "commands": [
+    "text.edit",
+    "text.select",
+    "format.bold",
+    "format.color",
+    "text.exit",
+    "text.edit"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      95,
+      299,
+      242,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "stage cards · edit text +5"
+  },
+  {
+   "at": 88,
+   "commands": [
+    "text.select",
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      95,
+      320,
+      221,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "stage cards · select text +2"
+  },
+  {
+   "at": 95,
+   "commands": [
+    "text.exit",
+    "text.edit",
+    "text.select",
+    "format.bold",
+    "format.color",
+    "text.exit",
+    "text.edit"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      95,
+      357,
+      255,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "stage cards · exit text +6"
+  },
+  {
+   "at": 101,
+   "commands": [
+    "text.select",
+    "format.bold",
+    "format.color",
+    "text.exit",
+    "slide.notes",
+    "slide.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      93,
+      380,
+      255,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "stage cards · select text +5"
+  }
+ ],
+ "bytes": 204428,
+ "quality": 80,
+ "renders": 33,
+ "source": "c8e359c7aab003bfb032d816a389e992aadf5bb8e1fa09ef2734d73f66f8c2d0",
+ "kit": {
+  "repo": "kition-slide",
+  "commit": "ed73b00c0e"
+ },
+ "version": 3
+}

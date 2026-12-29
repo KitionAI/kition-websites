@@ -1,0 +1,329 @@
+{
+ "format": 1,
+ "id": "photo/instagram-story-plant-market",
+ "size": [
+  900,
+  1600
+ ],
+ "frameSize": [
+  360,
+  640
+ ],
+ "commands": 24,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "layer.newFillLayer.solidColor"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Solid color new fill layer layer"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "layer.setProps",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      205,
+      120,
+      483,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set props layer +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      228,
+      185,
+      478,
+      88
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      145,
+      308,
+      615,
+      85
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.new.group",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      150,
+      470,
+      600,
+      693
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Group new layer +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      330,
+      600,
+      240,
+      240
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "layer.addClippingMask",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      283,
+      700,
+      333,
+      310
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add clipping mask layer +1"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.innerShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      350,
+      1020,
+      200,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      330,
+      990,
+      240,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "layer.new.group",
+    "layer.moveTo",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      603,
+      470,
+      205,
+      210
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Group new layer +2"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "layer.layerStyle.dropShadow",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      615,
+      500,
+      195,
+      183
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Drop shadow layer style layer +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      653,
+      588,
+      100,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      248,
+      1293,
+      415,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "layer.moveTo",
+    "shape.add"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      230,
+      1380,
+      440,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Move to layer +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      318,
+      1415,
+      263,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      315,
+      1523,
+      270,
+      23
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text"
+  }
+ ],
+ "bytes": 107754,
+ "quality": 80,
+ "renders": 25,
+ "source": "ef3aa40127dc2df16f95f439ab05c30c177f5ce3fb040007062d0584ef6d9980",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

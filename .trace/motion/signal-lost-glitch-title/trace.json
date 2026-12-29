@@ -1,0 +1,182 @@
+{
+ "format": 1,
+ "id": "motion/signal-lost-glitch-title",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 22,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid",
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      228,
+      0,
+      824,
+      720
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "effect.apply",
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      150,
+      290,
+      970,
+      100
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      134,
+      270,
+      1000,
+      140
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add style layer"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "layer.style.add",
+    "layer.applyTextPreset",
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      216,
+      450,
+      840,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add style layer +2"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "time.set",
+    "layer.applyTextPreset",
+    "layer.newAdjustment",
+    "effect.apply",
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/05.webp",
+   "caption": "Set time +5"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/06.webp",
+   "caption": "Add key prop +2"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      100,
+      270,
+      1034,
+      90
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add key prop +1"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "prop.addKey",
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      118,
+      290,
+      114,
+      180
+     ]
+    },
+    {
+     "rect": [
+      1042,
+      292,
+      60,
+      174
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add key prop +1"
+  }
+ ],
+ "bytes": 61512,
+ "quality": 80,
+ "renders": 23,
+ "source": "146cdaefdbe2f23d3e1ff9867d150c037dcd86a2d2778936a5dc7c1e63b2c402",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "ce440d2ab7"
+ },
+ "version": 3
+}

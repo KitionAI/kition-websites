@@ -1,0 +1,350 @@
+{
+ "format": 1,
+ "id": "photo/certificate-of-achievement",
+ "size": [
+  1414,
+  1000
+ ],
+ "frameSize": [
+  640,
+  453
+ ],
+ "commands": 36,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "layer.newFillLayer.solidColor"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      998,
+      1414,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Solid color new fill layer layer"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "layer.setProps",
+    "shape.add",
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      380,
+      170,
+      658,
+      660
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set props layer +2"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "layer.new.group",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "layer.new.group",
+    "layer.moveTo",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      31,
+      31,
+      1354,
+      938
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Group new layer +10"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      484,
+      243,
+      431,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      442,
+      338,
+      539,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      411,
+      404,
+      608,
+      102
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      407,
+      508,
+      601,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      358,
+      547,
+      698,
+      108
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "layer.new.group",
+    "layer.moveTo",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      190,
+      799,
+      300,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Group new layer +2"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      250,
+      748,
+      188,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      179,
+      826,
+      318,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      924,
+      799,
+      303,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      981,
+      755,
+      197,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      992,
+      826,
+      161,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "layer.new.group",
+    "layer.moveTo",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      652,
+      788,
+      110,
+      115
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Group new layer +2"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.gradientOverlay",
+    "layer.layerStyle.bevelEmboss",
+    "shape.add",
+    "text.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      623,
+      702,
+      170,
+      168
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add shape +4"
+  }
+ ],
+ "bytes": 207578,
+ "quality": 80,
+ "renders": 37,
+ "source": "f99e18acacb297dea286ef8e89f9e4ad01b0451310acf57e38416564536abefd",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

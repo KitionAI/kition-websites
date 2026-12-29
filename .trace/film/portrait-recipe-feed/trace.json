@@ -1,0 +1,320 @@
+{
+ "format": 1,
+ "id": "film/portrait-recipe-feed",
+ "size": [
+  1080,
+  1350
+ ],
+ "frameSize": [
+  512,
+  640
+ ],
+ "commands": 24,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.settings",
+    "item.newColorMatte",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings sequence +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1080,
+      462
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      91,
+      131,
+      397,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      91,
+      131,
+      551,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      89,
+      190,
+      586,
+      230
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      93,
+      310,
+      525,
+      110
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      93,
+      527,
+      892,
+      437
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      91,
+      527,
+      896,
+      538
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.setCharStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      93,
+      527,
+      871,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set char style graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.setCharStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      91,
+      679,
+      896,
+      78
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Set char style graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.setCharStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      93,
+      833,
+      835,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set char style graphics"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "graphics.setCharStyle"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      93,
+      987,
+      859,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Set char style graphics"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      91,
+      1196,
+      899,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/14.webp",
+   "caption": "New rectangle graphics +2"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      91,
+      1194,
+      449,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "graphics.newText",
+    "graphics.set",
+    "graphics.list"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      91,
+      1251,
+      527,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "New text graphics +2"
+  }
+ ],
+ "bytes": 177784,
+ "quality": 80,
+ "renders": 25,
+ "source": "8781ff5879f740de22ebf249c11f34b0e7ee43c7933f4387a97fae9bd2d6aafc",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

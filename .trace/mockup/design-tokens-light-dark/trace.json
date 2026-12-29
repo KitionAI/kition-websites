@@ -1,0 +1,456 @@
+{
+ "format": 1,
+ "id": "mockup/design-tokens-light-dark",
+ "size": [
+  1200,
+  690
+ ],
+ "frameSize": [
+  640,
+  368
+ ],
+ "commands": 110,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 14,
+   "commands": [
+    "edit.selectAll",
+    "node.set",
+    "variable.addCollection",
+    "variable.add",
+    "variable.add",
+    "variable.add",
+    "variable.add",
+    "variable.add",
+    "variable.add",
+    "variable.add",
+    "variable.bind",
+    "text.add",
+    "text.add",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      49,
+      51,
+      386,
+      54
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Select all edit +13"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "node.add",
+    "node.add",
+    "variable.bind",
+    "node.add",
+    "variable.bind",
+    "variable.setMode",
+    "text.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "variable.bind",
+    "node.add",
+    "variable.bind",
+    "variable.setMode",
+    "text.add",
+    "text.add",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      49,
+      141,
+      234,
+      75
+     ]
+    },
+    {
+     "rect": [
+      441,
+      150,
+      128,
+      54
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add node +16"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "node.add",
+    "variable.bind",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      49,
+      223,
+      101,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add node +2"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "variable.bind",
+    "variable.setMode",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      107,
+      225,
+      122,
+      30
+     ]
+    },
+    {
+     "rect": [
+      439,
+      234,
+      129,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Bind variable +3"
+  },
+  {
+   "at": 55,
+   "commands": [
+    "node.add",
+    "node.add",
+    "variable.bind",
+    "node.add",
+    "variable.bind",
+    "variable.setMode",
+    "text.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "variable.bind",
+    "node.add",
+    "variable.bind",
+    "variable.setMode",
+    "text.add",
+    "text.add",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      49,
+      255,
+      201,
+      84
+     ]
+    },
+    {
+     "rect": [
+      433,
+      276,
+      135,
+      54
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add node +16"
+  },
+  {
+   "at": 58,
+   "commands": [
+    "node.add",
+    "variable.bind",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      49,
+      351,
+      101,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add node +2"
+  },
+  {
+   "at": 62,
+   "commands": [
+    "variable.bind",
+    "variable.setMode",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      105,
+      351,
+      143,
+      32
+     ]
+    },
+    {
+     "rect": [
+      435,
+      360,
+      133,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Bind variable +3"
+  },
+  {
+   "at": 72,
+   "commands": [
+    "node.add",
+    "node.add",
+    "variable.bind",
+    "node.add",
+    "variable.bind",
+    "variable.setMode",
+    "text.add",
+    "text.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      49,
+      381,
+      223,
+      165
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add node +9"
+  },
+  {
+   "at": 76,
+   "commands": [
+    "style.add",
+    "style.apply",
+    "text.add",
+    "style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      544,
+      223,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add style +3"
+  },
+  {
+   "at": 79,
+   "commands": [
+    "style.apply",
+    "text.add",
+    "style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      594,
+      263,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Apply style +2"
+  },
+  {
+   "at": 83,
+   "commands": [
+    "style.apply",
+    "text.add",
+    "style.add",
+    "style.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      624,
+      129,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Apply style +3"
+  },
+  {
+   "at": 89,
+   "commands": [
+    "node.add",
+    "variable.bind",
+    "node.add",
+    "variable.bind",
+    "variable.setMode",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      904,
+      139,
+      274,
+      274
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add node +5"
+  },
+  {
+   "at": 93,
+   "commands": [
+    "variable.bind",
+    "variable.bind",
+    "node.add",
+    "variable.bind"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      662,
+      186,
+      45,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Bind variable +3"
+  },
+  {
+   "at": 96,
+   "commands": [
+    "text.add",
+    "variable.bind",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      664,
+      248,
+      189,
+      75
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 100,
+   "commands": [
+    "variable.bind",
+    "node.add",
+    "variable.bind",
+    "text.add"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      662,
+      287,
+      195,
+      88
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Bind variable +3"
+  },
+  {
+   "at": 110,
+   "commands": [
+    "variable.bind",
+    "edit.duplicate",
+    "node.reparent",
+    "node.set",
+    "text.add",
+    "text.add",
+    "node.get",
+    "variable.list",
+    "style.list",
+    "text.missingFonts"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      904,
+      163,
+      264,
+      278
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Bind variable +9"
+  }
+ ],
+ "bytes": 118880,
+ "quality": 80,
+ "renders": 33,
+ "source": "22f8db92ecf7f03ef71c38452718af82d266b2ca56c6379dd2b4fcf0e0a259d3",
+ "kit": {
+  "repo": "kition-mockup",
+  "commit": "26d6d5cd5a"
+ },
+ "version": 3
+}

@@ -1,0 +1,443 @@
+{
+ "format": 1,
+ "id": "doc/neighbourhood-newsletter",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 121,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 19,
+   "commands": [
+    "spelling.proofing",
+    "theme.fonts",
+    "page.margins",
+    "page.hyphenation",
+    "style.set",
+    "style.set",
+    "style.set",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      68,
+      41,
+      475,
+      53
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Masthead"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "paragraph.shading",
+    "paragraph.tabs",
+    "text.insert",
+    "text.tab",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      45,
+      108,
+      523,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Masthead · new paragraph text +6"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "text.tab",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "paragraph.shading",
+    "page.break",
+    "page.columns",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      45,
+      135,
+      96,
+      6
+     ]
+    },
+    {
+     "rect": [
+      465,
+      109,
+      100,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Masthead · tab text +7"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      45,
+      152,
+      162,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Three columns from here on · new paragraph text +3"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "paragraph.normal",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      45,
+      197,
+      163,
+      212
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Three columns from here on · normal paragraph +3"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      45,
+      420,
+      163,
+      61
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Three columns from here on · new paragraph text +2"
+  },
+  {
+   "at": 57,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.normal",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      45,
+      134,
+      344,
+      619
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Three columns from here on · insert text +11"
+  },
+  {
+   "at": 61,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      224,
+      207,
+      164,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Three columns from here on · new paragraph text +3"
+  },
+  {
+   "at": 64,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      224,
+      291,
+      78,
+      6
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Three columns from here on · insert text +2"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.normal",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      224,
+      307,
+      164,
+      149
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Three columns from here on · insert text +3"
+  },
+  {
+   "at": 83,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.normal",
+    "text.insert",
+    "text.columnBreak",
+    "text.newParagraph",
+    "paragraph.heading2"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      224,
+      134,
+      173,
+      619
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Three columns from here on · new paragraph text +14"
+  },
+  {
+   "at": 87,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.normal",
+    "format.alignLeft"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      404,
+      158,
+      108,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Three columns from here on · insert text +3"
+  },
+  {
+   "at": 91,
+   "commands": [
+    "paragraph.bullets",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      422,
+      177,
+      142,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Three columns from here on · bullets paragraph +3"
+  },
+  {
+   "at": 95,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      422,
+      230,
+      141,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Three columns from here on · new paragraph text +3"
+  },
+  {
+   "at": 117,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.bullets",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "paragraph.spacing",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.normal",
+    "format.alignLeft",
+    "paragraph.shading",
+    "paragraph.borders",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "drawing.insert",
+    "header.close"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      398,
+      291,
+      169,
+      344
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Three columns from here on · new paragraph text +21"
+  },
+  {
+   "at": 121,
+   "commands": [
+    "select.text",
+    "select.collapse",
+    "dropCap.set",
+    "drawing.describe"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      45,
+      197,
+      163,
+      116
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The drop cap goes on last"
+  }
+ ],
+ "bytes": 404558,
+ "quality": 64,
+ "renders": 33,
+ "source": "6ab1d4affd058b8695088c0ce02fedb5eb4a44e5571e123306546b4310f52cc0",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

@@ -1,0 +1,338 @@
+{
+ "format": 1,
+ "id": "film/field-interview-voice-cleanup",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 33,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "audioMixing.setType",
+    "audioMixing.applyPreset",
+    "audioMixing.set",
+    "audioMixing.autoMatch",
+    "audioMixing.inspect",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1179,
+      219,
+      642,
+      642
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set type audio mixing +6"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1230,
+      276,
+      255,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1230,
+      276,
+      375,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1230,
+      333,
+      405,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1233,
+      441,
+      228,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1719,
+      441,
+      51,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1233,
+      501,
+      252,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1233,
+      504,
+      252,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1728,
+      510,
+      42,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1233,
+      561,
+      123,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1671,
+      561,
+      99,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1233,
+      621,
+      45,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1566,
+      624,
+      204,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1230,
+      732,
+      171,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1608,
+      732,
+      162,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "New text graphics +1"
+  }
+ ],
+ "bytes": 89854,
+ "quality": 80,
+ "renders": 34,
+ "source": "7f61fa04f9b0e581c0df617f0ad255ab797050488ddae5e6bee30d8a09ba0e80",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

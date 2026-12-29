@@ -1,0 +1,342 @@
+{
+ "format": 1,
+ "id": "design/autumn-market-poster",
+ "size": [
+  1080,
+  1440
+ ],
+ "frameSize": [
+  480,
+  640
+ ],
+ "commands": 37,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 19,
+   "commands": [
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "style.add",
+    "style.add",
+    "style.add",
+    "page.set",
+    "page.rename",
+    "frame.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Brand colors"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      839,
+      0,
+      122,
+      243
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "The awning · add shape"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      961,
+      0,
+      119,
+      243
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "The awning · add shape"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      77,
+      360,
+      794,
+      378
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The heading"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      77,
+      799,
+      621,
+      108
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The heading · add text"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      612,
+      900,
+      191,
+      191
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Apples and a pumpkin"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      776,
+      900,
+      167,
+      191
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Apples and a pumpkin · add shape"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      686,
+      884,
+      185,
+      214
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Apples and a pumpkin · add shape"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      761,
+      844,
+      38,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Apples and a pumpkin · add shape"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      889,
+      956,
+      133,
+      133
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Apples and a pumpkin · add shape"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      952,
+      923,
+      52,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Apples and a pumpkin · add shape"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      77,
+      1087,
+      929,
+      92
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "When and where"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "frame.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      77,
+      1145,
+      929,
+      106
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "When and where · add frame +1"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      77,
+      1224,
+      929,
+      95
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "When and where · add text"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      77,
+      1285,
+      929,
+      99
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "When and where · add text"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "code.add",
+    "page.adapt",
+    "page.adapt"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      770,
+      1141,
+      189,
+      189
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "When and where · add code +2"
+  }
+ ],
+ "bytes": 193454,
+ "quality": 80,
+ "renders": 38,
+ "source": "587f8c4992271a203d982aa5bcf923a3bbf5ad63246eae26a62b6c477a95c30e",
+ "kit": {
+  "repo": "kition-design",
+  "commit": "a141eff002"
+ },
+ "version": 3
+}

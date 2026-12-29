@@ -1,0 +1,248 @@
+{
+ "format": 1,
+ "id": "photo/fire-title-flames",
+ "size": [
+  1600,
+  900
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 24,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "edit.fill"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Fill edit"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "gradient.fill.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      275,
+      35,
+      1050,
+      865
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add fill gradient"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "layer.renameLayer",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      258,
+      405,
+      1088,
+      160
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Rename layer layer +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "text.convertToWorkPath",
+    "layer.new.layer",
+    "layer.moveTo",
+    "layer.select",
+    "filter.render.flame"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      238,
+      298,
+      1125,
+      268
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Convert to work path text +4"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "layer.layerStyle.gradientOverlay",
+    "layer.layerStyle.stroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      255,
+      403,
+      1093,
+      163
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Gradient overlay layer style layer +1"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "layer.layerStyle.outerGlow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      245,
+      395,
+      1113,
+      183
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Outer glow layer style layer"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "layer.new.layer",
+    "edit.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      195,
+      0,
+      1210,
+      900
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Layer new layer +1"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "filter.noise.addNoise",
+    "image.adjustments.threshold"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/08.webp",
+   "caption": "Add noise noise filter +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "filter.other.maximum",
+    "filter.blur.motionBlur",
+    "image.adjustments.hueSaturation"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1600,
+      900
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Maximum other filter +2"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      195,
+      0,
+      1210,
+      900
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Set props layer"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "select.rect",
+    "layer.layerMask.revealSelection"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      10,
+      545,
+      1565,
+      355
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Rect select +1"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "edit.deselectAll",
+    "text.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      328,
+      673,
+      938,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Deselect all edit +1"
+  }
+ ],
+ "bytes": 87978,
+ "quality": 80,
+ "renders": 25,
+ "source": "6224d0d66047bd6fa87b464392301d301911877766622c35c08bcc93398e9832",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

@@ -1,0 +1,282 @@
+{
+ "format": 1,
+ "id": "film/channel-intro-logo-sting",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 31,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +3"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.newPolygon"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      552,
+      200,
+      176,
+      200
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New polygon graphics"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      546,
+      192,
+      188,
+      216
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.newPolygon"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      590,
+      244,
+      100,
+      112
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New polygon graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      584,
+      244,
+      112,
+      112
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newEllipse",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      622,
+      282,
+      36,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New ellipse graphics +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      644,
+      446,
+      442,
+      56
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      380,
+      446,
+      706,
+      56
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      640,
+      532,
+      254,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      414,
+      532,
+      480,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/11.webp",
+   "caption": "the mark spins in and grows, the core counter-rotates,…"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/12.webp",
+   "caption": "the mark spins in and grows,… · set param effect +3"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/13.webp",
+   "caption": "the mark spins in and grows,… · set param effect +1"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/14.webp",
+   "caption": "the mark spins in and grows,… · set param effect +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/15.webp",
+   "caption": "the mark spins in and grows,… · set param effect +1"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/16.webp",
+   "caption": "the mark spins in and grows,… · set param effect +2"
+  }
+ ],
+ "bytes": 78164,
+ "quality": 80,
+ "renders": 32,
+ "source": "7c26978d208597cecd8458dfe11c2026d8173dbf8233bded710b93ac58afcf01",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

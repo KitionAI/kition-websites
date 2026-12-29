@@ -1,0 +1,83 @@
+{
+ "format": 1,
+ "id": "html/help-centre-tabs-accordion",
+ "size": [
+  1000,
+  500
+ ],
+ "frameSize": [
+  640,
+  320
+ ],
+ "commands": 3,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "file.setSource"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      70,
+      47,
+      859,
+      358
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set source file"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "preview.click"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      81,
+      148,
+      839,
+      253
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Click preview"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "preview.click"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      81,
+      280,
+      839,
+      144
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Click preview"
+  }
+ ],
+ "bytes": 22776,
+ "quality": 80,
+ "renders": 4,
+ "source": "c175c999e5fe3dd23ab8a5a9bcb541bc51c8c3823b21c32952f19004faa0cb1d",
+ "kit": {
+  "repo": "kition-html",
+  "commit": "57891fb007"
+ },
+ "version": 3
+}

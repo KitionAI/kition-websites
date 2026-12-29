@@ -1,0 +1,370 @@
+{
+ "format": 1,
+ "id": "cad/mounting-plate-dimensioning",
+ "size": [
+  1307,
+  924
+ ],
+ "frameSize": [
+  640,
+  452
+ ],
+ "commands": 48,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 14,
+   "commands": [
+    "drafting.grid",
+    "drafting.lineweightDisplay",
+    "file.setLimits",
+    "property.linetype",
+    "dimensionStyle.open",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "property.linetypeScale",
+    "multileaderStyle.open",
+    "layer.setCurrent",
+    "polyline.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      296,
+      339,
+      486,
+      325
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Grid drafting +13"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "circle.add",
+    "circle.add",
+    "circle.add",
+    "polyline.add",
+    "layer.setCurrent",
+    "centerMark.add",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      341,
+      392,
+      398,
+      229
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add circle +6"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "layer.setCurrent",
+    "dimension.addOrdinate"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      292,
+      660,
+      16,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set current layer +1"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "dimension.addOrdinate"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      372,
+      581,
+      16,
+      161
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add ordinate dimension"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "dimension.addOrdinate",
+    "dimension.addOrdinate"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      531,
+      460,
+      16,
+      282
+     ]
+    },
+    {
+     "rect": [
+      692,
+      581,
+      16,
+      172
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add ordinate dimension +1"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "dimension.addOrdinate"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      772,
+      660,
+      16,
+      92
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add ordinate dimension"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "dimension.addLinear",
+    "dimension.addBaseline"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      151,
+      341,
+      147,
+      323
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add linear dimension +1"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "dimension.addAligned",
+    "line.add",
+    "dimension.addAngular"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      662,
+      288,
+      188,
+      215
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add aligned dimension +2"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "dimension.addLinear"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      784,
+      501,
+      59,
+      164
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add linear dimension"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "dimension.addRadius",
+    "dimension.addDiameter"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      243,
+      278,
+      212,
+      155
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add radius dimension +1"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "dimension.addLinear"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      498,
+      388,
+      84,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add linear dimension"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "layer.setCurrent",
+    "multileader.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      394,
+      519,
+      225,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Set current layer +1"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "layer.setCurrent",
+    "dimension.addLinear",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      582,
+      442,
+      53,
+      43
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Set current layer +2"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "rectangle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      96,
+      80,
+      1115,
+      765
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add rectangle"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "rectangle.add",
+    "layer.setCurrent",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      725,
+      760,
+      482,
+      80
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The title block's text on layer 0"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "text.add",
+    "file.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      139,
+      108,
+      686,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The title block's text on layer… · add text +1"
+  }
+ ],
+ "bytes": 87526,
+ "quality": 80,
+ "renders": 36,
+ "source": "a124d5aaecbd757d7b9106bc1ca52799ac9eb615a5f5e805a93b4c1c74ce7290",
+ "kit": {
+  "repo": "kition-cad",
+  "commit": "4c02279f53"
+ },
+ "version": 3
+}

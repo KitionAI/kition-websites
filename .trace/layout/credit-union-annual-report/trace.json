@@ -1,0 +1,414 @@
+{
+ "format": 1,
+ "id": "layout/credit-union-annual-report",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 100,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 22,
+   "commands": [
+    "layout.marginsAndColumns",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "footnote.options",
+    "style.character.add",
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "text.select",
+    "text.char",
+    "text.select",
+    "text.char"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      612,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Margins and columns layout +21"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "edit.find",
+    "text.select",
+    "style.character.apply",
+    "text.select",
+    "style.character.apply",
+    "text.select",
+    "style.character.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      54,
+      72,
+      499,
+      168
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Exit to frame text +15"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "text.select",
+    "style.character.apply",
+    "text.select"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      251,
+      218,
+      304,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Select text +2"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "footnote.insert",
+    "text.exitToFrame",
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      54,
+      283,
+      366,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Insert footnote +2"
+  },
+  {
+   "at": 47,
+   "commands": [
+    "object.fill",
+    "frame.add",
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      67,
+      330,
+      232,
+      38
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Fill object +2"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "frame.add",
+    "frame.add",
+    "text.select"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      318,
+      330,
+      215,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add frame +2"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      67,
+      330,
+      83,
+      38
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Apply paragraph style +2"
+  },
+  {
+   "at": 59,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      192,
+      330,
+      214,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Select text +5"
+  },
+  {
+   "at": 66,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      318,
+      330,
+      215,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Select text +6"
+  },
+  {
+   "at": 69,
+   "commands": [
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      54,
+      416,
+      135,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add frame +2"
+  },
+  {
+   "at": 75,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "table.convertFromText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      53,
+      436,
+      506,
+      101
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Exit to frame text +5"
+  },
+  {
+   "at": 81,
+   "commands": [
+    "style.cell.add",
+    "style.cell.add",
+    "style.table.add",
+    "table.options",
+    "style.table.apply",
+    "table.get"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      53,
+      436,
+      506,
+      125
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add cell style +5"
+  },
+  {
+   "at": 88,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "text.select",
+    "style.paragraph.apply",
+    "text.select",
+    "style.paragraph.apply",
+    "text.exitToFrame"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      632,
+      226,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Exit to frame text +6"
+  },
+  {
+   "at": 91,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "transform.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      318,
+      652,
+      140,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add frame +2"
+  },
+  {
+   "at": 94,
+   "commands": [
+    "transform.info",
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      456,
+      652,
+      66,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Info transform +2"
+  },
+  {
+   "at": 100,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "frame.add",
+    "object.fill",
+    "footnote.list",
+    "font.list"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      522,
+      652,
+      22,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add frame +5"
+  }
+ ],
+ "bytes": 268566,
+ "quality": 80,
+ "renders": 33,
+ "source": "dcfd9e826f0c680ab1aafff34f52c103fd83455c1e8e86334074db7be650dba6",
+ "kit": {
+  "repo": "kition-layout",
+  "commit": "f0d4323cff"
+ },
+ "version": 3
+}

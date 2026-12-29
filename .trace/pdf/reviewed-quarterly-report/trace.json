@@ -1,0 +1,402 @@
+{
+ "format": 1,
+ "id": "pdf/reviewed-quarterly-report",
+ "size": [
+  612,
+  580
+ ],
+ "frameSize": [
+  612,
+  580
+ ],
+ "commands": 40,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      72,
+      330,
+      468,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "The report itself"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "comment.add",
+    "comment.add",
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      71,
+      461,
+      470,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "The report itself · add comment +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      71,
+      111,
+      470,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "The report itself · add comment"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "file.flatten",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      73,
+      69,
+      228,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The report itself · flatten file +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      94,
+      271,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The report itself · add text page"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      133,
+      59,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "The report itself · add text page"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      152,
+      468,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "The report itself · add text page"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      212,
+      468,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The report itself · add text page"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      307,
+      71,
+      63
+     ]
+    },
+    {
+     "rect": [
+      494,
+      337,
+      36,
+      31
+     ]
+    },
+    {
+     "rect": [
+      374,
+      337,
+      36,
+      31
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "The report itself · add text page +6"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      382,
+      72,
+      32
+     ]
+    },
+    {
+     "rect": [
+      500,
+      382,
+      30,
+      30
+     ]
+    },
+    {
+     "rect": [
+      382,
+      382,
+      28,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The report itself · add text page +5"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      80,
+      426,
+      79,
+      8
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The report itself · add text page"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "page.addText",
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      379,
+      426,
+      31,
+      9
+     ]
+    },
+    {
+     "rect": [
+      500,
+      426,
+      30,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The report itself · add text page +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      480,
+      213,
+      8
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "The report itself · add text page"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "comment.add",
+    "comment.add",
+    "comment.add",
+    "comment.add",
+    "comment.add",
+    "comment.reply",
+    "comment.resolve",
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      210,
+      151,
+      282,
+      97
+     ]
+    },
+    {
+     "rect": [
+      549,
+      147,
+      18,
+      77
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The review"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "comment.add",
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      300,
+      414,
+      241,
+      130
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The review · add comment +1"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "comment.add",
+    "comment.list"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      32,
+      521,
+      236,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The review · add comment +1"
+  }
+ ],
+ "bytes": 219392,
+ "quality": 80,
+ "renders": 41,
+ "source": "3a5eef1d05ba9caa4d0f554aae735edc2b05e5f4aaa9cade12606eec816fdb04",
+ "kit": {
+  "repo": "kition-pdf",
+  "commit": "a7bc99ae7a"
+ },
+ "version": 3
+}

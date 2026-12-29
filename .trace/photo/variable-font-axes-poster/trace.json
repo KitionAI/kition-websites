@@ -1,0 +1,328 @@
+{
+ "format": 1,
+ "id": "photo/variable-font-axes-poster",
+ "size": [
+  900,
+  1200
+ ],
+ "frameSize": [
+  480,
+  640
+ ],
+ "commands": 23,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "layer.newFillLayer.solidColor",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Solid color new fill layer layer +5"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      308,
+      233,
+      103
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      673,
+      336,
+      146,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      84,
+      426,
+      263,
+      103
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      671,
+      454,
+      148,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      84,
+      544,
+      293,
+      103
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      675,
+      572,
+      144,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      84,
+      662,
+      321,
+      103
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      675,
+      688,
+      146,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      778,
+      347,
+      105
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      673,
+      806,
+      146,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      83,
+      896,
+      371,
+      105
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      679,
+      924,
+      141,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      81,
+      1050,
+      739,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      81,
+      1088,
+      540,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "text.add",
+    "text.info",
+    "text.info"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      698,
+      1091,
+      122,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +2"
+  }
+ ],
+ "bytes": 148780,
+ "quality": 80,
+ "renders": 24,
+ "source": "d3792ecc357150f0ad78ac1239e0685b14103176cce245b77907a5217de85d17",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

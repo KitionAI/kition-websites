@@ -1,0 +1,337 @@
+{
+ "format": 1,
+ "id": "film/road-trip-hold-keyframes",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 33,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.settings",
+    "item.newColorMatte",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings sequence +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.newShape",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      357,
+      297,
+      1206,
+      468
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "The route is a thin filled path in frame pixels"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.newEllipse",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      342,
+      741,
+      36,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "The route is a thin filled path… · new ellipse graphics +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.newEllipse",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      741,
+      402,
+      39,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The route is a thin filled path… · new ellipse graphics +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.newEllipse",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1161,
+      621,
+      39,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The route is a thin filled path… · new ellipse graphics +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newEllipse",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1542,
+      282,
+      36,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "The route is a thin filled path… · new ellipse graphics +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      267,
+      810,
+      186,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "The route is a thin filled path… · new text graphics +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      690,
+      339,
+      141,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The route is a thin filled path… · new text graphics +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1074,
+      690,
+      210,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "The route is a thin filled path… · new text graphics +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1563,
+      222,
+      207,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The route is a thin filled path… · new text graphics"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1458,
+      219,
+      312,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The route is a thin filled path… · set graphics"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      123,
+      102,
+      462,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The route is a thin filled path… · new text graphics"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      123,
+      102,
+      636,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "The route is a thin filled path… · set graphics"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "graphics.newEllipse",
+    "graphics.set",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      720,
+      381,
+      93,
+      93
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The route is a thin filled path… · new ellipse graphics +3"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      1140,
+      600,
+      93,
+      93
+     ]
+    },
+    {
+     "rect": [
+      720,
+      381,
+      93,
+      93
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The route is a thin filled path… · set param effect"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "effect.setParam",
+    "effect.setInterpolation",
+    "effect.setInterpolation",
+    "effect.setInterpolation",
+    "effect.setInterpolation"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/16.webp",
+   "caption": "The route is a thin filled path… · set param effect +4"
+  }
+ ],
+ "bytes": 41534,
+ "quality": 80,
+ "renders": 34,
+ "source": "da5bb6c9d2fe00ce59a2f36c651556698b2a15847f4495cc726d804e17f3315e",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

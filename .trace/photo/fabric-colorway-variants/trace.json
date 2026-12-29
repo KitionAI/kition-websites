@@ -1,0 +1,348 @@
+{
+ "format": 1,
+ "id": "photo/fabric-colorway-variants",
+ "size": [
+  1600,
+  1000
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 34,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "edit.fill",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      103,
+      100,
+      498,
+      53
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Fill edit +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      103,
+      185,
+      465,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      100,
+      270,
+      320,
+      520
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      460,
+      270,
+      320,
+      520
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "layer.layerStyle.dropShadow",
+    "layer.new.layer",
+    "edit.fill",
+    "filter.noise.addNoise",
+    "filter.blur.motionBlur",
+    "filter.gallery.texturizer",
+    "layer.addClippingMask"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      100,
+      270,
+      1408,
+      530
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape +8"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "select.rect",
+    "layer.newAdjustmentLayer.hueSaturation"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      460,
+      270,
+      320,
+      520
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Rect select +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "layer.setProps",
+    "select.rect",
+    "layer.newAdjustmentLayer.hueSaturation",
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      820,
+      270,
+      320,
+      520
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set props layer +3"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "select.rect",
+    "layer.newAdjustmentLayer.hueSaturation"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      1180,
+      270,
+      320,
+      520
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Rect select +1"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "layer.setProps",
+    "edit.deselectAll",
+    "text.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      100,
+      825,
+      168,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set props layer +2"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      103,
+      873,
+      65,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      463,
+      825,
+      70,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      463,
+      873,
+      70,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      823,
+      825,
+      98,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      823,
+      873,
+      70,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1180,
+      825,
+      98,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "text.add",
+    "file.sampleColor",
+    "file.sampleColor"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      1183,
+      873,
+      73,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +2"
+  }
+ ],
+ "bytes": 181342,
+ "quality": 80,
+ "renders": 35,
+ "source": "94985c7d603bc5b0ffad5a09bec8d1448a9a7811a5ef6208a70f279a86dfa455",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

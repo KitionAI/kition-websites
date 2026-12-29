@@ -1,0 +1,517 @@
+{
+ "format": 1,
+ "id": "cad/two-bedroom-apartment-plan",
+ "size": [
+  1815,
+  1430
+ ],
+ "frameSize": [
+  640,
+  504
+ ],
+ "commands": 115,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 14,
+   "commands": [
+    "drafting.grid",
+    "drafting.lineweightDisplay",
+    "file.setLimits",
+    "property.linetype",
+    "dimensionStyle.open",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.setCurrent",
+    "rectangle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      255,
+      1158,
+      130,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Grid drafting +13"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      556,
+      1158,
+      1007,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add rectangle +3"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      604,
+      238,
+      533,
+      37
+     ]
+    },
+    {
+     "rect": [
+      1356,
+      238,
+      207,
+      37
+     ]
+    },
+    {
+     "rect": [
+      255,
+      238,
+      156,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add rectangle +3"
+  },
+  {
+   "at": 65,
+   "commands": [
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "layer.setCurrent",
+    "hatch.add",
+    "arrange.sendToBack",
+    "layer.setCurrent",
+    "rectangle.add",
+    "line.add",
+    "rectangle.add",
+    "line.add",
+    "rectangle.add",
+    "line.add",
+    "rectangle.add",
+    "line.add",
+    "rectangle.add",
+    "line.add",
+    "rectangle.add",
+    "line.add",
+    "rectangle.add",
+    "line.add",
+    "rectangle.add",
+    "line.add",
+    "rectangle.add",
+    "line.add",
+    "layer.setCurrent",
+    "line.add",
+    "arc.add",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      255,
+      238,
+      1307,
+      953
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add rectangle +42"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "arc.add",
+    "line.add",
+    "arc.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1032,
+      843,
+      102,
+      99
+     ]
+    },
+    {
+     "rect": [
+      720,
+      701,
+      113,
+      113
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add arc +2"
+  },
+  {
+   "at": 72,
+   "commands": [
+    "line.add",
+    "arc.add",
+    "line.add",
+    "arc.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1044,
+      576,
+      267,
+      241
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add line +3"
+  },
+  {
+   "at": 79,
+   "commands": [
+    "layer.setCurrent",
+    "rectangle.add",
+    "rectangle.add",
+    "circle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "circle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      286,
+      343,
+      581,
+      817
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set current layer +6"
+  },
+  {
+   "at": 83,
+   "commands": [
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add",
+    "rectangle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1245,
+      363,
+      227,
+      267
+     ]
+    },
+    {
+     "rect": [
+      1356,
+      877,
+      128,
+      267
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add rectangle +3"
+  },
+  {
+   "at": 86,
+   "commands": [
+    "rectangle.add",
+    "rectangle.add",
+    "ellipse.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      981,
+      888,
+      204,
+      261
+     ]
+    },
+    {
+     "rect": [
+      1375,
+      888,
+      91,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add rectangle +2"
+  },
+  {
+   "at": 93,
+   "commands": [
+    "rectangle.add",
+    "circle.add",
+    "circle.add",
+    "circle.add",
+    "circle.add",
+    "circle.add",
+    "circle.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      683,
+      289,
+      224,
+      253
+     ]
+    },
+    {
+     "rect": [
+      981,
+      851,
+      65,
+      102
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add rectangle +6"
+  },
+  {
+   "at": 97,
+   "commands": [
+    "layer.setCurrent",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      471,
+      514,
+      301,
+      60
+     ]
+    },
+    {
+     "rect": [
+      431,
+      939,
+      153,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set current layer +3"
+  },
+  {
+   "at": 101,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      757,
+      965,
+      113,
+      60
+     ]
+    },
+    {
+     "rect": [
+      1044,
+      987,
+      91,
+      31
+     ]
+    },
+    {
+     "rect": [
+      468,
+      973,
+      82,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text +3"
+  },
+  {
+   "at": 104,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1146,
+      301,
+      196,
+      62
+     ]
+    },
+    {
+     "rect": [
+      1049,
+      1024,
+      82,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 108,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1271,
+      800,
+      201,
+      62
+     ]
+    },
+    {
+     "rect": [
+      1038,
+      743,
+      91,
+      62
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text +3"
+  },
+  {
+   "at": 111,
+   "commands": [
+    "text.add",
+    "layer.setCurrent",
+    "dimension.addLinear"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      250,
+      1197,
+      1316,
+      133
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 115,
+   "commands": [
+    "dimension.addLinear",
+    "dimension.addLinear",
+    "dimension.addContinue",
+    "file.inspect"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      250,
+      156,
+      1407,
+      1041
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add linear dimension +3"
+  }
+ ],
+ "bytes": 89478,
+ "quality": 80,
+ "renders": 33,
+ "source": "408edd8e3056d11e3af0d9dead157b84f42be6ba375932e3cd2e32f5fa451517",
+ "kit": {
+  "repo": "kition-cad",
+  "commit": "4c02279f53"
+ },
+ "version": 3
+}

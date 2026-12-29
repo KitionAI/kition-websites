@@ -1,0 +1,772 @@
+{
+ "format": 1,
+ "id": "slide/seed-pitch-slides",
+ "size": [
+  960,
+  540
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 256,
+ "frame0": "frames/00.webp",
+ "paged": true,
+ "pages": 7,
+ "pageKind": "slide",
+ "beats": [
+  {
+   "at": 32,
+   "commands": [
+    "theme.colors",
+    "theme.fonts",
+    "slide.layout",
+    "slide.background",
+    "slide.background",
+    "shape.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.fill",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.fontSize",
+    "format.bold",
+    "format.spacing",
+    "format.color",
+    "textBox.insert",
+    "format.fontName",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.fontSize",
+    "format.color",
+    "textBox.insert",
+    "format.fontSize",
+    "format.color",
+    "slide.notes"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "1 — Cover",
+   "page": 0
+  },
+  {
+   "at": 40,
+   "commands": [
+    "slide.new",
+    "textBox.insert",
+    "textBox.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.line"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      72,
+      51,
+      720,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "2 — Problem",
+   "page": 1,
+   "base": "frames/02.webp"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "shape.effects",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "format.fontSize"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      53,
+      189,
+      855,
+      293
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "2 — Problem · effects shape +7",
+   "page": 1
+  },
+  {
+   "at": 56,
+   "commands": [
+    "format.bold",
+    "format.spacing",
+    "format.color",
+    "format.fontName",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      72,
+      50,
+      719,
+      92
+     ]
+    },
+    {
+     "rect": [
+      380,
+      228,
+      153,
+      45
+     ]
+    },
+    {
+     "rect": [
+      96,
+      230,
+      131,
+      38
+     ]
+    },
+    {
+     "rect": [
+      665,
+      230,
+      141,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "2 — Problem · bold format +7",
+   "page": 1
+  },
+  {
+   "at": 64,
+   "commands": [
+    "format.color",
+    "format.fontSize",
+    "format.color",
+    "format.lineSpacing",
+    "slide.notes",
+    "slide.new",
+    "textBox.insert",
+    "textBox.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      96,
+      233,
+      480,
+      164
+     ]
+    },
+    {
+     "rect": [
+      663,
+      236,
+      201,
+      134
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "2 — Problem · color format +7",
+   "page": 1
+  },
+  {
+   "at": 72,
+   "commands": [
+    "shape.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.fill",
+    "shape.line",
+    "shape.connect",
+    "shape.connect"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      134,
+      194,
+      695,
+      114
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "3 — Solution · insert shape +7",
+   "page": 2,
+   "base": "frames/07.webp"
+  },
+  {
+   "at": 80,
+   "commands": [
+    "shape.line",
+    "arrange.sendToBack",
+    "format.fontName",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "textBox.insert",
+    "textBox.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      87,
+      338,
+      162,
+      104
+     ]
+    },
+    {
+     "rect": [
+      378,
+      338,
+      204,
+      101
+     ]
+    },
+    {
+     "rect": [
+      185,
+      236,
+      597,
+      29
+     ]
+    },
+    {
+     "rect": [
+      72,
+      51,
+      455,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "3 — Solution · line shape +7",
+   "page": 2
+  },
+  {
+   "at": 88,
+   "commands": [
+    "textBox.insert",
+    "format.align",
+    "format.fontSize",
+    "format.color",
+    "format.lineSpacing",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      87,
+      338,
+      201,
+      104
+     ]
+    },
+    {
+     "rect": [
+      378,
+      338,
+      204,
+      101
+     ]
+    },
+    {
+     "rect": [
+      672,
+      339,
+      197,
+      75
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "3 — Solution · insert text box +7",
+   "page": 2
+  },
+  {
+   "at": 104,
+   "commands": [
+    "format.bold",
+    "format.color",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "text.exit",
+    "format.fontSize",
+    "format.spacing",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      389,
+      339,
+      183,
+      81
+     ]
+    },
+    {
+     "rect": [
+      672,
+      339,
+      197,
+      84
+     ]
+    },
+    {
+     "rect": [
+      119,
+      341,
+      144,
+      20
+     ]
+    },
+    {
+     "rect": [
+      72,
+      50,
+      134,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "3 — Solution · bold format +15",
+   "page": 2
+  },
+  {
+   "at": 120,
+   "commands": [
+    "format.fontSize",
+    "format.color",
+    "slide.notes",
+    "slide.new",
+    "shape.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.fill",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "format.align",
+    "format.fontName"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      72,
+      72,
+      426,
+      428
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "3 — Solution · font size format +15",
+   "page": 3,
+   "base": "frames/12.webp"
+  },
+  {
+   "at": 128,
+   "commands": [
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "format.color",
+    "textBox.insert",
+    "format.fontName",
+    "format.fontSize",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      569,
+      78,
+      306,
+      60
+     ]
+    },
+    {
+     "rect": [
+      251,
+      269,
+      69,
+      176
+     ]
+    },
+    {
+     "rect": [
+      251,
+      126,
+      69,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "4 — Market · font size format +7",
+   "page": 3
+  },
+  {
+   "at": 136,
+   "commands": [
+    "format.color",
+    "textBox.insert",
+    "format.fontSize",
+    "format.color",
+    "format.paragraph",
+    "slide.notes",
+    "slide.new",
+    "textBox.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      569,
+      78,
+      333,
+      291
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "4 — Market · color format +7",
+   "page": 3
+  },
+  {
+   "at": 168,
+   "commands": [
+    "textBox.insert",
+    "chart.insert",
+    "chart.options",
+    "shape.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "format.fontSize",
+    "format.color",
+    "format.color",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize",
+    "format.bold",
+    "format.fontName",
+    "format.color",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize",
+    "format.bold",
+    "format.fontName",
+    "format.color",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize",
+    "format.bold",
+    "format.fontName"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      72,
+      150,
+      825,
+      341
+     ]
+    }
+   ],
+   "frame": "frames/17.webp",
+   "caption": "5 — Traction · insert text box +31",
+   "page": 4,
+   "base": "frames/16.webp"
+  },
+  {
+   "at": 176,
+   "commands": [
+    "format.color",
+    "text.exit",
+    "format.fontSize",
+    "format.bold",
+    "format.spacing",
+    "format.color",
+    "format.fontName",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      72,
+      50,
+      701,
+      56
+     ]
+    }
+   ],
+   "frame": "frames/18.webp",
+   "caption": "5 — Traction · color format +7",
+   "page": 4
+  },
+  {
+   "at": 184,
+   "commands": [
+    "format.color",
+    "slide.notes",
+    "slide.new",
+    "textBox.insert",
+    "textBox.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      95,
+      176,
+      563,
+      143
+     ]
+    },
+    {
+     "rect": [
+      72,
+      51,
+      393,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/20.webp",
+   "caption": "5 — Traction · color format +7",
+   "page": 5,
+   "base": "frames/19.webp"
+  },
+  {
+   "at": 192,
+   "commands": [
+    "shape.insert",
+    "shape.fill",
+    "shape.fill",
+    "shape.line",
+    "format.fontName",
+    "format.fontSize",
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      93,
+      174,
+      774,
+      144
+     ]
+    }
+   ],
+   "frame": "frames/21.webp",
+   "caption": "6 — Team · insert shape +7",
+   "page": 5
+  },
+  {
+   "at": 200,
+   "commands": [
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "format.align",
+    "format.fontSize",
+    "format.color",
+    "format.paragraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      81,
+      348,
+      791,
+      57
+     ]
+    }
+   ],
+   "frame": "frames/22.webp",
+   "caption": "6 — Team · insert text box +7",
+   "page": 5
+  },
+  {
+   "at": 208,
+   "commands": [
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      81,
+      348,
+      372,
+      60
+     ]
+    }
+   ],
+   "frame": "frames/23.webp",
+   "caption": "6 — Team · edit text +7",
+   "page": 5
+  },
+  {
+   "at": 224,
+   "commands": [
+    "format.bold",
+    "format.color",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "text.edit",
+    "text.selectParagraph",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "text.exit",
+    "format.fontSize",
+    "format.spacing",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      308,
+      348,
+      564,
+      59
+     ]
+    }
+   ],
+   "frame": "frames/24.webp",
+   "caption": "6 — Team · bold format +15",
+   "page": 5
+  },
+  {
+   "at": 256,
+   "commands": [
+    "format.fontSize",
+    "format.color",
+    "slide.notes",
+    "slide.new",
+    "slide.background",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "chart.insert",
+    "chart.options",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "arrange.sendToBack",
+    "format.fontSize",
+    "format.bold",
+    "format.spacing",
+    "format.color",
+    "format.fontName",
+    "format.fontSize",
+    "format.color",
+    "format.fontSize",
+    "format.fontSize",
+    "format.color",
+    "format.bullets",
+    "format.paragraph",
+    "slide.notes",
+    "transition.set",
+    "transition.applyAll",
+    "slide.inspect",
+    "slide.inspect"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/26.webp",
+   "caption": "6 — Team · font size format +31",
+   "page": 6,
+   "base": "frames/25.webp"
+  }
+ ],
+ "bytes": 203706,
+ "quality": 80,
+ "renders": 33,
+ "source": "491a9b533813c75200cb0e51b4a0b0dc45a8fb91bf64b29b0c3789fcc4d0f2fa",
+ "kit": {
+  "repo": "kition-slide",
+  "commit": "ed73b00c0e"
+ },
+ "version": 3
+}

@@ -1,0 +1,65 @@
+{
+ "format": 1,
+ "id": "note/mechanics-revision-formulas",
+ "size": [
+  816,
+  1056
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 5,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 5,
+   "commands": [
+    "note.write",
+    "text.find",
+    "select.set",
+    "mathBlock.insert",
+    "text.read"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      59,
+      365,
+      678,
+      322
+     ]
+    },
+    {
+     "rect": [
+      59,
+      38,
+      508,
+      196
+     ]
+    },
+    {
+     "rect": [
+      59,
+      769,
+      310,
+      262
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Write note +4"
+  }
+ ],
+ "bytes": 13660,
+ "quality": 80,
+ "renders": 6,
+ "source": "3e386618730d4d3b10a6f2bff029efd3fcb7ddb3d9b2b68b13ec21b511f2b1ed",
+ "kit": {
+  "repo": "kition-note",
+  "commit": "724b1c4d05"
+ },
+ "version": 3
+}

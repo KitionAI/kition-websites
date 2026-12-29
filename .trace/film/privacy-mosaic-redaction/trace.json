@@ -1,0 +1,244 @@
+{
+ "format": 1,
+ "id": "film/privacy-mosaic-redaction",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 29,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.settings",
+    "item.newColorMatte",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings sequence +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      360,
+      162,
+      1215,
+      774
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      360,
+      159,
+      1200,
+      102
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      411,
+      192,
+      621,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      411,
+      318,
+      144,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      411,
+      369,
+      333,
+      54
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      411,
+      441,
+      690,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      411,
+      579,
+      108,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      411,
+      636,
+      546,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      411,
+      702,
+      381,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "item.newAdjustmentLayer",
+    "timeline.place",
+    "effect.apply",
+    "effect.setParam",
+    "effect.setParam",
+    "mask.add",
+    "mask.set",
+    "mask.list"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      411,
+      369,
+      690,
+      117
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "New adjustment layer item +7"
+  }
+ ],
+ "bytes": 37286,
+ "quality": 80,
+ "renders": 30,
+ "source": "63f04a73d523413aebf33319950359d5dbb3c0528fe3d1bc647d4c557eff6ae7",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

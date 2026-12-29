@@ -1,0 +1,264 @@
+{
+ "format": 1,
+ "id": "motion/reef-interview-lower-third",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 23,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "comp.settings",
+    "layer.newSolid",
+    "effect.apply"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Settings comp +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      850,
+      70,
+      260,
+      260
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New shape layer"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      670,
+      30,
+      180,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New shape layer"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      960,
+      260,
+      320,
+      320
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New shape layer"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.setTransform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      670,
+      30,
+      610,
+      550
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set transform layer"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "effect.apply",
+    "layer.newAdjustment",
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      902,
+      0,
+      378,
+      580
+     ]
+    },
+    {
+     "rect": [
+      0,
+      0,
+      154,
+      276
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Apply effect +2"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      378,
+      510,
+      442,
+      150
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New shape layer"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "layer.style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      512,
+      538,
+      312,
+      130
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add style layer"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "layer.newShape"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      100,
+      510,
+      14,
+      150
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "New shape layer"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/10.webp",
+   "caption": "Add key prop +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "keyframe.applyEase",
+    "prop.addKey",
+    "prop.addKey"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/11.webp",
+   "caption": "Apply ease keyframe +2"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "keyframe.applyEase",
+    "layer.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      146,
+      538,
+      326,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Apply ease keyframe +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "layer.newText",
+    "layer.applyTextPreset",
+    "layer.applyTextPreset"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      148,
+      612,
+      598,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "New text layer +2"
+  }
+ ],
+ "bytes": 36598,
+ "quality": 80,
+ "renders": 24,
+ "source": "d15d2219c69920cc1f4f631724d1f8bff6a8d09ab312394bf80f9292946e9e9b",
+ "kit": {
+  "repo": "kition-motion",
+  "commit": "ce440d2ab7"
+ },
+ "version": 3
+}

@@ -1,0 +1,351 @@
+{
+ "format": 1,
+ "id": "mockup/plant-care-login",
+ "size": [
+  390,
+  844
+ ],
+ "frameSize": [
+  296,
+  640
+ ],
+ "commands": 37,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 7,
+   "commands": [
+    "edit.selectAll",
+    "node.set",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      200,
+      641,
+      188,
+      203
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Brand"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      42,
+      116,
+      20,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Brand · add node"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      25,
+      160,
+      207,
+      44
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Brand · add text"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      25,
+      227,
+      264,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Brand · add text"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "node.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      25,
+      277,
+      32,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Form"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "node.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      25,
+      297,
+      340,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Form · add node +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "node.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      25,
+      367,
+      59,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Form · add node +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "node.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      24,
+      385,
+      341,
+      54
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Form · add node +2"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      25,
+      458,
+      120,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Form · add text"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "node.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      24,
+      504,
+      343,
+      53
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Actions"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      29,
+      557,
+      332,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Actions · add text"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "node.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      24,
+      601,
+      341,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Actions · add node +2"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "text.add",
+    "text.style"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      96,
+      669,
+      198,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Actions · add text +1"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "node.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      33,
+      18,
+      30,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "System chrome"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      335,
+      16,
+      28,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "System chrome · add node"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "node.add",
+    "node.get",
+    "node.get",
+    "text.missingFonts"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      128,
+      829,
+      134,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "System chrome · add node +3"
+  }
+ ],
+ "bytes": 85796,
+ "quality": 80,
+ "renders": 38,
+ "source": "0e33135a3b60109512adfaea1f16d509667df23646c839f97862d9f267ac0df0",
+ "kit": {
+  "repo": "kition-mockup",
+  "commit": "26d6d5cd5a"
+ },
+ "version": 3
+}

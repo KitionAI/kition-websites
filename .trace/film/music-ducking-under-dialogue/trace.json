@@ -1,0 +1,340 @@
+{
+ "format": 1,
+ "id": "film/music-ducking-under-dialogue",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 28,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "effect.apply",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      252,
+      1920,
+      723
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "effect.apply",
+    "effect.setParam"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "timeline.place",
+    "timeline.place",
+    "audioMixing.setType",
+    "audio.bed",
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      204,
+      165,
+      585,
+      57
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The diagram: time runs from x 200 (0 s) to x 1720 (14 s)"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      204,
+      165,
+      693,
+      57
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The diagram: time runs from x… · set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      201,
+      258,
+      981,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "The diagram: time runs from x… · new text graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      201,
+      261,
+      978,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "The diagram: time runs from x… · set graphics"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      201,
+      489,
+      189,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The diagram: time runs from x… · new text graphics +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      417,
+      540,
+      327,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "The diagram: time runs from x… · new rectangle graphics +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1068,
+      540,
+      327,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The diagram: time runs from x… · new rectangle graphics +1"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      201,
+      669,
+      150,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The diagram: time runs from x… · new text graphics"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      201,
+      669,
+      204,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The diagram: time runs from x… · set graphics"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "graphics.newShape",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      198,
+      750,
+      1521,
+      171
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "The diagram: time runs from x… · new shape graphics +1"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      957,
+      318,
+      6,
+      444
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The diagram: time runs from x… · new rectangle graphics +1"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      957,
+      318,
+      6,
+      444
+     ]
+    },
+    {
+     "rect": [
+      195,
+      495,
+      9,
+      441
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The diagram: time runs from x… · set param effect"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      195,
+      495,
+      9,
+      441
+     ]
+    },
+    {
+     "rect": [
+      576,
+      495,
+      9,
+      441
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The diagram: time runs from x… · set param effect"
+  }
+ ],
+ "bytes": 134236,
+ "quality": 80,
+ "renders": 29,
+ "source": "aae6b85d5deca2ca48e62952185bddb3f35203e5b056d56b08127a1383913319",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "dcf0f7ab74"
+ },
+ "version": 3
+}

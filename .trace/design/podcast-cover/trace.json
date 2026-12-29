@@ -1,0 +1,321 @@
+{
+ "format": 1,
+ "id": "design/podcast-cover",
+ "size": [
+  1400,
+  1400
+ ],
+ "frameSize": [
+  640,
+  640
+ ],
+ "commands": 16,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "page.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Dusk"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      228,
+      0,
+      341,
+      1120
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "The signal"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      385,
+      15,
+      1015,
+      1208
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "The signal · add shape"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      534,
+      164,
+      866,
+      952
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The signal · add shape"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      672,
+      302,
+      678,
+      676
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The signal · add shape"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      801,
+      431,
+      420,
+      420
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "The signal · add shape"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      1131,
+      1400,
+      269
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "The sea and the mast"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      829,
+      1179,
+      361,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The sea and the mast · add shape"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      906,
+      1221,
+      210,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "The sea and the mast · add shape"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      949,
+      643,
+      123,
+      488
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The sea and the mast · add shape"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      984,
+      801,
+      53,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The sea and the mast · add shape"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      971,
+      910,
+      59,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The sea and the mast · add shape"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      980,
+      1019,
+      59,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "The sea and the mast · add shape"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      914,
+      545,
+      193,
+      193
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The sea and the mast · add shape"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      98,
+      129,
+      711,
+      508
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The title"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      94,
+      1282,
+      879,
+      44
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The title · add text"
+  }
+ ],
+ "bytes": 214528,
+ "quality": 80,
+ "renders": 17,
+ "source": "79dfb782d6c5ed114e006574fc7dadb464d54ee0d7a35276ffc275a1fb4c4ae5",
+ "kit": {
+  "repo": "kition-design",
+  "commit": "a141eff002"
+ },
+ "version": 3
+}

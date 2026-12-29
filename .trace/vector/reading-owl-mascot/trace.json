@@ -1,0 +1,394 @@
+{
+ "format": 1,
+ "id": "vector/reading-owl-mascot",
+ "size": [
+  800,
+  800
+ ],
+ "frameSize": [
+  640,
+  640
+ ],
+ "commands": 65,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "layer.setProps",
+    "shape.rectangle",
+    "paint.setStroke",
+    "paint.setFill"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set props layer +3"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "shape.ellipse",
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      120,
+      120,
+      560,
+      560
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Ellipse shape +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "text.add",
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      204,
+      730,
+      388,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "layer.new",
+    "edit.deselectAll",
+    "path.add",
+    "paint.setFill",
+    "object.reflect",
+    "shape.ellipse"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      233,
+      433,
+      86,
+      166
+     ]
+    },
+    {
+     "rect": [
+      283,
+      205,
+      70,
+      114
+     ]
+    },
+    {
+     "rect": [
+      449,
+      205,
+      70,
+      114
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New layer +5"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "object.reflect",
+    "shape.rectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      170,
+      433,
+      460,
+      208
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Reflect object +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "paint.setFill",
+    "shape.ellipse"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      170,
+      240,
+      460,
+      400
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set fill paint +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "paint.setFill",
+    "arrange.sendBackward"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      250,
+      240,
+      300,
+      373
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set fill paint +1"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "arrange.sendBackward",
+    "arrange.sendBackward"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      483,
+      433,
+      65,
+      134
+     ]
+    },
+    {
+     "rect": [
+      254,
+      433,
+      65,
+      134
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Send backward arrange +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "shape.ellipse",
+    "paint.setFill",
+    "path.add",
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      305,
+      440,
+      190,
+      170
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Ellipse shape +5"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "edit.deselectAll",
+    "paint.setStroke",
+    "shape.ellipse",
+    "paint.setFill",
+    "shape.ellipse",
+    "shape.ellipse",
+    "paint.setFill",
+    "shape.ellipse",
+    "shape.ellipse",
+    "paint.setFill",
+    "shape.ellipse"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      290,
+      319,
+      220,
+      108
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Deselect all edit +10"
+  },
+  {
+   "at": 43,
+   "commands": [
+    "shape.ellipse",
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      279,
+      306,
+      131,
+      133
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Ellipse shape +3"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "shape.ellipse",
+    "path.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      390,
+      306,
+      133,
+      133
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Ellipse shape +1"
+  },
+  {
+   "at": 49,
+   "commands": [
+    "edit.deselectAll",
+    "paint.setStroke",
+    "path.add",
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      383,
+      436,
+      36,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Deselect all edit +3"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "shape.ellipse",
+    "shape.ellipse"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      330,
+      596,
+      49,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Ellipse shape +1"
+  },
+  {
+   "at": 63,
+   "commands": [
+    "shape.ellipse",
+    "shape.ellipse",
+    "shape.ellipse",
+    "paint.setFill",
+    "shape.ellipse",
+    "shape.ellipse",
+    "select.set",
+    "object.path.offsetPath",
+    "select.set",
+    "object.pathfinder.unite",
+    "paint.setFill",
+    "arrange.sendToBack"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      155,
+      189,
+      491,
+      468
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The die-cut sticker border"
+  },
+  {
+   "at": 65,
+   "commands": [
+    "effect.apply",
+    "edit.deselectAll"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      158,
+      594,
+      486,
+      70
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The die-cut sticker border · apply effect +1"
+  }
+ ],
+ "bytes": 126240,
+ "quality": 80,
+ "renders": 33,
+ "source": "48b1769f394b0afdc0cf0187fe7d7dceb8564be0fdb35516b5e6ef39136463b6",
+ "kit": {
+  "repo": "kition-vector",
+  "commit": "763abf5045"
+ },
+ "version": 3
+}

@@ -1,0 +1,343 @@
+{
+ "format": 1,
+ "id": "film/creative-look-lut-grid",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 29,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "effect.setParam"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      483,
+      270,
+      954,
+      540
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      3,
+      0,
+      1434,
+      810
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "effect.apply",
+    "color.setLook"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      3,
+      3,
+      954,
+      102
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "timeline.place",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      483,
+      270,
+      954,
+      540
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Place timeline +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      483,
+      0,
+      1434,
+      810
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "effect.apply",
+    "color.setLook"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      966,
+      3,
+      948,
+      267
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "timeline.place",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      483,
+      270,
+      954,
+      540
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Place timeline +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      3,
+      270,
+      1434,
+      810
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "effect.apply",
+    "color.setLook"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      3,
+      543,
+      954,
+      534
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "timeline.place",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      483,
+      270,
+      954,
+      540
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Place timeline +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      483,
+      270,
+      1434,
+      810
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "effect.apply",
+    "color.setLook"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      963,
+      543,
+      954,
+      537
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Apply effect +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      15,
+      450,
+      246,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      975,
+      450,
+      240,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      15,
+      990,
+      336,
+      66
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      975,
+      993,
+      147,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "New text graphics +1"
+  }
+ ],
+ "bytes": 102068,
+ "quality": 80,
+ "renders": 30,
+ "source": "c5a12f2001f6796a87b30f6114b8bc5fc31b15927d606cde8bb3de4959a0e441",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

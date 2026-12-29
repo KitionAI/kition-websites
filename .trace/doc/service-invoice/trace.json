@@ -1,0 +1,561 @@
+{
+ "format": 1,
+ "id": "doc/service-invoice",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 239,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 15,
+   "commands": [
+    "spelling.proofing",
+    "theme.fonts",
+    "style.set",
+    "page.margins",
+    "table.insert",
+    "table.borders",
+    "format.set",
+    "format.color",
+    "text.insert",
+    "text.newParagraph",
+    "format.set",
+    "format.color",
+    "text.insert",
+    "text.lineBreak",
+    "text.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      67,
+      64,
+      138,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Proper names would otherwise carry spelling squiggles…"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "text.lineBreak",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "format.set",
+    "format.color",
+    "format.spacing",
+    "text.insert",
+    "format.spacing",
+    "caret.docEnd",
+    "paragraph.spacing",
+    "paragraph.borders",
+    "format.set",
+    "text.newParagraph",
+    "paragraph.borders"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      66,
+      68,
+      481,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Letterhead: a borderless… · line break text +14"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "format.set",
+    "format.color",
+    "paragraph.spacing",
+    "table.insert",
+    "table.borders",
+    "format.set",
+    "format.color",
+    "format.spacing",
+    "text.insert",
+    "text.newParagraph",
+    "format.set",
+    "format.color",
+    "format.spacing",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      67,
+      135,
+      129,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Letterhead: a borderless… · set format +14"
+  },
+  {
+   "at": 52,
+   "commands": [
+    "format.set",
+    "format.color",
+    "text.insert",
+    "text.lineBreak",
+    "text.insert",
+    "text.lineBreak",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      67,
+      161,
+      110,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Billing block and invoice… · set format +6"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "text.tab",
+    "format.alignRight",
+    "format.color",
+    "text.insert",
+    "format.color",
+    "format.bold",
+    "text.insert",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      424,
+      135,
+      110,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Billing block and invoice… · tab text +7"
+  },
+  {
+   "at": 67,
+   "commands": [
+    "text.newParagraph",
+    "format.color",
+    "text.insert",
+    "format.color",
+    "format.bold",
+    "text.insert",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      408,
+      150,
+      127,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Billing block and invoice… · new paragraph text +6"
+  },
+  {
+   "at": 75,
+   "commands": [
+    "text.newParagraph",
+    "format.color",
+    "text.insert",
+    "format.color",
+    "format.bold",
+    "text.insert",
+    "format.bold",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      414,
+      163,
+      121,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Billing block and invoice… · new paragraph text +7"
+  },
+  {
+   "at": 82,
+   "commands": [
+    "format.color",
+    "text.insert",
+    "format.color",
+    "format.bold",
+    "text.insert",
+    "format.bold",
+    "caret.docEnd"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      407,
+      177,
+      127,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Billing block and invoice… · color format +6"
+  },
+  {
+   "at": 97,
+   "commands": [
+    "format.color",
+    "paragraph.spacing",
+    "format.fontSize",
+    "text.newParagraph",
+    "format.fontSize",
+    "table.insert",
+    "table.newStyle",
+    "table.look",
+    "table.columnWidth",
+    "text.tab",
+    "table.columnWidth",
+    "text.tab",
+    "table.columnWidth",
+    "text.tab",
+    "table.columnWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      62,
+      332,
+      478,
+      14
+     ]
+    },
+    {
+     "rect": [
+      61,
+      218,
+      480,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Billing block and invoice… · color format +14"
+  },
+  {
+   "at": 194,
+   "commands": [
+    "text.backTab",
+    "text.backTab",
+    "text.backTab",
+    "format.set",
+    "format.color",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "format.set",
+    "format.color",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "text.tab",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "table.formula",
+    "text.tab",
+    "text.tab",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert",
+    "text.tab",
+    "text.tab",
+    "text.tab",
+    "format.alignRight",
+    "format.bold",
+    "text.insert",
+    "text.tab",
+    "format.alignRight",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      61,
+      220,
+      480,
+      125
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Line items: header row in ink,… · back tab text +96"
+  },
+  {
+   "at": 202,
+   "commands": [
+    "table.cellInsets",
+    "table.properties",
+    "caret.docEnd",
+    "paragraph.spacing",
+    "format.set",
+    "format.color",
+    "format.spacing",
+    "text.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      61,
+      218,
+      480,
+      265
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Line items: header row in ink,… · cell insets table +7"
+  },
+  {
+   "at": 209,
+   "commands": [
+    "text.newParagraph",
+    "format.set",
+    "format.color",
+    "format.spacing",
+    "paragraph.spacing",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      67,
+      493,
+      460,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Line items: header row in ink,… · new paragraph text +6"
+  },
+  {
+   "at": 217,
+   "commands": [
+    "paragraph.tabs",
+    "format.color",
+    "text.insert",
+    "format.color",
+    "text.insert",
+    "text.newParagraph",
+    "format.color",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      67,
+      522,
+      166,
+      25
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Line items: header row in ink,… · tabs paragraph +7"
+  },
+  {
+   "at": 224,
+   "commands": [
+    "format.color",
+    "text.insert",
+    "text.newParagraph",
+    "format.color",
+    "text.insert",
+    "format.color",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      67,
+      538,
+      131,
+      25
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Line items: header row in ink,… · color format +6"
+  },
+  {
+   "at": 232,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.tabs",
+    "paragraph.spacing",
+    "format.alignCenter",
+    "format.italic",
+    "format.color",
+    "text.insert",
+    "format.italic"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      150,
+      594,
+      313,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Line items: header row in ink,… · new paragraph text +7"
+  },
+  {
+   "at": 239,
+   "commands": [
+    "footer.insert",
+    "footer.edit",
+    "format.alignCenter",
+    "format.set",
+    "format.color",
+    "text.insert",
+    "header.close"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      145,
+      749,
+      323,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Line items: header row in ink,… · insert footer +6"
+  }
+ ],
+ "bytes": 155140,
+ "quality": 80,
+ "renders": 33,
+ "source": "c8ba7120f83c5a7e99b6ecb7cb2c1f19f762366d003cb02f2b73073472ab322e",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

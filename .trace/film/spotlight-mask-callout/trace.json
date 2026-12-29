@@ -1,0 +1,165 @@
+{
+ "format": 1,
+ "id": "film/spotlight-mask-callout",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 13,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "effect.apply",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect +2"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "timeline.place",
+    "mask.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1098,
+      96,
+      564,
+      468
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Place timeline +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "mask.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1086,
+      78,
+      588,
+      504
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set mask"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "mask.list",
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1380,
+      624,
+      396,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "List mask +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1140,
+      624,
+      636,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1380,
+      696,
+      540,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      984,
+      696,
+      936,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set graphics"
+  }
+ ],
+ "bytes": 34468,
+ "quality": 80,
+ "renders": 14,
+ "source": "76febf884d9251a958eae192e17f419f8625b5d67f06927f1b3ce04394869888",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

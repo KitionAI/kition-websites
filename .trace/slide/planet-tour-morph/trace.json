@@ -1,0 +1,558 @@
+{
+ "format": 1,
+ "id": "slide/planet-tour-morph",
+ "size": [
+  960,
+  540
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 97,
+ "frame0": "frames/00.webp",
+ "paged": true,
+ "pages": 4,
+ "pageKind": "slide",
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "theme.fonts",
+    "slide.layout",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "shape.effects"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      8,
+      842,
+      525
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "overview",
+   "page": 0
+  },
+  {
+   "at": 9,
+   "commands": [
+    "shape.rename",
+    "shape.insert",
+    "shape.line"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      170,
+      329,
+      761,
+      3
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "overview · rename shape +2",
+   "page": 0
+  },
+  {
+   "at": 18,
+   "commands": [
+    "shape.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.fill",
+    "shape.fill",
+    "shape.fill",
+    "shape.line"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      569,
+      305,
+      53,
+      53
+     ]
+    },
+    {
+     "rect": [
+      401,
+      306,
+      48,
+      48
+     ]
+    },
+    {
+     "rect": [
+      750,
+      314,
+      33,
+      33
+     ]
+    },
+    {
+     "rect": [
+      263,
+      321,
+      20,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "overview · insert shape +8",
+   "page": 0
+  },
+  {
+   "at": 27,
+   "commands": [
+    "shape.rename",
+    "shape.rename",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "textBox.insert",
+    "format.fontSize",
+    "format.color",
+    "format.align"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      249,
+      372,
+      47,
+      24
+     ]
+    },
+    {
+     "rect": [
+      573,
+      372,
+      42,
+      24
+     ]
+    },
+    {
+     "rect": [
+      402,
+      374,
+      44,
+      23
+     ]
+    },
+    {
+     "rect": [
+      746,
+      372,
+      41,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "overview · rename shape +8",
+   "page": 0
+  },
+  {
+   "at": 33,
+   "commands": [
+    "textBox.insert",
+    "format.fontSize",
+    "format.bold",
+    "format.spacing",
+    "format.color",
+    "textBox.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      230,
+      98,
+      221,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "overview · insert text box +5",
+   "page": 0
+  },
+  {
+   "at": 36,
+   "commands": [
+    "format.fontName",
+    "format.fontSize",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      230,
+      125,
+      611,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "overview · font name format +2",
+   "page": 0
+  },
+  {
+   "at": 39,
+   "commands": [
+    "format.color",
+    "textBox.insert",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      230,
+      131,
+      611,
+      87
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "overview · color format +2",
+   "page": 0
+  },
+  {
+   "at": 45,
+   "commands": [
+    "format.color",
+    "slide.new",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "shape.rename"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      87,
+      81,
+      366
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "overview · color format +5",
+   "page": 1,
+   "base": "frames/08.webp"
+  },
+  {
+   "at": 49,
+   "commands": [
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "shape.effects"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      504,
+      54,
+      432,
+      432
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "slide 2: Earth · insert shape +3",
+   "page": 1
+  },
+  {
+   "at": 52,
+   "commands": [
+    "shape.rename",
+    "textBox.insert",
+    "textBox.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      128,
+      137,
+      302,
+      182
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "slide 2: Earth · rename shape +2",
+   "page": 1
+  },
+  {
+   "at": 55,
+   "commands": [
+    "slide.new",
+    "shape.insert",
+    "shape.fill"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      119,
+      222,
+      303
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "slide 3: Mars",
+   "page": 2,
+   "base": "frames/12.webp"
+  },
+  {
+   "at": 61,
+   "commands": [
+    "shape.line",
+    "shape.rename",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "shape.effects"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      524,
+      74,
+      393,
+      393
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "slide 3: Mars · line shape +5",
+   "page": 2
+  },
+  {
+   "at": 64,
+   "commands": [
+    "shape.rename",
+    "textBox.insert",
+    "textBox.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      258,
+      137,
+      261,
+      182
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "slide 3: Mars · rename shape +2",
+   "page": 2
+  },
+  {
+   "at": 70,
+   "commands": [
+    "slide.new",
+    "textBox.insert",
+    "textBox.insert",
+    "format.align",
+    "format.fontName",
+    "format.fontSize"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      267,
+      288,
+      425,
+      18
+     ]
+    },
+    {
+     "rect": [
+      336,
+      197,
+      288,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/17.webp",
+   "caption": "slide 4: wrap-up",
+   "page": 3,
+   "base": "frames/16.webp"
+  },
+  {
+   "at": 73,
+   "commands": [
+    "format.bold",
+    "format.color",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      128,
+      146,
+      302,
+      173
+     ]
+    }
+   ],
+   "frame": "frames/19.webp",
+   "caption": "shared styling on slides 2–4 · bold format +2",
+   "page": 1,
+   "base": "frames/18.webp"
+  },
+  {
+   "at": 76,
+   "commands": [
+    "format.color",
+    "format.bullets",
+    "format.paragraph"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      128,
+      218,
+      302,
+      119
+     ]
+    }
+   ],
+   "frame": "frames/20.webp",
+   "caption": "shared styling on slides 2–4 · color format +2",
+   "page": 1
+  },
+  {
+   "at": 79,
+   "commands": [
+    "format.fontName",
+    "format.fontSize",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      258,
+      137,
+      134,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/22.webp",
+   "caption": "shared styling on slides 2–4 · font name format +2",
+   "page": 2,
+   "base": "frames/21.webp"
+  },
+  {
+   "at": 82,
+   "commands": [
+    "format.color",
+    "format.fontSize",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      258,
+      149,
+      261,
+      170
+     ]
+    }
+   ],
+   "frame": "frames/23.webp",
+   "caption": "shared styling on slides 2–4 · color format +2",
+   "page": 2
+  },
+  {
+   "at": 85,
+   "commands": [
+    "format.bullets",
+    "format.paragraph",
+    "format.fontName"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      258,
+      218,
+      266,
+      119
+     ]
+    }
+   ],
+   "frame": "frames/24.webp",
+   "caption": "shared styling on slides 2–4 · bullets format +2",
+   "page": 2
+  },
+  {
+   "at": 97,
+   "commands": [
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "format.fontSize",
+    "format.color",
+    "slide.background",
+    "file.inspect",
+    "transition.set",
+    "transition.set",
+    "transition.set",
+    "slide.inspect",
+    "file.inspect"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/26.webp",
+   "caption": "shared styling on slides 2–4 · font size format +11",
+   "page": 3,
+   "base": "frames/25.webp"
+  }
+ ],
+ "bytes": 127530,
+ "quality": 80,
+ "renders": 33,
+ "source": "5e84a168c09b2bb963f1794ca8d3c90eb891258a153e819fa931d1a639a4bee3",
+ "kit": {
+  "repo": "kition-slide",
+  "commit": "ed73b00c0e"
+ },
+ "version": 3
+}

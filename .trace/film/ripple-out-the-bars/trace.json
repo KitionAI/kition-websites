@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "film/ripple-out-the-bars",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 7,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +2"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "timeline.place",
+    "timeline.place",
+    "edit.rippleDelete",
+    "sequence.closeGap"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Place timeline +3"
+  }
+ ],
+ "bytes": 6078,
+ "quality": 80,
+ "renders": 8,
+ "source": "0b5419ebef529f1bf952cf38c03f53a57f285006d8ce870cbfddd68d65d355f7",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

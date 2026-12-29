@@ -1,0 +1,297 @@
+{
+ "format": 1,
+ "id": "slide/quarterly-review",
+ "size": [
+  960,
+  540
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 20,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "theme.fonts"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      255,
+      215,
+      452,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Fonts theme"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "slide.layout"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      120,
+      87,
+      722,
+      329
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Layout slide"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "slide.background"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "Background slide"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "textBox.insert",
+    "format.fontName"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      65,
+      48,
+      168,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Insert text box +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      65,
+      48,
+      338,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Font size format"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      65,
+      50,
+      351,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Bold format +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "textBox.insert",
+    "format.fontSize",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      65,
+      102,
+      504,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Insert text box +2"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      56,
+      156,
+      252,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Insert shape"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      56,
+      270,
+      252,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Insert shape"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "shape.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      56,
+      384,
+      252,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Insert shape"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "shape.fill",
+    "shape.line"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      56,
+      155,
+      252,
+      327
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Fill shape +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      90,
+      186,
+      182,
+      149
+     ]
+    },
+    {
+     "rect": [
+      87,
+      416,
+      177,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Color format"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "format.align"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      69,
+      185,
+      209,
+      266
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Align format"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "chart.insert",
+    "chart.options"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      348,
+      161,
+      552,
+      317
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Insert chart +1"
+  }
+ ],
+ "bytes": 72070,
+ "quality": 80,
+ "renders": 21,
+ "source": "d5ef9af29b805cdeb153015d49558cd431096ac016f0832901acc678e1d3c604",
+ "kit": {
+  "repo": "kition-slide",
+  "commit": "ed73b00c0e"
+ },
+ "version": 3
+}

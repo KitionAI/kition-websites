@@ -1,0 +1,345 @@
+{
+ "format": 1,
+ "id": "slide/big-sur-poster",
+ "size": [
+  960,
+  540
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 40,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 20,
+   "commands": [
+    "slide.layout",
+    "shape.insert",
+    "drawing.format",
+    "slide.background",
+    "drawing.transform",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "A blank slide and the starting circle"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      54,
+      257,
+      3,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      75,
+      221,
+      12,
+      62
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      107,
+      270,
+      5,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "drawing.insert",
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      165,
+      281,
+      6,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "drawing.insert",
+    "drawing.insert",
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      263,
+      420,
+      12,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing +2"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      294,
+      420,
+      17,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      338,
+      444,
+      6,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      908,
+      423,
+      12,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      933,
+      386,
+      15,
+      60
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "trees: thirteen pines, one… · insert drawing"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      464,
+      113,
+      38,
+      8
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "flight: three birds"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      504,
+      92,
+      38,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "flight: three birds · insert drawing"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      444,
+      89,
+      36,
+      8
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "flight: three birds · insert drawing"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      56,
+      66,
+      359,
+      99
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "title: the recorded box was 125 pt high and the 111 pt…"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "drawing.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      65,
+      182,
+      168,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "edition line"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "drawing.transform",
+    "slide.inspect",
+    "shape.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      546,
+      53,
+      225,
+      251
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "drag: the sun moves down 106 pt behind the ridge, as in…"
+  }
+ ],
+ "bytes": 161448,
+ "quality": 80,
+ "renders": 41,
+ "source": "a7eba49385afcc0a55107af330cab20cb1ce142533cad7141ef8f6a59064b326",
+ "kit": {
+  "repo": "kition-slide",
+  "commit": "ed73b00c0e"
+ },
+ "version": 3
+}

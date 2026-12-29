@@ -1,0 +1,400 @@
+{
+ "format": 1,
+ "id": "sheet/cafe-chain-quarterly-rollup",
+ "size": [
+  990,
+  340
+ ],
+ "frameSize": [
+  640,
+  220
+ ],
+ "commands": 96,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sheet.rename",
+    "range.setValues",
+    "format.fontSize"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      25,
+      990,
+      315
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Rename sheet +2"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "format.bold",
+    "format.color",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      50,
+      28,
+      169,
+      43
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Bold format +2"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "format.fillColor",
+    "format.color",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      48,
+      94,
+      343,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Fill color format +2"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "format.alignRight",
+    "format.numberFormat",
+    "format.bold",
+    "format.bold",
+    "format.borders",
+    "column.setWidth",
+    "column.setWidth",
+    "sheet.tabColor",
+    "sheet.insert",
+    "sheet.activate",
+    "range.setValues",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "format.color",
+    "format.fillColor",
+    "format.color",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      48,
+      28,
+      343,
+      193
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Align right format +17"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "format.alignRight",
+    "format.numberFormat",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      50,
+      96,
+      339,
+      127
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Align right format +2"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "format.bold",
+    "format.borders",
+    "column.setWidth",
+    "column.setWidth",
+    "sheet.tabColor",
+    "sheet.insert",
+    "sheet.activate",
+    "range.setValues",
+    "format.fontSize",
+    "format.bold",
+    "format.color",
+    "format.color",
+    "format.fillColor",
+    "format.color",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      48,
+      25,
+      343,
+      198
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Bold format +14"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "format.alignRight",
+    "format.numberFormat",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      50,
+      96,
+      339,
+      127
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Align right format +2"
+  },
+  {
+   "at": 57,
+   "commands": [
+    "format.bold",
+    "format.borders",
+    "column.setWidth",
+    "column.setWidth",
+    "sheet.tabColor",
+    "sheet.insert",
+    "sheet.activate",
+    "range.setValues",
+    "format.fontSize"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/08.webp",
+   "caption": "Bold format +8"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "format.bold",
+    "format.color",
+    "format.italic"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      50,
+      29,
+      353,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Bold format +2"
+  },
+  {
+   "at": 69,
+   "commands": [
+    "format.color",
+    "format.fillColor",
+    "format.fillColor",
+    "format.color",
+    "format.color",
+    "format.bold",
+    "format.bold",
+    "format.alignRight",
+    "format.alignRight"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      48,
+      62,
+      413,
+      56
+     ]
+    },
+    {
+     "rect": [
+      48,
+      213,
+      206,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Color format +8"
+  },
+  {
+   "at": 75,
+   "commands": [
+    "format.alignRight",
+    "format.fillColor",
+    "format.fillColor",
+    "format.fillColor",
+    "format.color",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      48,
+      117,
+      203,
+      204
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Align right format +5"
+  },
+  {
+   "at": 78,
+   "commands": [
+    "format.numberFormat",
+    "format.numberFormat",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      127,
+      119,
+      331,
+      202
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Number format format +2"
+  },
+  {
+   "at": 81,
+   "commands": [
+    "format.bold",
+    "format.borders",
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      46,
+      173,
+      416,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Bold format +2"
+  },
+  {
+   "at": 87,
+   "commands": [
+    "format.borders",
+    "column.setWidth",
+    "column.setWidth",
+    "column.setWidth",
+    "column.setWidth",
+    "row.setHeight"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/14.webp",
+   "caption": "Borders format +5"
+  },
+  {
+   "at": 90,
+   "commands": [
+    "row.setHeight",
+    "format.alignMiddle",
+    "sheet.tabColor"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      0,
+      90,
+      990,
+      250
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Set height row +2"
+  },
+  {
+   "at": 96,
+   "commands": [
+    "chart.insert",
+    "chart.switchRowColumn",
+    "drawing.chart",
+    "sheet.read",
+    "sheet.read",
+    "sheet.read"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      583,
+      88,
+      398,
+      247
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Insert chart +5"
+  }
+ ],
+ "bytes": 182214,
+ "quality": 80,
+ "renders": 33,
+ "source": "d51999c4159ea2c3446327be7187392cb4f4861560af5eed694e2cae86b0f96f",
+ "kit": {
+  "repo": "kition-sheet",
+  "commit": "80abda9d7a"
+ },
+ "version": 3
+}

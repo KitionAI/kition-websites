@@ -1,0 +1,126 @@
+{
+ "format": 1,
+ "id": "film/documentary-chapter-markers",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 19,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "timeline.place",
+    "timeline.place",
+    "timeline.place",
+    "graphics.newText"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      640,
+      518,
+      316,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Place timeline +3"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      338,
+      518,
+      618,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      648,
+      566,
+      632,
+      90
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "graphics.set",
+    "marker.addChapter",
+    "marker.addChapter",
+    "marker.addChapter",
+    "marker.addChapter",
+    "marker.add",
+    "marker.add",
+    "marker.add",
+    "marker.addRange",
+    "marker.markIn",
+    "marker.markOut"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      244,
+      566,
+      1036,
+      90
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics +10"
+  }
+ ],
+ "bytes": 28388,
+ "quality": 80,
+ "renders": 20,
+ "source": "2450dfaca8c0a888142dd7321d764974243ac62a1039c3d274e48e49f5a0f828",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "dcf0f7ab74"
+ },
+ "version": 3
+}

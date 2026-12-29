@@ -1,0 +1,375 @@
+{
+ "format": 1,
+ "id": "vector/alpine-lake-sunrise",
+ "size": [
+  1200,
+  800
+ ],
+ "frameSize": [
+  640,
+  427
+ ],
+ "commands": 54,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "layer.setProps",
+    "shape.rectangle",
+    "paint.setStroke"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set props layer +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "paint.setFill",
+    "shape.ellipse"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1200,
+      521
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set fill paint +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "paint.setFill",
+    "transparency.set",
+    "shape.ellipse",
+    "paint.setFill",
+    "transparency.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      471,
+      200,
+      261,
+      206
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set fill paint +4"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "layer.new",
+    "path.add",
+    "paint.setFill",
+    "path.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      191,
+      1200,
+      330
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New layer +3"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      321,
+      189,
+      77,
+      43
+     ]
+    },
+    {
+     "rect": [
+      788,
+      210,
+      64,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set fill paint"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "layer.new",
+    "path.add",
+    "paint.setFill",
+    "path.add",
+    "paint.setFill"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      300,
+      1200,
+      221
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New layer +4"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "layer.new",
+    "shape.rectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      519,
+      1200,
+      281
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New layer +1"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "paint.setFill",
+    "select.set"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      519,
+      1200,
+      182
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set fill paint +1"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "object.reflect",
+    "layer.move",
+    "transparency.set",
+    "layer.setCurrent",
+    "shape.rectangle",
+    "paint.setFill",
+    "transparency.set",
+    "shape.rectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      519,
+      1200,
+      81
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Reflect object +7"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "shape.rectangle",
+    "shape.rectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      546,
+      607,
+      111,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Rectangle shape +1"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "layer.new",
+    "path.add",
+    "paint.setFill"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      56,
+      472,
+      124,
+      324
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "New layer +2"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "object.move",
+    "object.scale"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      159,
+      562,
+      99,
+      238
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Move object +1"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "select.set",
+    "object.move"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      1007,
+      472,
+      124,
+      324
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Set select +1"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "object.move",
+    "object.scale",
+    "path.add",
+    "paint.setFill",
+    "path.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      699,
+      591,
+      97
+     ]
+    },
+    {
+     "rect": [
+      829,
+      583,
+      371,
+      217
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Move object +4"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "paint.setFill",
+    "path.add",
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      300,
+      144,
+      45,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Set fill paint +4"
+  },
+  {
+   "at": 54,
+   "commands": [
+    "object.move",
+    "object.scale",
+    "edit.deselectAll"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      354,
+      169,
+      36,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Move object +2"
+  }
+ ],
+ "bytes": 78010,
+ "quality": 80,
+ "renders": 33,
+ "source": "91da1866f9167bca719a959b182f7dee8f0802d9970c07918a263b6e1090964a",
+ "kit": {
+  "repo": "kition-vector",
+  "commit": "763abf5045"
+ },
+ "version": 3
+}

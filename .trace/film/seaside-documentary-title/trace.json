@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "id": "film/seaside-documentary-title",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 11,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      644,
+      472,
+      636,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      282,
+      472,
+      998,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      640,
+      586,
+      262,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      412,
+      586,
+      490,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      592,
+      566,
+      96,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New rectangle graphics +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      282,
+      472,
+      716,
+      134
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "effect.setParam",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      282,
+      472,
+      716,
+      134
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set param effect +1"
+  }
+ ],
+ "bytes": 50952,
+ "quality": 80,
+ "renders": 12,
+ "source": "9f1e3a70d74dfdc04e5288025445af5e0e16f41231cc56a6fe7c53047e511ee1",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

@@ -1,0 +1,327 @@
+{
+ "format": 1,
+ "id": "photo/concert-poster",
+ "size": [
+  1000,
+  1400
+ ],
+ "frameSize": [
+  457,
+  640
+ ],
+ "commands": 40,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "layer.newFillLayer.gradient",
+    "layer.setProps",
+    "tool.setColors",
+    "layer.new.layer",
+    "filter.render.clouds",
+    "layer.setProps"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Gradient new fill layer layer +5"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      199,
+      300,
+      602,
+      602
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "layer.layerStyle.outerGlow"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      158,
+      258,
+      685,
+      687
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape +4"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      879,
+      1000,
+      521
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "layer.new.group",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      877,
+      1000,
+      7
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Group new layer +1"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      877,
+      1000,
+      523
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add shape +10"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "layer.new.layer",
+    "layer.moveTo",
+    "edit.fill"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/07.webp",
+   "caption": "Layer new layer +2"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "filter.render.lensFlare"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      223,
+      1000,
+      1177
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Lens flare render filter"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "layer.setProps"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/09.webp",
+   "caption": "Set props layer"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "text.add",
+    "layer.layerStyle.outerGlow"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      107,
+      83,
+      790,
+      138
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      217,
+      236,
+      554,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "layer.new.group",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      190,
+      1004,
+      619,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Group new layer +1"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      400,
+      1078,
+      201,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      278,
+      1120,
+      444,
+      53
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      234,
+      1212,
+      527,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      337,
+      1313,
+      326,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text"
+  }
+ ],
+ "bytes": 148078,
+ "quality": 80,
+ "renders": 41,
+ "source": "6afd5a7ba9c0c1022c3bee84566b0806b35bebfeaa083de92dc0215f6d2bc993",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

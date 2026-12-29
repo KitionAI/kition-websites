@@ -1,0 +1,314 @@
+{
+ "format": 1,
+ "id": "sheet/household-budget",
+ "size": [
+  1060,
+  440
+ ],
+ "frameSize": [
+  640,
+  266
+ ],
+ "commands": 18,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      50,
+      23,
+      262,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set values range"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      48,
+      79,
+      341,
+      164
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set values range"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "format.fontName",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      23,
+      1060,
+      412
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Carlito (Calibri's metrics, from kition-fonts) so the…"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      50,
+      30,
+      200,
+      23
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Carlito (Calibri's metrics,… · bold format"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      50,
+      61,
+      262,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Carlito (Calibri's metrics,… · color format"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "table.formatAs"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      46,
+      98,
+      346,
+      154
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Carlito (Calibri's metrics,… · format as table"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "format.accounting"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      123,
+      119,
+      197,
+      146
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Carlito (Calibri's metrics,… · accounting format"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      333,
+      119,
+      56,
+      144
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Carlito (Calibri's metrics,… · number format format"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "format.bold",
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      46,
+      250,
+      346,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Carlito (Calibri's metrics,… · bold format +1"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "conditionalFormat.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      253,
+      137,
+      70,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Carlito (Calibri's metrics,… · apply conditional format"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      76,
+      0,
+      976,
+      438
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Carlito (Calibri's metrics,… · set width column"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      164,
+      0,
+      860,
+      438
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Carlito (Calibri's metrics,… · set width column"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "chart.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      402,
+      98,
+      479,
+      286
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Carlito (Calibri's metrics,… · insert chart"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "chart.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      402,
+      61,
+      658,
+      323
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Carlito (Calibri's metrics,… · set chart"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "conditionalFormat.apply",
+    "sheet.read"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      404,
+      119,
+      78,
+      129
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Carlito (Calibri's metrics,… · apply conditional format +1"
+  }
+ ],
+ "bytes": 166782,
+ "quality": 80,
+ "renders": 19,
+ "source": "d534879e5cf1cb6c843e9556a01722d6d48ab67c26f3bed76b8bbdf19b7cc212",
+ "kit": {
+  "repo": "kition-sheet",
+  "commit": "80abda9d7a"
+ },
+ "version": 3
+}

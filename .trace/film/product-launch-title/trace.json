@@ -1,0 +1,275 @@
+{
+ "format": 1,
+ "id": "film/product-launch-title",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 33,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "sequence.settings",
+    "item.newColorMatte",
+    "timeline.place",
+    "graphics.newEllipse"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      370,
+      70,
+      540,
+      540
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Settings sequence +3"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      328,
+      28,
+      624,
+      624
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.newEllipse",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      390,
+      90,
+      500,
+      500
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New ellipse graphics +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      504,
+      266,
+      260,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      644,
+      312,
+      434,
+      62
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      432,
+      312,
+      646,
+      62
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      450,
+      404,
+      380,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      458,
+      656,
+      354,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/09.webp",
+   "caption": "Set param effect +1"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/10.webp",
+   "caption": "Set param effect +1"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "effect.setInterpolation",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/11.webp",
+   "caption": "Set interpolation effect +2"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/12.webp",
+   "caption": "Set param effect +1"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/13.webp",
+   "caption": "Set param effect +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/14.webp",
+   "caption": "Set param effect +1"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/15.webp",
+   "caption": "Set param effect +1"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/16.webp",
+   "caption": "Set param effect +2"
+  }
+ ],
+ "bytes": 115188,
+ "quality": 80,
+ "renders": 34,
+ "source": "420c9fd32163081816b756cea894241da9abf902d92fb67a9cb53de979611785",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

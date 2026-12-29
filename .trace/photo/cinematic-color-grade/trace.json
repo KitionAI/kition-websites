@@ -1,0 +1,339 @@
+{
+ "format": 1,
+ "id": "photo/cinematic-color-grade",
+ "size": [
+  1600,
+  900
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 37,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 5,
+   "commands": [
+    "gradient.fill.add",
+    "layer.renameLayer",
+    "layer.new.layer",
+    "tool.setColors",
+    "filter.render.clouds"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Add fill gradient +4"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "filter.blur.motionBlur"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      450,
+      175,
+      178,
+      80
+     ]
+    },
+    {
+     "rect": [
+      860,
+      0,
+      155,
+      260
+     ]
+    },
+    {
+     "rect": [
+      988,
+      595,
+      20,
+      18
+     ]
+    },
+    {
+     "rect": [
+      1398,
+      818,
+      18,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Motion blur blur filter"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.setProps"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "Set props layer"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "select.rect",
+    "layer.layerMask.revealSelection"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      148,
+      1600,
+      753
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Rect select +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "edit.deselectAll",
+    "layer.new.layer",
+    "select.rect",
+    "edit.fill"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      555,
+      1600,
+      345
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Deselect all edit +3"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "filter.noise.addNoise",
+    "filter.blur.motionBlur"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      1588,
+      728,
+      13,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add noise noise filter +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "edit.deselectAll",
+    "gradient.fill.add",
+    "layer.renameLayer",
+    "layer.new.layer",
+    "edit.fill"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/07.webp",
+   "caption": "Deselect all edit +4"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "filter.render.lensFlare"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      300,
+      1600,
+      483
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Lens flare render filter"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "layer.setProps"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/09.webp",
+   "caption": "Set props layer"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      455,
+      900,
+      445
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      225,
+      305,
+      53,
+      165
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.outerGlow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      228,
+      308,
+      48,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "layer.newAdjustmentLayer.curves",
+    "layer.renameLayer",
+    "layer.newAdjustmentLayer.colorBalance"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      8,
+      1600,
+      623
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Curves new adjustment layer layer +2"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "layer.renameLayer",
+    "layer.newAdjustmentLayer.selectiveColor",
+    "layer.renameLayer",
+    "layer.newAdjustmentLayer.vibrance",
+    "layer.renameLayer",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1600,
+      115
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Rename layer layer +5"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      785,
+      1600,
+      115
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      625,
+      830,
+      350,
+      25
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text"
+  }
+ ],
+ "bytes": 67502,
+ "quality": 80,
+ "renders": 38,
+ "source": "252acb3b876f7d48b999a5874766e80e4376c543256f6946933eb8515e9c24d1",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

@@ -1,0 +1,198 @@
+{
+ "format": 1,
+ "id": "music/moonlit-courtyard",
+ "size": [
+  384,
+  168
+ ],
+ "frameSize": [
+  768,
+  336
+ ],
+ "commands": 28,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "song.setTempo",
+    "song.set",
+    "section.add"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      384,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Slow, in D"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      128,
+      0,
+      256,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Two phrases and an end · add section"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "section.add",
+    "track.add",
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      25,
+      127,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Two phrases and an end · add section +4"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      128,
+      25,
+      256,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The zither · add pattern +2"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      72,
+      384,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The flute"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "pattern.add",
+    "note.humanize",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      128,
+      73,
+      256,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "The flute · add pattern +2"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "track.add",
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      120,
+      384,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Strings, held"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "pattern.add",
+    "clip.add",
+    "track.add",
+    "effect.apply",
+    "send.add",
+    "send.add",
+    "send.add",
+    "effect.apply",
+    "effect.apply"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      29,
+      384,
+      40
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The end"
+  }
+ ],
+ "bytes": 23732,
+ "quality": 80,
+ "renders": 29,
+ "source": "152d0bc6864b1a1ace8e9282db016194ca98b33d90bb3b949edd3a30e32aa960",
+ "kit": {
+  "repo": "kition-music",
+  "commit": "c075457fbc"
+ },
+ "version": 3
+}

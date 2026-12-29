@@ -1,0 +1,402 @@
+{
+ "format": 1,
+ "id": "cad/pipe-flange-dn100",
+ "size": [
+  1307,
+  924
+ ],
+ "frameSize": [
+  640,
+  452
+ ],
+ "commands": 64,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 26,
+   "commands": [
+    "drafting.grid",
+    "drafting.lineweightDisplay",
+    "file.setLimits",
+    "property.linetype",
+    "property.linetype",
+    "property.linetype",
+    "property.linetype",
+    "dimensionStyle.open",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "layer.add",
+    "property.linetypeScale",
+    "layer.setCurrent",
+    "circle.add",
+    "circle.add",
+    "circle.add",
+    "circle.add",
+    "object.arrayPolar",
+    "layer.setCurrent",
+    "circle.add",
+    "centerMark.add",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      137,
+      198,
+      470,
+      472
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Grid drafting +25"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "polyline.add",
+    "polyline.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      817,
+      213,
+      135,
+      125
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add polyline +1"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "polyline.add",
+    "polyline.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      817,
+      532,
+      135,
+      125
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add polyline +1"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "layer.setCurrent",
+    "hatch.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      821,
+      217,
+      127,
+      117
+     ]
+    },
+    {
+     "rect": [
+      821,
+      536,
+      127,
+      117
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set current layer +1"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "layer.setCurrent",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      803,
+      433,
+      155,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set current layer +1"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "line.add",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      807,
+      253,
+      74,
+      2
+     ]
+    },
+    {
+     "rect": [
+      807,
+      613,
+      74,
+      2
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add line +1"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "layer.setCurrent",
+    "polyline.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      370,
+      170,
+      4,
+      25
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set current layer +1"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "polyline.add",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      370,
+      675,
+      4,
+      25
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add polyline +1"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "dimension.addDiameter",
+    "dimension.addDiameter"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      104,
+      233,
+      445,
+      333
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add diameter dimension +1"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "dimension.addDiameter",
+    "dimension.addDiameter"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      241,
+      260,
+      392,
+      343
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add diameter dimension +1"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "object.setProperties",
+    "dimension.addLinear"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      819,
+      161,
+      51,
+      51
+     ]
+    },
+    {
+     "rect": [
+      596,
+      249,
+      47,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set properties object +1"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "dimension.addLinear",
+    "dimension.addLinear",
+    "object.setProperties",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      819,
+      303,
+      192,
+      395
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add linear dimension +3"
+  },
+  {
+   "at": 58,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "layer.setCurrent",
+    "rectangle.add",
+    "rectangle.add",
+    "layer.setCurrent",
+    "line.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      96,
+      80,
+      1115,
+      767
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text +7"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "line.add",
+    "layer.setCurrent"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1007,
+      795,
+      4,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add line +1"
+  },
+  {
+   "at": 62,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      741,
+      760,
+      310,
+      65
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 64,
+   "commands": [
+    "text.add",
+    "file.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      1021,
+      812,
+      139,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +1"
+  }
+ ],
+ "bytes": 194770,
+ "quality": 80,
+ "renders": 33,
+ "source": "09ee53baec476342c54480e21f42cc556a2ed553bda32e4d36fc924edece243d",
+ "kit": {
+  "repo": "kition-cad",
+  "commit": "4c02279f53"
+ },
+ "version": 3
+}

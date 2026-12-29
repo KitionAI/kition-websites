@@ -1,0 +1,441 @@
+{
+ "format": 1,
+ "id": "doc/phonics-poem-card",
+ "size": [
+  595,
+  842
+ ],
+ "frameSize": [
+  453,
+  640
+ ],
+ "commands": 127,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 8,
+   "commands": [
+    "spelling.proofing",
+    "page.size",
+    "page.margins",
+    "theme.fonts",
+    "page.color",
+    "page.borders",
+    "style.set",
+    "style.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      24,
+      20,
+      549,
+      802
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Proofing spelling +7"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "field.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      200,
+      66,
+      194,
+      84
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set style +15"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      176,
+      100,
+      243,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Insert text +3"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      258,
+      163,
+      81,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New paragraph text +3"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "paragraph.style",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      126,
+      196,
+      344,
+      49
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Style paragraph +11"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "paragraph.style",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      120,
+      262,
+      356,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Style paragraph +11"
+  },
+  {
+   "at": 67,
+   "commands": [
+    "paragraph.style",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      116,
+      326,
+      364,
+      49
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Style paragraph +10"
+  },
+  {
+   "at": 79,
+   "commands": [
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "field.insert",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      97,
+      391,
+      398,
+      49
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Insert field +11"
+  },
+  {
+   "at": 83,
+   "commands": [
+    "paragraph.borders",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.normal"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      455,
+      452,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Borders paragraph +3"
+  },
+  {
+   "at": 87,
+   "commands": [
+    "paragraph.borders",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      484,
+      364,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Borders paragraph +3"
+  },
+  {
+   "at": 91,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      537,
+      158,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "New paragraph text +3"
+  },
+  {
+   "at": 95,
+   "commands": [
+    "paragraph.normal",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      562,
+      440,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Normal paragraph +3"
+  },
+  {
+   "at": 111,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "table.insert",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "table.selectTable"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      66,
+      629,
+      453,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Insert text +15"
+  },
+  {
+   "at": 115,
+   "commands": [
+    "table.borders",
+    "paragraph.style",
+    "table.cellAlign",
+    "select.collapse"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      66,
+      650,
+      453,
+      61
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Borders table +3"
+  },
+  {
+   "at": 119,
+   "commands": [
+    "table.rowHeight",
+    "table.selectRow",
+    "format.color",
+    "select.collapse"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      66,
+      656,
+      453,
+      78
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "table.rowHeight sets the caret's row, so each row gets…"
+  },
+  {
+   "at": 127,
+   "commands": [
+    "caret.down",
+    "table.rowHeight",
+    "caret.docEnd",
+    "paragraph.normal",
+    "paragraph.spacing",
+    "paragraph.lineSpacing",
+    "file.wordCount",
+    "file.inspect"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      66,
+      731,
+      453,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "table.rowHeight sets the… · down caret +7"
+  }
+ ],
+ "bytes": 195676,
+ "quality": 80,
+ "renders": 33,
+ "source": "1a03168fd8f3557c449e9957cff10ea44447abcc6e5e2fb7382e2038b922a90e",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

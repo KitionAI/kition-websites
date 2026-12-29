@@ -1,0 +1,353 @@
+{
+ "format": 1,
+ "id": "photo/glassmorphism-weather-widget",
+ "size": [
+  1200,
+  900
+ ],
+ "frameSize": [
+  640,
+  480
+ ],
+ "commands": 48,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "layer.newFillLayer.gradient",
+    "shape.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Gradient new fill layer layer +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      651,
+      420,
+      441,
+      441
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "shape.add",
+    "layer.select"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      699,
+      81,
+      302,
+      300
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "layer.select",
+    "layer.select",
+    "layer.mergeLayers",
+    "layer.setProps",
+    "filter.blur.gaussianBlur",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      107,
+      19,
+      1054,
+      881
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Select layer +5"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      300,
+      189,
+      600,
+      521
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set props layer"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "layer.layerStyle.stroke",
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      294,
+      210,
+      636,
+      538
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Stroke layer style layer +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "layer.duplicate"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      114,
+      26,
+      1037,
+      874
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Duplicate layer"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "layer.moveTo",
+    "layer.select"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      294,
+      189,
+      636,
+      559
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Move to layer +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      114,
+      26,
+      1037,
+      874
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Set props layer"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "filter.blur.gaussianBlur",
+    "layer.newFillLayer.solidColor",
+    "layer.setProps",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "layer.layerStyle.outerGlow",
+    "shape.add",
+    "shape.add",
+    "layer.setProps",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      300,
+      189,
+      600,
+      521
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Gaussian blur blur filter +10"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      737,
+      463,
+      118,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "shape.add",
+    "layer.setProps",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      381,
+      566,
+      38,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add shape +2"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      388,
+      566,
+      429,
+      56
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text +8"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      384,
+      649,
+      131,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      585,
+      649,
+      30,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.info"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      684,
+      649,
+      133,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +2"
+  }
+ ],
+ "bytes": 88882,
+ "quality": 80,
+ "renders": 33,
+ "source": "3d00ae79cc168998d0a1f741cae5e0ac99d73ce35684efe11913f6722c4cacef",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

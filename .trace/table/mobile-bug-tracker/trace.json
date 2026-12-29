@@ -1,0 +1,128 @@
+{
+ "format": 1,
+ "id": "table/mobile-bug-tracker",
+ "size": [
+  1200,
+  750
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 12,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "table.delete"
+   ],
+   "kind": "delete",
+   "targets": [
+    {
+     "rect": [
+      0,
+      17,
+      773,
+      167
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Delete table"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "table.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      17,
+      1200,
+      167
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add table"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "file.importCsv"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "Import csv file"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "tableView.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/04.webp",
+   "caption": "Add table view"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "tableView.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      221,
+      64,
+      330,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add table view"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "tableView.setSorts",
+    "tableView.setGroups",
+    "tableView.add",
+    "tableView.setFilterTree",
+    "record.set",
+    "file.export",
+    "record.list"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      366,
+      64,
+      347,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set sorts table view +6"
+  }
+ ],
+ "bytes": 81750,
+ "quality": 80,
+ "renders": 13,
+ "source": "5624f1db26a9bf890db8871889340e4c4fec3aab860a2b190e817604d7b3b861",
+ "kit": {
+  "repo": "kition-table",
+  "commit": "ca65801a14"
+ },
+ "version": 3
+}

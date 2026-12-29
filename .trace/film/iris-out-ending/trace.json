@@ -1,0 +1,139 @@
+{
+ "format": 1,
+ "id": "film/iris-out-ending",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 14,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "mask.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Add mask"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "mask.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      867,
+      402,
+      213,
+      213
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set mask"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/04.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/05.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "effect.setInterpolation",
+    "mask.list",
+    "mask.list",
+    "mask.list",
+    "graphics.newText"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      963,
+      645,
+      306,
+      57
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "timeline is 8.5 s of media (2 159 136 000 000 ticks)"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      654,
+      645,
+      615,
+      57
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "timeline is 8.5 s of media (2… · set graphics"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/08.webp",
+   "caption": "timeline is 8.5 s of media (2… · set param effect +1"
+  }
+ ],
+ "bytes": 15724,
+ "quality": 80,
+ "renders": 15,
+ "source": "317d8558a407b9707f5f6ea5bda8d7538fa08444415a2bbb1d2f06771d7cd205",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

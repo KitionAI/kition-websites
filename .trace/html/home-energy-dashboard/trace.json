@@ -1,0 +1,36 @@
+{
+ "format": 1,
+ "id": "html/home-energy-dashboard",
+ "size": [
+  1280,
+  800
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 1,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "file.setSource"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set source file"
+  }
+ ],
+ "bytes": 13018,
+ "quality": 80,
+ "renders": 2,
+ "source": "7166e18ac2b56b518816f400f061f75630a5ea46a58a86c6d1e4bfd137556936",
+ "kit": {
+  "repo": "kition-html",
+  "commit": "57891fb007"
+ },
+ "version": 3
+}

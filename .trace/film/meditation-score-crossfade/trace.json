@@ -1,0 +1,154 @@
+{
+ "format": 1,
+ "id": "film/meditation-score-crossfade",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 11,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "timeline.place",
+    "timeline.place",
+    "sequence.applyAudioTransition",
+    "graphics.newText"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      642,
+      304,
+      138,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Place timeline +3"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      530,
+      304,
+      250,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      646,
+      354,
+      420,
+      86
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      424,
+      352,
+      642,
+      88
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      424,
+      304,
+      434,
+      136
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set param effect"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      424,
+      304,
+      434,
+      136
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set param effect"
+  }
+ ],
+ "bytes": 22658,
+ "quality": 80,
+ "renders": 12,
+ "source": "452fdd6257722bcb128b09bc31fee692ca479f7ad74bed78673f4bb925c17751",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

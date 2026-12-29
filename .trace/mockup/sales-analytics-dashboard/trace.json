@@ -1,0 +1,549 @@
+{
+ "format": 1,
+ "id": "mockup/sales-analytics-dashboard",
+ "size": [
+  1440,
+  900
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 139,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 26,
+   "commands": [
+    "edit.selectAll",
+    "node.set",
+    "node.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      241,
+      900
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Select all edit +25"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "node.add",
+    "text.add",
+    "text.add",
+    "node.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      272,
+      32,
+      261,
+      45
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add node +3"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1251,
+      47,
+      142,
+      14
+     ]
+    },
+    {
+     "rect": [
+      293,
+      128,
+      101,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add text +4"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "node.add",
+    "text.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      871,
+      128,
+      43,
+      11
+     ]
+    },
+    {
+     "rect": [
+      293,
+      191,
+      61,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add node +3"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "text.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "text.add",
+    "text.add",
+    "node.add",
+    "text.add",
+    "node.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      583,
+      128,
+      92,
+      83
+     ]
+    },
+    {
+     "rect": [
+      871,
+      128,
+      95,
+      79
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add text +8"
+  },
+  {
+   "at": 52,
+   "commands": [
+    "text.add",
+    "text.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1161,
+      126,
+      72,
+      83
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add text +3"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "node.add",
+    "node.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      293,
+      281,
+      131,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add node +3"
+  },
+  {
+   "at": 70,
+   "commands": [
+    "text.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      297,
+      281,
+      1089,
+      252
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add text +13"
+  },
+  {
+   "at": 78,
+   "commands": [
+    "node.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      299,
+      551,
+      9,
+      9
+     ]
+    },
+    {
+     "rect": [
+      479,
+      551,
+      9,
+      11
+     ]
+    },
+    {
+     "rect": [
+      657,
+      551,
+      7,
+      11
+     ]
+    },
+    {
+     "rect": [
+      833,
+      551,
+      7,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add node +7"
+  },
+  {
+   "at": 104,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "text.add",
+    "node.add",
+    "node.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      344,
+      281,
+      1042,
+      281
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add text +25"
+  },
+  {
+   "at": 109,
+   "commands": [
+    "text.add",
+    "node.add",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      293,
+      628,
+      230,
+      52
+     ]
+    },
+    {
+     "rect": [
+      1267,
+      666,
+      56,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text +4"
+  },
+  {
+   "at": 113,
+   "commands": [
+    "node.add",
+    "text.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      293,
+      666,
+      230,
+      54
+     ]
+    },
+    {
+     "rect": [
+      1222,
+      664,
+      164,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add node +3"
+  },
+  {
+   "at": 117,
+   "commands": [
+    "text.add",
+    "text.add",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      293,
+      709,
+      218,
+      16
+     ]
+    },
+    {
+     "rect": [
+      1199,
+      707,
+      187,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text +3"
+  },
+  {
+   "at": 126,
+   "commands": [
+    "node.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      293,
+      752,
+      232,
+      54
+     ]
+    },
+    {
+     "rect": [
+      1199,
+      749,
+      187,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add node +8"
+  },
+  {
+   "at": 130,
+   "commands": [
+    "text.add",
+    "node.add",
+    "text.add",
+    "node.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1222,
+      790,
+      164,
+      20
+     ]
+    },
+    {
+     "rect": [
+      293,
+      792,
+      232,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text +3"
+  },
+  {
+   "at": 139,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "node.add",
+    "text.add",
+    "node.get",
+    "node.get",
+    "node.get",
+    "text.missingFonts"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      293,
+      837,
+      196,
+      11
+     ]
+    },
+    {
+     "rect": [
+      1190,
+      837,
+      187,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +8"
+  }
+ ],
+ "bytes": 112872,
+ "quality": 80,
+ "renders": 33,
+ "source": "bbff3db3b987a96591653c7fcf547d95255bc28170b437203b60732cbfdeb3de",
+ "kit": {
+  "repo": "kition-mockup",
+  "commit": "26d6d5cd5a"
+ },
+ "version": 3
+}

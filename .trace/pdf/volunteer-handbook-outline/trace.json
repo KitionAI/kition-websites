@@ -1,0 +1,227 @@
+{
+ "format": 1,
+ "id": "pdf/volunteer-handbook-outline",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 66,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 7,
+   "commands": [
+    "page.insertBlank",
+    "page.insertBlank",
+    "page.insertBlank",
+    "page.insertBlank",
+    "page.insertBlank",
+    "page.insertBlank",
+    "file.setBackground"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Cover"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      73,
+      303,
+      188,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Cover · add text page"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      332,
+      391,
+      30
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Cover · add text page"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      382,
+      406,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Cover · add text page"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "page.addText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      73,
+      703,
+      100,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Cover · add text page"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "page.addText",
+    "comment.add",
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      399,
+      20,
+      213,
+      220
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Contents, each line a link to its page"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      470,
+      90,
+      80,
+      80
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Contents, each line a link to… · add comment"
+  },
+  {
+   "at": 66,
+   "commands": [
+    "comment.add",
+    "comment.add",
+    "file.flatten",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "link.add",
+    "link.add",
+    "link.add",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "page.addText",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "bookmark.add",
+    "page.number",
+    "page.number",
+    "file.setHeaderFooter",
+    "file.setInitialView",
+    "bookmark.list",
+    "link.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      282,
+      48,
+      5
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Contents, each line a link to… · add comment +50"
+  }
+ ],
+ "bytes": 41634,
+ "quality": 80,
+ "renders": 39,
+ "source": "57e3c939fcb86c24763be00a8de577c7316cdfb4359e33152bb7183731e51d1c",
+ "kit": {
+  "repo": "kition-pdf",
+  "commit": "a7bc99ae7a"
+ },
+ "version": 3
+}

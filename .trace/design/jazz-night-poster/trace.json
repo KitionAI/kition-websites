@@ -1,0 +1,339 @@
+{
+ "format": 1,
+ "id": "design/jazz-night-poster",
+ "size": [
+  1080,
+  1440
+ ],
+ "frameSize": [
+  480,
+  640
+ ],
+ "commands": 34,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 8,
+   "commands": [
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "page.set",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Brand colors"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      376,
+      16,
+      344,
+      344
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "First row · add shape +1"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      720,
+      0,
+      360,
+      360
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "First row · add shape +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      371,
+      344,
+      349
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Second row"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      360,
+      360,
+      360,
+      360
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Second row · add shape +4"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      720,
+      360,
+      360,
+      360
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Second row · add shape +1"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      720,
+      360,
+      360
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Third row"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      360,
+      720,
+      360,
+      360
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Third row · add shape +1"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      761,
+      871,
+      36,
+      61
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Third row · add shape +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      819,
+      799,
+      38,
+      203
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Third row · add shape"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      880,
+      761,
+      38,
+      281
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Third row · add shape"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      941,
+      830,
+      36,
+      142
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Third row · add shape"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      999,
+      909,
+      38,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Third row · add shape"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      68,
+      1127,
+      812,
+      101
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The words"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      65,
+      1251,
+      797,
+      34
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The words · add text"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      65,
+      1332,
+      590,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The words · add text"
+  }
+ ],
+ "bytes": 122558,
+ "quality": 80,
+ "renders": 35,
+ "source": "42230156749cf9e24ca09cce4af884bdb40dbc8288d2e259928f2b23ba419f6b",
+ "kit": {
+  "repo": "kition-design",
+  "commit": "a141eff002"
+ },
+ "version": 3
+}

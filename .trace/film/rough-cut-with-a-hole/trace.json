@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "id": "film/rough-cut-with-a-hole",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 10,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 10,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place",
+    "clip.enable",
+    "timeline.place",
+    "timeline.setTrack",
+    "marker.add",
+    "marker.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +9"
+  }
+ ],
+ "bytes": 4266,
+ "quality": 80,
+ "renders": 11,
+ "source": "c169c3a127483b5e3ad4f7bfb8128a6c5d26a374292b3662d7d4f8319129a14f",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

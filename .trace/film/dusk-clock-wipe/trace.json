@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "film/dusk-clock-wipe",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 4,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "sequence.applyVideoTransition"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      640,
+      720
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Apply video transition sequence"
+  }
+ ],
+ "bytes": 16084,
+ "quality": 80,
+ "renders": 5,
+ "source": "302d40a492399db73a0d7d82407bf54529ffd4b22a137f4c660fdd49fdfcc8f9",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

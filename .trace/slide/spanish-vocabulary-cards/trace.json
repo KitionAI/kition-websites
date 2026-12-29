@@ -1,0 +1,548 @@
+{
+ "format": 1,
+ "id": "slide/spanish-vocabulary-cards",
+ "size": [
+  960,
+  540
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 130,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "theme.fonts",
+    "slide.layout",
+    "slide.background",
+    "textBox.insert"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      68,
+      41,
+      774,
+      375
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Fonts theme +3"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "format.fontSize",
+    "format.bold",
+    "format.spacing",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      68,
+      41,
+      338,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Font size format +3"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "textBox.insert",
+    "format.fontName",
+    "format.fontSize",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      68,
+      65,
+      335,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Insert text box +3"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "format.color",
+    "textBox.insert",
+    "format.fontSize",
+    "format.align"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      68,
+      66,
+      335,
+      33
+     ]
+    },
+    {
+     "rect": [
+      699,
+      72,
+      194,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Color format +3"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "format.italic",
+    "format.color",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "textBox.insert",
+    "textBox.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.autofit"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      59,
+      123,
+      272,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Italic format +11"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "shape.setFrame",
+    "format.verticalAlign",
+    "format.align",
+    "format.color",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "textBox.insert",
+    "textBox.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.autofit",
+    "shape.setFrame",
+    "format.verticalAlign",
+    "format.align"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      345,
+      123,
+      270,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Set frame shape +16"
+  },
+  {
+   "at": 57,
+   "commands": [
+    "format.color",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "textBox.insert",
+    "textBox.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.autofit",
+    "shape.setFrame"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      632,
+      123,
+      270,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Color format +11"
+  },
+  {
+   "at": 73,
+   "commands": [
+    "format.verticalAlign",
+    "format.align",
+    "format.color",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "textBox.insert",
+    "textBox.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.autofit",
+    "shape.setFrame",
+    "format.verticalAlign",
+    "format.align"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      59,
+      320,
+      272,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Vertical align format +15"
+  },
+  {
+   "at": 85,
+   "commands": [
+    "format.color",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "textBox.insert",
+    "textBox.insert",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.autofit",
+    "shape.setFrame"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      345,
+      320,
+      270,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Color format +11"
+  },
+  {
+   "at": 93,
+   "commands": [
+    "format.verticalAlign",
+    "format.align",
+    "format.color",
+    "shape.insert",
+    "shape.insert",
+    "shape.fill",
+    "textBox.insert",
+    "textBox.insert"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      632,
+      320,
+      270,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Vertical align format +7"
+  },
+  {
+   "at": 102,
+   "commands": [
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "textBox.insert",
+    "format.autofit",
+    "shape.setFrame",
+    "format.verticalAlign",
+    "format.align",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      633,
+      449,
+      267,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Insert shape +8"
+  },
+  {
+   "at": 106,
+   "commands": [
+    "shape.fill",
+    "shape.line",
+    "shape.adjust",
+    "shape.effects"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      56,
+      123,
+      849,
+      384
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Fill shape +3"
+  },
+  {
+   "at": 110,
+   "commands": [
+    "shape.line",
+    "shape.adjust",
+    "format.fontSize",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      647,
+      335,
+      89,
+      23
+     ]
+    },
+    {
+     "rect": [
+      647,
+      140,
+      53,
+      23
+     ]
+    },
+    {
+     "rect": [
+      75,
+      140,
+      53,
+      23
+     ]
+    },
+    {
+     "rect": [
+      362,
+      140,
+      53,
+      23
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Line shape +3"
+  },
+  {
+   "at": 114,
+   "commands": [
+    "format.color",
+    "format.insets",
+    "format.fontName",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      365,
+      177,
+      153,
+      27
+     ]
+    },
+    {
+     "rect": [
+      78,
+      177,
+      123,
+      27
+     ]
+    },
+    {
+     "rect": [
+      78,
+      374,
+      123,
+      33
+     ]
+    },
+    {
+     "rect": [
+      650,
+      177,
+      114,
+      27
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Color format +3"
+  },
+  {
+   "at": 118,
+   "commands": [
+    "format.bold",
+    "format.color",
+    "format.align",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      363,
+      179,
+      195,
+      59
+     ]
+    },
+    {
+     "rect": [
+      77,
+      179,
+      182,
+      59
+     ]
+    },
+    {
+     "rect": [
+      77,
+      375,
+      180,
+      60
+     ]
+    },
+    {
+     "rect": [
+      650,
+      179,
+      176,
+      59
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Bold format +3"
+  },
+  {
+   "at": 130,
+   "commands": [
+    "format.color",
+    "format.align",
+    "format.fontSize",
+    "format.bold",
+    "animation.add",
+    "animation.add",
+    "animation.add",
+    "animation.add",
+    "animation.add",
+    "animation.add",
+    "animation.get",
+    "slide.inspect"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      363,
+      416,
+      161,
+      69
+     ]
+    },
+    {
+     "rect": [
+      77,
+      221,
+      177,
+      65
+     ]
+    },
+    {
+     "rect": [
+      363,
+      221,
+      179,
+      65
+     ]
+    },
+    {
+     "rect": [
+      650,
+      221,
+      170,
+      65
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Color format +11"
+  }
+ ],
+ "bytes": 153412,
+ "quality": 80,
+ "renders": 33,
+ "source": "5fab70030fc651cd36e1268536fe9f8e25cacdd3f6e7962fdc5af846a9240d68",
+ "kit": {
+  "repo": "kition-slide",
+  "commit": "ed73b00c0e"
+ },
+ "version": 3
+}

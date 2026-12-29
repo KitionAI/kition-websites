@@ -1,0 +1,332 @@
+{
+ "format": 1,
+ "id": "photo/pop-art-posterize-quad",
+ "size": [
+  1400,
+  1400
+ ],
+ "frameSize": [
+  640,
+  640
+ ],
+ "commands": 36,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      151,
+      118,
+      400,
+      394
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      190,
+      560,
+      322,
+      92
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      171,
+      545,
+      361,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "layer.new.layer",
+    "filter.render.tree"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      61,
+      90,
+      532,
+      490
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Layer new layer +1"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "select.allLayers",
+    "layer.objectLayers.convertToObjectLayer",
+    "layer.renameLayer",
+    "layer.duplicate",
+    "edit.transform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      700,
+      0,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "All layers select +4"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "layer.duplicate",
+    "edit.transform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      700,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Duplicate layer +1"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "layer.duplicate",
+    "edit.transform"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      700,
+      700,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Duplicate layer +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "layer.selectTop",
+    "layer.newAdjustmentLayer.posterize"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1400,
+      1400
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Select top layer +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "layer.renameLayer",
+    "select.rect",
+    "layer.newAdjustmentLayer.gradientMap"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Rename layer layer +2"
+  },
+  {
+   "at": 23,
+   "commands": [
+    "layer.renameLayer",
+    "select.rect",
+    "layer.newAdjustmentLayer.gradientMap"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      700,
+      0,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Rename layer layer +2"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "layer.renameLayer",
+    "select.rect",
+    "layer.newAdjustmentLayer.gradientMap"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      700,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Rename layer layer +2"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "layer.renameLayer",
+    "select.rect",
+    "layer.newAdjustmentLayer.gradientMap"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      700,
+      700,
+      700,
+      700
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Rename layer layer +2"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "layer.renameLayer",
+    "edit.deselectAll",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      696,
+      0,
+      9,
+      1400
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Rename layer layer +2"
+  },
+  {
+   "at": 36,
+   "commands": [
+    "shape.add",
+    "layer.renameLayer",
+    "file.sampleColor",
+    "file.sampleColor"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      696,
+      1400,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add shape +3"
+  }
+ ],
+ "bytes": 350580,
+ "quality": 80,
+ "renders": 37,
+ "source": "a0c0433dce3be79abfcab766a04c0abdca57dd43920fad4ec07795d28decc7f9",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

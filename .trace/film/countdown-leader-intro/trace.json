@@ -1,0 +1,80 @@
+{
+ "format": 1,
+ "id": "film/countdown-leader-intro",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 9,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "timeline.place",
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1240,
+      674,
+      40,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Place timeline +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      934,
+      658,
+      346,
+      44
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics +4"
+  }
+ ],
+ "bytes": 15580,
+ "quality": 80,
+ "renders": 10,
+ "source": "7eb73b9aeec778cb5fc20ae899f89f696c01df5952eff5df56e395e13932abb1",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

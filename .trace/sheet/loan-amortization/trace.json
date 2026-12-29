@@ -1,0 +1,359 @@
+{
+ "format": 1,
+ "id": "sheet/loan-amortization",
+ "size": [
+  1165,
+  560
+ ],
+ "frameSize": [
+  640,
+  308
+ ],
+ "commands": 45,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      49,
+      24,
+      366,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set values range"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "range.setValues",
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      49,
+      80,
+      575,
+      109
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set values range +1"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "range.setValues"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      106,
+      195,
+      490,
+      31
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set values range"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "edit.fillDown",
+    "format.fontSize",
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      24,
+      1165,
+      536
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Styling"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "format.color",
+    "format.fillColor"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      49,
+      62,
+      366,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Styling · color format +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "format.fillColor",
+    "format.color",
+    "format.bold"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      120,
+      100,
+      62,
+      69
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Styling · fill color format +2"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "format.borders",
+    "format.borders"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      253,
+      98,
+      140,
+      78
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Styling · borders format +1"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "format.accounting",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      124,
+      100,
+      58,
+      31
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Styling · accounting format +1"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      120,
+      156,
+      62,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Styling · number format format"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "format.accounting",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      329,
+      100,
+      60,
+      49
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Styling · accounting format +1"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "format.fillColor",
+    "format.color",
+    "format.bold",
+    "format.alignCenter",
+    "format.wrapText",
+    "format.alignMiddle",
+    "row.setHeight",
+    "format.alignCenter"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      0,
+      195,
+      1165,
+      365
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Styling · fill color format +7"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "format.numberFormat",
+    "format.numberFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      118,
+      225,
+      477,
+      335
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Styling · number format format +1"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "format.borders",
+    "conditionalFormat.apply",
+    "column.setWidth",
+    "column.setWidth"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      71,
+      0,
+      1090,
+      560
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Styling · borders format +3"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "column.setWidth",
+    "column.setWidth",
+    "column.setWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      233,
+      0,
+      928,
+      560
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Styling · set width column +2"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "view.freezePanes"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      47,
+      220,
+      1118,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Styling · freeze panes view"
+  },
+  {
+   "at": 45,
+   "commands": [
+    "chart.insert",
+    "chart.set",
+    "chart.formatSelection",
+    "chart.formatSelection",
+    "sheet.read",
+    "sheet.read",
+    "sheet.read"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      723,
+      111,
+      390,
+      264
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Styling · insert chart +6"
+  }
+ ],
+ "bytes": 404480,
+ "quality": 80,
+ "renders": 33,
+ "source": "ec87776e2fdfaa83e3425c51585450eebe601bcba93472ce3e820a8e5d85c271",
+ "kit": {
+  "repo": "kition-sheet",
+  "commit": "80abda9d7a"
+ },
+ "version": 3
+}

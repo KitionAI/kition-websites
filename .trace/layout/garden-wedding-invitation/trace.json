@@ -1,0 +1,351 @@
+{
+ "format": 1,
+ "id": "layout/garden-wedding-invitation",
+ "size": [
+  360,
+  504
+ ],
+ "frameSize": [
+  360,
+  504
+ ],
+ "commands": 46,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "layout.documentSetup",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "page.background"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Document setup layout +5"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "frame.add",
+    "object.stroke",
+    "object.cornerOptions",
+    "frame.add",
+    "object.stroke",
+    "object.cornerOptions"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      17,
+      17,
+      326,
+      470
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add frame +5"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "path.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      178,
+      52,
+      5,
+      68
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "A sprig: a stem and leaves, each an ellipse rotated…"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "object.stroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      179,
+      54,
+      3,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "A sprig: a stem and leaves,… · stroke object"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "transform.rotate"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      183,
+      89,
+      22,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "A sprig: a stem and leaves,… · add frame +2"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "transform.move"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      181,
+      67,
+      22,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "A sprig: a stem and leaves,… · move transform"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "frame.add",
+    "object.fill",
+    "transform.rotate"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      155,
+      96,
+      22,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "A sprig: a stem and leaves,… · add frame +2"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "transform.move"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      157,
+      73,
+      22,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "A sprig: a stem and leaves,… · move transform"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      173,
+      40,
+      16,
+      16
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "A sprig: a stem and leaves,… · add frame +1"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "frame.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      42,
+      133,
+      243,
+      142
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "A sprig: a stem and leaves,… · add paragraph style +4"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "story.get",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      42,
+      132,
+      269,
+      188
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "A sprig: a stem and leaves,… · get story +2"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "edit.find",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      49,
+      154,
+      262,
+      250
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "A sprig: a stem and leaves,… · find edit +2"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "edit.find",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      49,
+      206,
+      262,
+      198
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "A sprig: a stem and leaves,… · find edit +2"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "edit.find",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      58,
+      300,
+      242,
+      99
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "A sprig: a stem and leaves,… · find edit +2"
+  },
+  {
+   "at": 43,
+   "commands": [
+    "text.select",
+    "text.para"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      58,
+      330,
+      242,
+      69
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "A sprig: a stem and leaves,… · select text +1"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "text.exitToFrame",
+    "object.textFrameOptions",
+    "font.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      49,
+      132,
+      262,
+      288
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "A sprig: a stem and leaves,… · exit to frame text +2"
+  }
+ ],
+ "bytes": 71934,
+ "quality": 80,
+ "renders": 45,
+ "source": "b5226dbae16483ff12d760105f2215a813ddb31c168d49770c558bc8009042aa",
+ "kit": {
+  "repo": "kition-layout",
+  "commit": "f0d4323cff"
+ },
+ "version": 3
+}

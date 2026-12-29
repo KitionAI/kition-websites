@@ -1,0 +1,443 @@
+{
+ "format": 1,
+ "id": "doc/trifold-travel-brochure",
+ "size": [
+  792,
+  612
+ ],
+ "frameSize": [
+  640,
+  495
+ ],
+ "commands": 129,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 16,
+   "commands": [
+    "spelling.proofing",
+    "page.orientation",
+    "page.margins",
+    "page.columns",
+    "theme.fonts",
+    "style.set",
+    "style.set",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      36,
+      40,
+      187,
+      124
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Panel 1: the itinerary"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.heading2",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      37,
+      176,
+      156,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Panel 1: the itinerary · new paragraph text +3"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "paragraph.bullets",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      193,
+      172,
+      52
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Panel 1: the itinerary · bullets paragraph +3"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.bullets"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      251,
+      166,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Panel 1: the itinerary · new paragraph text +3"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "paragraph.heading2",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.bullets",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.bullets",
+    "paragraph.heading2"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      37,
+      274,
+      173,
+      85
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Panel 1: the itinerary · heading2 paragraph +11"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.bullets",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      37,
+      372,
+      172,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Panel 1: the itinerary · insert text +3"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      404,
+      163,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Panel 1: the itinerary · new paragraph text +3"
+  },
+  {
+   "at": 52,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.bullets",
+    "paragraph.heading2",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      36,
+      456,
+      58,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Panel 1: the itinerary · new paragraph text +3"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.columnBreak",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      36,
+      474,
+      183,
+      52
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Panel 1: the itinerary · new paragraph text +3"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      301,
+      59,
+      188,
+      85
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Panel 2: prices and booking"
+  },
+  {
+   "at": 85,
+   "commands": [
+    "text.newParagraph",
+    "table.insert",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "table.selectRow",
+    "table.shading",
+    "format.color",
+    "format.bold",
+    "select.collapse",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "table.selectTable",
+    "table.borders",
+    "table.cellInsets"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      293,
+      151,
+      194,
+      104
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Panel 2: prices and booking · new paragraph text +24"
+  },
+  {
+   "at": 89,
+   "commands": [
+    "caret.docEnd",
+    "paragraph.heading2",
+    "paragraph.spacing",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      301,
+      270,
+      73,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Panel 2: prices and booking · doc end caret +3"
+  },
+  {
+   "at": 93,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.spacing",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      301,
+      288,
+      189,
+      68
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Panel 2: prices and booking · new paragraph text +3"
+  },
+  {
+   "at": 97,
+   "commands": [
+    "paragraph.heading2",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      301,
+      365,
+      186,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Panel 2: prices and booking · heading2 paragraph +3"
+  },
+  {
+   "at": 109,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.shading",
+    "paragraph.borders",
+    "paragraph.indents",
+    "paragraph.spacing",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.shading",
+    "paragraph.borders",
+    "paragraph.indents",
+    "paragraph.spacing",
+    "paragraph.style"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      301,
+      451,
+      196,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Panel 2: prices and booking · new paragraph text +11"
+  },
+  {
+   "at": 129,
+   "commands": [
+    "text.columnBreak",
+    "format.set",
+    "text.insert",
+    "text.newParagraph",
+    "format.set",
+    "paragraph.style",
+    "format.set",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "caret.docStart",
+    "drawing.insert",
+    "drawing.insert",
+    "select.objects",
+    "arrange.wrap",
+    "select.objects",
+    "arrange.wrap",
+    "arrange.bounds",
+    "drawing.describe"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      552,
+      0,
+      240,
+      612
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Panel 3: the cover · column break text +19"
+  }
+ ],
+ "bytes": 241172,
+ "quality": 80,
+ "renders": 33,
+ "source": "2915ff0f3f92cad6b3e7b5a3a65826eab494cc89c91614a1b6b7d3f2195d18d8",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

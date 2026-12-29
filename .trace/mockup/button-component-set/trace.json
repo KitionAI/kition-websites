@@ -1,0 +1,374 @@
+{
+ "format": 1,
+ "id": "mockup/button-component-set",
+ "size": [
+  1060,
+  470
+ ],
+ "frameSize": [
+  640,
+  284
+ ],
+ "commands": 60,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "edit.selectAll",
+    "node.set",
+    "frame.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      50,
+      48,
+      101,
+      25
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Select all edit +3"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      48,
+      89,
+      328,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "node.add",
+    "node.add",
+    "text.add",
+    "component.combineVariants",
+    "node.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      48,
+      139,
+      623,
+      252
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add node +28"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "node.get",
+    "node.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      757,
+      167,
+      156,
+      18
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "A dialog assembled from instances of the set"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      747,
+      202,
+      250,
+      35
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "A dialog assembled from… · add text"
+  },
+  {
+   "at": 39,
+   "commands": [
+    "node.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      745,
+      261,
+      253,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "A dialog assembled from… · add node"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "instance.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      747,
+      257,
+      250,
+      43
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "A dialog assembled from… · add instance"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "instance.setProperties"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      825,
+      257,
+      164,
+      43
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "A dialog assembled from… · set properties instance"
+  },
+  {
+   "at": 43,
+   "commands": [
+    "node.get",
+    "node.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      848,
+      273,
+      118,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "A dialog assembled from… · get node +1"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "instance.add",
+    "node.get",
+    "node.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      790,
+      257,
+      199,
+      43
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "A dialog assembled from… · add instance +2"
+  },
+  {
+   "at": 49,
+   "commands": [
+    "node.add",
+    "instance.add",
+    "instance.setProperties"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      744,
+      364,
+      141,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "A dialog assembled from… · add node +2"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "instance.add",
+    "instance.setProperties"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      939,
+      381,
+      73,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "A dialog assembled from… · add instance +1"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "node.get",
+    "node.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      783,
+      364,
+      229,
+      43
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "A dialog assembled from… · get node +1"
+  },
+  {
+   "at": 55,
+   "commands": [
+    "node.get",
+    "node.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      889,
+      379,
+      101,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "A dialog assembled from… · get node +1"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      732,
+      114,
+      123,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "A dialog assembled from… · add text"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "text.add",
+    "component.list",
+    "text.missingFonts",
+    "component.properties"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      48,
+      114,
+      114,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "A dialog assembled from… · add text +3"
+  }
+ ],
+ "bytes": 136852,
+ "quality": 80,
+ "renders": 46,
+ "source": "00d0a66d877e2cedbc650df3508fac774e4e5899e462129e29fd587b4868378a",
+ "kit": {
+  "repo": "kition-mockup",
+  "commit": "26d6d5cd5a"
+ },
+ "version": 3
+}

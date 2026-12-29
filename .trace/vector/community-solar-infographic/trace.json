@@ -1,0 +1,435 @@
+{
+ "format": 1,
+ "id": "vector/community-solar-infographic",
+ "size": [
+  1200,
+  900
+ ],
+ "frameSize": [
+  640,
+  480
+ ],
+ "commands": 81,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "layer.setProps",
+    "graph.add",
+    "graph.setType"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      96,
+      446,
+      576,
+      339
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set props layer +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "file.node",
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      135,
+      482,
+      510,
+      289
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Node file +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "paint.setStroke",
+    "graph.add",
+    "graph.setType"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      96,
+      446,
+      576,
+      339
+     ]
+    },
+    {
+     "rect": [
+      806,
+      471,
+      270,
+      270
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set stroke paint +2"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "file.node",
+    "select.object.textObjects",
+    "text.setStyle",
+    "paint.setStroke",
+    "edit.deselectAll"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      86,
+      443,
+      549,
+      345
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Node file +4"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "paint.setFill",
+    "paint.setFill",
+    "paint.setFill",
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set",
+    "layer.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      806,
+      471,
+      270,
+      270
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set fill paint +6"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "layer.move",
+    "layer.setCurrent",
+    "edit.deselectAll",
+    "shape.rectangle",
+    "paint.setStroke",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "shape.rectangle",
+    "shape.rectangle",
+    "shape.rectangle",
+    "shape.ellipse",
+    "paint.setFill",
+    "shape.line",
+    "paint.setStroke",
+    "stroke.set",
+    "object.rotate",
+    "object.transformAgain",
+    "object.transformAgain",
+    "object.transformAgain",
+    "object.transformAgain",
+    "object.transformAgain",
+    "object.transformAgain",
+    "object.transformAgain",
+    "object.transformAgain"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1200,
+      171
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Move layer +27"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "object.transformAgain",
+    "object.transformAgain",
+    "edit.deselectAll"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      1116,
+      26,
+      38,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Transform again object +2"
+  },
+  {
+   "at": 56,
+   "commands": [
+    "paint.setStroke",
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      789,
+      759,
+      15,
+      15
+     ]
+    },
+    {
+     "rect": [
+      960,
+      759,
+      15,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set stroke paint +4"
+  },
+  {
+   "at": 58,
+   "commands": [
+    "shape.rectangle",
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      789,
+      789,
+      15,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Rectangle shape +1"
+  },
+  {
+   "at": 61,
+   "commands": [
+    "shape.rectangle",
+    "paint.setFill",
+    "layer.new"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      960,
+      789,
+      15,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Rectangle shape +2"
+  },
+  {
+   "at": 63,
+   "commands": [
+    "edit.deselectAll",
+    "text.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      64,
+      56,
+      574,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Deselect all edit +1"
+  },
+  {
+   "at": 66,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      62,
+      116,
+      373,
+      193
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 73,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      842,
+      238,
+      212,
+      71
+     ]
+    },
+    {
+     "rect": [
+      467,
+      240,
+      223,
+      169
+     ]
+    },
+    {
+     "rect": [
+      92,
+      392,
+      182,
+      23
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text +6"
+  },
+  {
+   "at": 76,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      780,
+      392,
+      214,
+      21
+     ]
+    },
+    {
+     "rect": [
+      814,
+      761,
+      259,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 78,
+   "commands": [
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      814,
+      791,
+      289,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 81,
+   "commands": [
+    "text.add",
+    "edit.deselectAll",
+    "text.fonts"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      62,
+      857,
+      536,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +2"
+  }
+ ],
+ "bytes": 116718,
+ "quality": 80,
+ "renders": 33,
+ "source": "cb9bb52c4359bf547f2a24b8b09c254121245c2a3c1ceaccff6b143684ca6be0",
+ "kit": {
+  "repo": "kition-vector",
+  "commit": "763abf5045"
+ },
+ "version": 3
+}

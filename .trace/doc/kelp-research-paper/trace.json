@@ -1,0 +1,465 @@
+{
+ "format": 1,
+ "id": "doc/kelp-research-paper",
+ "size": [
+  612,
+  792
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 135,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 21,
+   "commands": [
+    "spelling.proofing",
+    "theme.fonts",
+    "page.margins",
+    "page.hyphenation",
+    "style.set",
+    "style.set",
+    "style.set",
+    "style.set",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "style.add",
+    "style.set",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      75,
+      58,
+      462,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Spelling marks are an editor overlay"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      125,
+      88,
+      362,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Title block, full width · insert text +3"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.style",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "paragraph.spacing",
+    "select.text",
+    "format.bold",
+    "select.text",
+    "format.italic",
+    "caret.docEnd",
+    "text.newParagraph",
+    "paragraph.normal"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      90,
+      125,
+      431,
+      68
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Title block, full width · new paragraph text +12"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "paragraph.spacing",
+    "format.italic",
+    "page.break",
+    "page.columns",
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      208,
+      242,
+      82
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Title block, full width · spacing paragraph +7"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      293,
+      242,
+      87
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Two-column body · new paragraph text +4"
+  },
+  {
+   "at": 55,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      386,
+      242,
+      94
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Two-column body · new paragraph text +3"
+  },
+  {
+   "at": 59,
+   "commands": [
+    "text.newParagraph",
+    "equation.insert",
+    "equation.number",
+    "equation.exit"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      113,
+      483,
+      184,
+      28
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Two-column body · new paragraph text +3"
+  },
+  {
+   "at": 63,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      516,
+      242,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Two-column body · new paragraph text +3"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "caption.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      54,
+      548,
+      242,
+      90
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Two-column body · insert text +4"
+  },
+  {
+   "at": 101,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.normal",
+    "table.insert",
+    "table.selectTable",
+    "table.borders",
+    "table.borders",
+    "table.borders",
+    "select.collapse",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "table.selectRow",
+    "paragraph.borders",
+    "select.collapse",
+    "caret.down",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab",
+    "text.insert",
+    "text.tab"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      48,
+      640,
+      244,
+      64
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Two-column body · new paragraph text +32"
+  },
+  {
+   "at": 105,
+   "commands": [
+    "text.insert",
+    "caret.docEnd",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      315,
+      207,
+      242,
+      56
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Journal rules · insert text +3"
+  },
+  {
+   "at": 110,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      315,
+      273,
+      242,
+      82
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Journal rules · new paragraph text +4"
+  },
+  {
+   "at": 114,
+   "commands": [
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert",
+    "text.newParagraph"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      315,
+      366,
+      66,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Journal rules · new paragraph text +3"
+  },
+  {
+   "at": 118,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1",
+    "text.insert"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      315,
+      381,
+      242,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Journal rules · insert text +3"
+  },
+  {
+   "at": 122,
+   "commands": [
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.heading1"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      315,
+      463,
+      242,
+      32
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Journal rules · new paragraph text +3"
+  },
+  {
+   "at": 135,
+   "commands": [
+    "text.insert",
+    "text.newParagraph",
+    "paragraph.style",
+    "list.define",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "text.newParagraph",
+    "text.insert",
+    "select.text",
+    "caret.right",
+    "footnote.insert",
+    "header.close"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      315,
+      506,
+      234,
+      95
+     ]
+    },
+    {
+     "rect": [
+      54,
+      723,
+      397,
+      16
+     ]
+    },
+    {
+     "rect": [
+      198,
+      88,
+      216,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Journal rules · insert text +12"
+  }
+ ],
+ "bytes": 405506,
+ "quality": 72,
+ "renders": 33,
+ "source": "bb59cfdcf37a9dbef505669b2ba36298631b0d61bbc1a2b2a1ee4f838378c49e",
+ "kit": {
+  "repo": "kition-doc",
+  "commit": "d085d4931a"
+ },
+ "version": 3
+}

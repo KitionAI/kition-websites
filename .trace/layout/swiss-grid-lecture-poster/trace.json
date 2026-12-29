@@ -1,0 +1,364 @@
+{
+ "format": 1,
+ "id": "layout/swiss-grid-lecture-poster",
+ "size": [
+  842,
+  1191
+ ],
+ "frameSize": [
+  452,
+  640
+ ],
+ "commands": 51,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 10,
+   "commands": [
+    "layout.documentSetup",
+    "layout.marginsAndColumns",
+    "layout.addGuides",
+    "guide.list",
+    "swatch.add",
+    "swatch.add",
+    "swatch.add",
+    "page.background",
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      330,
+      167,
+      512,
+      577
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Document setup layout +9"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "frame.add",
+    "object.fill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      460,
+      156,
+      731
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add frame +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      37,
+      100,
+      45,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add frame"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.select",
+    "text.char"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      37,
+      100,
+      628,
+      309
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Select text +1"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "text.select",
+    "text.char",
+    "text.align"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      509,
+      37,
+      298,
+      37
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Exit to frame text +4"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "text.exitToFrame",
+    "frame.add",
+    "text.select",
+    "text.char",
+    "text.exitToFrame",
+    "transform.rotate"
+   ],
+   "kind": "text",
+   "targets": [],
+   "frame": "frames/06.webp",
+   "caption": "Exit to frame text +5"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "transform.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      84,
+      625,
+      17,
+      555
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set transform"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "transform.info",
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      296,
+      795,
+      129,
+      125
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Info transform +1"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "object.textFrameOptions"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      557,
+      795,
+      155,
+      125
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Text frame options object"
+  },
+  {
+   "at": 38,
+   "commands": [
+    "style.paragraph.add",
+    "style.paragraph.add",
+    "story.get",
+    "text.select",
+    "style.paragraph.apply",
+    "edit.find",
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      557,
+      793,
+      179,
+      147
+     ]
+    },
+    {
+     "rect": [
+      296,
+      793,
+      149,
+      147
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add paragraph style +7"
+  },
+  {
+   "at": 40,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      296,
+      845,
+      149,
+      110
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Select text +1"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      296,
+      910,
+      149,
+      58
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Select text +1"
+  },
+  {
+   "at": 44,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      559,
+      793,
+      58,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Select text +1"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      559,
+      845,
+      104,
+      110
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Select text +1"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "text.select",
+    "style.paragraph.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      559,
+      910,
+      82,
+      58
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Select text +1"
+  },
+  {
+   "at": 51,
+   "commands": [
+    "text.exitToFrame",
+    "path.add",
+    "object.stroke"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      298,
+      770,
+      507,
+      4
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Exit to frame text +2"
+  }
+ ],
+ "bytes": 166234,
+ "quality": 80,
+ "renders": 47,
+ "source": "a9611df1d79bcfa136d347000046e070450e63f6f0dd9e47bb9f31579c44001a",
+ "kit": {
+  "repo": "kition-layout",
+  "commit": "f0d4323cff"
+ },
+ "version": 3
+}

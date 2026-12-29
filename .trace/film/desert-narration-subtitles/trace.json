@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "id": "film/desert-narration-subtitles",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 9,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "caption.newTrack",
+    "caption.setStyle",
+    "caption.add",
+    "caption.add",
+    "caption.add",
+    "caption.add",
+    "caption.list"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      276,
+      614,
+      728,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "New track caption +6"
+  }
+ ],
+ "bytes": 11060,
+ "quality": 80,
+ "renders": 10,
+ "source": "27b59539345ccfa161f0c787d9ecfe5288c034b7ef20ef52635854da580fd151",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "dcf0f7ab74"
+ },
+ "version": 3
+}

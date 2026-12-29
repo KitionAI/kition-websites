@@ -1,0 +1,221 @@
+{
+ "format": 1,
+ "id": "music/night-drive-synthwave",
+ "size": [
+  544,
+  264
+ ],
+ "frameSize": [
+  1056,
+  512
+ ],
+ "commands": 33,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "song.setTempo",
+    "song.set",
+    "section.add"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      544,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Tempo and key"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      16,
+      0,
+      256,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Sections · add section"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "section.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      272,
+      0,
+      272,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Sections · add section"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "track.add",
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      25,
+      544,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Pulsing bass"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "automation.set",
+    "track.add",
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      72,
+      544,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The filter opens"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "automation.set",
+    "track.add",
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      120,
+      544,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Wide pad · set automation +3"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "track.add",
+    "pattern.add",
+    "clip.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      169,
+      544,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Arpeggio"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "track.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      217,
+      544,
+      47
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Lead"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "pattern.add",
+    "clip.add",
+    "effect.apply",
+    "effect.set",
+    "effect.apply",
+    "track.add",
+    "effect.apply",
+    "send.add",
+    "send.add",
+    "send.add",
+    "send.add",
+    "effect.apply",
+    "effect.apply"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      272,
+      218,
+      272,
+      46
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Lead · add pattern +12"
+  }
+ ],
+ "bytes": 95444,
+ "quality": 80,
+ "renders": 34,
+ "source": "104d4ccfb99c1b10e24619f373ae472f6b1707985a853f320ec9d05e3189ebfd",
+ "kit": {
+  "repo": "kition-music",
+  "commit": "c075457fbc"
+ },
+ "version": 3
+}

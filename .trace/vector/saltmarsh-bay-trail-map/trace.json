@@ -1,0 +1,481 @@
+{
+ "format": 1,
+ "id": "vector/saltmarsh-bay-trail-map",
+ "size": [
+  1200,
+  850
+ ],
+ "frameSize": [
+  640,
+  453
+ ],
+ "commands": 80,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 8,
+   "commands": [
+    "layer.setProps",
+    "shape.rectangle",
+    "paint.setStroke",
+    "paint.setFill",
+    "path.add",
+    "paint.setFill",
+    "path.curvature",
+    "path.curvature"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set props layer +7"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "paint.setFill",
+    "path.curvature"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      62,
+      398,
+      296,
+      223
+     ]
+    },
+    {
+     "rect": [
+      17,
+      94,
+      308,
+      184
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Set fill paint +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "paint.setFill",
+    "path.curvature",
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      62,
+      398,
+      296,
+      223
+     ]
+    },
+    {
+     "rect": [
+      488,
+      66,
+      201,
+      156
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set fill paint +2"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "path.curvature",
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set",
+    "layer.new",
+    "edit.deselectAll",
+    "path.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1200,
+      779
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Curvature path +6"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set",
+    "appearance.addStroke",
+    "appearance.setItem"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      221,
+      1200,
+      148
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set fill paint +4"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "path.add",
+    "appearance.copyFrom",
+    "path.curvature"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1200,
+      850
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add path +2"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "appearance.clear",
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set",
+    "layer.new"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      296,
+      248,
+      628,
+      379
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Clear appearance +4"
+  },
+  {
+   "at": 48,
+   "commands": [
+    "edit.deselectAll",
+    "shape.ellipse",
+    "appearance.clear",
+    "paint.setFill",
+    "paint.setStroke",
+    "path.add",
+    "select.set",
+    "object.pathfinder.unite",
+    "shape.ellipse",
+    "paint.setFill",
+    "select.set",
+    "symbol.new",
+    "symbol.place",
+    "symbol.place",
+    "symbol.place"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      281,
+      203,
+      38,
+      51
+     ]
+    },
+    {
+     "rect": [
+      281,
+      535,
+      38,
+      51
+     ]
+    },
+    {
+     "rect": [
+      488,
+      375,
+      36,
+      51
+     ]
+    },
+    {
+     "rect": [
+      632,
+      180,
+      38,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Deselect all edit +14"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "symbol.place",
+    "symbol.list"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      902,
+      559,
+      38,
+      51
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Place symbol +1"
+  },
+  {
+   "at": 53,
+   "commands": [
+    "edit.deselectAll",
+    "shape.star",
+    "paint.setFill"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      1065,
+      75,
+      90,
+      90
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Deselect all edit +2"
+  },
+  {
+   "at": 55,
+   "commands": [
+    "text.add",
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1104,
+      43,
+      13,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 60,
+   "commands": [
+    "layer.new",
+    "edit.deselectAll",
+    "shape.rectangle",
+    "paint.setFill",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      41,
+      38,
+      399,
+      99
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "New layer +4"
+  },
+  {
+   "at": 63,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      66,
+      103,
+      326,
+      17
+     ]
+    },
+    {
+     "rect": [
+      324,
+      223,
+      107,
+      13
+     ]
+    },
+    {
+     "rect": [
+      675,
+      210,
+      90,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text +2"
+  },
+  {
+   "at": 68,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      212,
+      565,
+      208,
+      77
+     ]
+    },
+    {
+     "rect": [
+      531,
+      405,
+      103,
+      13
+     ]
+    },
+    {
+     "rect": [
+      761,
+      578,
+      116,
+      17
+     ]
+    },
+    {
+     "rect": [
+      182,
+      280,
+      96,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Add text +4"
+  },
+  {
+   "at": 70,
+   "commands": [
+    "text.add",
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      977,
+      527,
+      203,
+      13
+     ]
+    },
+    {
+     "rect": [
+      189,
+      280,
+      126,
+      11
+     ]
+    },
+    {
+     "rect": [
+      221,
+      630,
+      120,
+      11
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text +1"
+  },
+  {
+   "at": 80,
+   "commands": [
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.line",
+    "appearance.copyFrom",
+    "stroke.set",
+    "shape.line",
+    "appearance.copyFrom",
+    "text.add",
+    "text.add",
+    "edit.deselectAll"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      41,
+      724,
+      328,
+      96
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Rectangle shape +9"
+  }
+ ],
+ "bytes": 129528,
+ "quality": 80,
+ "renders": 33,
+ "source": "9ebe1c953f6952abb0940d3f7f26f2ba713787aabe551793abae6a8a720f3781",
+ "kit": {
+  "repo": "kition-vector",
+  "commit": "763abf5045"
+ },
+ "version": 3
+}

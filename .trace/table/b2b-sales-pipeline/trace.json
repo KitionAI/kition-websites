@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "id": "table/b2b-sales-pipeline",
+ "size": [
+  1200,
+  750
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 20,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "table.delete"
+   ],
+   "kind": "delete",
+   "targets": [
+    {
+     "rect": [
+      0,
+      17,
+      773,
+      167
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Delete table"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "table.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      17,
+      1200,
+      167
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add table"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "edit.transact"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "Transact edit"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "table.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      79,
+      17,
+      101,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add table"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "edit.transact",
+    "field.add",
+    "edit.transact",
+    "field.add",
+    "field.add",
+    "tableView.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/05.webp",
+   "caption": "Transact edit +5"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "tableView.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      233,
+      64,
+      360,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add table view"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "tableView.setFilterTree",
+    "tableView.setSorts",
+    "tableView.setField",
+    "tableView.setField",
+    "tableView.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      413,
+      64,
+      291,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set filter tree table view +4"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "tableView.setGroups",
+    "dashboard.set",
+    "record.list",
+    "record.list"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      173,
+      15,
+      150,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set groups table view +3"
+  }
+ ],
+ "bytes": 99948,
+ "quality": 80,
+ "renders": 21,
+ "source": "7748973eabfeb9db6b590de4c1a4bc979baa3d744e4333afec117801ec6f46fb",
+ "kit": {
+  "repo": "kition-table",
+  "commit": "ca65801a14"
+ },
+ "version": 3
+}

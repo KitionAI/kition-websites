@@ -1,0 +1,231 @@
+{
+ "format": 1,
+ "id": "design/spring-tea-festival-poster",
+ "size": [
+  1080,
+  1440
+ ],
+ "frameSize": [
+  480,
+  640
+ ],
+ "commands": 16,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "page.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set page"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      727,
+      113,
+      209,
+      212
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "The sun"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      20,
+      779,
+      1060,
+      180
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Four ranges of hills"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      947,
+      1080,
+      493
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Four ranges of hills · add shape"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      1031,
+      1080,
+      410
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Four ranges of hills · add shape"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      1161,
+      1080,
+      279
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Four ranges of hills · add shape"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      149,
+      191,
+      563,
+      592
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Rows of tea"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "frame.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      806,
+      619,
+      38,
+      29
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Seal and words"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      806,
+      619,
+      115,
+      189
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Seal and words · add text"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      88,
+      1233,
+      434,
+      81
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Seal and words · add text"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      86,
+      1332,
+      801,
+      38
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Seal and words · add text"
+  }
+ ],
+ "bytes": 65434,
+ "quality": 80,
+ "renders": 17,
+ "source": "16780c66390a0a02c64b41f5ce7f3b6a0484867d1da49f948c118f76491d4c08",
+ "kit": {
+  "repo": "kition-design",
+  "commit": "a141eff002"
+ },
+ "version": 3
+}

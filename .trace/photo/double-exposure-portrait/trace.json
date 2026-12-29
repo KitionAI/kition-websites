@@ -1,0 +1,277 @@
+{
+ "format": 1,
+ "id": "photo/double-exposure-portrait",
+ "size": [
+  1100,
+  1400
+ ],
+ "frameSize": [
+  503,
+  640
+ ],
+ "commands": 26,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "edit.fill"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Fill edit"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "shape.add",
+    "gradient.fill.add",
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      256,
+      350,
+      601,
+      1050
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape +2"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      470,
+      470,
+      151,
+      151
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "layer.setProps",
+    "layer.new.layer",
+    "tool.setColors",
+    "select.rect",
+    "filter.render.clouds",
+    "image.adjustments.levels",
+    "edit.deselectAll",
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      258,
+      582,
+      311,
+      339
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set props layer +7"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "shape.add",
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      256,
+      687,
+      601,
+      713
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "gradient.fill.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      276,
+      838,
+      536,
+      562
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add fill gradient"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1098,
+      853,
+      2,
+      547
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set props layer"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "shape.add",
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      280,
+      759,
+      520,
+      641
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "shape.add",
+    "layer.setProps"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      306,
+      840,
+      490,
+      560
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      597,
+      610,
+      153,
+      83
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "layer.setProps",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      857,
+      411,
+      118,
+      133
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Set props layer +1"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      306,
+      109,
+      503,
+      74
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      227,
+      221,
+      636,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text"
+  }
+ ],
+ "bytes": 70192,
+ "quality": 80,
+ "renders": 27,
+ "source": "fff6f75d41a6af95962c330b8b1871e61a4dd4a7bf05dbe2021b79c9adb71f67",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

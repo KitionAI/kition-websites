@@ -1,0 +1,481 @@
+{
+ "format": 1,
+ "id": "slide/product-launch-keynote",
+ "size": [
+  960,
+  540
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 66,
+ "frame0": "frames/00.webp",
+ "paged": true,
+ "pages": 2,
+ "pageKind": "slide",
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "theme.set",
+    "theme.fonts"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set theme +1",
+   "page": 0
+  },
+  {
+   "at": 4,
+   "commands": [
+    "slide.inspect",
+    "text.set"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      119,
+      87,
+      723,
+      191
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Inspect slide +1",
+   "page": 0
+  },
+  {
+   "at": 6,
+   "commands": [
+    "text.set",
+    "shape.setFrame"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      72,
+      150,
+      770,
+      266
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set text +1",
+   "page": 0
+  },
+  {
+   "at": 8,
+   "commands": [
+    "shape.setFrame",
+    "format.align"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      72,
+      185,
+      744,
+      168
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set frame shape +1",
+   "page": 0
+  },
+  {
+   "at": 12,
+   "commands": [
+    "format.verticalAlign",
+    "format.verticalAlign",
+    "format.fontSize",
+    "format.bold"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      72,
+      185,
+      455,
+      110
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Vertical align format +3",
+   "page": 0
+  },
+  {
+   "at": 14,
+   "commands": [
+    "format.lineSpacing",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      72,
+      189,
+      422,
+      164
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Line spacing format +1",
+   "page": 0
+  },
+  {
+   "at": 19,
+   "commands": [
+    "format.color",
+    "textBox.insert",
+    "format.fontSize",
+    "format.bold",
+    "format.spacing"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      72,
+      309,
+      374,
+      33
+     ]
+    },
+    {
+     "rect": [
+      72,
+      119,
+      321,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Color format +4",
+   "page": 0
+  },
+  {
+   "at": 27,
+   "commands": [
+    "format.color",
+    "shape.insert",
+    "shape.adjust",
+    "shape.fill",
+    "shape.line",
+    "format.fontSize",
+    "format.bold",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      65,
+      392,
+      210,
+      47
+     ]
+    },
+    {
+     "rect": [
+      72,
+      119,
+      321,
+      9
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Color format +7",
+   "page": 0
+  },
+  {
+   "at": 29,
+   "commands": [
+    "textBox.insert",
+    "format.fontSize"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      299,
+      410,
+      146,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Insert text box +1",
+   "page": 0
+  },
+  {
+   "at": 33,
+   "commands": [
+    "format.color",
+    "shape.insert",
+    "shape.fill",
+    "shape.line"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      585,
+      95,
+      351,
+      351
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "the product: a glowing ring",
+   "page": 0
+  },
+  {
+   "at": 43,
+   "commands": [
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "shape.effects",
+    "shape.insert",
+    "shape.fill",
+    "shape.line",
+    "shape.insert",
+    "shape.fill",
+    "shape.line"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      629,
+      138,
+      264,
+      264
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "the product: a glowing ring · insert shape +9",
+   "page": 0
+  },
+  {
+   "at": 48,
+   "commands": [
+    "shape.effects",
+    "textBox.insert",
+    "format.fontSize",
+    "format.align",
+    "format.color"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      689,
+      476,
+      144,
+      9
+     ]
+    },
+    {
+     "rect": [
+      729,
+      239,
+      63,
+      63
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "the product: a glowing ring · effects shape +4",
+   "page": 0
+  },
+  {
+   "at": 50,
+   "commands": [
+    "slide.new",
+    "slide.inspect"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/14.webp",
+   "caption": "slide 2: running order",
+   "page": 1,
+   "base": "frames/13.webp"
+  },
+  {
+   "at": 52,
+   "commands": [
+    "text.set",
+    "format.bold"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      59,
+      29,
+      843,
+      107
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "slide 2: running order · set text +1",
+   "page": 1
+  },
+  {
+   "at": 54,
+   "commands": [
+    "table.insert",
+    "table.style"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      59,
+      149,
+      843,
+      303
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "slide 2: running order · insert table +1",
+   "page": 1
+  },
+  {
+   "at": 56,
+   "commands": [
+    "table.cellFill",
+    "table.cellFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      60,
+      210,
+      840,
+      240
+     ]
+    }
+   ],
+   "frame": "frames/17.webp",
+   "caption": "slide 2: running order · cell fill table +1",
+   "page": 1
+  },
+  {
+   "at": 58,
+   "commands": [
+    "table.border",
+    "table.cellFormat"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      59,
+      149,
+      843,
+      303
+     ]
+    }
+   ],
+   "frame": "frames/18.webp",
+   "caption": "slide 2: running order · border table +1",
+   "page": 1
+  },
+  {
+   "at": 60,
+   "commands": [
+    "format.color",
+    "format.fontSize"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      356,
+      173,
+      440,
+      258
+     ]
+    }
+   ],
+   "frame": "frames/19.webp",
+   "caption": "slide 2: running order · color format +1",
+   "page": 1
+  },
+  {
+   "at": 62,
+   "commands": [
+    "table.columnWidth",
+    "table.columnWidth"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      200,
+      150,
+      615,
+      299
+     ]
+    }
+   ],
+   "frame": "frames/20.webp",
+   "caption": "slide 2: running order · column width table +1",
+   "page": 1
+  },
+  {
+   "at": 66,
+   "commands": [
+    "table.columnWidth",
+    "file.inspect",
+    "transition.set",
+    "file.inspect"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      899,
+      150,
+      23,
+      299
+     ]
+    }
+   ],
+   "frame": "frames/21.webp",
+   "caption": "slide 2: running order · column width table +3",
+   "page": 1
+  }
+ ],
+ "bytes": 147544,
+ "quality": 80,
+ "renders": 34,
+ "source": "cb487136afba4a6725543024e71b08cb7da45557d73cd7f7b31ff8c5aff48599",
+ "kit": {
+  "repo": "kition-slide",
+  "commit": "ed73b00c0e"
+ },
+ "version": 3
+}

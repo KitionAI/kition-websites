@@ -1,0 +1,312 @@
+{
+ "format": 1,
+ "id": "film/story-launch-countdown",
+ "size": [
+  1080,
+  1920
+ ],
+ "frameSize": [
+  360,
+  640
+ ],
+ "commands": 34,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      420,
+      1080,
+      1080
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "clip.fillFrame",
+    "graphics.newRectangle",
+    "graphics.set"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Fill frame clip +2"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      540,
+      486,
+      432,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      231,
+      453,
+      741,
+      102
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.newEllipse",
+    "graphics.set"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      234,
+      654,
+      612,
+      612
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "New ellipse graphics +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      561,
+      783,
+      255,
+      348
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      411,
+      783,
+      405,
+      348
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "text",
+   "targets": [],
+   "frame": "frames/08.webp",
+   "caption": "New text graphics +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      543,
+      1383,
+      480,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 15,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      300,
+      1383,
+      723,
+      48
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 16,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      540,
+      1461,
+      540,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      240,
+      1461,
+      840,
+      39
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      411,
+      783,
+      258,
+      348
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Source Text holds between keyframes"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/14.webp",
+   "caption": "Source Text holds between… · set param effect +7"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/15.webp",
+   "caption": "the ring pulses on every count · set param effect +1"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      225,
+      642,
+      630,
+      633
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "the ring pulses on every count · set param effect +4"
+  }
+ ],
+ "bytes": 113262,
+ "quality": 80,
+ "renders": 35,
+ "source": "2e9e267a6b29090b36cfc321c932aa83a23822f3eac81d7b49a454748cf2fd9f",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

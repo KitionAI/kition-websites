@@ -1,0 +1,193 @@
+{
+ "format": 1,
+ "id": "film/documentary-chapter-cards",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 41,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "timeline.place",
+    "timeline.place",
+    "graphics.newText"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      130,
+      306,
+      220,
+      168
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Place timeline +2"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      128,
+      306,
+      224,
+      168
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      128,
+      502,
+      134,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      128,
+      502,
+      194,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      126,
+      542,
+      316,
+      50
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      132,
+      612,
+      294,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set graphics +2"
+  },
+  {
+   "at": 41,
+   "commands": [
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "graphics.newText",
+    "graphics.set",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.list"
+   ],
+   "kind": "style",
+   "targets": [],
+   "frame": "frames/08.webp",
+   "caption": "Set param effect +28"
+  }
+ ],
+ "bytes": 48338,
+ "quality": 80,
+ "renders": 36,
+ "source": "116eb7f7182fb302f6c5588beb3184344b87bf34eb0434fbc09e713d28547257",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

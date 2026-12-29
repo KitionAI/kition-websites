@@ -1,0 +1,177 @@
+{
+ "format": 1,
+ "id": "table/app-launch-task-tracker",
+ "size": [
+  1100,
+  688
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 17,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "table.delete"
+   ],
+   "kind": "delete",
+   "targets": [
+    {
+     "rect": [
+      0,
+      17,
+      770,
+      165
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Delete table"
+  },
+  {
+   "at": 2,
+   "commands": [
+    "table.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      17,
+      1100,
+      165
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add table"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "edit.transact"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/03.webp",
+   "caption": "Transact edit"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "table.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      127,
+      17,
+      103,
+      10
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add table"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "edit.transact",
+    "field.add",
+    "edit.transact",
+    "field.add",
+    "field.add",
+    "tableView.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      88,
+      64,
+      103,
+      14
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Transact edit +5"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "tableView.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      175,
+      62,
+      124,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Add table view"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "tableView.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      273,
+      53,
+      194,
+      33
+     ]
+    },
+    {
+     "rect": [
+      12,
+      53,
+      62,
+      33
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Add table view"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "tableView.setFilterTree",
+    "tableView.setSorts",
+    "tableView.setGroups",
+    "record.list",
+    "record.list"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/08.webp",
+   "caption": "Set filter tree table view +4"
+  }
+ ],
+ "bytes": 99412,
+ "quality": 80,
+ "renders": 18,
+ "source": "3644d9c47c543159abd19db2d2a04379f44183f8ffaad77ce990b65ae6fdb6ac",
+ "kit": {
+  "repo": "kition-table",
+  "commit": "ca65801a14"
+ },
+ "version": 3
+}

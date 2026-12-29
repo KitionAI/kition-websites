@@ -1,0 +1,128 @@
+{
+ "format": 1,
+ "id": "note/weekly-team-sync",
+ "size": [
+  816,
+  1056
+ ],
+ "frameSize": [
+  495,
+  640
+ ],
+ "commands": 6,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "note.write"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      59,
+      294,
+      697,
+      762
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Write note"
+  },
+  {
+   "at": 3,
+   "commands": [
+    "task.list",
+    "task.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      214,
+      1053,
+      122,
+      3
+     ]
+    },
+    {
+     "rect": [
+      64,
+      1049,
+      36,
+      7
+     ]
+    },
+    {
+     "rect": [
+      460,
+      1053,
+      66,
+      3
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "List task +1"
+  },
+  {
+   "at": 5,
+   "commands": [
+    "task.set",
+    "property.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      211,
+      180,
+      58,
+      12
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set task +1"
+  },
+  {
+   "at": 6,
+   "commands": [
+    "comment.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      572,
+      752,
+      170,
+      25
+     ]
+    },
+    {
+     "rect": [
+      82,
+      776,
+      79,
+      26
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add comment"
+  }
+ ],
+ "bytes": 60354,
+ "quality": 80,
+ "renders": 7,
+ "source": "e52f74e184a5b0f574f0afab22c9f0c7608b5460396aa246e77415bf36d2d93d",
+ "kit": {
+  "repo": "kition-note",
+  "commit": "724b1c4d05"
+ },
+ "version": 3
+}

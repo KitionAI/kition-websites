@@ -1,0 +1,453 @@
+{
+ "format": 1,
+ "id": "vector/weather-icon-set",
+ "size": [
+  1200,
+  700
+ ],
+ "frameSize": [
+  640,
+  373
+ ],
+ "commands": 99,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "layer.setProps",
+    "shape.rectangle",
+    "paint.setStroke",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      60,
+      120,
+      240,
+      240
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Set props layer +5"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill",
+    "shape.rectangle",
+    "paint.setFill",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      621,
+      120,
+      240,
+      522
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Rectangle shape +15"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.setStyle",
+    "layer.new",
+    "edit.deselectAll"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      840,
+      69,
+      360,
+      17
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set style text +2"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "paint.setStroke",
+    "stroke.set",
+    "shape.ellipse",
+    "paint.setFill",
+    "shape.line",
+    "paint.setFill"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      139,
+      158,
+      84,
+      126
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Sun: a disc and one ray, rotated round the centre with…"
+  },
+  {
+   "at": 34,
+   "commands": [
+    "object.rotate",
+    "object.transformAgain",
+    "object.transformAgain"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      98,
+      180,
+      47,
+      120
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Sun: a disc and one ray,… · rotate object +2"
+  },
+  {
+   "at": 37,
+   "commands": [
+    "object.transformAgain",
+    "object.transformAgain",
+    "object.transformAgain"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      176,
+      236,
+      86,
+      86
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Sun: a disc and one ray,… · transform again object +2"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "object.transformAgain",
+    "shape.ellipse",
+    "paint.setFill",
+    "shape.ellipse",
+    "shape.ellipse",
+    "shape.rectangle",
+    "select.set",
+    "object.pathfinder.unite",
+    "shape.ellipse"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      392,
+      186,
+      143,
+      103
+     ]
+    },
+    {
+     "rect": [
+      671,
+      163,
+      79,
+      79
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Sun: a disc and one ray,… · transform again object +8"
+  },
+  {
+   "at": 50,
+   "commands": [
+    "paint.setFill",
+    "select.set",
+    "object.move",
+    "arrange.bringToFront"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      681,
+      173,
+      144,
+      139
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Partly cloudy · set fill paint +3"
+  },
+  {
+   "at": 59,
+   "commands": [
+    "select.set",
+    "object.move",
+    "shape.line",
+    "paint.setFill",
+    "paint.setStroke",
+    "shape.line",
+    "shape.line",
+    "edit.deselectAll",
+    "paint.setStroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      949,
+      169,
+      144,
+      152
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Rain"
+  },
+  {
+   "at": 65,
+   "commands": [
+    "select.set",
+    "object.move",
+    "path.add",
+    "paint.setFill",
+    "stroke.set",
+    "select.set"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      109,
+      422,
+      144,
+      182
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Thunderstorm"
+  },
+  {
+   "at": 71,
+   "commands": [
+    "object.move",
+    "shape.ellipse",
+    "paint.setFill",
+    "paint.setStroke",
+    "shape.ellipse",
+    "shape.ellipse"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      392,
+      422,
+      143,
+      154
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Snow · move object +5"
+  },
+  {
+   "at": 77,
+   "commands": [
+    "shape.ellipse",
+    "paint.setFill",
+    "shape.ellipse",
+    "select.set",
+    "object.pathfinder.minusFront",
+    "shape.star"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      677,
+      462,
+      137,
+      124
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Night: a crescent from Minus Front and two stars"
+  },
+  {
+   "at": 80,
+   "commands": [
+    "paint.setFill",
+    "shape.star",
+    "path.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      951,
+      452,
+      118,
+      41
+     ]
+    },
+    {
+     "rect": [
+      812,
+      447,
+      19,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Night: a crescent from Minus… · set fill paint +2"
+  },
+  {
+   "at": 84,
+   "commands": [
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set",
+    "path.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      943,
+      449,
+      159,
+      120
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Wind · set fill paint +3"
+  },
+  {
+   "at": 87,
+   "commands": [
+    "path.add",
+    "path.add",
+    "layer.new"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      943,
+      552,
+      92,
+      41
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Wind · add path +2"
+  },
+  {
+   "at": 99,
+   "commands": [
+    "edit.deselectAll",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.setStyle",
+    "edit.deselectAll",
+    "text.fonts"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      683,
+      327,
+      116,
+      19
+     ]
+    },
+    {
+     "rect": [
+      429,
+      327,
+      62,
+      19
+     ]
+    },
+    {
+     "rect": [
+      1003,
+      327,
+      36,
+      15
+     ]
+    },
+    {
+     "rect": [
+      120,
+      606,
+      120,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Wind · deselect all edit +11"
+  }
+ ],
+ "bytes": 110300,
+ "quality": 80,
+ "renders": 33,
+ "source": "599051318ab4f9d8112ba93c24fb62831e70285d9c7636c7ebc140bd5437f275",
+ "kit": {
+  "repo": "kition-vector",
+  "commit": "763abf5045"
+ },
+ "version": 3
+}

@@ -1,0 +1,147 @@
+{
+ "format": 1,
+ "id": "film/teal-orange-sunset-grade",
+ "size": [
+  1920,
+  1080
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 13,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 2,
+   "commands": [
+    "sequence.new",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +1"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "effect.apply",
+    "color.setLook",
+    "effect.setParam",
+    "effect.setParam",
+    "effect.setParam",
+    "graphics.newRectangle"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Apply effect +5"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1920,
+      141
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "graphics.newRectangle"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      939,
+      1920,
+      141
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "New rectangle graphics"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      0,
+      939,
+      1920,
+      141
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "graphics.newText"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      960,
+      993,
+      693,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "New text graphics"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      612,
+      993,
+      1041,
+      42
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Set graphics"
+  }
+ ],
+ "bytes": 30982,
+ "quality": 80,
+ "renders": 14,
+ "source": "607d852d0826a55f7e466d2507d925599afce3fda00da388ad343feca30ea59d",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "dcf0f7ab74"
+ },
+ "version": 3
+}

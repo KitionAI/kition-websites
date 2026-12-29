@@ -1,0 +1,119 @@
+{
+ "format": 1,
+ "id": "film/nested-flashback-look",
+ "size": [
+  1280,
+  720
+ ],
+ "frameSize": [
+  640,
+  360
+ ],
+ "commands": 12,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 4,
+   "commands": [
+    "sequence.new",
+    "timeline.place",
+    "timeline.place",
+    "timeline.place"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "New sequence +3"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "timeline.place",
+    "timeline.place",
+    "graphics.newText"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1186,
+      606,
+      94,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Place timeline +2"
+  },
+  {
+   "at": 8,
+   "commands": [
+    "graphics.set"
+   ],
+   "kind": "modify",
+   "targets": [
+    {
+     "rect": [
+      726,
+      606,
+      554,
+      36
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Set graphics"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "timeline.select",
+    "clip.nest",
+    "effect.apply"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1280,
+      718
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Select timeline +2"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "effect.apply"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      1280,
+      720
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Apply effect"
+  }
+ ],
+ "bytes": 20096,
+ "quality": 80,
+ "renders": 13,
+ "source": "51bbcf7969326e5cb7618d8e5842d44a88739a62705028fd6d1871548869ec97",
+ "kit": {
+  "repo": "kition-film",
+  "commit": "54263b8364"
+ },
+ "version": 3
+}

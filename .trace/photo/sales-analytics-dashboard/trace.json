@@ -1,0 +1,458 @@
+{
+ "format": 1,
+ "id": "photo/sales-analytics-dashboard",
+ "size": [
+  1600,
+  1000
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 112,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 18,
+   "commands": [
+    "layer.newFillLayer.solidColor",
+    "shape.add",
+    "shape.add",
+    "text.add",
+    "shape.add",
+    "shape.add",
+    "text.add",
+    "shape.add",
+    "text.add",
+    "shape.add",
+    "text.add",
+    "shape.add",
+    "text.add",
+    "shape.add",
+    "text.add",
+    "shape.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      0,
+      0,
+      438,
+      1000
+     ]
+    }
+   ],
+   "frame": "frames/01.webp",
+   "caption": "Solid color new fill layer layer +17"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.add",
+    "shape.add",
+    "text.add",
+    "shape.add",
+    "shape.add",
+    "layer.layerStyle.dropShadow",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      290,
+      95,
+      260,
+      85
+     ]
+    },
+    {
+     "rect": [
+      1388,
+      65,
+      118,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "The chevron is a shape"
+  },
+  {
+   "at": 28,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      315,
+      195,
+      158,
+      70
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "The chevron is a shape · add text +2"
+  },
+  {
+   "at": 32,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.dropShadow",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      635,
+      165,
+      100,
+      70
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "The chevron is a shape · add shape +3"
+  },
+  {
+   "at": 35,
+   "commands": [
+    "text.add",
+    "text.setStyle",
+    "shape.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      635,
+      250,
+      145,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "The chevron is a shape · add text +2"
+  },
+  {
+   "at": 42,
+   "commands": [
+    "layer.layerStyle.dropShadow",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.setStyle",
+    "shape.add",
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      955,
+      165,
+      150,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "The chevron is a shape · drop shadow layer style layer +6"
+  },
+  {
+   "at": 46,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1275,
+      165,
+      160,
+      100
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "The chevron is a shape · add text +3"
+  },
+  {
+   "at": 49,
+   "commands": [
+    "shape.add",
+    "layer.layerStyle.dropShadow",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      323,
+      340,
+      155,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "The chevron is a shape · add shape +2"
+  },
+  {
+   "at": 81,
+   "commands": [
+    "text.add",
+    "shape.add",
+    "text.add",
+    "shape.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "shape.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      323,
+      370,
+      813,
+      538
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "The chevron is a shape · add text +31"
+  },
+  {
+   "at": 84,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      875,
+      480,
+      228,
+      400
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "The chevron is a shape · add shape +2"
+  },
+  {
+   "at": 88,
+   "commands": [
+    "text.add",
+    "shape.add",
+    "layer.layerStyle.dropShadow",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1253,
+      340,
+      193,
+      20
+     ]
+    },
+    {
+     "rect": [
+      1073,
+      460,
+      28,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "The chevron is a shape · add text +3"
+  },
+  {
+   "at": 91,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1253,
+      370,
+      265,
+      70
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "The chevron is a shape · add text +2"
+  },
+  {
+   "at": 95,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1253,
+      525,
+      90,
+      108
+     ]
+    },
+    {
+     "rect": [
+      1485,
+      525,
+      33,
+      108
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "The chevron is a shape · add text +3"
+  },
+  {
+   "at": 102,
+   "commands": [
+    "text.add",
+    "text.add",
+    "text.add",
+    "text.add",
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      1253,
+      718,
+      105,
+      108
+     ]
+    },
+    {
+     "rect": [
+      1493,
+      718,
+      25,
+      108
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "The chevron is a shape · add text +6"
+  },
+  {
+   "at": 105,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1253,
+      455,
+      245,
+      13
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "The chevron is a shape · add shape +2"
+  },
+  {
+   "at": 112,
+   "commands": [
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.add",
+    "shape.info",
+    "shape.info",
+    "shape.info"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      1253,
+      553,
+      145,
+      298
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "The chevron is a shape · add shape +6"
+  }
+ ],
+ "bytes": 108368,
+ "quality": 80,
+ "renders": 33,
+ "source": "b77634c2a9668a62d215de319a678e2e394939b2a2a04df711133a9dcf706a72",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

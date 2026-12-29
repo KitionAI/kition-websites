@@ -1,0 +1,36 @@
+{
+ "format": 1,
+ "id": "html/coffee-roaster-landing-hero",
+ "size": [
+  1280,
+  800
+ ],
+ "frameSize": [
+  640,
+  400
+ ],
+ "commands": 1,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 1,
+   "commands": [
+    "file.setSource"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set source file"
+  }
+ ],
+ "bytes": 19120,
+ "quality": 80,
+ "renders": 2,
+ "source": "47b475b1feb69e58b8a50d4d9e67e15e9a5642aa45c94377cd9a83c7063fcb22",
+ "kit": {
+  "repo": "kition-html",
+  "commit": "57891fb007"
+ },
+ "version": 3
+}

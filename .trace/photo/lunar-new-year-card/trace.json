@@ -1,0 +1,342 @@
+{
+ "format": 1,
+ "id": "photo/lunar-new-year-card",
+ "size": [
+  1000,
+  1400
+ ],
+ "frameSize": [
+  457,
+  640
+ ],
+ "commands": 29,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 6,
+   "commands": [
+    "layer.newFillLayer.gradient",
+    "layer.setProps",
+    "layer.new.layer",
+    "filter.render.pictureFrame",
+    "layer.new.group",
+    "shape.add"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Gradient new fill layer layer +5"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      129,
+      123,
+      81,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/02.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 9,
+   "commands": [
+    "shape.add",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      88,
+      138,
+      166,
+      190
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "Add shape +1"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      129,
+      317,
+      81,
+      22
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 11,
+   "commands": [
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      158,
+      337,
+      26,
+      72
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add shape"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "layer.layerStyle.outerGlow",
+    "layer.duplicate"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      68,
+      105,
+      208,
+      245
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Outer glow layer style layer +1"
+  },
+  {
+   "at": 14,
+   "commands": [
+    "layer.translate"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      731,
+      0,
+      199,
+      370
+     ]
+    },
+    {
+     "rect": [
+      72,
+      118,
+      197,
+      225
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Translate layer"
+  },
+  {
+   "at": 17,
+   "commands": [
+    "layer.new.group",
+    "layer.moveTo",
+    "shape.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      260,
+      381,
+      481,
+      479
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Group new layer +2"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      271,
+      490,
+      473,
+      378
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Drop shadow layer style layer"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "shape.add",
+    "text.add",
+    "layer.layerStyle.gradientOverlay"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      300,
+      420,
+      400,
+      403
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Add shape +2"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      127,
+      494,
+      44,
+      221
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 24,
+   "commands": [
+    "layer.moveTo",
+    "text.add"
+   ],
+   "kind": "move",
+   "targets": [
+    {
+     "rect": [
+      829,
+      473,
+      42,
+      276
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Move to layer +1"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      147,
+      965,
+      711,
+      92
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 26,
+   "commands": [
+    "layer.layerStyle.dropShadow"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      153,
+      971,
+      707,
+      88
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Drop shadow layer style layer"
+  },
+  {
+   "at": 27,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      274,
+      1089,
+      444,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "text.add",
+    "text.info"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      217,
+      1179,
+      560,
+      20
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Add text +1"
+  }
+ ],
+ "bytes": 152100,
+ "quality": 80,
+ "renders": 30,
+ "source": "fafdf43c3e447e38e979d7446c2e7b1f2e408b75221e2711fa6c7940e5a6303e",
+ "kit": {
+  "repo": "kition-photo",
+  "commit": "f7531aa4c4"
+ },
+ "version": 3
+}

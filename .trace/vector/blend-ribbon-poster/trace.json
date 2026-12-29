@@ -1,0 +1,329 @@
+{
+ "format": 1,
+ "id": "vector/blend-ribbon-poster",
+ "size": [
+  800,
+  1100
+ ],
+ "frameSize": [
+  465,
+  640
+ ],
+ "commands": 33,
+ "frame0": "frames/00.webp",
+ "paged": false,
+ "beats": [
+  {
+   "at": 3,
+   "commands": [
+    "layer.setProps",
+    "shape.rectangle",
+    "paint.setStroke"
+   ],
+   "kind": "create",
+   "targets": [],
+   "frame": "frames/01.webp",
+   "caption": "Set props layer +2"
+  },
+  {
+   "at": 4,
+   "commands": [
+    "paint.setFill"
+   ],
+   "kind": "structure",
+   "targets": [],
+   "frame": "frames/02.webp",
+   "caption": "Set fill paint"
+  },
+  {
+   "at": 7,
+   "commands": [
+    "layer.new",
+    "edit.deselectAll",
+    "path.add"
+   ],
+   "kind": "create",
+   "targets": [
+    {
+     "rect": [
+      728,
+      0,
+      72,
+      1100
+     ]
+    }
+   ],
+   "frame": "frames/03.webp",
+   "caption": "New layer +2"
+  },
+  {
+   "at": 10,
+   "commands": [
+    "paint.setFill",
+    "paint.setStroke",
+    "stroke.set"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      251,
+      798,
+      150
+     ]
+    }
+   ],
+   "frame": "frames/04.webp",
+   "caption": "Set fill paint +2"
+  },
+  {
+   "at": 12,
+   "commands": [
+    "path.add",
+    "paint.setStroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      507,
+      800,
+      223
+     ]
+    }
+   ],
+   "frame": "frames/05.webp",
+   "caption": "Add path +1"
+  },
+  {
+   "at": 13,
+   "commands": [
+    "object.blend.make"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      0,
+      258,
+      800,
+      462
+     ]
+    }
+   ],
+   "frame": "frames/06.webp",
+   "caption": "Make blend object"
+  },
+  {
+   "at": 18,
+   "commands": [
+    "object.blend.info",
+    "edit.deselectAll",
+    "layer.new",
+    "edit.deselectAll",
+    "text.add"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      62,
+      120,
+      162,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/07.webp",
+   "caption": "Info blend object +4"
+  },
+  {
+   "at": 19,
+   "commands": [
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      76,
+      120,
+      251,
+      21
+     ]
+    }
+   ],
+   "frame": "frames/08.webp",
+   "caption": "Set style text"
+  },
+  {
+   "at": 20,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      64,
+      825,
+      530,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/09.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 21,
+   "commands": [
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      124,
+      825,
+      470,
+      98
+     ]
+    }
+   ],
+   "frame": "frames/10.webp",
+   "caption": "Set style text"
+  },
+  {
+   "at": 22,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      60,
+      942,
+      600,
+      24
+     ]
+    }
+   ],
+   "frame": "frames/11.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 25,
+   "commands": [
+    "shape.line",
+    "paint.setFill",
+    "paint.setStroke"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      60,
+      999,
+      680,
+      3
+     ]
+    }
+   ],
+   "frame": "frames/12.webp",
+   "caption": "Line shape +2"
+  },
+  {
+   "at": 29,
+   "commands": [
+    "stroke.set",
+    "edit.deselectAll",
+    "paint.setStroke",
+    "text.add"
+   ],
+   "kind": "style",
+   "targets": [
+    {
+     "rect": [
+      60,
+      1030,
+      198,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/13.webp",
+   "caption": "Set stroke +3"
+  },
+  {
+   "at": 30,
+   "commands": [
+    "text.setStyle"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      74,
+      1030,
+      246,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/14.webp",
+   "caption": "Set style text"
+  },
+  {
+   "at": 31,
+   "commands": [
+    "text.add"
+   ],
+   "kind": "text",
+   "targets": [
+    {
+     "rect": [
+      743,
+      1030,
+      57,
+      15
+     ]
+    }
+   ],
+   "frame": "frames/15.webp",
+   "caption": "Add text"
+  },
+  {
+   "at": 33,
+   "commands": [
+    "text.setStyle",
+    "edit.deselectAll"
+   ],
+   "kind": "select",
+   "targets": [
+    {
+     "rect": [
+      578,
+      1030,
+      222,
+      19
+     ]
+    }
+   ],
+   "frame": "frames/16.webp",
+   "caption": "Set style text +1"
+  }
+ ],
+ "bytes": 389266,
+ "quality": 72,
+ "renders": 34,
+ "source": "49895d6e125fc94470dd706cb39980a488cd8896de2ee72c6d918f86a23477db",
+ "kit": {
+  "repo": "kition-vector",
+  "commit": "763abf5045"
+ },
+ "version": 3
+}
