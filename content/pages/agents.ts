@@ -101,8 +101,8 @@ function common(locale: AgentLocale) {
       heading: zh ? '然后，直接跟你的 Agent 说' : 'Then just ask',
       paras: [
         zh
-          ? `第一次打开某种文件时，对应的 kit 会自动下载（存在 ~/.kition/kits，所有 Agent 共用）。${N} 个 kit 涵盖文档、表格、幻灯片、PDF、图片、矢量图、视频、CAD 等。`
-          : `The first time your agent opens a file of a kind, its kit downloads into ~/.kition/kits, which every agent on the machine shares. ${N} kits cover documents, spreadsheets, slides, PDF, images, vectors, video, CAD and more.`,
+          ? `第一次打开某种文件时，对应的 kit 会自动下载（存在 ~/.kition/kits，所有 Agent 共用）。${N} 个 kit 涵盖文档、表格、幻灯片、PDF、图片、设计稿、视频、CAD 等。`
+          : `The first time your agent opens a file of a kind, its kit downloads into ~/.kition/kits, which every agent on the machine shares. ${N} kits cover documents, spreadsheets, slides, PDF, images, designs, video, CAD and more.`,
       ],
       list: zh ? TRY_ZH : TRY_EN,
     },

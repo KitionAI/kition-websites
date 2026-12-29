@@ -157,3 +157,11 @@ test('launch-fix-1228: the pages that speak of usage data say that Kition Deskto
   const said = [['/privacy', policy], ...items.map((item) => ['/', item.a]), ...publicDocPages().map((page) => ['/docs/' + page.path, guideText(page)])]
   for (const [path, text] of said) if (/no usage analytics|usage data/i.test(text)) expect(text, path).toContain('install ID')
 })
+
+// Vector and Layout left the kits; their files are designs (.kdesign), and an .svg opens in Design.
+test('launch-fix-1228: the agent pages list the kinds of file the 16 kits have, in both languages', () => {
+  const agents = content('pages/agents.ts')
+  expect(agents).toContain('PDF, images, designs, video, CAD and more')
+  expect(agents).toContain('PDF、图片、设计稿、视频、CAD 等')
+  expect(agents).not.toMatch(/\bvectors\b|矢量图/)
+})
