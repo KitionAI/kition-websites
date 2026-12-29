@@ -11,6 +11,24 @@ export interface ChangelogEntry {
 /** One entry per published release of Kition Desktop, newest first (the release notes on GitHub). */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.2.2026122801',
+    date: '2026-12-28',
+    highlights: [
+      'A save never replaces a change its editor has not seen: when another program changed the file meanwhile, the editor says so and keeps your changes.',
+      'Kition keeps a file another program made as it was before Kition first saved it: File before Kition, in the tab’s menu, writes a copy of it beside the document.',
+      'Quit from the Dock and a logout ask about documents that are not saved, and Kition quits only once the files it is saving are on the disk.',
+      'A document someone sent you with Send a Copy opens from Finder: it is unpacked into the workspace with its linked files, and replaces none of yours.',
+      'The assistant overwrites no text file it has not read, and a reply that was cut off is shown as failed instead of finished.',
+      'Always allow covers the command it names, not every command of the same program.',
+      'Long chats open faster, an open chat shows what another computer added to it, and the chats of a workspace that several computers share are kept.',
+      'Messages you queued or pasted in AI Chat go back to the composer when the workspace changes.',
+      'Settings has a page for the kits: download, update or remove the background program with which other AI apps edit a kit’s files, and see the room it takes.',
+      'A PDF made from a document uses the fonts of your computer that its editor shows.',
+      'A new scene opens with its first cube.',
+      'Every kit at its newest release, on the Kition SDK 0.2.2026122801.',
+    ],
+  },
+  {
     version: '0.2.2026122611',
     date: '2026-12-26',
     highlights: [
