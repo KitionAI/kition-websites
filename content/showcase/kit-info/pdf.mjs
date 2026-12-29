@@ -36,9 +36,8 @@ export default {
       title: 'Comments and review',
       lead: 'Mark up a document the way reviewers expect.',
       items: [
-        'Sticky notes, highlights, underline, strikeout, squiggly and replace-text marks',
-        'Rectangles, ovals, lines, arrows, polygons, clouds, callouts, ink and text boxes',
-        'Standard stamps such as Approved, Confidential and Sign Here, plus dynamic stamps with name and time',
+        'Sticky notes, highlights, underline and strikeout, text boxes, rectangles, ovals, lines, arrows and ink, each with its tool beside the page',
+        'Your AI also adds what the editor has no tool for yet: polygons, clouds, callouts, squiggly and replace-text marks, and stamps such as Approved, Confidential and Sign Here, with name and time if you want',
         'Reply to comments, resolve them, set a review status, mark with a checkmark, lock or hide them',
         'Comments are saved in the PDF as standard comments',
         'Flatten comments into the page so they print and show in any viewer',
@@ -123,7 +122,7 @@ export default {
   switchingFrom: [
     {
       from: 'Adobe Acrobat',
-      line: 'Opens the PDFs you edit in Acrobat, with familiar tools: comments and stamps, Fill & Sign, redaction, page labels, Bates numbering and the accessibility check.',
+      line: 'Opens the PDFs you edit in Acrobat, with familiar tools: comments, Fill & Sign, redaction, page labels, Bates numbering and the accessibility check.',
     },
   ],
   limits: [

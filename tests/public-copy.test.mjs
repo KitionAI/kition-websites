@@ -172,3 +172,11 @@ test('launch-fix-1228: Another size starts from the page you are on, in the guid
   expect(guide).toContain('The new sizes are made from the page you are on.')
   for (const text of [guide, content('showcase/kit-info/design.mjs')]) expect(text).not.toMatch(/made from the first page/)
 })
+
+// kition-pdf docs/gaps.md: the editor has no tool for these; `comment.add` makes them.
+test('launch-fix-1228: the PDF page gives the marks the editor has no tool for to the AI', () => {
+  const { pdf } = KIT_INFO
+  const lines = [...pdf.features.flatMap((f) => [f.lead, ...f.items]), ...pdf.switchingFrom.map((s) => s.line)].filter((line) => /polygon|cloud|callout|stamp|squiggly|replace-text/i.test(line))
+  expect(lines.length).toBeGreaterThan(0)
+  for (const line of lines) expect(line).toMatch(/^Your AI also adds what the editor has no tool for/)
+})
