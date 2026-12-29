@@ -19,6 +19,7 @@ import {
   type AgentSkill,
 } from '@kition-websites/content/kits/agent-skills'
 import { commandHref } from '@kition-websites/content/kits/dev-commands'
+import { siteKit } from '@kition-websites/content/kits/next-release.mjs'
 import { kitCommands, kitEditorCommands } from '@kition-websites/content/kits/dev-commands-data'
 import { ReferenceSection, ReferenceShell } from '../dev/Reference'
 import { TermBlock } from '../dev/AgentSetup'
@@ -42,7 +43,8 @@ export async function loader({ params }: { params: { name?: string } }) {
   const commandPages = new Set<string>()
   for (const m of markdown.matchAll(/\]\(\/kits\/([a-z]+)\/commands\/([^)/?#]+)\/?\)/g)) {
     const id = decodeURIComponent(m[2])
-    if ([...kitCommands(m[1]), ...kitEditorCommands(m[1])].some((c) => c.id === id)) commandPages.add(commandHref(m[1], id))
+    const kit = siteKit(m[1]) ?? m[1]
+    if ([...kitCommands(kit), ...kitEditorCommands(kit)].some((c) => c.id === id)) commandPages.add(commandHref(kit, id))
   }
   return { markdown, commandPages: [...commandPages] }
 }

@@ -39,7 +39,7 @@ function write(file, content) {
 
 /** Writes everything above into `out`, from the showcase `data` (loadShowcase). */
 export async function writeShowcaseFiles(out, data) {
-  const { u, kits, samples, totals, assets, posters } = data
+  const { u, kits, upcoming, samples, totals, assets, posters } = data
   for (const s of samples) {
     const dir = path.join(out, s.kit, s.slug)
     for (const name of sampleFiles(s.raw)) {
@@ -58,11 +58,11 @@ export async function writeShowcaseFiles(out, data) {
   const entries = [
     { loc: homeUrl, lastmod: newest(kits.map((k) => k.since)) },
     ...kits.map((k) => ({ loc: u.abs(k.path), lastmod: k.since })),
-    ...kits.map((k) => ({ loc: u.abs(k.infoPath) })),
+    ...[...kits, ...upcoming].map((k) => ({ loc: u.abs(k.infoPath) })),
     ...samples.map((s) => ({ loc: u.abs(s.path), lastmod: s.since, images: [{ loc: u.abs(s.thumbUrl), title: s.title }] })),
   ]
   write(path.join(out, 'sitemap.xml'), sitemap(entries))
-  write(path.join(out, 'llms.txt'), llmsTxt({ u, kits, samples, totals }))
+  write(path.join(out, 'llms.txt'), llmsTxt({ u, kits, upcoming, samples, totals }))
 }
 
 /** The showcase's folder in kition.ai's build. */

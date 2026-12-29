@@ -36,8 +36,8 @@
     "text": "Jedes Beispiel enthält die Schritte, mit denen es gebaut wurde, und die Datei, die das Kit gespeichert hat. Ausgewählte Beispiele haben auch eine Wiedergabe."
   },
   "D83": {
-    "source": "041ac06627c5",
-    "text": "Ein Bearbeitungs-Skill für jedes der {kits} Kits, in den Plugins für Claude Code und DeepSeek Harness."
+    "source": "8671cb0bfad0",
+    "text": "Ein Bearbeitungs-Skill für jedes der {kits} veröffentlichten Kits, in den Plugins für Claude Code und DeepSeek Harness."
   },
   "D86": {
     "source": "7f745e69a56b",

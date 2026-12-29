@@ -243,7 +243,7 @@ describe('site_hosts_test.go', () => {
       ['/ai-workspace/', 'https://kition.ai/'],
       ['/ai-table', 'https://kition.ai/showcase/table/info'],
       ['/zh-CN/ai-table', 'https://kition.ai/showcase/table/info'],
-      ['/ai-layout', 'https://kition.ai/showcase/layout/info'],
+      ['/ai-layout', 'https://kition.ai/showcase/design/info'],
       ['/ai-docs', 'https://kition.ai/showcase/note/info'],
       ['/docs/design/export', 'https://kition.ai/showcase/design/info'],
       ['/docs/email/sync-inbox', '/docs/what-is-kition'],

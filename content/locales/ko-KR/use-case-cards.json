@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "레이어 패널 옆에 이미지 레이어가 겹쳐진 캔버스 일러스트"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "아트보드에서 벡터 아트워크 편집"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "포스터 하나를 모든 크기로 만들기"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "SVG, AI, EPS 아트워크를 가져와 아트보드에서 도형, 패스, 칠, 문자를 편집하세요. 아트보드는 에이전트가 추가해 줍니다."
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "에이전트가 내 문구로 포스터를 만들고 정사각형 게시물, 스토리, 링크 이미지로 바꿔 줍니다. 날짜는 한 번만 고치면 모든 크기에 반영됩니다."
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "일러스트레이션 · 아이콘 · 브랜드 그래픽"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "행사 · 매장 · 소셜 게시물"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "벡터 일러스트레이션"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "포스터와 소셜 게시물"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "곡선 패스와 기준점, 핸들이 있는 벡터 아트보드 일러스트"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "하나의 포스터 디자인을 세로 페이지, 정사각형 게시물, 가로 배너로 만든 일러스트"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "프레임과 스타일로 페이지 레이아웃"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "컴포넌트로 앱 화면 디자인하기"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "IDML 파일이나 .klayout 레이아웃을 열고, 에이전트와 함께 페이지, 프레임, 스토리, 단락 스타일, 색상 견본, 표를 다루세요."
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "에이전트와 함께 프레임, 오토 레이아웃, 컴포넌트로 화면을 만들고, 넘치는 텍스트와 낮은 대비를 점검한 뒤 개발자에게 넘기세요."
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "전단지 · 브로슈어 · 페이지 레이아웃"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "앱 화면 · 웹사이트 · 프로토타입"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "페이지 레이아웃"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "웹사이트와 앱 디자인"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "텍스트 프레임, 그림 프레임, 색상 견본이 있는 2페이지 레이아웃 일러스트"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "버튼 컴포넌트를 함께 쓰는 앱 화면 세 개가 흐름으로 이어진 일러스트"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "영상과 길이가 같은 음악 쓰기"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "에이전트가 배경 음악을 음표로 쓰고, 영상 길이에 정확히 맞춘 뒤, 화면과 함께 끝나는 WAV로 내보냅니다."
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "영상 · 팟캐스트 · 게임"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "음악"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "곡의 구간과 그 아래 드럼, 베이스, 건반 클립이 줄지어 있는 일러스트"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

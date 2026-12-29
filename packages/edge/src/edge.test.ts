@@ -295,6 +295,54 @@ describe("developer.kition.ai's retired command pages", () => {
   })
 })
 
+describe('the kits renamed or retired on 2026-12-28', () => {
+  const at = async (host: string, dist: Record<string, string>, path: string) => {
+    const r = await run(host, dist, path)
+    return [r.response.status, r.response.headers.get('Location')]
+  }
+
+  it("send the old Design's pages to Mockup's, and only where the build has no page of the new Design", async () => {
+    const ai = portalDist({
+      '/showcase/design/info/index.html': 'the new Design',
+      '/showcase/mockup/index.html': 'mockup', '/showcase/mockup.md': 'mockup',
+      '/showcase/mockup/shop-app/index.html': 'shop app', '/showcase/mockup/shop-app.md': 'shop app', '/showcase/mockup/shop-app/thumb.png': 'png',
+      '/showcase/embed/mockup/index.html': 'embed',
+    })
+    for (const [from, to] of [
+      ['/showcase/design', '/showcase/mockup'],
+      ['/showcase/design.md', '/showcase/mockup.md'],
+      ['/showcase/design/shop-app', '/showcase/mockup/shop-app'],
+      ['/showcase/design/shop-app.md', '/showcase/mockup/shop-app.md'],
+      ['/showcase/design/shop-app/thumb.png', '/showcase/mockup/shop-app/thumb.png'],
+      ['/showcase/embed/design', '/showcase/embed/mockup'],
+    ]) expect(await at(AI, ai, from), from).toEqual([301, to])
+    expect(await at(AI, ai, '/showcase/design/info')).toEqual([200, null])
+    expect((await at(AI, ai, '/showcase/design/gone'))[0]).toBe(404)
+    // Once the new Design has a gallery, its own page answers.
+    expect(await at(AI, { ...ai, '/showcase/design/index.html': 'gallery' }, '/showcase/design')).toEqual([200, null])
+
+    const dev = portalDist({ '/docs/kits/mockup/index.html': 'mockup', '/docs/kits/mockup.md': 'mockup', '/docs/kits/mockup/commands/page.add/index.html': 'page.add', '/zh-CN/docs/kits/mockup/index.html': 'mockup' })
+    expect(await at(DEV, dev, '/docs/kits/design')).toEqual([301, '/docs/kits/mockup'])
+    expect(await at(DEV, dev, '/docs/kits/design.md')).toEqual([301, '/docs/kits/mockup.md'])
+    expect(await at(DEV, dev, '/docs/kits/design/commands/page.add')).toEqual([301, '/docs/kits/mockup/commands/page.add'])
+    expect(await at(DEV, dev, '/zh-CN/docs/kits/design')).toEqual([301, '/zh-CN/docs/kits/mockup'])
+  })
+
+  it('send every page of Vector and Layout to Design, or to the list it was in', async () => {
+    for (const kit of ['vector', 'layout']) {
+      for (const path of [`/showcase/${kit}`, `/showcase/${kit}/info`, `/showcase/${kit}/some-sample`, `/showcase/${kit}/some-sample/thumb.png`, `/showcase/embed/${kit}`]) {
+        expect(await at(AI, portalDist(), path), path).toEqual([301, 'https://kition.ai/showcase/design/info'])
+      }
+      expect(await at(AI, portalDist(), `/showcase/${kit}.md`)).toEqual([301, 'https://kition.ai/showcase/design/info.md'])
+      expect(await at(AI, portalDist(), `/use-cases/${kit}`)).toEqual([301, '/use-cases/design/posters-in-every-size'])
+      expect(await at(DEV, portalDist(), `/docs/kits/${kit}`)).toEqual([301, '/docs/kits'])
+      expect(await at(DEV, portalDist(), `/docs/kits/${kit}/commands/edit.undo`)).toEqual([301, '/docs/kits'])
+      expect(await at(DEV, portalDist(), `/zh-CN/docs/kits/${kit}`)).toEqual([301, '/zh-CN/docs/kits'])
+      expect(await at(DEV, portalDist(), `/skills/${kit}-editing/SKILL.md`)).toEqual([301, '/skills'])
+    }
+  })
+})
+
 describe("developer.kition.ai's retired docs versions", () => {
   it('send a guide of a version the site no longer has to the latest one with a 301, where the build has that guide', async () => {
     const dist = portalDist({ '/docs/index.html': 'docs', '/docs/embed/index.html': 'embed', '/docs/0.2.12/embed/index.html': 'embed 0.2.12', '/zh-CN/docs/embed/index.html': 'embed zh' })

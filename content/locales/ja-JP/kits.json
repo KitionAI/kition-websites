@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "PSD、PSB、.kphoto ファイルを開いて保存するレイヤー画像編集。統合した PNG、JPEG、TIFF、WebP のコピーと MP4 動画を書き出します。"
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "描き出す。"
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "ベクターイラスト"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": ".svg と .kvector ファイルを開いて保存し、AI と EPS を読み込み、SVG、PDF、AI、EPS、DXF、PNG などの画像形式に書き出すベクターイラスト。"
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "組む。"
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "レイアウトと SNS 用グラフィック"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": ".klayout と IDML ファイルを開き、.klayout で保存し、PDF、PNG、JPEG、HTML、IDML、EPUB に書き出すページレイアウト。"
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "デザインする。"
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "ポスター、表紙、SNS 投稿"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": ".kdesign ファイルで作るポスター、表紙、SNS 投稿、バナー。1 ページを仕上げれば必要なほかのサイズもそろい、PNG、JPEG、SVG、PDF に書き出せます。"
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "試作する。"
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "インターフェースデザイン"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "Web サイトとアプリのデザイン"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": ".kdesign ファイルを開いて保存し、.fig と Sketch のファイルを読み込み、SVG、PNG、JPEG、WebP、PDF、.fig、MP4 動画に書き出すインターフェースデザインとプロトタイピング。"
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": ".kmockup ファイルを開いて保存し、.fig と Sketch のファイルを読み込み、SVG、PNG、JPEG、WebP、PDF、.fig、MP4 動画に書き出す、Web サイトとアプリのデザインとプロトタイピング。"
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": ".kmotion プロジェクトで作るモーショングラフィックスと視覚効果。MP4、WebM、GIF、Lottie のほか、連番フレームと音声に書き出します。"
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "作曲する。"
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "曲と BGM"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": ".kmusic ファイルに音符で書く曲と BGM。楽器とミキサーを備え、動画と同じ長さに合わせて WAV や MIDI に書き出せます。"
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "設計する。"
@@ -180,8 +180,8 @@
     "text": "DXF ファイルを開いて保存し、PDF、SVG、PNG に書き出す 2D 製図。"
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "造形する。"
+    "source": "822be3051cad",
+    "text": "3D で造形する。"
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

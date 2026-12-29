@@ -97,7 +97,18 @@ hosts:
         /ai-office: https://kition.ai/
         /ai-workspace: https://kition.ai/
         /ai-table: https://kition.ai/showcase/table/info
-        /ai-layout: https://kition.ai/showcase/layout/info
+        /ai-layout: https://kition.ai/showcase/design/info
+        # Vector and Layout left the sites on 2026-12-28 (owner): Design makes what they made.
+        /showcase/vector/: https://kition.ai/showcase/design/info
+        /showcase/layout/: https://kition.ai/showcase/design/info
+        /showcase/vector.md: https://kition.ai/showcase/design/info.md
+        /showcase/layout.md: https://kition.ai/showcase/design/info.md
+        /showcase/embed/vector/: https://kition.ai/showcase/design/info
+        /showcase/embed/layout/: https://kition.ai/showcase/design/info
+        /use-cases/vector/: /use-cases/design/posters-in-every-size
+        /use-cases/layout/: /use-cases/design/posters-in-every-size
+        /use-cases/vector.md: /use-cases/design/posters-in-every-size.md
+        /use-cases/layout.md: /use-cases/design/posters-in-every-size.md
         /ai-docs: https://kition.ai/showcase/note/info
         /docs/design/: https://kition.ai/showcase/design/info
         /docs/agent/browser-tool: /docs/agent/web-research
@@ -120,6 +131,16 @@ hosts:
         /use-cases/normalize-email-domain-and-phone-number: /use-cases
         /use-cases/email-operations: /use-cases
         /examples/email-inbox-sync-table-example: /skills
+    # The kit called Design until 2026-12-28 is Mockup, and its samples are under Mockup. An address
+    # under /showcase/design that this build has no page or file for is one of theirs.
+    missingPattern:
+      /showcase/design: /showcase/mockup
+      /showcase/design.md: /showcase/mockup.md
+      /showcase/design/:slug: /showcase/mockup/:slug
+      /showcase/design/:slug/:file: /showcase/mockup/:slug/:file
+      /showcase/embed/design: /showcase/embed/mockup
+      /showcase/embed/design/:slug: /showcase/embed/mockup/:slug
+      /og/showcase/design/:file: /og/showcase/mockup/:file
     # A section's home page has its Markdown copy inside the section (packages/seo SECTIONS).
     markdown:
       /showcase: /showcase/index.md
@@ -210,6 +231,16 @@ hosts:
       # this site a command's page is under /docs/kits.
       pattern:
         /kits/:kit/commands/:id: /docs/kits/:kit/commands/:id
+      # Vector and Layout left the sites on 2026-12-28 (owner).
+      retired:
+        /docs/kits/vector/: /docs/kits
+        /docs/kits/layout/: /docs/kits
+        /docs/kits/vector.md: /docs/kits
+        /docs/kits/layout.md: /docs/kits
+        /skills/vector-editing/: /skills
+        /skills/layout-editing/: /skills
+        /skills/vector-editing.md: /skills
+        /skills/layout-editing.md: /skills
       # The Blog is kition.ai's (owner 2026-12-04).
       move:
         /blog: https://kition.ai/blog
@@ -217,7 +248,15 @@ hosts:
     # to its kit's command list with a 301, where the build has that list.
     # The site keeps the latest docs version and the one before; a guide of an older version goes to
     # the latest version's, where the build has it.
+    # The kit called Design until 2026-12-28 is Mockup: its command pages are under Mockup until the
+    # new Design has a page of its own there.
     missingPattern:
+      /docs/kits/design: /docs/kits/mockup
+      /docs/kits/design.md: /docs/kits/mockup.md
+      /docs/kits/design/commands/:id: /docs/kits/mockup/commands/:id
+      /zh-CN/docs/kits/design: /zh-CN/docs/kits/mockup
+      /zh-CN/docs/kits/design.md: /zh-CN/docs/kits/mockup.md
+      /zh-CN/docs/kits/design/commands/:id: /zh-CN/docs/kits/mockup/commands/:id
       /docs/kits/:kit/commands/:id: /docs/kits/:kit
       /docs/:version: /docs
       /docs/:version/:guide: /docs/:guide

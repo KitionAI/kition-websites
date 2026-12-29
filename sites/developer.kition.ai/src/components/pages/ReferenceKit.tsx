@@ -44,6 +44,12 @@ function KitReference({ kit, commands, editor }: { kit: PublishedCommandKit; com
           <p className="text-xs font-semibold uppercase tracking-wider text-primary">{t('Reference', '参考')}</p>
           <h1 className="mt-3 text-h2 text-ink md:text-h1">{t(`${kit.name} kit commands`, `${kit.name} kit 命令`)}</h1>
           <p className="mt-4 text-lg leading-relaxed text-white/70">{t(kitReferenceDescription(kit), zhKitDescription(kit))}</p>
+          {kit.prefix !== kit.kit && (
+            <p className="mt-4 text-base leading-relaxed text-white/70">
+              {t(`Until its next release ${kit.name} is published under its old name: the package is `, `在下一次发布之前，${kit.name} 仍以旧名字发布：包名是 `)}<code className="dref-inline">@kition/{kit.prefix}</code>
+              {t(', and its tools begin with ', '，工具名以 ')}<code className="dref-inline">{kit.prefix}_</code>{t('.', ' 开头。')}
+            </p>
+          )}
         </header>
 
         <ReferenceSection id="how" title={t('How an agent uses them', 'agent 如何使用它们')}>

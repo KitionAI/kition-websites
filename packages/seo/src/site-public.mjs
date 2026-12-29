@@ -7,13 +7,20 @@ import { DESKTOP_INSTALLERS, DESKTOP_RELEASE_PAGE, DESKTOP_VERSION } from '@kiti
 import { INFRA_HTML, htmlIsNoindex, htmlToUrlPath, walk } from './generate-sitemap.mjs'
 import { REFERENCE_HREF, SKILLS_HREF, absolutizeLinks, agentConnect, commandsJsonl, demoteHeadings, kitDescription, kitHref, loadAgentSkills, loadDevCommands, loadDevDocImages, loadDevDocs, loadDevSkill, loadSdkRelease, markdownHref, skillBody, skillHref, skillLinks } from './dev-content.mjs'
 import { cliNode, cliRunsOn } from '@kition-websites/content/kits/sdk-release-text.mjs'
+import { KIT_ORDER } from '@kition-websites/content/kits/kit-groups.mjs'
 
 /** The One site's llms.txt; `origin` is its build origin (site.mjs ORIGINS.one, default https://one.kition.ai). */
-const oneLlms = (origin) => `# Kition One\n\n> A team workspace you host yourself, where all 16 kinds of professional file open in their kits' editors, built only on the Kition SDK. Free for up to 10 concurrent connections; beyond that, $240 per connection per year.\n\n- [Kition One](${origin}/): overview\n- [Pricing](${origin}/pricing): free up to 10 concurrent connections, then per connection per year\n- [Kition](https://kition.ai/): the brand site and free desktop app\n- [Kition for Developers](https://developer.kition.ai/): the Kition SDK, which One is built on (open source, Apache-2.0)\n`
+const oneLlms = (origin) => `# Kition One\n\n> A team workspace you host yourself, where professional files of every kind open in their kits' editors, built only on the Kition SDK. Free for up to 10 concurrent connections; beyond that, $240 per connection per year.\n\n- [Kition One](${origin}/): overview\n- [Pricing](${origin}/pricing): free up to 10 concurrent connections, then per connection per year\n- [Kition](https://kition.ai/): the brand site and free desktop app\n- [Kition for Developers](https://developer.kition.ai/): the Kition SDK, which One is built on (open source, Apache-2.0)\n`
+
+/** Which kits are published: claim D35 (content/claims/claims.ts), from the same command index. */
+const publishedText = ({ kits, published, unpublished }) =>
+  unpublished.length
+    ? `${published.length} of the ${kits.length} kits are published, on GitHub and on npm; ${unpublished.map((k) => k.name).join(' and ')} come next.`
+    : `All ${kits.length} kits are published, on GitHub and on npm.`
 
 /** developer.kition.ai's summary: the blockquote of llms.txt and llms-full.txt. */
 export function devSummary(commands) {
-  return `Kition SDK: an SDK (open source, Apache-2.0) that puts kits in your product. A kit is the engine, the editor and the agent tools for one kind of file; Kition has ${commands.kits.length} (documents, sheets, slides, PDF, images, vectors, video, CAD and more). Embed the editors (in your page with @kition/sdk/embed, or by signed iframe link with @kition/sdk/embed/server), script the files, run them headless, give them to AI agents over MCP. Free, no key. Real-time co-editing is part of Kition One. All ${commands.kits.length} kits are published, on GitHub and on npm.`
+  return `Kition SDK: an SDK (open source, Apache-2.0) that puts kits in your product. A kit is the engine, the editor and the agent tools for one kind of file; Kition has ${commands.kits.length} (documents, sheets, slides, PDF, images, posters, app screens, video, music, CAD and more). Embed the editors (in your page with @kition/sdk/embed, or by signed iframe link with @kition/sdk/embed/server), script the files, run them headless, give them to AI agents over MCP. Free, no key. Real-time co-editing is part of Kition One. ${publishedText(commands)}`
 }
 
 /** The way-in pages in the order the site presents them; pages not listed follow, by path. */
@@ -144,10 +151,10 @@ export function devLlms({ origin, pages, docs, commands, skill, skills = loadAge
     ...docGroupSections(docs, md),
     '## Kit command reference',
     '',
-    `- [Kit command reference](${md(REFERENCE_HREF)}): the agent commands of ${commands.published.length === 16 ? 'all 16 kits' : commands.published.map((k) => k.name).join(', ')}; each command has a page with its parameters, result and call shape`,
+    `- [Kit command reference](${md(REFERENCE_HREF)}): the agent commands of ${commands.unpublished.length ? commands.published.map((k) => k.name).join(', ') : `all ${commands.published.length} kits`}; each command has a page with its parameters, result and call shape`,
     ...commands.published.map((k) => `- [${k.name} kit commands](${md(kitHref(k.kit))}): ${kitDescription(k)}`),
     `- [commands.jsonl](${origin}/commands.jsonl): one JSON object per command (kit, id, title, description, mutates, params and result JSON Schema, page URL)`,
-    ...(commands.unpublished.length ? [`- Not in this reference yet (published, ask the kit's <prefix>_commands in a session): ${commands.unpublished.map((k) => k.name).join(', ')}`] : []),
+    ...(commands.unpublished.length ? [`- Coming next, not released yet: ${commands.unpublished.map((k) => k.name).join(', ')}`] : []),
     '',
     '## Pages',
     '',
@@ -264,8 +271,8 @@ export const roundedBelow = (count) => Math.floor((count - 1) / 100) * 100
  * MCP and KHP (D9), with a window or headless (D60), free (the home page),
  * Apache-2.0 (D40).
  */
-export function aiSummary(commands) {
-  const n = commands.published.length
+export function aiSummary() {
+  const n = KIT_ORDER.length
   return `Kition is the open pro suite for AI: ${n} professional editors, called kits, that you and your AI agent use on the same real files (.docx, .xlsx, .pptx, .pdf, .psd, .dxf and more). Ask your agent to update a cell, move a layer or trim a clip, then check the result. Agents drive the kits over MCP, following the Kit Harness Protocol (KHP), with a window or headless. Kition Desktop, the desktop app, is free for macOS, Windows and Linux; the Kition SDK and all ${n} kits are open source under Apache-2.0.`
 }
 
@@ -307,9 +314,12 @@ const AI_LISTS = [
     ['Campaign asset review', '/docs/recipes/campaign-review'],
     ['Project handoff', '/docs/recipes/project-handoff'],
     ['Board: whiteboards and mind maps', '/showcase/board/info'],
-    ['Layout: posters and pages', '/showcase/layout/info'],
-    ['Create a poster', '/docs/layout/get-started'],
-    ['Layout size variants', '/docs/layout/size-variants'],
+    ['Design: posters, covers and social posts', '/showcase/design/info'],
+    ['Create a poster', '/docs/kits/design/get-started'],
+    ['One design in several sizes', '/docs/kits/design/sizes'],
+    ['Mockup: websites and apps', '/showcase/mockup/info'],
+    ['Music: songs and backing tracks', '/showcase/music/info'],
+    ['Write a song', '/docs/kits/music/get-started'],
     ['Changelog', '/changelog'],
   ]],
   ['Trust and company', [

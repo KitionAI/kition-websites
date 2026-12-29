@@ -4,14 +4,14 @@ import { KITS } from '@kition-websites/content/kits/kits'
 import { CREATE_MENU as MENU } from '@kition-websites/content/kits/kit-groups.mjs'
 
 /**
- * Kition Desktop 0.1.2's create menu (KitionAI/kition@0313fb04 kits/menu.json and
- * src/i18n/locales/en-US/workspace.json createMenu): its groups in order with their labels, and the
- * kits of each in order. The docs list the kits' guides the same way.
+ * Kition Desktop's create menu as its next release has it (owner, 2026-12-28: Design for posters and
+ * covers, Mockup, Music; no Vector and no Layout): its groups in order with their labels, and the kits
+ * of each in order. The docs list the kits' guides the same way.
  */
 const CREATE_MENU = [
   { label: 'Office', kits: ['Note', 'Table', 'Board', 'Doc', 'Sheet', 'Slide', 'PDF', 'HTML'] },
-  { label: 'Design', kits: ['Photo', 'Vector', 'Layout', 'Design'] },
-  { label: 'Media', kits: ['Film', 'Motion'] },
+  { label: 'Design', kits: ['Photo', 'Design', 'Mockup'] },
+  { label: 'Media', kits: ['Film', 'Motion', 'Music'] },
   { label: 'Engineering', kits: ['CAD', 'Scene'] },
 ]
 

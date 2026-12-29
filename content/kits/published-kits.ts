@@ -1,16 +1,32 @@
+import { KIT_ORDER } from './kit-groups.mjs'
+import { NAMES, UNRELEASED } from './next-release.mjs'
 import { KIT_VERSIONS } from './sdk-release'
 
 /**
- * The kits whose kit packages are published, mirroring kition-sdk `published-kits.json` (read by
- * kition-sdk tools/published-kits.mjs; all 16 since kition-sdk ef73eb2). Every kit is open source
- * (Apache-2.0, KitionAI/kition-<kit> on GitHub) and on npm (@kition/<kit>, the editor, and
- * @kition/<kit>-<platform>, the headless executable; kition-sdk docs/sdk/distribution.md). Update
- * this list, and claim D35, when that file changes.
+ * The sites' kits whose packages are published, after kition-sdk `published-kits.json` (read by
+ * kition-sdk tools/published-kits.mjs), each under its name here (next-release.mjs: Mockup is
+ * published as `design`; Design and Music are not published yet). Every kit is open source
+ * (Apache-2.0, KitionAI/kition-<kit> on GitHub), and a published one is on npm (@kition/<kit>, the
+ * editor, and @kition/<kit>-<platform>, the headless executable; kition-sdk
+ * docs/sdk/distribution.md). Update this list, and claim D35, when that file changes.
  */
 export const PUBLISHED_KITS: readonly string[] = [
-  'board', 'cad', 'design', 'doc', 'film', 'html', 'layout', 'motion',
-  'note', 'pdf', 'photo', 'scene', 'sheet', 'slide', 'table', 'vector',
+  'board', 'cad', 'doc', 'film', 'html', 'mockup', 'motion',
+  'note', 'pdf', 'photo', 'scene', 'sheet', 'slide', 'table',
 ]
+
+/** The kits that are published next, in words: "Design and Music" (none after their release). */
+const NEXT = UNRELEASED.map((id) => NAMES[id as keyof typeof NAMES]).join(' and ')
+
+/** Which kits are published, for the texts that tell an AI: all of them, or how many and which come next. */
+export const PUBLISHED_LINE = NEXT
+  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} Kition kits are published; ${NEXT} come next.`
+  : `All ${KIT_ORDER.length} Kition kits are published.`
+
+/** The same as claim D35 says it. */
+export const PUBLISHED_CLAIM = NEXT
+  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} kits are published, on GitHub and on npm. ${NEXT} come next.`
+  : `All ${KIT_ORDER.length} kits are published, on GitHub and on npm.`
 
 /** @kition/sdk exports a script/kits/<kit> module with typings for every published kit. */
 export const SCRIPT_TYPED_KITS = PUBLISHED_KITS

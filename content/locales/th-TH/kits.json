@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "การแก้ไขภาพแบบเลเยอร์ที่เปิดและบันทึกไฟล์ PSD, PSB และ .kphoto และส่งออกสำเนาแบบรวมเลเยอร์เป็น PNG, JPEG, TIFF และ WebP รวมถึงวิดีโอ MP4"
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "วาดภาพประกอบ"
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "ภาพประกอบเวกเตอร์"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": "ภาพประกอบเวกเตอร์ที่เปิดและบันทึกไฟล์ .svg และ .kvector อ่าน AI และ EPS และส่งออกเป็น SVG, PDF, AI, EPS, DXF, PNG และรูปแบบภาพอื่น ๆ"
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "จัดหน้า"
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "เลย์เอาต์และกราฟิกโซเชียล"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": "การจัดหน้าที่เปิดไฟล์ .klayout และ IDML บันทึกเป็น .klayout และส่งออกเป็น PDF, PNG, JPEG, HTML, IDML และ EPUB"
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "ออกแบบ"
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "โปสเตอร์ ปก และโพสต์โซเชียล"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": "โปสเตอร์ ปก โพสต์โซเชียล และแบนเนอร์ในไฟล์ .kdesign: ทำหน้าเดียวให้เสร็จ ได้ครบทุกขนาดที่ต้องใช้ แล้วส่งออกเป็น PNG, JPEG, SVG หรือ PDF"
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "ทำต้นแบบ"
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "การออกแบบอินเทอร์เฟซ"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "การออกแบบเว็บไซต์และแอป"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": "การออกแบบอินเทอร์เฟซและต้นแบบที่เปิดและบันทึกไฟล์ .kdesign อ่านไฟล์ .fig และ Sketch และส่งออกเป็น SVG, PNG, JPEG, WebP, PDF, .fig และวิดีโอ MP4"
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": "การออกแบบและทำต้นแบบเว็บไซต์และแอปที่เปิดและบันทึกไฟล์ .kmockup อ่านไฟล์ .fig และ Sketch และส่งออกเป็น SVG, PNG, JPEG, WebP, PDF, .fig และวิดีโอ MP4"
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": "โมชันกราฟิกและวิชวลเอฟเฟกต์ในโปรเจกต์ .kmotion ส่งออกเป็น MP4, WebM, GIF หรือ Lottie หรือเป็นเฟรมและเสียง"
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "แต่งเพลง"
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "เพลงและดนตรีประกอบ"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": "เพลงและดนตรีประกอบที่เขียนเป็นโน้ตในไฟล์ .kmusic มีเครื่องดนตรีและมิกเซอร์ ทำให้ยาวเท่าวิดีโอของคุณ แล้วส่งออกเป็น WAV หรือ MIDI"
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "ออกแบบวิศวกรรม"
@@ -180,8 +180,8 @@
     "text": "งานเขียนแบบ 2D ที่เปิดและบันทึกไฟล์ DXF และส่งออกเป็น PDF, SVG และ PNG"
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "ปั้นโมเดล"
+    "source": "822be3051cad",
+    "text": "ปั้นโมเดล 3D"
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

@@ -61,10 +61,16 @@ export const DIST = process.env.KITION_DIST || 'dist'
  * and @kition/kits 0.2.0 had 5,834, and the 187 command pages it had that no kit has now go to their
  * kit's list with a 301). The build fails if a page of it goes missing.
  * Lower a floor only when the data has fewer pages.
+ *
+ * 2026-12-28: Vector and Layout left the sites (owner), and Mockup, the new Design and Music came
+ * (content/kits/next-release.mjs). kition.ai's showcase is 376 pages: the home page, 14 kits' pages of
+ * samples, 16 Info pages and 345 samples (Vector's 11 and Layout's 10 went). developer.kition.ai is 4,836:
+ * Vector's and Layout's two pages of the reference in each of its two languages, their two skills and
+ * their commands' pages went. Every address that went is sent on with a 301 (content/site/edge.yaml).
  */
 export const KITION_AI_PAGES = 246
-export const SHOWCASE_PAGES = 397
-export const PAGE_FLOORS = { ai: KITION_AI_PAGES + SHOWCASE_PAGES, one: 2, dev: 5972 }
+export const SHOWCASE_PAGES = 376
+export const PAGE_FLOORS = { ai: KITION_AI_PAGES + SHOWCASE_PAGES, one: 2, dev: 4836 }
 /**
  * The fewest kits whose stage (kition.ai's home page frame and the showcase's embed of the kit)
  * plays a replay. A replay comes from a trace kition-showcase's tools/trace.mjs made from the
@@ -72,11 +78,11 @@ export const PAGE_FLOORS = { ai: KITION_AI_PAGES + SHOWCASE_PAGES, one: 2, dev: 
  * could ship still pictures unnoticed (2026-12-04: 2 of 16 kits, after the samples' command ids
  * were renamed). deploy/cloudflare/prepare.mjs fails below the floor unless run with
  * --allow-few-replays. kition.ai's is the count of the build of 2026-12-04 with every trace remade:
- * 15 of 16, every kit but layout, whose traced samples call `edit.find` with a parameter its kit no
- * longer takes. The other sites have no stages. Raise it when layout's stage plays one; lower it
- * only when a kit has no sample that can be traced.
+ * 15 of 16, every kit but layout, and later all 16. Since 2026-12-28 it is 14: Vector and Layout left
+ * the sites, and Design and Music have no samples yet. The other sites have no stages. Raise it when
+ * they have; lower it only when a kit has no sample that can be traced.
  */
-export const REPLAY_STAGE_FLOORS = { ai: 16, one: 0, dev: 0 }
+export const REPLAY_STAGE_FLOORS = { ai: 14, one: 0, dev: 0 }
 /**
  * Indexable pages a site's sitemap leaves out: the second and later pages of kition.ai's Blog feeds
  * (/blog/2, /blog/type/<type>/2). They are pages of their own (canonical to themselves, indexable,
@@ -117,5 +123,6 @@ export const LOCALE_PAGE_FLOORS = {
   // and kit pages (17). 2026-12-17: 17 guides, 34. 2026-12-20, docs 0.2.12: all 19 guides (the 14
   // translations brought up to the English of 0.2.12, and the new comments guide), 36: the count of
   // that day's build (docs/i18n.md).
-  dev: { 'zh-CN': 36 },
+  // 2026-12-28: 34, the reference's pages of Vector and Layout went.
+  dev: { 'zh-CN': 34 },
 }

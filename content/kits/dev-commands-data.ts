@@ -4,7 +4,6 @@ import DESIGN from '../generated/commands/design.json'
 import DOC from '../generated/commands/doc.json'
 import FILM from '../generated/commands/film.json'
 import HTML from '../generated/commands/html.json'
-import LAYOUT from '../generated/commands/layout.json'
 import MOTION from '../generated/commands/motion.json'
 import NOTE from '../generated/commands/note.json'
 import PDF from '../generated/commands/pdf.json'
@@ -13,35 +12,29 @@ import SCENE from '../generated/commands/scene.json'
 import SHEET from '../generated/commands/sheet.json'
 import SLIDE from '../generated/commands/slide.json'
 import TABLE from '../generated/commands/table.json'
-import VECTOR from '../generated/commands/vector.json'
+import { releasedId, siteCommands } from './next-release.mjs'
 import { PUBLISHED_COMMAND_KITS, REFERENCE_HREF, commandHref, kitReferenceHref, type DevCommand, type EditorCommand } from './dev-commands'
 
-const COMMANDS: Record<string, DevCommand[]> = {
-  board: BOARD.commands as unknown as DevCommand[],
-  cad: CAD.commands as unknown as DevCommand[],
-  design: DESIGN.commands as unknown as DevCommand[],
-  doc: DOC.commands as unknown as DevCommand[],
-  film: FILM.commands as unknown as DevCommand[],
-  html: HTML.commands as unknown as DevCommand[],
-  layout: LAYOUT.commands as unknown as DevCommand[],
-  motion: MOTION.commands as unknown as DevCommand[],
-  note: NOTE.commands as unknown as DevCommand[],
-  pdf: PDF.commands as unknown as DevCommand[],
-  photo: PHOTO.commands as unknown as DevCommand[],
-  scene: SCENE.commands as unknown as DevCommand[],
-  sheet: SHEET.commands as unknown as DevCommand[],
-  slide: SLIDE.commands as unknown as DevCommand[],
-  table: TABLE.commands as unknown as DevCommand[],
-  vector: VECTOR.commands as unknown as DevCommand[],
+/** The synced files, by the id the released packages have each kit under. */
+const FILES: Record<string, object> = { board: BOARD, cad: CAD, design: DESIGN, doc: DOC, film: FILM, html: HTML, motion: MOTION, note: NOTE, pdf: PDF, photo: PHOTO, scene: SCENE, sheet: SHEET, slide: SLIDE, table: TABLE }
+
+const listsOf = (kit: string, list: 'commands' | 'editor'): object[] => {
+  const file = FILES[releasedId(kit) ?? ''] as Partial<Record<typeof list, Array<{ url: string }>>> | undefined
+  return siteCommands(kit, file?.[list] ?? [])
+}
+const once = <T,>(read: (kit: string) => T) => {
+  const seen = new Map<string, T>()
+  return (kit: string): T => {
+    if (!seen.has(kit)) seen.set(kit, read(kit))
+    return seen.get(kit)!
+  }
 }
 
 /** A kit's agent commands, by id. */
-export const kitCommands = (kit: string): DevCommand[] => COMMANDS[kit] ?? []
-
-const FILES: Record<string, object> = { board: BOARD, cad: CAD, design: DESIGN, doc: DOC, film: FILM, html: HTML, layout: LAYOUT, motion: MOTION, note: NOTE, pdf: PDF, photo: PHOTO, scene: SCENE, sheet: SHEET, slide: SLIDE, table: TABLE, vector: VECTOR }
+export const kitCommands = once((kit) => listsOf(kit, 'commands') as DevCommand[])
 
 /** A kit's editor commands (kept from agents), by id. */
-export const kitEditorCommands = (kit: string): EditorCommand[] => ((FILES[kit] as { editor?: unknown[] } | undefined)?.editor ?? []) as EditorCommand[]
+export const kitEditorCommands = once((kit) => listsOf(kit, 'editor') as EditorCommand[])
 
 export const getCommand = (kit: string, id: string): DevCommand | undefined => kitCommands(kit).find((c) => c.id === id)
 

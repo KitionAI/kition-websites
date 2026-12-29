@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "重なった画像レイヤーのキャンバスとレイヤーパネルのイラスト"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "アートボード上でベクターアートワークを編集する"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "1 枚のポスターをあらゆるサイズに"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "SVG、AI、EPS のアートワークを取り込み、アートボード上で図形、パス、塗り、文字を編集します。アートボードの追加はエージェントが行います。"
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "エージェントがあなたの文面からポスターを作り、正方形の投稿、ストーリー、リンク用画像に展開します。日付の変更は、すべてのサイズに一度で反映されます。"
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "イラスト・アイコン・ブランドグラフィック"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "イベント · お店 · SNS 投稿"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "ベクターイラスト"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "ポスターと SNS 投稿"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "曲線のパスとそのアンカーポイント、ハンドルのあるベクターアートボードのイラスト"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "1 つのポスターデザインを縦長のページ、正方形の投稿、横長のバナーにしたイラスト"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "フレームとスタイルでページを組む"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "コンポーネントでアプリの画面をデザインする"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "IDML ファイルや .klayout のレイアウトを開き、エージェントと一緒にページ、フレーム、ストーリー、段落スタイル、スウォッチ、表を扱います。"
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "エージェントと一緒にフレーム、オートレイアウト、コンポーネントで画面を組み立て、文字のはみ出しやコントラスト不足を確認して、開発者に渡します。"
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "チラシ・パンフレット・ページレイアウト"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "アプリの画面 · Web サイト · プロトタイプ"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "ページレイアウト"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "Web サイトとアプリのデザイン"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "テキストフレーム、画像フレーム、カラースウォッチのある見開きレイアウトのイラスト"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "共通のボタンコンポーネントを使った 3 つのアプリ画面がつながった流れのイラスト"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "動画と同じ長さの音楽を書く"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "エージェントが BGM を音符で書き、動画の長さにぴったり合わせ、映像と同時に終わる WAV を書き出します。"
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "動画 · ポッドキャスト · ゲーム"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "音楽"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "曲の構成と、その下に並ぶドラム、ベース、キーボードのクリップのイラスト"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

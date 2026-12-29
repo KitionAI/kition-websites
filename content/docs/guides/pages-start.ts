@@ -16,7 +16,7 @@ export const DOCS_START: DocPage[] = [
     body: [
       {
         paragraphs: [
-          'Kition Desktop is a free desktop app for macOS, Windows and Linux. It holds sixteen editors in one window. Each editor is called a **kit**: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Vector, Layout, Design, Film, Motion, CAD and Scene. The app and its kits are open source under the Apache-2.0 licence.',
+          'Kition Desktop is a free desktop app for macOS, Windows and Linux. It holds sixteen editors in one window. Each editor is called a **kit**: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Design, Mockup, Film, Motion, Music, CAD and Scene (3D). Design (posters and covers), Mockup and Music come with the next release; the current one has Mockup under its old name, Design. The app and its kits are open source under the Apache-2.0 licence.',
           'Your work stays in ordinary files in a folder you choose, called a **workspace**. A `.docx` file opens in Doc, a `.pdf` in PDF, a `.md` note in Note, and so on. Kition does not move your files to a server.',
           'Kition Desktop is in beta, and the Linux build is experimental. Keep a copy of important work (see [Back up a workspace](/docs/back-up-a-workspace)).',
         ],
@@ -27,16 +27,16 @@ export const DOCS_START: DocPage[] = [
           '**Edit files with kits.** Each kit has its own menus or ribbon, panels and canvas. The create menu groups them as Office, Design, Media and Engineering.',
           '**Work with an AI agent.** Open **AI Chat** beside your document. The agent edits kit documents through the same commands the menus run. You can undo what it did in one turn, or have it work in a draft that you review before anything changes. You can also chat with an agent installed on your computer, such as Codex or Claude Code (see [Use an agent installed on this computer](/docs/agent/local-agents)).',
           '**Keep versions.** Kition records versions of kit documents when you save, after the agent edits, and every few minutes while you edit, and lets you restore one.',
-          '**Look at other files.** Pictures (PNG, JPEG, GIF, WebP), video, audio and plain text open read-only in the Viewer. An `.svg` drawing opens in Vector, which edits it.',
+          '**Look at other files.** Pictures (PNG, JPEG, GIF, WebP), video, audio and plain text open read-only in the Viewer. An `.svg` drawing opens in a kit, which edits it.',
         ],
         table: {
           caption: 'The sixteen kits, as the create menu groups them',
           headers: ['Group', 'Kits'],
           rows: [
             ['Office', 'Note, Table, Board, Doc, Sheet, Slide, PDF, HTML'],
-            ['Design', 'Photo, Vector, Layout, Design'],
-            ['Media', 'Film, Motion'],
-            ['Engineering', 'CAD, Scene'],
+            ['Design', 'Photo, Design, Mockup'],
+            ['Media', 'Film, Motion, Music'],
+            ['Engineering', 'CAD, Scene (3D)'],
           ],
         },
       },

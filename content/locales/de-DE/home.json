@@ -476,8 +476,8 @@
     "text": "Kits"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "Animation, Film, Foto, Präsentationen, Vektorgrafik, 3D, Tabellenkalkulationen, Dokumente und mehr"
+    "source": "2954ed50b94e",
+    "text": "Film, Musik, Foto, Poster, 3D, Präsentationen, Tabellenkalkulationen, Dokumente und mehr"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "Ein Modell nutzt ein Werkzeug gut, wenn es das Werkzeug schon kennt. Darum sind die Kits offen, und ihre Befehle folgen einem Standard."
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "Gemeinsame Aktionen heißen gleich. edit.undo und edit.redo gibt es in allen {kits} Kits, edit.copy und edit.paste in {copies}."
+    "source": "afc9070c3e36",
+    "text": "Gemeinsame Aktionen heißen gleich. edit.undo und edit.redo gibt es in allen {kits} veröffentlichten Kits, edit.copy und edit.paste in {copies}."
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "Anwendungsfälle"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "Animation, Video, Foto, Vektorgrafik, Layout und Präsentationen, dazu Recherche, Dokumentenprüfung und Berichte."
+    "source": "b64fa044e7be",
+    "text": "Animation, Video, Musik, Foto, Poster und Präsentationen, dazu Recherche, Dokumentenprüfung und Berichte."
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "Dokumentation"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "Anleitungen für KI-Dokumentbearbeitung, KI-Tabellen, Layouts und Design-Exporte."
+    "source": "fe226a3df44f",
+    "text": "Anleitungen für KI-Dokumentbearbeitung, KI-Tabellen, Poster und Exporte."
   },
   "faq.label": {
     "source": "a4bee3a98d59",

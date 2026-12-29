@@ -179,9 +179,10 @@ export function sitemap(entries) {
 /**
  * The site's /llms.txt (llms.txt convention: H1, summary, sections of links with notes). `kits`:
  * { id, title, path, infoPath } in the site's order; `samples`: { kit, title, summary, path, yamlUrl };
- * `totals`: { samples, kits }. Every URL is absolute.
+ * `upcoming`: the kits with an Info page and no samples yet, { title, infoPath }; `totals`:
+ * { samples, kits }. Every URL is absolute.
  */
-export function llmsTxt({ u, kits, samples, totals }) {
+export function llmsTxt({ u, kits, upcoming = [], samples, totals }) {
   const line = (text) => String(text ?? '').replace(/\s+/g, ' ').trim()
   const out = [
     `# ${SITE_NAME}`,
@@ -200,6 +201,11 @@ export function llmsTxt({ u, kits, samples, totals }) {
     out.push(`- [${kit.title} samples](${u.abs(kit.path)}): the kit's samples, by category`)
     out.push(`- [${kit.title} kit](${u.abs(kit.infoPath)}): what the kit is, its file formats and its commands`)
     for (const s of own) out.push(`- [${line(s.title)}](${u.abs(s.path)}): ${line(s.summary)} Steps: [showcase.yaml](${u.abs(s.yamlUrl)})`)
+    out.push('')
+  }
+  if (upcoming.length) {
+    out.push('## Coming next', '')
+    for (const kit of upcoming) out.push(`- [${kit.title} kit](${u.abs(kit.infoPath)}): what the kit is; its samples come with its first release`)
     out.push('')
   }
   return out.join('\n')

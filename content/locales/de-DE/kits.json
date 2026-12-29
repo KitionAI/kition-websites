@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "Bildbearbeitung mit Ebenen, die PSD-, PSB- und .kphoto-Dateien öffnet und speichert und auf eine Ebene reduzierte Kopien als PNG, JPEG, TIFF und WebP sowie MP4-Videos exportiert."
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "Illustrieren."
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "Vektorillustration"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": "Vektorillustration, die .svg- und .kvector-Dateien öffnet und speichert, AI und EPS liest und SVG, PDF, AI, EPS, DXF, PNG und weitere Bildformate exportiert."
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
+  "design.verb": {
+    "source": "1164e7f89bfe",
     "text": "Gestalten."
   },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "Layouts und Social-Media-Grafiken"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": "Seitenlayout, das .klayout- und IDML-Dateien öffnet, .klayout speichert und PDF, PNG, JPEG, HTML, IDML und EPUB exportiert."
-  },
-  "design.verb": {
-    "source": "2cc9edf56073",
-    "text": "Entwerfen."
-  },
   "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "Interface-Design"
+    "source": "e2775d6d4a3d",
+    "text": "Poster, Cover und Social-Media-Beiträge"
   },
   "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": "Interface-Design und Prototyping, das .kdesign-Dateien öffnet und speichert, .fig- und Sketch-Dateien liest und SVG, PNG, JPEG, WebP, PDF, .fig und MP4-Videos exportiert."
+    "source": "1e84586b9f83",
+    "text": "Poster, Cover, Social-Media-Beiträge und Banner in .kdesign-Dateien: Gestalten Sie eine Seite fertig, erhalten Sie sie in jeder weiteren Größe und exportieren Sie PNG, JPEG, SVG oder PDF."
+  },
+  "mockup.verb": {
+    "source": "2cc9edf56073",
+    "text": "Prototypen bauen."
+  },
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "Website- und App-Design"
+  },
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": "Design und Prototyping für Websites und Apps, das .kmockup-Dateien öffnet und speichert, .fig- und Sketch-Dateien liest und SVG, PNG, JPEG, WebP, PDF, .fig und MP4-Videos exportiert."
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": "Motion Graphics und visuelle Effekte in .kmotion-Projekten, exportiert als MP4, WebM, GIF oder Lottie oder als Einzelbilder und Audio."
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "Komponieren."
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "Songs und Hintergrundmusik"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": "Songs und Hintergrundmusik, als Noten in .kmusic-Dateien geschrieben, mit Instrumenten und Mischpult, genau so lang wie Ihr Video und als WAV oder MIDI exportiert."
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "Konstruieren."
@@ -180,8 +180,8 @@
     "text": "2D-Konstruktionszeichnungen: öffnet und speichert DXF-Dateien und exportiert PDF, SVG und PNG."
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "Modellieren."
+    "source": "822be3051cad",
+    "text": "In 3D modellieren."
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

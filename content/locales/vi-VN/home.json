@@ -476,8 +476,8 @@
     "text": "kit"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "Hoạt hình, phim, ảnh, trang chiếu, vector, 3D, bảng tính, tài liệu và nhiều hơn nữa"
+    "source": "2954ed50b94e",
+    "text": "Phim, nhạc, ảnh, áp phích, 3D, trang chiếu, bảng tính, tài liệu và nhiều hơn nữa"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "Mô hình dùng tốt một công cụ khi nó đã biết công cụ đó. Vì vậy các kit đều mở, và các lệnh tuân theo một chuẩn."
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "Các thao tác chung có cùng tên. edit.undo và edit.redo có trong cả {kits} kit, edit.copy và edit.paste có trong {copies} kit."
+    "source": "afc9070c3e36",
+    "text": "Các thao tác chung có cùng tên. edit.undo và edit.redo có trong cả {kits} kit đã phát hành, edit.copy và edit.paste có trong {copies} kit."
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "Trường hợp sử dụng"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "Công việc hoạt hình, video, ảnh, vector, dàn trang và trang chiếu, rồi nghiên cứu, rà soát tài liệu và báo cáo."
+    "source": "b64fa044e7be",
+    "text": "Công việc hoạt hình, video, nhạc, ảnh, áp phích và trang chiếu, rồi nghiên cứu, rà soát tài liệu và báo cáo."
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "Tài liệu"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "Hướng dẫn chỉnh sửa tài liệu bằng AI, bảng dữ liệu AI, dàn trang và xuất thiết kế."
+    "source": "fe226a3df44f",
+    "text": "Hướng dẫn chỉnh sửa tài liệu bằng AI, bảng dữ liệu AI, áp phích và xuất tệp."
   },
   "faq.label": {
     "source": "a4bee3a98d59",

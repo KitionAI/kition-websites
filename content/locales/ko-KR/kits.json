@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "PSD, PSB, .kphoto 파일을 열고 저장하는 레이어 기반 이미지 편집. 병합된 PNG, JPEG, TIFF, WebP 사본과 MP4 영상으로 내보냅니다."
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "일러스트."
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "벡터 일러스트레이션"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": ".svg와 .kvector 파일을 열고 저장하며, AI와 EPS를 읽고, SVG, PDF, AI, EPS, DXF, PNG 등 여러 이미지 형식으로 내보내는 벡터 일러스트레이션."
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "레이아웃."
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "레이아웃과 소셜 그래픽"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": ".klayout과 IDML 파일을 열고, .klayout으로 저장하며, PDF, PNG, JPEG, HTML, IDML, EPUB으로 내보내는 페이지 레이아웃."
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "디자인."
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "포스터, 표지, 소셜 게시물"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": ".kdesign 파일로 만드는 포스터, 표지, 소셜 게시물, 배너. 한 페이지를 완성하면 필요한 다른 크기도 모두 만들고 PNG, JPEG, SVG, PDF로 내보냅니다."
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "프로토타입."
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "인터페이스 디자인"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "웹사이트와 앱 디자인"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": ".kdesign 파일을 열고 저장하며, .fig와 Sketch 파일을 읽고, SVG, PNG, JPEG, WebP, PDF, .fig, MP4 영상으로 내보내는 인터페이스 디자인과 프로토타이핑."
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": ".kmockup 파일을 열고 저장하며, .fig와 Sketch 파일을 읽고, SVG, PNG, JPEG, WebP, PDF, .fig, MP4 영상으로 내보내는 웹사이트와 앱 디자인 및 프로토타이핑."
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": ".kmotion 프로젝트에서 만드는 모션 그래픽과 시각 효과. MP4, WebM, GIF, Lottie 또는 프레임과 오디오로 내보냅니다."
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "작곡."
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "노래와 배경 음악"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": ".kmusic 파일에 음표로 쓰는 노래와 배경 음악. 악기와 믹서를 갖추고, 영상 길이에 맞춰 WAV나 MIDI로 내보냅니다."
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "설계."
@@ -180,8 +180,8 @@
     "text": "DXF 파일을 열고 저장하며 PDF, SVG, PNG로 내보내는 2D 도면 작성."
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "모델링."
+    "source": "822be3051cad",
+    "text": "3D 모델링."
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

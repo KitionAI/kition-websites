@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "Illustration d’un canevas de calques d’image empilés à côté d’un panneau Calques"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "Modifier une illustration vectorielle sur des plans de travail"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "Décliner une affiche dans tous les formats"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "Importez une illustration SVG, AI ou EPS et modifiez formes, tracés, couleurs et texte sur des plans de travail, l’Agent ajoutant les plans de travail pour vous."
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "Laissez l’Agent créer une affiche avec vos mots, la décliner en publication carrée, en story et en image de lien, puis changer la date partout à la fois."
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "Illustration · Icônes · Visuels de marque"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "Événements · Boutiques · Réseaux sociaux"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "Illustration vectorielle"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "Affiches et publications"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "Illustration d’un plan de travail vectoriel avec un tracé courbe, ses points d’ancrage et ses poignées"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "Illustration d’une même affiche en page verticale, en publication carrée et en bannière large"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "Mettre en page avec des blocs et des styles"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "Concevoir des écrans d’application avec des composants"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "Ouvrez un fichier IDML ou une mise en page .klayout et travaillez sur les pages, les blocs, les articles, les styles de paragraphe, les nuances et les tableaux avec l’Agent."
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "Construisez avec l’Agent des écrans à partir de cadres, d’auto layout et de composants, vérifiez les textes qui débordent et les contrastes trop faibles, puis remettez-les aux développeurs."
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "Flyers · Brochures · Mises en page"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "Écrans d’application · Sites web · Prototypes"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "Mise en page"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "Design de sites et d’applications"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "Illustration d’une mise en page sur deux pages avec des blocs de texte, un bloc image et des nuances de couleur"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "Illustration de trois écrans d’application reliés en un parcours, avec un composant de bouton partagé"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "Écrire une musique de la durée de votre vidéo"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "Faites écrire par l’Agent une musique de fond en notes, ajustez-la à la durée exacte de votre vidéo et exportez un WAV qui se termine avec l’image."
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "Vidéos · Podcasts · Jeux"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "Musique"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "Illustration d’une chanson, avec ses sections au-dessus de rangées de clips de batterie, de basse et de claviers"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

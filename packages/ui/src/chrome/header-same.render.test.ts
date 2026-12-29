@@ -80,7 +80,7 @@ describe('the header of a kition.ai page and of a showcase page', async () => {
       ['Kition SDKFor developers: the editors in your own product. Free, no key', 'https://developer.kition.ai/'],
       ['Showcase', 'https://kition.ai/showcase'],
       // The Showcase menu (owner 2026-12-10): each page's name, then its line.
-      ['ShowcaseReal files from each of the 16 kits', 'https://kition.ai/showcase'],
+      ['ShowcaseReal files, made with the kits', 'https://kition.ai/showcase'],
       ['Use casesHow a task is done, start to finish, by kit', 'https://kition.ai/use-cases'],
       ['SkillsTemplates your AI runs with the kits', 'https://kition.ai/skills'],
       ['CompareKition next to Notion, Obsidian and more', 'https://kition.ai/compare'],
@@ -113,7 +113,7 @@ describe('the header of a kition.ai page and of a showcase page', async () => {
   it('marks "Showcase" as the current page on the showcase, and nothing on a kition.ai page that is not in the nav', () => {
     const current = (doc: Document) => [...doc.querySelectorAll('header [aria-current]')].map((a) => [text(a), a.getAttribute('aria-current')])
     // "Showcase" in the Showcase menu (its name and its line) and in the mobile menu.
-    expect(current(showcase)).toEqual([['ShowcaseReal files from each of the 16 kits', 'page'], ['Showcase', 'page']])
+    expect(current(showcase)).toEqual([['ShowcaseReal files, made with the kits', 'page'], ['Showcase', 'page']])
     expect(current(ai)).toEqual([])
   })
 })

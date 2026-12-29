@@ -19,7 +19,7 @@ const own = kit.own
 const reel = kit.reel?.length ? kit.reel : [kit.hero]
 const cats = [...new Set<string>(own.map((s) => s.category))].sort()
 const animated = own.filter((s) => s.previewUrl).length
-const label = `Kit ${pad(kit.index + 1)} / ${pad(data.kits.length)} &middot; ${plural(own.length, 'sample')} &middot; ${plural(cats.length, 'category', 'categories')}${animated ? ` &middot; ${animated} animated` : ''}`
+const label = `Kit ${pad(data.listedKits.findIndex((k) => k.id === kit.id) + 1)} / ${pad(data.listedKits.length)} &middot; ${plural(own.length, 'sample')} &middot; ${plural(cats.length, 'category', 'categories')}${animated ? ` &middot; ${animated} animated` : ''}`
 const sections = cats.map((c) => ({ c, id: catId(c), list: own.filter((s) => s.category === c) }))
 let n = 0
 const load = () => (n++ < EAGER_CARDS ? 'eager' : 'lazy')

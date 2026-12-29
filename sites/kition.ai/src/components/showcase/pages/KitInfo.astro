@@ -1,7 +1,8 @@
 ---
 /**
  * A kit's Info tab: what it does, the files it opens and saves, what to ask an AI, its limits and
- * questions. `info`: the kit's entry in content/showcase/kit-info (its index.mjs has its shape).
+ * questions. `info`: the kit's entry in content/showcase/kit-info (its index.mjs has its shape). A
+ * kit no release has under this name yet says so (content/kits/next-release.mjs).
  */
 import Code from '../Code.astro'
 import HeroData from '../HeroData.astro'
@@ -13,7 +14,7 @@ import { esc, orList, plural } from '../../../lib/showcase/text.mjs'
 
 interface Props {
   data: Showcase
-  kit: Showcase['kits'][number]
+  kit: Showcase['listedKits'][number]
 }
 const { data, kit } = Astro.props
 const info = data.kitInfo[kit.id as keyof typeof data.kitInfo] as KitInfo
@@ -29,7 +30,7 @@ interface KitInfo {
   limits: string[]
   faq: Array<{ q: string; a: string }>
 }
-const reel = kit.reel?.length ? kit.reel : [kit.hero]
+const reel = !('reel' in kit) ? [] : kit.reel?.length ? kit.reel : [kit.hero]
 const name = `Kition ${kit.title}`
 const label = `${esc(info.verb.replace(/\.$/, ''))} with AI`
 const forWho = info.forWho.replace(/^./, (c) => c.toLowerCase())
@@ -40,11 +41,11 @@ const forWho = info.forWho.replace(/^./, (c) => c.toLowerCase())
 <div class="wrap kinfo" id="info" style={`--c:${kit.color}`}>
 <InfoSection id="i-features" title="What you can do" label={`${info.features.length} areas`}><div class="ifacts">{info.features.map((g) => <article class="ifact"><h3>{g.title}</h3><p><Code text={g.lead} /></p><ul class="ilist">{g.items.map((x) => <li><Code text={x} /></li>)}</ul></article>)}</div></InfoSection>
 <InfoSection id="i-formats" title="Opens and saves" label={plural(info.formats.length, 'format')}><div class="itable-wrap"><table class="itable" role="table"><caption class="sr">File formats {name} opens and saves</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Format</th><th scope="col" role="columnheader">Open</th><th scope="col" role="columnheader">Save</th><th scope="col" role="columnheader">Notes</th></tr></thead><tbody role="rowgroup">{info.formats.map((f) => <tr role="row"><th scope="row" role="rowheader"><span class="fmt">.{f.ext}</span></th><td role="cell" class={f.open || f.imports ? 'yes' : 'no'}>{f.open ? 'Opens' : f.imports ? 'Imports' : <Fragment><span aria-hidden="true">&mdash;</span><span class="sr">Does not open</span></Fragment>}</td><td role="cell" class={f.save ? 'yes' : 'no'}>{f.save ? (f.open && !f.exports ? 'Saves' : 'Exports') : <Fragment><span aria-hidden="true">&mdash;</span><span class="sr">Does not save</span></Fragment>}</td><td role="cell" class="note"><Code text={f.note ?? ''} /></td></tr>)}</tbody></table></div></InfoSection>
-<InfoSection id="i-ai" title="Ask your AI" label="Agent tools"><p class="ilede">Connect your agent through MCP to inspect, edit and check files with the {kit.title} engine. Try these requests or browse the <a href={`https://developer.kition.ai/docs/kits/${kit.id}`}>current command reference</a>.</p><ul class="ifacts iasks">{info.prompts.map((p) => <li class="ifact"><p class="iask">&ldquo;<Code text={p.ask} />&rdquo;</p><p><Code text={p.does} /></p></li>)}</ul><div class="ifacts iafter"><section class="ifact" aria-labelledby="i-checks"><h3 id="i-checks">What your AI can check</h3><ul class="ilist">{info.agentChecks.map((c) => <li><Code text={c} /></li>)}</ul><a class="more" href="https://kition.ai/khp">How KHP works <span aria-hidden="true">&rarr;</span></a></section><section class="ifact" aria-labelledby="i-cases"><h3 id="i-cases">See it built</h3><p>{plural(kit.count, `${kit.title} sample`)} in the Cases tab, each with its original build steps and a downloadable file.</p><a class="more" href={kit.path}>The {kit.title} cases <span aria-hidden="true">&rarr;</span></a></section></div></InfoSection>
+<InfoSection id="i-ai" title="Ask your AI" label="Agent tools"><p class="ilede">Connect your agent through MCP to inspect, edit and check files with the {kit.title} engine. {kit.soon ? 'Requests to try when the kit is released:' : <Fragment>Try these requests or browse the <a href={`https://developer.kition.ai/docs/kits/${kit.id}`}>current command reference</a>.</Fragment>}</p><ul class="ifacts iasks">{info.prompts.map((p) => <li class="ifact"><p class="iask">&ldquo;<Code text={p.ask} />&rdquo;</p><p><Code text={p.does} /></p></li>)}</ul><div class="ifacts iafter"><section class="ifact" aria-labelledby="i-checks"><h3 id="i-checks">What your AI can check</h3><ul class="ilist">{info.agentChecks.map((c) => <li><Code text={c} /></li>)}</ul><a class="more" href="https://kition.ai/khp">How KHP works <span aria-hidden="true">&rarr;</span></a></section>{!kit.soon && <section class="ifact" aria-labelledby="i-cases"><h3 id="i-cases">See it built</h3><p>{plural(kit.count, `${kit.title} sample`)} in the Cases tab, each with its original build steps and a downloadable file.</p><a class="more" href={kit.path}>The {kit.title} cases <span aria-hidden="true">&rarr;</span></a></section>}</div></InfoSection>
 {info.switchingFrom.length ? <InfoSection id="i-from" title={`Coming from ${orList(info.switchingFrom.map((s) => s.from))}`}><div class="ifacts">{info.switchingFrom.map((s) => <article class="ifact"><h3>{s.from}</h3><p><Code text={s.line} /></p></article>)}</div></InfoSection> : null}
 <InfoSection id="i-limits" title="Good to know" label="Current limits"><ul class="ilimits">{info.limits.map((l) => <li><Code text={l} /></li>)}</ul></InfoSection>
-<InfoSection id="i-embed" title="Embed it"><div class="ifacts"><section class="ifact" aria-labelledby="i-embed-h"><h3 id="i-embed-h">Embed it in your product</h3><p>{name} ships as a self-contained package, an editor plus a WebAssembly engine, that any web product can embed in an iframe.</p><a class="more" href="https://developer.kition.ai/">Embed a kit <span aria-hidden="true">&rarr;</span></a></section></div></InfoSection>
+{!kit.soon && <InfoSection id="i-embed" title="Embed it"><div class="ifacts"><section class="ifact" aria-labelledby="i-embed-h"><h3 id="i-embed-h">Embed it in your product</h3><p>{name} ships as a self-contained package, an editor plus a WebAssembly engine, that any web product can embed in an iframe.</p><a class="more" href="https://developer.kition.ai/">Embed a kit <span aria-hidden="true">&rarr;</span></a></section></div></InfoSection>}
 {info.faq.length ? <InfoSection id="i-faq" title="Questions"><div class="ifaq">{info.faq.map((f) => <details><summary><h3>{f.q}</h3></summary><p><Code text={f.a} /></p></details>)}</div></InfoSection> : null}
 </div>
 </div>
-<HeroData data={{ prefix: data.u.prefix, kit: kit.id, color: kit.color, reel }} />
+{reel.length > 0 && <HeroData data={{ prefix: data.u.prefix, kit: kit.id, color: kit.color, reel }} />}

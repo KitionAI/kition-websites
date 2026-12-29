@@ -1,3 +1,5 @@
+import { kitName } from '../../kits/kits'
+import { releaseNote } from '../../kits/next-release.mjs'
 import type { DocPage, DocSection } from './types'
 
 /**
@@ -63,3 +65,28 @@ export function guide(input: {
 }
 
 export const currentGuide = guide
+
+/**
+ * A guide to a kit that no release of Kition Desktop has yet (content/kits/next-release.mjs): it
+ * says so first, and names the kit's own source as what it was checked against. When the kit is
+ * released, check it against the app and make it a `guide`.
+ */
+export function nextGuide(input: Omit<Parameters<typeof guide>[0], 'checked'> & { kit: string; repo: string; sha: string }, order: number): DocPage {
+  const { kit, repo, sha, ...page } = input
+  const note = releaseNote(kit)
+  const built = guide(page, order)
+  const short = sha.slice(0, 8)
+  const intro: DocSection[] = note ? [{ note: { kind: 'info', body: note } }] : []
+  const last = built.body.at(-1)!
+  return {
+    ...built,
+    updatedAt: NEXT_CHECKED_AT,
+    verifiedAt: NEXT_CHECKED_AT,
+    verifiedAgainst: `${repo} (${short})`,
+    body: [...intro, ...input.body, {
+      ...last,
+      paragraphs: [`This guide describes the ${kitName(kit)} kit as of its source ${short}, checked on ${NEXT_CHECKED_AT}, before its first release. Some controls may differ in the released version.`],
+    }],
+  }
+}
+const NEXT_CHECKED_AT = '2026-12-28'

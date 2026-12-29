@@ -1,4 +1,5 @@
 import { SITE_ORIGINS } from '../../packages/ui/src/site-ids'
+import { PUBLISHED_LINE } from './published-kits'
 import { CLI_INSTALL_PS1, CLI_INSTALL_SH, CLI_NODE, CLI_RUNS_ON } from './sdk-release'
 
 
@@ -186,6 +187,6 @@ export function agentPrompt(): string {
 4. Check that it starts and lists its tools: kit_inspect, which installs a kit the first time you call it on one of its files, and note_*, sheet_* and so on for the kits already installed (or one kit_* set with --unified).
 5. When you edit a file with it: _inspect it first, find real command ids with _commands, change it with _run, then call _check and fix what it reports. With drafts on, finish with _draft_ready and never merge: I review and merge.
 
-All 16 Kition kits are published; kition installs each one the first time a file of it is opened.
+${PUBLISHED_LINE} kition installs each one the first time a file of it is opened.
 Machine-readable docs: ${DEV_ORIGIN}/llms.txt (index), ${DEV_ORIGIN}/llms-full.txt (the docs, the way-in pages and every agent skill in one file), ${DEV_ORIGIN}/commands.jsonl (the agent commands of the kits in the command reference), ${DEV_ORIGIN}/skill/SKILL.md (agent skill).`
 }

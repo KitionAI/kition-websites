@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "分层图像编辑，打开并保存 PSD、PSB 和 .kphoto 文件，可导出扁平的 PNG、JPEG、TIFF 和 WebP 副本以及 MP4 视频。"
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "绘制。"
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "矢量插画"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": "矢量插画，打开并保存 .svg 和 .kvector 文件，读取 AI 和 EPS，并导出 SVG、PDF、AI、EPS、DXF、PNG 和其他图片格式。"
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "排版。"
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "版式与社交媒体图"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": "页面排版，打开 .klayout 和 IDML 文件，保存为 .klayout，并导出 PDF、PNG、JPEG、HTML、IDML 和 EPUB。"
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "做设计。"
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "海报、封面和社交媒体配图"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": "在 .kdesign 文件里做海报、封面、社交媒体配图和横幅：做好一页，就能得到其他需要的尺寸，并导出 PNG、JPEG、SVG 或 PDF。"
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "做原型。"
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "界面设计"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "网站与应用界面设计"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": "界面设计与原型制作，打开并保存 .kdesign 文件，读取 .fig 和 Sketch 文件，并导出 SVG、PNG、JPEG、WebP、PDF、.fig 和 MP4 视频。"
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": "网站与应用的界面设计和原型制作，打开并保存 .kmockup 文件，读取 .fig 和 Sketch 文件，并导出 SVG、PNG、JPEG、WebP、PDF、.fig 和 MP4 视频。"
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": "在 .kmotion 项目中制作动态图形和视觉特效，导出为 MP4、WebM、GIF 或 Lottie，也可导出帧和音频。"
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "作曲。"
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "歌曲与配乐"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": "在 .kmusic 文件里用音符写歌曲和配乐，带乐器和混音台，长度可以和视频一致，并导出 WAV 或 MIDI。"
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "制图。"
@@ -180,8 +180,8 @@
     "text": "2D 绘图，打开并保存 DXF 文件，并导出 PDF、SVG 和 PNG。"
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "建模。"
+    "source": "822be3051cad",
+    "text": "3D 建模。"
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

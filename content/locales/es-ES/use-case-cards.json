@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "Ilustración de un lienzo con capas de imagen apiladas junto a un panel de capas"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "Edita ilustraciones vectoriales en mesas de trabajo"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "Un cartel en todos los tamaños"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "Importa ilustraciones SVG, AI o EPS y edita formas, trazados, pintura y texto en mesas de trabajo, mientras el agente añade mesas de trabajo por ti."
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "Deja que el agente haga un cartel con tus palabras, lo convierta en una publicación cuadrada, una historia y una imagen de enlace, y cambie la fecha en todos a la vez."
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "Ilustración · Iconos · Gráficos de marca"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "Eventos · Tiendas · Redes sociales"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "Ilustración vectorial"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "Carteles y publicaciones"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "Ilustración de una mesa de trabajo vectorial con un trazado curvo, sus puntos de anclaje y sus manejadores"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "Ilustración de un mismo cartel como página vertical, publicación cuadrada y banner ancho"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "Maqueta páginas con marcos y estilos"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "Diseña pantallas de aplicación con componentes"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "Abre un archivo IDML o una maquetación .klayout y trabaja con páginas, marcos, artículos, estilos de párrafo, muestras de color y tablas junto al agente."
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "Construye pantallas con el agente a partir de marcos, auto layout y componentes, comprueba si hay texto desbordado o poco contraste, y entrégalas a desarrollo."
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "Flyers · Folletos · Maquetaciones"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "Pantallas de aplicación · Sitios web · Prototipos"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "Maquetación"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "Diseño de webs y aplicaciones"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "Ilustración de una maquetación a doble página con marcos de texto, un marco de imagen y muestras de color"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "Ilustración de tres pantallas de aplicación enlazadas en un flujo, con un componente de botón compartido"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "Escribe música tan larga como tu vídeo"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "Pide al agente que escriba una música de fondo como notas, ajústala a la duración exacta de tu vídeo y exporta un WAV que termina cuando termina la imagen."
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "Vídeos · Pódcasts · Juegos"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "Música"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "Ilustración de una canción con sus secciones sobre filas de clips de batería, bajo y teclados"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

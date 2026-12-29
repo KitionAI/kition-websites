@@ -198,7 +198,7 @@ export const DOCS_REFERENCE = [
         heading: 'Inside a kit editor',
         paragraphs: [
           'A key acts on what has focus. While you work in a document, the kit’s own shortcuts come first, and they differ from kit to kit: Mod+K inserts a link in Doc, for example. The kit’s menus show the key next to each command that has one. Mod+S saves the document in every kit.',
-          'Kition’s own shortcuts work inside a document too, with the keys you chose for them, unless a command of the kit has the same keys: Mod+Shift+O outlines text in Vector, for example. The command palette’s Mod+K always stays with the kit; press Mod+. there instead.',
+          'Kition’s own shortcuts work inside a document too, with the keys you chose for them, unless a command of the kit has the same keys. The command palette’s Mod+K always stays with the kit; press Mod+. there instead.',
         ],
         table: {
           caption: 'Keys that kits share, when the kit has the command',

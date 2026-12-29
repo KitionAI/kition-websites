@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "Illustration einer Arbeitsfläche mit gestapelten Bildebenen neben einem Ebenenbedienfeld"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "Vektorgrafik auf Zeichenflächen bearbeiten"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "Ein Poster in jeder Größe erstellen"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "Holen Sie SVG-, AI- oder EPS-Grafiken herein und bearbeiten Sie Formen, Pfade, Farbe und Schrift auf Zeichenflächen, während der Agent Zeichenflächen für Sie hinzufügt."
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "Lassen Sie den Agent aus Ihrem Text ein Poster gestalten, daraus einen quadratischen Beitrag, eine Story und ein Linkbild machen und das Datum überall auf einmal ändern."
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "Illustration · Icons · Markengrafik"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "Veranstaltungen · Läden · Social Media"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "Vektorillustration"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "Poster und Social-Media-Beiträge"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "Illustration einer Vektor-Zeichenfläche mit einem gebogenen Pfad, seinen Ankerpunkten und Griffen"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "Illustration eines Posterentwurfs als Hochformatseite, quadratischer Beitrag und breites Banner"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "Seiten mit Rahmen und Formaten gestalten"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "App-Screens mit Komponenten gestalten"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "Öffnen Sie eine IDML-Datei oder ein .klayout-Layout und arbeiten Sie zusammen mit dem Agenten an Seiten, Rahmen, Textabschnitten, Absatzformaten, Farbfeldern und Tabellen."
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "Bauen Sie mit dem Agent Screens aus Frames, Auto-Layout und Komponenten, prüfen Sie sie auf überlaufenden Text und schwachen Kontrast und übergeben Sie sie an die Entwicklung."
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "Flyer · Broschüren · Seitenlayouts"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "App-Screens · Websites · Prototypen"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "Seitenlayout"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "Website- und App-Design"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "Illustration eines zweiseitigen Layouts mit Textrahmen, einem Bildrahmen und Farbfeldern"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "Illustration von drei App-Screens, die zu einem Ablauf verbunden sind, mit einer gemeinsamen Schaltflächen-Komponente"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "Musik schreiben, so lang wie Ihr Video"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "Lassen Sie den Agent Hintergrundmusik als Noten schreiben, sie genau an die Länge Ihres Videos anpassen und eine WAV-Datei exportieren, die mit dem Bild endet."
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "Videos · Podcasts · Spiele"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "Musik"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "Illustration eines Songs mit Abschnitten über Reihen von Clips für Schlagzeug, Bass und Keyboard"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

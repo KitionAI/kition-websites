@@ -1,6 +1,6 @@
 Four steps put a real editor in your page: install the package, put the kit package on your CDN,
-mount the editor on an element, and save through your own storage. Every kit works this way, and
-all 16 are published; below it is Note (the other kits change only the kit and the file). It is
+mount the editor on an element, and save through your own storage. Every published
+kit works this way; below it is Note (the other kits change only the kit and the file). It is
 free and needs no key.
 
 ## 1. Install

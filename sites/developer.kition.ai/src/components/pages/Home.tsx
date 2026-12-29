@@ -11,7 +11,7 @@ import { LIVE_KITS, LIVE_KIT_IDS } from '@kition-websites/content/kits/kits-orig
 import { COMMAND_API, REVIEW_SCRIPT, SAME_SCRIPT, SCRIPT_API } from '@kition-websites/content/kits/dev-snippets'
 import { VIEWER_FORMATS } from '@kition-websites/content/kits/viewer'
 import { agentSteps } from '@kition-websites/content/pages/dev/dev-home'
-import { NOTE_PACKAGE } from '@kition-websites/content/kits/published-kits'
+import { NOTE_PACKAGE, isPublishedKit } from '@kition-websites/content/kits/published-kits'
 import { ClaimText } from '@kition-websites/ui/components/sites/ClaimText'
 import { Faq, type FaqItem } from '@kition-websites/ui/components/sites/Faq'
 import { CollabArt } from '../dev/CollabArt'
@@ -96,14 +96,16 @@ function homeFaq(): FaqItem[] {
 }
 
 /**
- * A kit's state in the grid. Every kit is published (D35); the grid marks the kits whose editor runs
- * live on this site. No kit carries a maturity label: Kition Desktop and the kits give none.
+ * A kit's state in the grid: the kits whose editor runs live on this site, and those that are not
+ * published yet (D35). No kit carries a maturity label: Kition Desktop and the kits give none.
  */
-type KitState = 'live' | 'ready'
-const kitState = (id: string): KitState => (id in LIVE_KITS ? 'live' : 'ready')
+type KitState = 'live' | 'ready' | 'soon'
+const kitState = (id: string): KitState => (id in LIVE_KITS ? 'live' : isPublishedKit(id) ? 'ready' : 'soon')
 
 function kitStatus(id: string) {
-  return kitState(id) === 'live' ? <span className="dv-kit-live">Live here</span> : null
+  const state = kitState(id)
+  if (state === 'live') return <span className="dv-kit-live">Live here</span>
+  return state === 'soon' ? <span className="dv-kit-soon">Soon</span> : null
 }
 
 /** The formats a kit opens and saves (its manifest's `edit` formats). */
@@ -147,7 +149,7 @@ export default function DevHome(islands: HomeIslands) {
     <div className="kl dv-home">
       <Seo displayFont ogImage={ogImage('dev-home')}
         title="Kition SDK — real editors in your app, the same files for your AI agents"
-        description="Embed a kit’s editor in your page with npm i @kition/sdk or by a signed iframe link, script the same files in Node or headless, and let Claude, Cursor or any MCP client edit them with the same engine. Open source (Apache-2.0), free, no key. All 16 kits are published, on GitHub and on npm."
+        description="Embed a kit’s editor in your page with npm i @kition/sdk or by a signed iframe link, script the same files in Node or headless, and let Claude, Cursor or any MCP client edit them with the same engine. Open source (Apache-2.0), free, no key. The kits are on GitHub and on npm."
         jsonLd={[websiteJsonLd(), breadcrumbJsonLd([{ name: 'Developers', url: SITE_URL + '/' }]), faqPageJsonLd(faq)]}
       />
 

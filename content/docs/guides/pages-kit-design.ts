@@ -1,13 +1,14 @@
-import type { DocPage } from './types'
+import type { DocPage, DocSection } from './types'
 import { guide } from './guide'
+import { releaseNote } from '../../kits/next-release.mjs'
 
 // The design kits as Kition Desktop ships them (kits/kits.lock.json). Every statement below
 // describes the release commits named here.
 
 const HTML = 'kition-html@c6fedad0'
 const PHOTO = 'kition-photo@c072e0da'
-const VECTOR = 'kition-vector@1cb10bae'
-const DESIGN = 'kition-design@a2c4ccea'
+/** The kit's source as released, before it was renamed from Design to Mockup. */
+const MOCKUP = 'kition-mockup@a2c4ccea'
 const SDK = 'kition-sdk@0a76ab86'
 
 const desktopAgent = [
@@ -15,6 +16,11 @@ const desktopAgent = [
   { label: 'Agent strings (How the agent writes, change card)', path: 'src/i18n/locales/en-US/agent.json' },
   { label: 'Draft review strings', path: 'src/i18n/locales/en-US/workspace.json' },
 ]
+
+/** What each Mockup guide says first until the app has the kit under this name. */
+const MOCKUP_NOTE: DocSection[] = releaseNote('mockup')
+  ? [{ note: { kind: 'info', body: `${releaseNote('mockup')} Until then, read Design for Mockup and \`.kdesign\` for \`.kmockup\` in this guide.` } }]
+  : []
 
 export const DOCS_KIT_DESIGN: DocPage[] = [
   // ---------------------------------------------------------------- HTML
@@ -292,153 +298,26 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
     ],
   }, 6),
 
-  // ---------------------------------------------------------------- Vector
+  // ---------------------------------------------------------------- Mockup
   guide({
-    path: 'kits/vector/get-started', group: 'vector', title: 'Draw with the Vector kit and open .ai and .eps files',
-    summary: 'The Vector kit draws illustrations on artboards in .svg and .kvector files and opens other SVG, .ai and .eps files; a save turns those into a .kvector beside the original.',
+    path: 'kits/mockup/get-started', group: 'mockup', title: 'Design websites and apps in .kmockup files and import .fig and .sketch',
+    summary: 'The Mockup kit builds website and app designs with frames, auto layout, components, styles, variables and prototypes in .kmockup files, and imports .fig and .sketch files into them.',
     body: [
-      { heading: 'What the Vector kit is for', paragraphs: [
-        'Vector is an illustration editor: shapes, paths drawn with the pen, fills and strokes, type, artboards, Pathfinder and effects, all in one view. It saves two formats: an `.svg` that carries Vector\'s editing data (artboards, layers and every object), which any browser shows and which opens again exactly as you left it, and its own `.kvector`.',
-        'It also opens `.ai` and `.eps` files. Such a file opens in the Vector editor and you can work on it, but Vector never writes over it: in the File menu the **Save** row becomes **Save as .kvector**, and Cmd/Ctrl+S does the same. It writes a `.kvector` with the same name in the same folder, shows "Saved as …" with **Open**, and leaves the original file as it was. Use that row rather than the save prompt when you close the tab. From an `.ai` file come layers, groups, gradients, patterns and editable type; live effects and brushes come in as they look, and a file with symbols is read from its PDF page. EPS files are read by the kit\'s own PostScript interpreter.',
-        'An `.svg` file in your workspace opens in Vector. An SVG that Vector made saves over itself. An SVG from another app is read in like an `.ai` or `.eps`: **Save as .kvector** writes a `.kvector` beside it and leaves the SVG as it was. You can also bring an SVG into a drawing with **File › Place…** (Cmd/Ctrl+Shift+P).',
-      ] },
-      { heading: 'Create a drawing and start work', steps: [
-        'Choose **New page** (+) in the sidebar and pick **Vector** in the **Design** group. Kition creates **Untitled vector.svg** with a 1920 × 1080 artboard and opens it in **Menus** display mode.',
-        'Draw with the tool rail: Rectangle Tool (M), Ellipse Tool (L), Pen Tool (P), Type Tool (T); the **Home** tab has the Draw, Arrange, Pathfinder, Paint, Select and Document groups.',
-        'Set fill and stroke in the control bar or in **Properties** (Transform, Appearance, Stroke, Gradient sections); pick colors from **Swatches**.',
-        'Arrange with **Object › Group** (Cmd/Ctrl+G), **Object › Arrange**, and the **Align** panel; combine shapes with **Pathfinder** (Unite, Minus Front, Intersect, Exclude).',
-        'Add artboards with the Artboard Tool (Shift+O) or the **Artboards** panel; manage layers in **Layers**.',
-        'Save with Cmd/Ctrl+S. Vector does not save by itself.',
-      ] },
-      { heading: 'Formats', table: { caption: 'What Vector opens and saves', headers: ['Format', 'In Kition Desktop'], rows: [
-        ['.svg made by Vector', 'Opens, edits and saves over itself; new drawings are .svg'],
-        ['.kvector', 'Opens, edits and saves'],
-        ['.svg from another app', 'Opens in Vector; saving writes a new .kvector beside the file'],
-        ['.ai, .eps', 'Opens in Vector; saving writes a new .kvector beside the file'],
-        ['.pdf', 'Opens in the PDF kit; Place… can put a PDF page into a drawing'],
-      ] } },
-      { heading: 'What it does not do yet', bullets: [
-        'There are no panels for symbols and graphic styles; the agent can make and apply them.',
-        'Recolor Artwork, opacity masks, character and paragraph styles, graphs and the perspective grid are not in the editor. Neither are the Artistic and Sketch filter groups, and 3D goes no further than a first Revolve.',
-        'There are no Glyphs, OpenType or Tabs panels.',
-        'Some `.ai` files open with their layers flattened or split into more layers, and guides are not kept. A large `.ai` can take a while to open. Chinese, Japanese and Korean type in an `.eps` may not be read.',
-        'Panels dock on the right only, and layer rows have no thumbnails.',
-      ] },
-    ],
-    related: ['kits/vector/export', 'kits/vector/agent', 'kits/overview', 'kits/viewer'],
-    sources: [
-      { label: 'Vector kit overview', path: `${VECTOR}:README.md` },
-      { label: 'Vector kit gaps', path: `${VECTOR}:docs/gaps.md` },
-      { label: 'Save as .kvector', path: `${VECTOR}:web/src/App.tsx` },
-      { label: 'Vector editor strings', path: `${VECTOR}:web/src/strings.ts` },
-      { label: 'Vector tools', path: `${VECTOR}:crates/engine/tools/src/catalog.rs` },
-      { label: 'Home tab', path: `${VECTOR}:web/src/HomeTab.tsx` },
-      { label: 'Panel dock', path: `${VECTOR}:web/src/panels/dockModel.ts` },
-      { label: 'Object menu and shortcuts', path: `${VECTOR}:crates/engine/engine/src/cmd/object.rs` },
-      { label: 'Place… and its shortcut', path: `${VECTOR}:crates/engine/engine/src/cmd/place/mod.rs` },
-      { label: 'Menu rows left out', path: `${VECTOR}:web/src/menus/hidden.ts` },
-      { label: 'Kition picture formats', path: 'src/services/workspaceFormats.ts' },
-    ],
-  }, 7),
-  guide({
-    path: 'kits/vector/export', group: 'vector', title: 'Export a Vector drawing as SVG, PDF, PNG, JPEG or WebP',
-    summary: 'Vector exports every artboard, one artboard, a range or the selection as SVG, PDF, PNG, JPEG, WebP and more, with outlined or embedded text, size and background options, and saves copies as .kvector.',
-    body: [
-      { heading: 'One Export dialog', paragraphs: [
-        '**File › Export** lists one row per format (**SVG…**, **PDF…**, **PNG…** and the others); each opens the **Export** dialog on that format, and **More Export Options…** opens it as you left it. The formats are SVG, SVGZ, PDF, AI, PNG, JPEG, WebP, GIF, TIFF, BMP, TGA, PSD, Text, DXF, EPS, EMF and WMF. The scope rows say what is exported: **All artboards**, the current artboard by its name, **Artboards** (a range you type), or **Selection** when something is selected; Text and AI export the **Whole drawing**. A live preview shows the result and its file size.',
-        'Files go into the drawing\'s folder under its name; you can change the name in the dialog. With several artboards in SVG or a picture format, each artboard becomes its own file, named after the drawing and the artboard; a PDF puts every artboard on its own page in one file. When it is done, Kition shows "Exported" with the file\'s name and **Show**; if nothing could be written, "The drawing could not be written as a file".',
-      ] },
-      { heading: 'Export the drawing', steps: [
-        'Open the drawing. To export one object, select it first.',
-        'Choose **File › Export** and a format, or **More Export Options…**, and pick the **Format** in the dialog.',
-        'Choose the scope: **All artboards**, the current artboard, **Artboards** with a range, or **Selection**.',
-        'For SVG, choose **Text as outlines (looks the same without the font)** or **Embed fonts**, the **Decimal places** (1–7), **Minify** and **Responsive (no fixed size)**.',
-        'For PNG, JPEG, WebP and the other pictures, choose the **Size** (0.5× to 4×, or your own), the **Background** (transparent, or a color; white for JPEG), the **Quality** where the format has one, and **Anti-aliasing**.',
-        'Check the preview and choose **Export**.',
-      ] },
-      { heading: 'Which format to choose', table: { caption: 'Vector export formats', headers: ['Format', 'Use it for', 'Keep in mind'], rows: [
-        ['SVG, SVGZ', 'Web pages, icons, handing artwork to developers', 'Outlined text cannot be edited; embedded fonts make larger files'],
-        ['PDF', 'Print and sharing a fixed layout', 'One page per artboard'],
-        ['AI, EPS', 'Handing artwork to other illustration tools', 'AI is always the whole drawing'],
-        ['PNG', 'Screens and slides, with transparency', 'Pick 2× or more for sharp edges'],
-        ['JPEG', 'Photos and previews where size matters', 'No transparency'],
-        ['WebP, GIF, TIFF, BMP, TGA, PSD', 'Other picture formats a tool asks for', 'Flat pictures of the artwork'],
-        ['DXF, EMF, WMF, Text', 'CAD drawings, older office documents, the drawing\'s text', 'Check the result in the tool you send it to'],
-        ['.kvector', 'Further editing', 'Save, or **File › Save a Copy…**'],
-      ] } },
-      { heading: 'Save a Copy and known limits', paragraphs: [
-        '**File › Save a Copy…** (Cmd/Ctrl+Alt+S) asks for a name and a place in the workspace and writes a `.kvector` there ("Saved a copy as …"); the open drawing keeps its name. On macOS, Desktop\'s **Save As…** (Cmd+Shift+S) saves under a new name in the same format: an `.svg` drawing stays `.svg`, a `.kvector` stays `.kvector`. Vector does not save by itself: press Cmd/Ctrl+S.',
-        'Export for Screens, Save for Web and Save as Template are not in the menus. AI, EPS, DXF, EMF and WMF copies open in other programs as plain artwork, so open one there before you send it on.',
-      ] },
-    ],
-    related: ['kits/vector/get-started', 'kits/vector/agent', 'kits/save-and-export', 'pdf-export-fails'],
-    sources: [
-      { label: 'Vector export dialog', path: `${VECTOR}:web/src/io/useVectorExport.tsx` },
-      { label: 'Vector export options', path: `${VECTOR}:web/src/io/exportOptions.ts` },
-      { label: 'Vector kit manifest (exports)', path: `${VECTOR}:kit.json` },
-      { label: 'Shared export dialog and File menu', path: `${SDK}:packages/kit-editor/src/frame/FileMenu.tsx` },
-      { label: 'Vector editor strings', path: `${VECTOR}:web/src/strings.ts` },
-      { label: 'Menu rows left out', path: `${VECTOR}:web/src/menus/hidden.ts` },
-      { label: 'Vector kit gaps', path: `${VECTOR}:docs/gaps.md` },
-    ],
-  }, 8),
-  guide({
-    path: 'kits/vector/agent', group: 'vector', title: 'Ask the agent to draw and arrange .svg and .kvector artwork',
-    summary: 'In the Vector kit the agent draws shapes and type, aligns, combines and styles objects, adds artboards and exports, directly in the drawing or in a draft.',
-    body: [
-      { heading: 'How the agent works in Vector', paragraphs: [
-        'The agent edits a Vector drawing, an `.svg` that Vector made or a `.kvector`, with Vector\'s own commands: `shape.*` for rectangles, ellipses, polygons, stars and lines, `path.add` for paths, `text.*` for type, `object.*` for fills, strokes, moving, combining and clipping masks, `arrange.*` for order, alignment and groups, `artboard.*`, `layer.*`, `swatch.*`, `symbol.*` and `graphicStyle.*`. It reads the drawing first (artboards, layers and objects), makes its changes, runs the kit\'s check and looks at a preview. It can export to any format in the kit\'s Export dialog as a new file. When it makes a new drawing, it can make an `.svg` or a `.kvector`.',
-        'An SVG from another app is edited only in a draft, for you to review; `.ai` and `.eps` files are not for the agent, so save one as `.kvector` first. The check reports, among others, objects off the artboard, missing pictures, empty groups and text, stray points and fonts that were replaced.',
-      ] },
-      { heading: 'Example requests', table: { caption: 'Requests and the commands they lead to', headers: ['You ask', 'The agent runs'], rows: [
-        ['"Add a 1080 × 1080 artboard called Instagram"', '`artboard.new` with the name and frame'],
-        ['"Draw a rounded blue button"', '`shape.rectangle` with `corners` and `fills`'],
-        ['"Add the headline Spring Sale"', '`text.add`'],
-        ['"Centre the logo on the artboard"', '`arrange.align` against the artboard, once across and once down'],
-        ['"Merge these shapes into one"', '`object.combine` with the operation `union`'],
-        ['"Make every orange shape our brand blue"', '`object.setProps` with the new fill on those objects'],
-        ['"Group the icons and lock the background"', '`arrange.group`, then `object.setProps` with `locked`'],
-        ['"Change the headline and export a PDF"', '`text.setText`, then an export to a new `.pdf`'],
-      ] } },
-      { heading: 'Edit directly or draft first, and review', steps: [
-        'Open the drawing and choose **Ask Agent** in the kit\'s top bar to open AI Chat. In the message box, **More options** has **How the agent writes**: **Edit directly** to see changes as they happen, or **Draft first** to review them before they count.',
-        'Name the artboard and objects the request is about, and what must not move.',
-        'With **Draft first**, choose **Review** when the draft is ready: it compares "Document now" with "With the draft merged" and counts objects added, changed and removed. Then **Merge** or **Discard**.',
-        'Check alignment and stacking in **Layers**; ask the agent to run its check if something looks off the artboard.',
-        'To go back, choose **Undo this turn** on the change card under the reply, or restore an earlier state from **Version history** in the tab menu. A merged draft is taken back with one Undo.',
-      ] },
-      { heading: 'Limits', paragraphs: [
-        'Live effects such as a drop shadow, turning text into outlines, Image Trace, repeats, blends, envelopes and meshes are yours, in the editor. Cmd/Ctrl+Z takes back your own changes, not what the agent edited directly. Files the agent exports never replace an existing file.',
-      ] },
-    ],
-    related: ['kits/vector/get-started', 'kits/vector/export', 'agent/review-changes', 'agent/plan-mode'],
-    sources: [
-      { label: 'Vector kit guide for agents', path: `${VECTOR}:agent/guide.md` },
-      { label: 'Vector kit manifest (agent and exports)', path: `${VECTOR}:kit.json` },
-      { label: 'Vector commands', path: `${VECTOR}:bindings/wasm/agent-commands.json` },
-      ...desktopAgent,
-    ],
-  }, 9),
-
-  // ---------------------------------------------------------------- Design
-  guide({
-    path: 'kits/design/get-started', group: 'design', title: 'Design interfaces in .kdesign files and import .fig and .sketch',
-    summary: 'The Design kit builds interface designs with frames, auto layout, components, styles, variables and prototypes in .kdesign files, and imports .fig and .sketch files into them.',
-    body: [
-      { heading: 'What the Design kit is for', paragraphs: [
-        'Design is an interface design editor: screens as frames, auto layout, components and variants, styles and variables, prototyping, and an **Inspect** mode for handing designs to developers. Its format is `.kdesign`, the only format it saves.',
-        'Design reads `.fig` and `.sketch` files but never writes over them. Click one in the file tree and it opens in Design as a best-effort import: layers, auto layout, components, styles, variables and prototype links come across. Choose **File › Save as Kition design** to write it as a `.kdesign` beside it and go on editing that file in the same tab. To add a file\'s pages to a design you already have, choose **File › Import…**: the import shows an **Import report** with the counts of pages, layers and images and any **Compatibility notes**, and the original file is unchanged. `.sketch` files are read from Sketch 48 on; an older one is refused with a message.',
+      ...MOCKUP_NOTE,
+      { heading: 'What the Mockup kit is for', paragraphs: [
+        'Mockup is an interface design editor for websites and apps: screens as frames, auto layout, components and variants, styles and variables, prototyping, and an **Inspect** mode for handing designs to developers. Its format is `.kmockup`, the only format it saves.',
+        'Mockup reads `.fig` and `.sketch` files but never writes over them. Click one in the file tree and it opens in Mockup as a best-effort import: layers, auto layout, components, styles, variables and prototype links come across. Choose **File › Save as Kition mockup** to write it as a `.kmockup` beside it and go on editing that file in the same tab. To add a file\'s pages to a design you already have, choose **File › Import…**: the import shows an **Import report** with the counts of pages, layers and images and any **Compatibility notes**, and the original file is unchanged. `.sketch` files are read from Sketch 48 on; an older one is refused with a message.',
       ] },
       { heading: 'Create a design and import a file', steps: [
-        'Choose **New page** (+) in the sidebar and pick **Design** in the **Design** group. Kition creates **Untitled design.kdesign** and opens it in **Menus** display mode.',
-        'To start from a `.fig` or `.sketch`, open it from the file tree and choose **File › Save as Kition design**. To add one to the open design, choose **File › Import…** and pick the file; read the **Import report**, then **Close**.',
+        'Choose **New page** (+) in the sidebar and pick **Mockup** in the **Design** group. Kition creates **Untitled mockup.kmockup** and opens it in **Menus** display mode.',
+        'To start from a `.fig` or `.sketch`, open it from the file tree and choose **File › Save as Kition mockup**. To add one to the open design, choose **File › Import…** and pick the file; read the **Import report**, then **Close**.',
         'Draw a screen with the Frame tool (F), then add shapes (Rectangle R, Ellipse O, Line L), text (Text T) and pictures (**File › Place image…**).',
         'Select a frame and choose **Object › Add auto layout** (Shift+A); set padding and gap in the **Design** panel.',
         'Turn a repeated element into a component with **Object › Create component**; combine states with **Combine as variants**.',
         'Switch the right panel to **Prototype** to link screens, and choose **Present** to try the flow.',
-        'Design saves by itself a moment after each change; Cmd/Ctrl+S saves at once.',
+        'Mockup saves by itself a moment after each change; Cmd/Ctrl+S saves at once.',
       ] },
-      { heading: 'Main areas', table: { caption: 'The Design window', headers: ['Area', 'What is there'], rows: [
+      { heading: 'Main areas', table: { caption: 'The Mockup window', headers: ['Area', 'What is there'], rows: [
         ['Left rail', '**File** tab (pages and layers), **Assets**, **Variables** (Local variables)'],
         ['Canvas', 'Frames, with the size and auto layout handles on the selection'],
         ['Right panel', '**Design** (position, layout, fill, stroke, effects, export) and **Prototype**; **Inspect** in Dev Mode'],
@@ -446,6 +325,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         ['Menus', 'File, Edit, View, Object, Text, Arrange, Vector, Preferences, Libraries, Help'],
       ] } },
       { heading: 'What it does not do yet', bullets: [
+        ...(MOCKUP_NOTE.length ? ['Mockup does not open the `.kdesign` files of the current release. Export what you want to keep as SVG, PNG or PDF as well.'] : []),
         'There is no **Share** button and no live sharing from the editor.',
         'No plug-ins or widgets and no spell check.',
         'HEIC pictures cannot be placed. A video fill plays without sound when you present.',
@@ -453,27 +333,28 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         'Text is laid out again when a file opens. A font the kit does not have is drawn with a substitute, so lines can break elsewhere.',
       ] },
     ],
-    related: ['kits/design/export', 'kits/design/agent', 'kits/overview', 'file-wont-open'],
+    related: ['kits/mockup/export', 'kits/mockup/agent', 'kits/overview', 'file-wont-open'],
     sources: [
-      { label: 'Design kit overview', path: `${DESIGN}:README.md` },
-      { label: 'Design kit gaps', path: `${DESIGN}:docs/gaps.md` },
-      { label: '.fig and .sketch import', path: `${DESIGN}:docs/parity/file-format-parity.md` },
-      { label: 'Design menus', path: `${DESIGN}:crates/engine/engine/src/catalog.rs` },
-      { label: 'Design tools', path: `${DESIGN}:web/src/shell/tools.ts` },
-      { label: 'Left rail', path: `${DESIGN}:web/src/shell/LeftRail.tsx` },
-      { label: 'Right panel header', path: `${DESIGN}:web/src/shell/RightHeader.tsx` },
-      { label: 'Bottom toolbar', path: `${DESIGN}:web/src/shell/Toolbar.tsx` },
-      { label: 'Menu bar menus', path: `${DESIGN}:web/src/menus/catalog.ts` },
-      { label: 'Keyboard shortcuts', path: `${DESIGN}:web/src/menus/keymap.ts` },
-      { label: 'Import report', path: `${DESIGN}:web/src/dialogs/FileDialogs.tsx` },
-      { label: 'Save as Kition design', path: `${DESIGN}:web/src/menus/saveAsDesign.ts` },
+      { label: 'Mockup kit overview', path: `${MOCKUP}:README.md` },
+      { label: 'Mockup kit gaps', path: `${MOCKUP}:docs/gaps.md` },
+      { label: '.fig and .sketch import', path: `${MOCKUP}:docs/parity/file-format-parity.md` },
+      { label: 'Mockup menus', path: `${MOCKUP}:crates/engine/engine/src/catalog.rs` },
+      { label: 'Mockup tools', path: `${MOCKUP}:web/src/shell/tools.ts` },
+      { label: 'Left rail', path: `${MOCKUP}:web/src/shell/LeftRail.tsx` },
+      { label: 'Right panel header', path: `${MOCKUP}:web/src/shell/RightHeader.tsx` },
+      { label: 'Bottom toolbar', path: `${MOCKUP}:web/src/shell/Toolbar.tsx` },
+      { label: 'Menu bar menus', path: `${MOCKUP}:web/src/menus/catalog.ts` },
+      { label: 'Keyboard shortcuts', path: `${MOCKUP}:web/src/menus/keymap.ts` },
+      { label: 'Import report', path: `${MOCKUP}:web/src/dialogs/FileDialogs.tsx` },
+      { label: 'Save as Kition mockup', path: `${MOCKUP}:web/src/menus/saveAsDesign.ts` },
       { label: 'Save As keeps the format', path: 'src/features/kits/kition/kitSaveAs.ts' },
     ],
   }, 10),
   guide({
-    path: 'kits/design/export', group: 'design', title: 'Export a .kdesign as PNG, JPG, SVG, PDF, MP4 or .fig',
-    summary: 'Design exports layers and frames as PNG, JPG, WebP, SVG, PDF or XML, a prototype as MP4 and the whole file as .fig, from per-layer export settings or the Export dialog.',
+    path: 'kits/mockup/export', group: 'mockup', title: 'Export a .kmockup as PNG, JPG, SVG, PDF, MP4 or .fig',
+    summary: 'Mockup exports layers and frames as PNG, JPG, WebP, SVG, PDF or XML, a prototype as MP4 and the whole file as .fig, from per-layer export settings or the Export dialog.',
     body: [
+      ...MOCKUP_NOTE,
       { heading: 'Two ways to export', paragraphs: [
         'Every layer can carry **export settings**: in the **Design** panel\'s **Export** section, **Add export setting** adds a row with a **Size** (0.5x to 4x, 512w or 512h), a **Suffix** and a **Format** (PNG, JPG, SVG, PDF, WebP, XML). The row\'s **Export settings** menu adds **Ignore overlapping layers**, and for SVG **Outline text**, **Include id attribute** and **Simplify stroke**. PDF rows have **PDF print settings**: **Bleed** in millimetres, **Crop marks**, **Bleed marks** and **CMYK colour**.',
         '**File › Export** and a format, or **More Export Options…**, opens the **Export** dialog. Under **Range**, choose **Selection**, **This page**, or **Frames** by number (a PDF gives each frame its own page). The formats are PNG, JPG, WebP, SVG, PDF, **XML (Android Vector Drawable)**, **MP4 (prototype)** and **.fig (experimental)**, which is always the whole file and which other apps may not open completely. For pictures, **Size by** is **Scale** or **Fit within frame size**; JPG and WebP have a quality; PDF has a **Bleed** in points with **Crop marks**, **Bleed marks** and **CMYK colour**.',
@@ -491,7 +372,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         'Under **Range**, choose **Prototype start** to play the first flow, or **Start at selected frame**.',
         'Set **Duration (ms)** and **Frames per second**, and whether to **Include original sound**, then choose **Export**. The video plays what runs without clicks: timers, transitions and video.',
       ] },
-      { heading: 'Which format to choose', table: { caption: 'Design export formats', headers: ['Format', 'Use it for', 'Keep in mind'], rows: [
+      { heading: 'Which format to choose', table: { caption: 'Mockup export formats', headers: ['Format', 'Use it for', 'Keep in mind'], rows: [
         ['PNG', 'Screens, mock-ups, assets with transparency', 'Add 2x and 3x rows for high-density screens'],
         ['JPG', 'Photographic previews', 'No transparency; choose the quality in the Export dialog'],
         ['WebP', 'Small web assets', 'From export settings or the Export dialog'],
@@ -500,30 +381,31 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         ['XML', 'Android Vector Drawable assets', 'Compatibility: Best effort, Exact only, or Ignore unsupported'],
         ['MP4 (prototype)', 'Showing a flow to people who will not click through it', 'From the first flow or the selected frame'],
         ['.fig (experimental)', 'Passing the whole file on', 'Other apps may not open every file'],
-        ['.kdesign', 'Further editing', 'Saved by itself'],
+        ['.kmockup', 'Further editing', 'Saved by itself'],
       ] } },
       { heading: 'Save As and limits', paragraphs: [
-        'Design has no **Save a Copy** of its own. On macOS, Kition Desktop\'s **Save As…** (Cmd+Shift+S) saves the design under a new `.kdesign` name; on Windows and Linux, right-click the design in the sidebar and choose **Duplicate**. To keep a named state without a second file, choose **File › Save to version history…**.',
+        'Mockup has no **Save a Copy** of its own. On macOS, Kition Desktop\'s **Save As…** (Cmd+Shift+S) saves the design under a new `.kmockup` name; on Windows and Linux, right-click the design in the sidebar and choose **Duplicate**. To keep a named state without a second file, choose **File › Save to version history…**.',
         'An export never replaces a file: if the name is taken, the new file gets a number. If a font is missing, the export has the substitute you see on the canvas; **Text › Missing fonts…** lists them.',
       ] },
     ],
-    related: ['kits/design/get-started', 'kits/design/agent', 'kits/save-and-export', 'kits/version-history'],
+    related: ['kits/mockup/get-started', 'kits/mockup/agent', 'kits/save-and-export', 'kits/version-history'],
     sources: [
-      { label: 'Export dialog', path: `${DESIGN}:web/src/App.tsx` },
-      { label: 'file.export parameters', path: `${DESIGN}:crates/engine/engine/src/cmd/file.rs` },
-      { label: 'Layer export settings', path: `${DESIGN}:web/src/design/Export.tsx` },
-      { label: 'Design File menu', path: `${DESIGN}:crates/engine/engine/src/catalog.rs` },
-      { label: 'Design kit manifest (exports)', path: `${DESIGN}:kit.json` },
-      { label: 'Format notes', path: `${DESIGN}:docs/parity/file-format-parity.md` },
+      { label: 'Export dialog', path: `${MOCKUP}:web/src/App.tsx` },
+      { label: 'file.export parameters', path: `${MOCKUP}:crates/engine/engine/src/cmd/file.rs` },
+      { label: 'Layer export settings', path: `${MOCKUP}:web/src/design/Export.tsx` },
+      { label: 'Mockup File menu', path: `${MOCKUP}:crates/engine/engine/src/catalog.rs` },
+      { label: 'Mockup kit manifest (exports)', path: `${MOCKUP}:kit.json` },
+      { label: 'Format notes', path: `${MOCKUP}:docs/parity/file-format-parity.md` },
       { label: 'Save As in Kition Desktop', path: 'src/features/kits/kition/kitSaveAs.ts' },
     ],
   }, 11),
   guide({
-    path: 'kits/design/agent', group: 'design', title: 'Ask the agent to build screens and components in .kdesign files',
-    summary: 'In the Design kit the agent adds frames, auto layout, components, styles and text, runs design checks, and exports frames as PNG, JPG, WebP, SVG, PDF or XML, a prototype as MP4, or the whole file as .fig.',
+    path: 'kits/mockup/agent', group: 'mockup', title: 'Ask the agent to build screens and components in .kmockup files',
+    summary: 'In the Mockup kit the agent adds frames, auto layout, components, styles and text, runs design checks, and exports frames as PNG, JPG, WebP, SVG, PDF or XML, a prototype as MP4, or the whole file as .fig.',
     body: [
-      { heading: 'How the agent works in Design', paragraphs: [
-        'The agent edits a `.kdesign` file with the kit\'s own commands: `node.add` makes frames, text and shapes; `node.set` changes any property of a layer (words, fills, corner radius, auto layout with its padding and gap); `node.reparent` and `node.transform` move layers; `component.*` and `instance.*` work with components; `style.*`, `text.style`, `arrange.*` and `page.*` do what their names say. It reads the pages and layers first, makes its changes, renders the result to look at it, and can export to a new file in any of the kit\'s formats.',
+      ...MOCKUP_NOTE,
+      { heading: 'How the agent works in Mockup', paragraphs: [
+        'The agent edits a `.kmockup` file with the kit\'s own commands: `node.add` makes frames, text and shapes; `node.set` changes any property of a layer (words, fills, corner radius, auto layout with its padding and gap); `node.reparent` and `node.transform` move layers; `component.*` and `instance.*` work with components; `style.*`, `text.style`, `arrange.*` and `page.*` do what their names say. It reads the pages and layers first, makes its changes, renders the result to look at it, and can export to a new file in any of the kit\'s formats.',
         'Every page and layer has an id, so the agent does not depend on what you have selected. To space things out it sets the padding and gap of an auto layout frame instead of moving its children. The design check reports, among others, missing components or images, broken prototype links, text that overflows and low contrast.',
       ] },
       { heading: 'Example requests', table: { caption: 'Requests and the commands they lead to', headers: ['You ask', 'The agent runs'], rows: [
@@ -544,15 +426,15 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         'To go back, choose **Undo this turn** on the change card under the reply, or restore an earlier state from **Version history** in the tab menu or **File › Show version history**. A merged draft is taken back with one Undo.',
       ] },
       { heading: 'Limits', paragraphs: [
-        'The agent works on `.kdesign` files only; save a `.fig` or `.sketch` as a Kition design first. Prototype links, variables, libraries and the code in **Inspect** are yours to make in the editor. Cmd/Ctrl+Z takes back your own changes, not what the agent edited directly.',
+        'The agent works on `.kmockup` files only; save a `.fig` or `.sketch` as a Kition mockup first. Prototype links, variables, libraries and the code in **Inspect** are yours to make in the editor. Cmd/Ctrl+Z takes back your own changes, not what the agent edited directly.',
       ] },
     ],
-    related: ['kits/design/get-started', 'kits/design/export', 'agent/review-changes', 'agent/plan-mode'],
+    related: ['kits/mockup/get-started', 'kits/mockup/export', 'agent/review-changes', 'agent/plan-mode'],
     sources: [
-      { label: 'Design kit guide for agents', path: `${DESIGN}:agent/guide.md` },
-      { label: 'Design check codes', path: `${DESIGN}:agent/checks.json` },
-      { label: 'Design kit manifest (agent and exports)', path: `${DESIGN}:kit.json` },
-      { label: 'Design commands', path: `${DESIGN}:bindings/wasm/agent-commands.json` },
+      { label: 'Mockup kit guide for agents', path: `${MOCKUP}:agent/guide.md` },
+      { label: 'Mockup check codes', path: `${MOCKUP}:agent/checks.json` },
+      { label: 'Mockup kit manifest (agent and exports)', path: `${MOCKUP}:kit.json` },
+      { label: 'Mockup commands', path: `${MOCKUP}:bindings/wasm/agent-commands.json` },
       ...desktopAgent,
     ],
   }, 12),

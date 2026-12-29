@@ -15,6 +15,7 @@ import YAML from 'yaml'
 import OG_RECORD from '@kition-websites/seo/og-images.json' with { type: 'json' }
 import { KIT_INFO } from '@kition-websites/content/showcase/kit-info/index.mjs'
 import { CREATE_MENU, KIT_ORDER } from '@kition-websites/content/kits/kit-groups.mjs'
+import { NAMES, UNRELEASED, siteKit } from '@kition-websites/content/kits/next-release.mjs'
 import { HERO_CALLS, KIT_REEL, MIME, extOf, hashName, newest, pickHero, rankReplays, urls } from './text.mjs'
 
 export const SAMPLES_REPOSITORY = 'https://github.com/KitionAI/kition-showcase'
@@ -85,14 +86,14 @@ export const LOOK = {
   slide: { color: '#ff9a55', word: 'Slides.' },
   pdf: { color: '#ff7a6b', word: 'PDFs.' },
   html: { color: '#ff986b', word: 'Pages.' },
-  photo: { color: '#4ccbf0', word: 'Posters.' },
-  vector: { color: '#a6d64a', word: 'Artwork.' },
-  layout: { color: '#f57bbd', word: 'Layouts.' },
-  design: { color: '#02da96', word: 'Screens.' },
+  photo: { color: '#4ccbf0', word: 'Photos.' },
+  design: { color: '#f9a8d4', word: 'Posters.' },
+  mockup: { color: '#02da96', word: 'Screens.' },
   film: { color: '#a3a7b8', word: 'Films.' },
   motion: { color: '#d27cf0', word: 'Titles.' },
+  music: { color: '#5eead4', word: 'Songs.' },
   cad: { color: '#8eabc8', word: 'Plans.' },
-  scene: { color: '#e3a46b', word: 'Scenes.' },
+  scene: { color: '#e3a46b', word: '3D scenes.' },
 }
 const RELATED = 4
 const OG_SIZE = [1200, 630]
@@ -139,6 +140,22 @@ export function replayReport(summary) {
   const head = `replays: ${summary.replays} of ${summary.samples} samples; ${summary.withReplay.length} of ${summary.stages} kits' stages play one`
   if (!summary.without.length) return head
   return `${head}; none on ${summary.without.map((w) => `${w.kit} (${w.why})`).join('; ')}. Make the traces in kition-showcase first (docs/deploy.md, "Replays")`
+}
+
+/**
+ * The checkout's kits (its tools/kits.mjs) that the site lists, each `{ id, folder, title, tagline }`
+ * in the site's order. The samples of Mockup are in `design/` until the checkout has a `mockup`
+ * (content/kits/next-release.mjs); the folder is only where they are read from.
+ */
+export function checkoutKits(kits) {
+  const renamed = 'mockup' in kits
+  return Object.entries(kits)
+    .map(([folder, kit]) => {
+      const id = renamed && folder === 'design' ? folder : siteKit(folder)
+      return { id, folder, title: String(id === folder ? kit.title : NAMES[id]), tagline: String(kit.tagline) }
+    })
+    .filter((k) => k.id)
+    .sort((a, b) => byKitOrder(a.id, b.id))
 }
 
 /** Every `<kit>/<slug>/showcase.yaml` of the checkout, with its build (`build.json`) when it has one. */
@@ -300,7 +317,7 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
   // The sample's trace in .trace/ when it was made from the current showcase.yaml and has enough to
   // watch, else why not (replayProblem).
   const replayOf = (sample) => {
-    const file = path.join(traces, sample.kit, sample.slug, 'trace.json')
+    const file = path.join(traces, sample.folder, sample.slug, 'trace.json')
     if (!fs.existsSync(file)) return { trace: null, problem: 'no trace' }
     let trace
     try {
@@ -317,11 +334,11 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
   const view = (sample, kit) => {
     const ext = extOf(sample.build.document.name)
     const { trace: replay, problem } = replayOf(sample)
-    const replayDir = replay ? path.join(traces, sample.kit, sample.slug) : null
+    const replayDir = replay ? path.join(traces, sample.folder, sample.slug) : null
     const source = stepsSource(sample)
     const steps = listedSteps(source, stepLines(source), sample.steps.length)
     return {
-      id: sample.id,
+      id: `${sample.kit}/${sample.slug}`,
       kit: sample.kit,
       slug: sample.slug,
       title: sample.title,
@@ -393,13 +410,22 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
     return list.length ? list.map(stageEntry) : [hero]
   }
 
-  const loaded = loadSamples(dir, Object.keys(KITS)).filter((sample) => sample.build)
+  const sources = checkoutKits(KITS)
+  const siteId = Object.fromEntries(sources.map((k) => [k.folder, k.id]))
+  const loaded = loadSamples(dir, sources.map((k) => k.folder))
+    .filter((sample) => sample.build)
+    .map((sample) => ({ ...sample, folder: sample.kit, kit: siteId[sample.kit] }))
   const assets = siteAssets(siteDir, u)
-  const kitList = Object.entries(KITS)
-    .filter(([id]) => loaded.some((sample) => sample.kit === id))
-    .sort(([a], [b]) => byKitOrder(a, b))
-    .map(([id, kit], index) => ({ id, index, title: String(kit.title), tagline: String(kit.tagline), color: LOOK[id]?.color ?? '#8b7cf0', word: LOOK[id]?.word ?? `${kit.title}.`, path: u.kit(id), infoPath: u.kitInfo(id) }))
-  const missing = kitList.filter((k) => !KIT_INFO[k.id]).map((k) => k.id)
+  const look = (id, title) => ({ color: LOOK[id]?.color ?? '#8b7cf0', word: LOOK[id]?.word ?? `${title}.`, infoPath: u.kitInfo(id) })
+  const kitList = sources
+    .filter((kit) => loaded.some((sample) => sample.kit === kit.id))
+    .map(({ id, title, tagline }, index) => ({ id, index, title, tagline, ...look(id, title), path: u.kit(id) }))
+  // The kits no release has yet and no sample is built with: an Info page and a card in the kit row
+  // that says so, and no samples page, stage or embed.
+  const upcoming = UNRELEASED.filter((id) => !kitList.some((k) => k.id === id)).map((id) => ({
+    id, title: NAMES[id], ...look(id, NAMES[id]), path: u.kitInfo(id), soon: true, count: 0, og: assets.homeOg,
+  }))
+  const missing = [...kitList, ...upcoming].filter((k) => !KIT_INFO[k.id]).map((k) => k.id)
   if (missing.length) throw new Error(`no Info page for ${missing.join(', ')}: add content/showcase/kit-info/<kit>.mjs`)
   const listed = Object.fromEntries(kitList.map((k) => [k.id, k]))
   const samples = loaded.sort((a, b) => byKitOrder(a.kit, b.kit) || a.slug.localeCompare(b.slug)).map((sample) => view(sample, listed[sample.kit]))
@@ -408,6 +434,7 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
     const hero = heroOf(own)
     return {
       ...kit,
+      soon: false,
       own,
       count: own.length,
       ext: [...new Set(own.map((s) => s.ext))].join('/'),
@@ -418,8 +445,9 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
     }
   })
   const kitById = Object.fromEntries(kits.map((k) => [k.id, k]))
-  // The create menu's groups, each with its kits that have samples, for the kit row's headings.
-  const groups = CREATE_MENU.map((g) => ({ id: g.id, label: g.label, kits: kits.filter((k) => g.kits.includes(k.id)) })).filter((g) => g.kits.length)
+  // Every kit with an Info page, and the create menu's groups with them, for the kit row.
+  const listedKits = [...kits, ...upcoming].sort((a, b) => byKitOrder(a.id, b.id))
+  const groups = CREATE_MENU.map((g) => ({ id: g.id, label: g.label, kits: listedKits.filter((k) => g.kits.includes(k.id)) })).filter((g) => g.kits.length)
   const totals = {
     samples: samples.length,
     kits: kits.length,
@@ -439,5 +467,5 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
     return [...others].sort((a, b) => (b.category === s.category) - (a.category === s.category) || shared(b) - shared(a) || a.slug.localeCompare(b.slug)).slice(0, RELATED)
   }
 
-  return { dir, traces, u, kits, groups, kitById, samples, totals, heroData, colors, assets, posters: [...posters.values()], kitInfo: KIT_INFO, relatedOf }
+  return { dir, traces, u, kits, upcoming, listedKits, groups, kitById, samples, totals, heroData, colors, assets, posters: [...posters.values()], kitInfo: KIT_INFO, relatedOf }
 }

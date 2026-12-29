@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "PSD, PSB ve .kphoto dosyalarını açıp kaydeden, düzleştirilmiş PNG, JPEG, TIFF ve WebP kopyaları ile MP4 video dışa aktaran katmanlı görüntü düzenleme."
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "Resmedin."
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "Vektör illüstrasyon"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": ".svg ve .kvector dosyalarını açıp kaydeden, AI ve EPS okuyan ve SVG, PDF, AI, EPS, DXF, PNG ile diğer görüntü biçimlerini dışa aktaran vektör illüstrasyon."
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "Mizanpaj yapın."
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "Sayfa düzenleri ve sosyal medya görselleri"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": ".klayout ve IDML dosyalarını açan, .klayout kaydeden ve PDF, PNG, JPEG, HTML, IDML ve EPUB dışa aktaran sayfa düzeni."
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "Tasarlayın."
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "Afişler, kapaklar ve sosyal medya gönderileri"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": ".kdesign dosyalarında afişler, kapaklar, sosyal medya gönderileri ve bannerlar: bir sayfayı bitirin, ihtiyacınız olan diğer tüm boyutlarda alın ve PNG, JPEG, SVG ya da PDF olarak dışa aktarın."
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "Prototipleyin."
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "Arayüz tasarımı"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "Web sitesi ve uygulama tasarımı"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": ".kdesign dosyalarını açıp kaydeden, .fig ve Sketch dosyalarını okuyan ve SVG, PNG, JPEG, WebP, PDF, .fig ve MP4 video dışa aktaran arayüz tasarımı ve prototipleme."
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": ".kmockup dosyalarını açıp kaydeden, .fig ve Sketch dosyalarını okuyan ve SVG, PNG, JPEG, WebP, PDF, .fig ve MP4 video dışa aktaran web sitesi ve uygulama tasarımı ve prototipleme."
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": ".kmotion projelerinde hareketli grafikler ve görsel efektler; MP4, WebM, GIF ya da Lottie olarak veya kareler ve ses olarak dışa aktarılır."
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "Besteleyin."
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "Şarkılar ve fon müzikleri"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": ".kmusic dosyalarında nota olarak yazılan şarkılar ve fon müzikleri; çalgılar ve mikserle, videonuzla aynı uzunlukta, WAV ya da MIDI olarak dışa aktarılır."
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "Tasarlayın."
@@ -180,8 +180,8 @@
     "text": "DXF dosyalarını açıp kaydeden ve PDF, SVG ve PNG dışa aktaran 2D teknik çizim."
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "Modelleyin."
+    "source": "822be3051cad",
+    "text": "3D modelleyin."
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

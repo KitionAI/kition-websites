@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "ภาพประกอบผืนผ้าใบที่มีเลเยอร์ภาพซ้อนกันข้างแผงเลเยอร์"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "แก้ไขงานเวกเตอร์บนอาร์ตบอร์ด"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "ทำโปสเตอร์ใบเดียวให้ครบทุกขนาด"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "นำเข้างาน SVG, AI หรือ EPS แล้วแก้ไขรูปทรง พาธ สี และตัวอักษรบนอาร์ตบอร์ด โดยมีเอเจนต์ช่วยเพิ่มอาร์ตบอร์ดให้"
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "ให้เอเจนต์ทำโปสเตอร์จากข้อความของคุณ แปลงเป็นโพสต์สี่เหลี่ยมจัตุรัส สตอรี่ และภาพสำหรับลิงก์ แล้วเปลี่ยนวันที่ทุกขนาดได้ในครั้งเดียว"
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "ภาพประกอบ · ไอคอน · กราฟิกแบรนด์"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "งานอีเวนต์ · ร้านค้า · โพสต์โซเชียล"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "ภาพประกอบเวกเตอร์"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "โปสเตอร์และโพสต์โซเชียล"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "ภาพประกอบอาร์ตบอร์ดเวกเตอร์ที่มีพาธโค้ง จุดยึด และแฮนเดิล"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "ภาพประกอบโปสเตอร์แบบเดียวกันในรูปหน้าแนวตั้ง โพสต์สี่เหลี่ยมจัตุรัส และแบนเนอร์แนวกว้าง"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "จัดหน้าด้วยเฟรมและสไตล์"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "ออกแบบหน้าจอแอปด้วยคอมโพเนนต์"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "เปิดไฟล์ IDML หรือเลย์เอาต์ .klayout แล้วทำงานกับหน้า เฟรม สตอรี สไตล์ย่อหน้า แถบสี และตาราง ร่วมกับเอเจนต์"
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "สร้างหน้าจอกับเอเจนต์จากเฟรม ออโต้เลย์เอาต์ และคอมโพเนนต์ ตรวจข้อความที่ล้นและคอนทราสต์ต่ำ แล้วส่งต่อให้นักพัฒนา"
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "ใบปลิว · โบรชัวร์ · การจัดหน้า"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "หน้าจอแอป · เว็บไซต์ · ต้นแบบ"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "จัดหน้า"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "การออกแบบเว็บไซต์และแอป"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "ภาพประกอบเลย์เอาต์สองหน้าที่มีเฟรมข้อความ เฟรมภาพ และแถบสี"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "ภาพประกอบหน้าจอแอปสามหน้าที่เชื่อมกันเป็นลำดับ โดยใช้คอมโพเนนต์ปุ่มร่วมกัน"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "เขียนดนตรีให้ยาวเท่าวิดีโอของคุณ"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "ให้เอเจนต์เขียนดนตรีประกอบเป็นโน้ต ปรับให้พอดีกับความยาววิดีโอ แล้วส่งออก WAV ที่จบพร้อมภาพ"
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "วิดีโอ · พอดแคสต์ · เกม"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "ดนตรี"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "ภาพประกอบเพลงที่มีท่อนต่าง ๆ อยู่เหนือแถวคลิปของกลอง เบส และคีย์บอร์ด"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

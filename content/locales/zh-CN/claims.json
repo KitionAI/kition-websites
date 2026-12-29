@@ -36,8 +36,8 @@
     "text": "每个示例都包含构建它所用的步骤和 kit 保存的文件。部分示例还有回放。"
   },
   "D83": {
-    "source": "041ac06627c5",
-    "text": "为全部 {kits} 个 kit 各提供一个编辑技能，包含在 Claude Code 和 DeepSeek Harness 插件中。"
+    "source": "8671cb0bfad0",
+    "text": "已发布的 {kits} 个 kit 各有一个编辑技能，包含在 Claude Code 和 DeepSeek Harness 插件中。"
   },
   "D86": {
     "source": "7f745e69a56b",

@@ -2,7 +2,6 @@ import { SITE, siteHref, type SiteId } from '../site'
 import { SITE_ORIGINS } from '../site-ids'
 import { SITE_LINKS } from '@kition-websites/content/site/site-links'
 import { FLAGS } from '@kition-websites/content/claims/flags'
-import { KITS } from '@kition-websites/content/kits/kits'
 import { ONE_FREE_CONNECTIONS } from '@kition-websites/content/pages/one/one-capacity'
 import { fmt } from '@kition-websites/content/locales/format'
 import EN from '@kition-websites/content/locales/en/chrome.json'
@@ -73,7 +72,7 @@ export function mainNav(c: ChromeCopy = EN): NavItem[] {
       href: SITE_LINKS.showcase,
       also: ['/use-cases', '/skills', '/compare'],
       children: [
-        { label: n.showcase, href: SITE_LINKS.showcase, text: fmt(n.showcaseText, { kits: KITS.length }) },
+        { label: n.showcase, href: SITE_LINKS.showcase, text: n.showcaseText },
         { label: n.useCases, href: '/use-cases', text: n.useCasesText },
         { label: n.skills, href: '/skills', text: n.skillsText },
         { label: n.compare, href: '/compare', text: n.compareText },

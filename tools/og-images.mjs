@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * Makes the share images (Open Graph cards, 1200×630 PNG) the three sites commit: kition.ai's
- * default card and its cards for /download, /blog, /khp, /pricing, the blueprint and the showcase's
- * home (a JPEG, as its kits' cards are); developer.kition.ai's and one.kition.ai's cards. The words and numbers come from the
+ * default card and its cards for /download, /blog, /khp, /pricing, the blueprint, the showcase's
+ * home and each kit's samples there (JPEGs); developer.kition.ai's and one.kition.ai's cards. The words and numbers come from the
  * repository's content (the kits, the agent-command claim, the release, the pages' headlines), the
  * kits' pictures from the kition-showcase checkout kition.ai's build reads (each kit's home-stage
  * sample's thumbnail), the design from packages/seo/src/og-cards.mjs. It records every card's
@@ -65,6 +65,7 @@ export async function loadOgData(load, { showcase = showcaseDir() } = {}) {
   return {
     kits,
     heroes,
+    words: Object.fromEntries(data.kits.map((k) => [k.id, k.word])),
     samples: data.totals.samples,
     live: Object.values(LIVE_KITS).map((k) => ({ kit: k.sample.kit, name: k.name, sample: sampleFile(k.sample.kit, k.sample.slug) })),
     release: { installers: release.DESKTOP_INSTALLERS.map((i) => i.system) },
@@ -82,7 +83,8 @@ export async function loadOgData(load, { showcase = showcaseDir() } = {}) {
  * everything it is made from (the pictures by sample id); `card` the design's input (og-cards.mjs).
  */
 export function ogCards(d) {
-  const tiles = (kits) => kits.map((k) => ({ name: k.name, color: k.color, sample: d.heroes[k.id] }))
+  // A kit with no sample yet (content/kits/next-release.mjs) says so in its tile.
+  const tiles = (kits) => kits.map((k) => ({ name: k.name, color: k.color, ...(d.heroes[k.id] ? { sample: d.heroes[k.id] } : { text: 'Soon' }) }))
   const strip = d.kits.map((k) => k.color)
   const kitNames = d.kits.map((k) => [k.name, k.color])
   const n = d.kits.length
@@ -91,7 +93,7 @@ export function ogCards(d) {
     {
       site: 'ai', file: 'packages/seo/assets/public/og/default.png', url: '/og/default.png',
       pages: ['/', 'every kition.ai page without a card of its own'], h1: { '/': 'The open pro suite for AI.' },
-      alt: `Kition: the open pro suite for AI. ${n} professional editors, with a picture each kit made`,
+      alt: `Kition: the open pro suite for AI. ${n} professional editors, with pictures the kits made`,
       card: { headline: 'The open pro suite for **AI.**', size: 'xl', sub: `${n} professional editors, one for each kind of file.`, facts, visual: { type: 'grid', tiles: tiles(d.kits) } },
     },
     {
@@ -127,9 +129,16 @@ export function ogCards(d) {
     {
       site: 'ai', file: 'sites/kition.ai/src/assets/showcase/og/og.jpg', url: '/showcase/assets/og.<hash>.jpg',
       pages: ['/showcase', 'kit pages without a card of their own'], h1: null,
-      alt: `Kition Showcase: ${d.samples} sample documents built by the kits' own commands, with one of each kit`,
+      alt: `Kition Showcase: ${d.samples} sample documents built by the kits' own commands, with one of each kit that has samples`,
       card: { site: 'Showcase', eyebrow: 'kition.ai/showcase', headline: `${d.samples} sample documents built by the kits' own **commands.**`, size: 'l', sub: "Explore the build steps, download the files and watch selected samples play back.", visual: { type: 'grid', tiles: tiles(d.kits) } },
     },
+    // A kit's card on the showcase, for each kit that has samples.
+    ...d.kits.filter((k) => d.words[k.id]).map((k) => ({
+      site: 'ai', file: `sites/kition.ai/src/assets/showcase/og/${k.id}.jpg`, url: `/showcase/assets/${k.id}.<hash>.jpg`,
+      pages: [`/showcase/${k.id}`], h1: null,
+      alt: `${k.name} samples in the Kition Showcase`,
+      card: { headline: `${d.words[k.id]} built by commands.`, kit: { ...k, word: d.words[k.id] }, kits: d.kits.map(({ id, color }) => ({ id, color })) },
+    })),
     {
       site: 'dev', file: 'sites/developer.kition.ai/public/og/dev-home.png', url: '/og/dev-home.png',
       pages: ['/', '/embed', '/viewer', '/url', '/headless', '/agents', '/kiv', '/collaboration'], h1: { '/': 'Real editors in your app. The same files for your AI agents.' },

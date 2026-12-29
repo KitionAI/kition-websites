@@ -65,6 +65,7 @@ const headlineHtml = (text) => esc(text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
  *     | { type: 'list', items: Array<{ label: string, text: string }>, color?: string }
  *     | { type: 'platforms', version: string, items: string[] },
  *   strip?: string[],            // colours of the strip along the foot, when there is no visual
+ *   kit?: { id: string, name: string, color: string, word: string }, kits?: { id: string, color: string }[], // a kit's card on the showcase: nothing else is read
  * }} Card
  */
 
@@ -84,8 +85,42 @@ const EXTRA_FACES = {
   ru: [['interCyrillic', 'U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116']],
 }
 
+/**
+ * A kit's card on the showcase: what the kit makes, in its colour, "built by commands.", and the row
+ * of the kits with this one raised. `card.kit`: { id, name, color, word }; `card.kits`: every kit's
+ * id and colour, in order.
+ */
+function kitCardHtml(card, assets) {
+  const { kit, kits } = card
+  const tile = (OG_WIDTH - 144 - 5 * (kits.length - 1)) / kits.length
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
+@font-face{font-family:A;font-weight:100 900;src:url(${dataUri(assets.archivo, 'font/woff2')}) format("woff2")}
+@font-face{font-family:M;font-weight:400;src:url(${dataUri(assets.mono400, 'font/woff2')}) format("woff2")}
+*{box-sizing:border-box;margin:0}
+html,body{width:${OG_WIDTH}px;height:${OG_HEIGHT}px}
+body{--c:${esc(kit.color)};background:#06060b;color:#ededf2;overflow:hidden;position:relative;font-family:A,sans-serif}
+body:before{content:"";position:absolute;inset:0;background:radial-gradient(760px 420px at 24% 30%,color-mix(in srgb,var(--c) 42%,transparent),transparent 72%),radial-gradient(560px 260px at 72% 54%,rgba(138,118,255,.26),transparent 70%)}
+.lockup{position:absolute;left:72px;top:60px;height:52px;display:flex;align-items:center;gap:14px;font:800 31px/1 A;letter-spacing:-.8px}
+.lockup svg{height:52px;width:52px}.lockup em{font-style:normal;font-weight:500;color:#8b8e9c}
+.of{position:absolute;right:72px;top:78px;font:400 18px/1 M;letter-spacing:1.4px;text-transform:uppercase;color:#8b8e9c}
+.w{position:absolute;left:72px;top:150px;height:119px;max-width:${OG_WIDTH - 144}px;border-radius:8px;background:var(--c);color:#0b0b10;font:900 116px/112px A;letter-spacing:-.045em;padding:0 14px 0 12px;white-space:nowrap;box-shadow:0 0 70px color-mix(in srgb,var(--c) 45%,transparent),inset 0 2px 0 rgba(255,255,255,.35)}
+.by{position:absolute;left:74px;top:266px;font:900 110px/120px A;letter-spacing:-.045em;white-space:nowrap}.by b{color:${ACCENT};font-weight:900}
+.row{position:absolute;left:72px;right:72px;bottom:64px;height:60px;display:flex;gap:5px}
+.row i{width:${tile.toFixed(2)}px;height:60px;border-radius:6px;background:color-mix(in srgb,var(--k) 42%,#06060b);color:#0b0b10;font:800 12.5px/1 A;font-style:normal;letter-spacing:-.3px;display:flex;align-items:flex-end;padding:0 0 7px 7px}
+.row i.on{background:var(--k);height:74px;margin-top:-14px;box-shadow:0 0 0 2px #06060b,0 0 0 3.5px #ededf2,0 0 34px var(--k)}
+</style></head><body>
+<div class="lockup">${assets.mark.replace(/<title>.*?<\/title>/, '')}<span>Kition <em>Showcase</em></span></div>
+<div class="of">${esc(kit.name)} kit · samples</div>
+<div class="w">${esc(kit.word)}</div>
+<div class="by">built by <b>commands.</b></div>
+<div class="row">${kits.map((k) => `<i style="--k:${esc(k.color)}"${k.id === kit.id ? ' class="on"' : ''}>${esc(k.id)}</i>`).join('')}</div>
+<script>document.fonts.ready.then(() => { document.body.dataset.ready = '1' })</script>
+</body></html>`
+}
+
 /** The card's HTML page. */
 export function cardHtml(card, assets) {
+  if (card.kit) return kitCardHtml(card, assets)
   const W = OG_WIDTH, H = OG_HEIGHT, pad = 60
   // A card in Chinese, Japanese or Korean names its language's system fonts after Archivo, which has
   // none of their glyphs (the pages do the same: packages/ui/src/styles/locales.css).

@@ -13,8 +13,8 @@ export default function Reference() {
   const here = useDocsPath()
   const published = names(PUBLISHED_COMMAND_KITS)
   const description = t(
-    `Every command an AI agent can run on a Kition kit through <prefix>_run, with its parameters, result and call shape, for ${published}.${UNPUBLISHED_COMMAND_KITS.length ? ' Every other kit lists its commands itself through <prefix>_commands.' : ''}`,
-    `AI agent 可以通过 <prefix>_run 在 Kition kit 上执行的每个命令，及其参数、结果和调用形式，覆盖 ${published}。${UNPUBLISHED_COMMAND_KITS.length ? '其他 kit 通过 <prefix>_commands 自己列出它们的命令。' : ''}`,
+    `Every command an AI agent can run on a Kition kit through <prefix>_run, with its parameters, result and call shape, for ${published}.${UNPUBLISHED_COMMAND_KITS.length ? ` The commands of ${names(UNPUBLISHED_COMMAND_KITS)} follow with their first release.` : ''}`,
+    `AI agent 可以通过 <prefix>_run 在 Kition kit 上执行的每个命令，及其参数、结果和调用形式，覆盖 ${published}。${UNPUBLISHED_COMMAND_KITS.length ? `${names(UNPUBLISHED_COMMAND_KITS)} 的命令会随首次发布加入。` : ''}`,
   )
   return (
     <>
@@ -60,10 +60,9 @@ export default function Reference() {
         </ReferenceSection>
 
         {UNPUBLISHED_COMMAND_KITS.length > 0 && (
-          <ReferenceSection id="not-published" title={t('Not in this reference yet', '尚未收入本参考')}>
+          <ReferenceSection id="not-published" title={t('Coming next', '即将推出')}>
             <p className="mt-4 text-base leading-relaxed text-white/70">
-              {names(UNPUBLISHED_COMMAND_KITS)}{t('. These kits are published too, but their command pages are not generated here yet; in a session, ', '。这些 kit 也已发布，但这里还没有生成它们的命令页；在会话中，')}
-              <code className="dref-inline">&lt;prefix&gt;_commands</code>{t(' lists each kit’s commands.', ' 会列出每个 kit 的命令。')}
+              {names(UNPUBLISHED_COMMAND_KITS)}{t('. These kits are not released yet; their commands are listed here with their first release.', '。这些 kit 还没有发布；它们的命令会随首次发布列在这里。')}
             </p>
           </ReferenceSection>
         )}

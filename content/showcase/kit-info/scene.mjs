@@ -3,7 +3,7 @@
 
 export default {
   id: 'scene',
-  verb: 'Model.',
+  verb: 'Model in 3D.',
   pitch:
     'Scene is a 3D editor for modelling, sculpting, rigging, animation, simulation and rendering. ' +
     'Scenes save as .kscene. Models come in from glTF, FBX, USD, OBJ, STL and .blend, and go back out to all of them except .blend. ' +

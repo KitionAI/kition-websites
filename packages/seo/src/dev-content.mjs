@@ -8,6 +8,7 @@
 import { readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { releasedId, siteCommandKits, siteCommands, siteKit, siteSkills } from '@kition-websites/content/kits/next-release.mjs'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const GENERATED = resolve(HERE, '../../../content/generated')
@@ -69,15 +70,14 @@ export function loadDevDocImages(docs = loadDevDocs()) {
 /**
  * The kits and the agent commands of those in the reference snapshot. `published` in
  * dev-commands/index.json is the snapshot's own field: the kits it has commands for (Note and Table
- * when it was last synced). Every kit is published (claim D35); the others are "not in this
- * reference yet", never "not published".
+ * when it was last synced); the others have no release yet (content/kits/next-release.mjs).
  */
 export function loadDevCommands() {
   const index = readJson('dev-commands/index.json')
-  const kits = index.kits.map((k) => {
+  const kits = siteCommandKits(index.kits).map((k) => {
     if (!k.published) return k
-    const file = readJson(`dev-commands/${k.kit}.json`)
-    return { ...k, list: file.commands, editor: file.editor ?? [] }
+    const file = readJson(`dev-commands/${releasedId(k.kit)}.json`)
+    return { ...k, list: siteCommands(k.kit, file.commands), editor: siteCommands(k.kit, file.editor ?? []) }
   })
   return { source: index.source, kits, published: kits.filter((k) => k.published), unpublished: kits.filter((k) => !k.published) }
 }
@@ -105,7 +105,7 @@ export function loadAgentSkills(skill = loadDevSkill()) {
     text: skill.text,
   }
   const order = ['kit', 'drafts', 'office']
-  const plugin = index.skills
+  const plugin = siteSkills(index.skills)
     .map((s) => ({ ...s, text: readFileSync(dataPath(`agent-skills/${s.name}/SKILL.md`), 'utf8') }))
     .sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group) || a.name.localeCompare(b.name))
   return { source: index.source, skills: [general, ...plugin] }
@@ -132,7 +132,7 @@ export function skillLinks(md, { origin, commands, self }) {
     if (href.startsWith('#')) return `[${text}](${self}${href})`
     const command = /^\/kits\/([a-z]+)\/commands\/([^/?#]+)\/?$/.exec(href)
     if (command) {
-      const page = commandHref(command[1], decodeURIComponent(command[2]))
+      const page = commandHref(siteKit(command[1]) ?? command[1], decodeURIComponent(command[2]))
       if (pages.has(page)) return `[${text}](${origin}${markdownHref(page)})`
     }
     return text
@@ -296,9 +296,9 @@ export function referenceIndexMarkdown(commands, { origin, head }) {
     ...commands.published.map((k) => `- [${k.name} kit](${origin}${markdownHref(kitHref(k.kit))}): ${k.commands} commands for ${fileTypes(k)}, through \`${k.prefix}_run\`. Version ${k.version}.`),
     '',
     ...(commands.unpublished.length ? [
-      '## Not in this reference yet',
+      '## Coming next',
       '',
-      `${names(commands.unpublished)}. These kits are published too, but their command pages are not generated here yet; in a session, \`<prefix>_commands\` lists each kit's commands.`,
+      `${names(commands.unpublished)}. These kits are not released yet; their commands are listed here with their first release.`,
       '',
     ] : []),
     '## For agents and tools',

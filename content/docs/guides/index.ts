@@ -1,4 +1,3 @@
-import { DOCS_RELEASE_049 } from './pages-release-049'
 import type { DocPage } from './types'
 import { DOCS_START } from './pages-start'
 import { DOCS_EDITOR } from './pages-editor'
@@ -10,22 +9,22 @@ import { DOCS_RECIPES } from './pages-recipes'
 import { DOCS_REFERENCE } from './pages-reference'
 import { DOCS_SCENARIOS } from './pages-scenarios'
 import { DOCS_WHITEBOARDS } from './pages-whiteboards'
-import { DOCS_LAYOUT } from './pages-layout'
 import { DOCS_KITS } from './pages-kits'
 import { DOCS_KIT_OFFICE } from './pages-kit-office'
 import { DOCS_KIT_DESIGN } from './pages-kit-design'
 import { DOCS_KIT_MEDIA } from './pages-kit-media'
+import { DOCS_KIT_NEXT } from './pages-kit-next'
 import { DOCS_PROJECT_RECIPES } from './pages-project-recipes'
 import { enhanceReference } from './reference-enhancements'
 
 export const DOC_PAGES: DocPage[] = [
   ...DOCS_START,
-  ...DOCS_RELEASE_049,
   ...DOCS_SCENARIOS,
   ...DOCS_KITS,
   ...DOCS_KIT_OFFICE,
   ...DOCS_KIT_DESIGN,
   ...DOCS_KIT_MEDIA,
+  ...DOCS_KIT_NEXT,
   ...DOCS_EDITOR,
   ...DOCS_TABLES,
   ...DOCS_AGENT,
@@ -34,7 +33,6 @@ export const DOC_PAGES: DocPage[] = [
   ...DOCS_RECIPES,
   ...DOCS_REFERENCE,
   ...DOCS_WHITEBOARDS,
-  ...DOCS_LAYOUT,
   ...DOCS_PROJECT_RECIPES,
 ].map(enhanceReference)
 
@@ -58,6 +56,17 @@ const DOC_PATH_ALIASES: Record<string, string> = {
   'email/connect-provider': 'what-is-kition',
   'email/send-from-workflow': 'what-is-kition',
   'email/troubleshooting': 'what-is-kition',
+  // Vector and Layout left the sites on 2026-12-28; posters and pages are made in Design.
+  'kits/vector/get-started': 'kits/design/get-started',
+  'kits/vector/export': 'kits/design/export',
+  'kits/vector/agent': 'kits/design/agent',
+  'layout/get-started': 'kits/design/get-started',
+  'layout/templates': 'kits/design/get-started',
+  'layout/layers': 'kits/design/get-started',
+  'layout/images-and-text': 'kits/design/get-started',
+  'layout/export': 'kits/design/export',
+  'layout/size-variants': 'kits/design/sizes',
+  'layout/agent-review': 'kits/design/agent',
 }
 
 export function canonicalDocPath(path: string): string {

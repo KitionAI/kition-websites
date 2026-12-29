@@ -152,7 +152,7 @@ export const DOCS_DESKTOP = [
       {
         heading: 'What is free',
         paragraphs: [
-          'Kition Desktop is free and open source under the Apache-2.0 license. Every kit is included in the app: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Vector, Layout, Design, Film, Motion, CAD and Scene. You need no account to install it, open a workspace, or create and edit files. Documents and tables work without an account or an AI provider.',
+          'Kition Desktop is free and open source under the Apache-2.0 license. Every kit is included in the app: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Design, Mockup, Film, Motion, Music, CAD and Scene (3D). Design (posters and covers), Mockup and Music come with the next release; the current one has Mockup under its old name, Design. You need no account to install it, open a workspace, or create and edit files. Documents and tables work without an account or an AI provider.',
           'Your files stay in folders on your computer. Kition does not move them to a server, and the app collects and sends no usage analytics.',
         ],
       },

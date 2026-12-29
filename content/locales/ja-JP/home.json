@@ -476,8 +476,8 @@
     "text": "kit"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "アニメーション、映像、写真、スライド、ベクター、3D、表計算、文書など"
+    "source": "2954ed50b94e",
+    "text": "映像、音楽、写真、ポスター、3D、スライド、表計算、文書など"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "モデルがツールをうまく使えるのは、そのツールをすでに知っているときです。だから kit はオープンで、コマンドは 1 つの規約に従っています。"
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "共通の操作は同じ名前です。edit.undo と edit.redo は {kits} すべての kit に、edit.copy と edit.paste は {copies} の kit にあります。"
+    "source": "afc9070c3e36",
+    "text": "共通の操作は同じ名前です。edit.undo と edit.redo は公開済みの {kits} すべての kit に、edit.copy と edit.paste は {copies} の kit にあります。"
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "ユースケース"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "アニメーション、映像、写真、ベクター、レイアウト、スライドの作業から、リサーチ、文書レビュー、レポート作成まで。"
+    "source": "b64fa044e7be",
+    "text": "アニメーション、映像、音楽、写真、ポスター、スライドの作業から、リサーチ、文書レビュー、レポート作成まで。"
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "ドキュメント"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "AI による文書編集、AI を使った表作成、レイアウト、デザインの書き出しのガイド。"
+    "source": "fe226a3df44f",
+    "text": "AI による文書編集、AI を使った表作成、ポスター、書き出しのガイド。"
   },
   "faq.label": {
     "source": "a4bee3a98d59",

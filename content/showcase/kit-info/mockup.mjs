@@ -1,11 +1,11 @@
-// design: what the kit is, for the Info tab of its showcase page (/showcase/design/info). The
+// mockup: what the kit is, for the Info tab of its showcase page (/showcase/mockup/info). The
 // shape and the rules are in index.mjs.
 
 export default {
-  id: 'design',
+  id: 'mockup',
   verb: 'Prototype.',
   pitch:
-    'Design app screens and click-through prototypes on an infinite canvas. Build with frames, auto layout, components with variants, styles and variables, then wire screens together and present them. Your AI works on the same file: it reads the layers, builds and changes screens, and checks the result for overflowing text, low contrast and broken links.',
+    'Design websites, app screens and click-through prototypes on an infinite canvas. Build with frames, auto layout, components with variants, styles and variables, then wire screens together and present them. Your AI works on the same file: it reads the layers, builds and changes screens, and checks the result for overflowing text, low contrast and broken links.',
   forWho: 'Product and UI designers, and the people who hand designs to developers.',
   features: [
     {
@@ -79,7 +79,7 @@ export default {
   ],
   formats: [
     {
-      ext: 'kdesign',
+      ext: 'kmockup',
       open: true,
       save: true,
       note: 'The native format, with pages, layers, components, styles, variables and prototypes. Undo history is not in it, and Kition keeps pictures and video placed in the editor separately.',
@@ -149,8 +149,9 @@ export default {
     },
   ],
   limits: [
-    'Prototype links, variables, libraries and Dev Mode code are yours to make in the editor; the AI does not. It works on .kdesign files, not on a .fig or .sketch.',
-    '.fig and .sketch files open read-only, best effort; save them as a .kdesign design to edit. Export to .fig is experimental.',
+    'A .kdesign file of the current Kition Desktop does not open in Mockup: save what you want to keep as .svg, .png or .pdf too.',
+    'Prototype links, variables, libraries and Dev Mode code are yours to make in the editor; the AI does not. It works on .kmockup files, not on a .fig or .sketch.',
+    '.fig and .sketch files open read-only, best effort; save them as a .kmockup file to edit. Export to .fig is experimental.',
     'Text is laid out again on open, and a font the kit does not have is drawn with a substitute, so text can wrap differently; the check reports substituted fonts.',
     'HEIC images cannot be placed, video fills play without sound in the player, and plug-ins do not run.',
     'Connectors, tables and other whiteboard layers in .fig files come in as the closest frames, text and vectors, with a warning.',
@@ -158,7 +159,7 @@ export default {
   faq: [
     {
       q: 'Can I open Figma files?',
-      a: 'Yes, .fig files open read-only on a best-effort basis: pages, layers, auto layout, components and instances, styles, variables and prototype links come across. Anything left out is listed in a warning. Save the file as a .kdesign design to edit it.',
+      a: 'Yes, .fig files open read-only on a best-effort basis: pages, layers, auto layout, components and instances, styles, variables and prototype links come across. Anything left out is listed in a warning. Save the file as a .kmockup file to edit it.',
     },
     {
       q: 'Can I open Sketch files?',
@@ -166,7 +167,7 @@ export default {
     },
     {
       q: 'Can I save back to .fig?',
-      a: 'There is an experimental .fig export in the Export dialog. It writes layers, components, instances, styles, variables and prototype interactions, but other apps may not open every exported file. Your work stays in .kdesign.',
+      a: 'There is an experimental .fig export in the Export dialog. It writes layers, components, instances, styles, variables and prototype interactions, but other apps may not open every exported file. Your work stays in .kmockup.',
     },
     {
       q: 'Does it support auto layout, variants and variables?',
@@ -178,17 +179,18 @@ export default {
     },
     {
       q: 'How much does it cost?',
-      a: 'Design is free in the Kition desktop app.',
+      a: 'Mockup is free in the Kition desktop app.',
     },
   ],
   sources: [
-    'kition-design b4aaa85 kit.json (version 0.2.7; kdesign edit, fig and sketch view; exports png, jpg, webp, svg, pdf, xml, fig, mp4); README.md; docs/format.md (no history, no image bytes in the .kdesign)',
-    'kition-design docs/writing-format.md, docs/gaps.md, docs/parity/file-format-parity.md (.fig, .sketch, HEIC, MP4), docs/parity/collaboration-parity.md (no branches)',
-    'kition-design crates/support/color/src/blend.rs, crates/support/color/src/lib.rs; crates/engine/doc/src/proto.rs, props.rs, styles.rs (triggers, actions, transitions, easings, effects, variable types)',
-    'kition-design agent/checks.json, agent/guide.md (checks, tools, what an agent does not do here)',
-    'kition-design web/src/menus/catalog.ts, invoke.ts, saveAsDesign.ts; web/src/App.tsx, web/src/design/Export.tsx (export); web/src/left/VariablesWindow.tsx, Libraries.tsx; web/src/paint/PaintPicker.tsx, StrokeSettings.tsx; web/src/prototype/Player.tsx; web/src/dev/DevPanel.tsx, store.ts, VersionHistory.tsx',
-    'kition-design crates/formats/format/src/fig/, crates/formats/format/src/sketch/ (importers; sketch/tests.rs, the refusal of older files)',
-    'kition-websites content/generated/commands/design.json (agent and editor-only commands); content/generated/viewer-formats/viewer-formats.json',
+    'the kit was renamed from Design to Mockup on 2026-12-28 (repository kition-mockup, ids kit.mockup and .kmockup); the evidence below is the kit as released before, under its old name',
+    'kition-mockup b4aaa85 kit.json (version 0.2.7; kdesign edit, fig and sketch view; exports png, jpg, webp, svg, pdf, xml, fig, mp4); README.md; docs/format.md (no history, no image bytes in the file)',
+    'kition-mockup docs/writing-format.md, docs/gaps.md, docs/parity/file-format-parity.md (.fig, .sketch, HEIC, MP4), docs/parity/collaboration-parity.md (no branches)',
+    'kition-mockup crates/support/color/src/blend.rs, crates/support/color/src/lib.rs; crates/engine/doc/src/proto.rs, props.rs, styles.rs (triggers, actions, transitions, easings, effects, variable types)',
+    'kition-mockup agent/checks.json, agent/guide.md (checks, tools, what an agent does not do here)',
+    'kition-mockup web/src/menus/catalog.ts, invoke.ts, saveAsDesign.ts; web/src/App.tsx, web/src/design/Export.tsx (export); web/src/left/VariablesWindow.tsx, Libraries.tsx; web/src/paint/PaintPicker.tsx, StrokeSettings.tsx; web/src/prototype/Player.tsx; web/src/dev/DevPanel.tsx, store.ts, VersionHistory.tsx',
+    'kition-mockup crates/formats/format/src/fig/, crates/formats/format/src/sketch/ (importers; sketch/tests.rs, the refusal of older files)',
+    'kition-websites content/generated/commands/design.json (agent and editor-only commands, under the kit’s released name); content/generated/viewer-formats/viewer-formats.json',
     'the published kit over kition mcp, 2026-12-22: every prompt on this page, exports to all eight formats, a draft, HEIC and .fig refused; the published editor engine: menus, .fig opening',
   ],
 }

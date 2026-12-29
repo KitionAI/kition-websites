@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "Ilustração de uma tela com camadas de imagem empilhadas ao lado de um painel de camadas"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "Edite arte vetorial em pranchetas"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "Faça um pôster em todos os tamanhos"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "Importe arte em SVG, AI ou EPS e edite formas, caminhos, pintura e texto em pranchetas, com o agente adicionando pranchetas para você."
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "Deixe o agente criar um pôster com o seu texto, transformá-lo em post quadrado, story e imagem de link, e mudar a data em todos de uma vez."
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "Ilustração · Ícones · Gráficos de marca"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "Eventos · Lojas · Redes sociais"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "Ilustração vetorial"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "Pôsteres e posts"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "Ilustração de uma prancheta vetorial com um caminho curvo, seus pontos de ancoragem e alças"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "Ilustração de um mesmo pôster como página vertical, post quadrado e banner largo"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "Diagrame páginas com quadros e estilos"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "Crie telas de aplicativo com componentes"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "Abra um arquivo IDML ou uma diagramação .klayout e trabalhe com páginas, quadros, matérias, estilos de parágrafo, amostras de cor e tabelas junto com o agente."
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "Monte telas com o agente a partir de quadros, auto layout e componentes, verifique textos que transbordam e contraste baixo, e entregue-as aos desenvolvedores."
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "Panfletos · Folhetos · Diagramação de páginas"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "Telas de aplicativo · Sites · Protótipos"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "Diagramação"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "Design de sites e aplicativos"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "Ilustração de uma diagramação de duas páginas com quadros de texto, um quadro de imagem e amostras de cor"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "Ilustração de três telas de aplicativo ligadas em um fluxo, com um componente de botão compartilhado"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "Escreva música com a duração do seu vídeo"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "Peça ao agente para escrever uma trilha de fundo em notas, ajuste-a à duração exata do seu vídeo e exporte um WAV que termina junto com a imagem."
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "Vídeos · Podcasts · Jogos"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "Música"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "Ilustração de uma música com suas seções acima de fileiras de clipes de bateria, baixo e teclados"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

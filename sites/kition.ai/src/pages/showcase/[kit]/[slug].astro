@@ -13,7 +13,7 @@ const data = await showcase()
 const { u } = data
 const kit = data.kitById[Astro.params.kit]
 const own = kit.own
-const at = own.findIndex((x) => x.slug === Astro.params.slug)
+const at = own.findIndex((x: { slug: string }) => x.slug === Astro.params.slug)
 const s = own[at]
 const url = u.abs(s.path)
 const image = { url: u.abs(s.thumbUrl), width: s.thumbSize[0], height: s.thumbSize[1], alt: s.alt }

@@ -80,7 +80,7 @@ export default function Agents() {
             <b className="dv-h4">Claude Code plugin and agent skill</b>
             <p className="dv-body">
               The plugin starts the same server on your project folder with one tool set for all kits, adds{' '}
-              <Link className="dv-more" to="/skills">an editing skill for each of the {KIT_SKILL_COUNT} kits</Link>, and gives you draft review commands: <code>/kition-kits:drafts-list</code>,{' '}
+              <Link className="dv-more" to="/skills">an editing skill for each of the {KIT_SKILL_COUNT} published kits</Link>, and gives you draft review commands: <code>/kition-kits:drafts-list</code>,{' '}
               <code>drafts-compare</code>, <code>drafts-merge</code>, <code>drafts-discard</code>. Only you start a
               merge or a discard.
             </p>

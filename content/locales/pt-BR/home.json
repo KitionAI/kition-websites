@@ -476,8 +476,8 @@
     "text": "kits"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "Animação, vídeo, foto, slides, vetor, 3D, planilhas, documentos e mais"
+    "source": "2954ed50b94e",
+    "text": "Vídeo, música, foto, pôsteres, 3D, slides, planilhas, documentos e mais"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "Um modelo usa bem uma ferramenta quando já a conhece. Por isso os kits são abertos e seus comandos seguem um único padrão."
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "Ações comuns têm os mesmos nomes. edit.undo e edit.redo estão em todos os {kits} kits; edit.copy e edit.paste, em {copies}."
+    "source": "afc9070c3e36",
+    "text": "Ações comuns têm os mesmos nomes. edit.undo e edit.redo estão em todos os {kits} kits publicados; edit.copy e edit.paste, em {copies}."
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "Casos de uso"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "Trabalho com animação, vídeo, foto, vetor, diagramação e slides, e também pesquisa, revisão de documentos e relatórios."
+    "source": "b64fa044e7be",
+    "text": "Trabalho com animação, vídeo, música, foto, pôsteres e slides, e também pesquisa, revisão de documentos e relatórios."
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "Documentação"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "Guias de edição de documentos com IA, tabelas com IA, diagramação e exportações de design."
+    "source": "fe226a3df44f",
+    "text": "Guias de edição de documentos com IA, tabelas com IA, pôsteres e exportações."
   },
   "faq.label": {
     "source": "a4bee3a98d59",

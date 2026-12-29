@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "Chỉnh sửa ảnh theo layer, mở và lưu tệp PSD, PSB và .kphoto, và xuất bản sao phẳng PNG, JPEG, TIFF và WebP cùng video MP4."
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "Minh họa."
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "Minh họa vector"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": "Minh họa vector mở và lưu tệp .svg và .kvector, đọc AI và EPS, và xuất SVG, PDF, AI, EPS, DXF, PNG cùng các định dạng ảnh khác."
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "Dàn trang."
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "Dàn trang và đồ họa mạng xã hội"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": "Dàn trang mở tệp .klayout và IDML, lưu .klayout, và xuất PDF, PNG, JPEG, HTML, IDML và EPUB."
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "Thiết kế."
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "Áp phích, bìa và bài đăng"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": "Áp phích, bìa, bài đăng mạng xã hội và banner trong tệp .kdesign: làm xong một trang, có ngay mọi kích thước khác bạn cần, rồi xuất PNG, JPEG, SVG hoặc PDF."
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "Tạo nguyên mẫu."
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "Thiết kế giao diện"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "Thiết kế trang web và ứng dụng"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": "Thiết kế giao diện và tạo nguyên mẫu, mở và lưu tệp .kdesign, đọc tệp .fig và Sketch, và xuất SVG, PNG, JPEG, WebP, PDF, .fig và video MP4."
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": "Thiết kế và tạo nguyên mẫu trang web và ứng dụng, mở và lưu tệp .kmockup, đọc tệp .fig và Sketch, và xuất SVG, PNG, JPEG, WebP, PDF, .fig và video MP4."
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": "Đồ họa chuyển động và hiệu ứng hình ảnh trong dự án .kmotion, xuất thành MP4, WebM, GIF hoặc Lottie, hoặc thành khung hình và âm thanh."
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "Soạn nhạc."
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "Bài hát và nhạc nền"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": "Bài hát và nhạc nền viết bằng nốt nhạc trong tệp .kmusic, có nhạc cụ và bàn trộn, dài đúng bằng video của bạn và xuất ra WAV hoặc MIDI."
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "Thiết kế kỹ thuật."
@@ -180,8 +180,8 @@
     "text": "Bản vẽ 2D mở và lưu tệp DXF, và xuất PDF, SVG và PNG."
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "Dựng mô hình."
+    "source": "822be3051cad",
+    "text": "Dựng mô hình 3D."
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

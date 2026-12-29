@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "Edición de imágenes por capas que abre y guarda archivos PSD, PSB y .kphoto, y exporta copias planas en PNG, JPEG, TIFF y WebP y vídeo MP4."
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "Ilustra."
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "Ilustración vectorial"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": "Ilustración vectorial que abre y guarda archivos .svg y .kvector, lee AI y EPS, y exporta a SVG, PDF, AI, EPS, DXF, PNG y otros formatos de imagen."
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "Maqueta."
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "Maquetación y gráficos para redes sociales"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": "Maquetación de páginas que abre archivos .klayout e IDML, guarda .klayout y exporta a PDF, PNG, JPEG, HTML, IDML y EPUB."
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "Diseña."
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "Carteles, portadas y publicaciones"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": "Carteles, portadas, publicaciones y banners en archivos .kdesign: termina una página, consíguela en todos los demás tamaños que necesites y exporta a PNG, JPEG, SVG o PDF."
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "Prototipa."
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "Diseño de interfaces"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "Diseño de webs y aplicaciones"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": "Diseño de interfaces y prototipado que abre y guarda archivos .kdesign, lee archivos .fig y de Sketch, y exporta a SVG, PNG, JPEG, WebP, PDF, .fig y vídeo MP4."
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": "Diseño y prototipado de webs y aplicaciones que abre y guarda archivos .kmockup, lee archivos .fig y de Sketch, y exporta a SVG, PNG, JPEG, WebP, PDF, .fig y vídeo MP4."
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": "Motion graphics y efectos visuales en proyectos .kmotion, exportados como MP4, WebM, GIF o Lottie, o como fotogramas y audio."
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "Compón."
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "Canciones y música de fondo"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": "Canciones y música de fondo escritas como notas en archivos .kmusic, con instrumentos y mezclador, con la misma duración que tu vídeo y exportadas a WAV o MIDI."
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "Delinea."
@@ -180,8 +180,8 @@
     "text": "Delineación 2D que abre y guarda archivos DXF y exporta a PDF, SVG y PNG."
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "Modela."
+    "source": "822be3051cad",
+    "text": "Modela en 3D."
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

@@ -7,6 +7,7 @@ import { COMMAND_KITS, DEV_COMMANDS_SOURCE, PUBLISHED_COMMAND_KITS, UNPUBLISHED_
 import { devCommandPaths, getCommand, kitCommands, kitEditorCommands } from '@kition-websites/content/kits/dev-commands-data'
 import { DEV_DOCS_REFERENCE } from '@kition-websites/content/kits/dev-docs'
 import { KITS } from '@kition-websites/content/kits/kits'
+import { UNRELEASED, releasedId } from '@kition-websites/content/kits/next-release.mjs'
 import { devPaths } from '../../lib/paths'
 import * as content from '@kition-websites/seo/dev-content.mjs'
 import Reference from './Reference'
@@ -40,12 +41,12 @@ describe('kit command reference data', () => {
       expect(k.catalogueCommands).toBeGreaterThanOrEqual(k.commands)
       // Packages are 0.2.x; the data names the published package it was read from.
       expect(k.version, k.kit).toMatch(/^0\.2\.\d+$/)
-      expect(k.source.catalogue, k.kit).toContain(`@kition/${k.kit}-`)
+      expect(k.source.catalogue, k.kit).toContain(`@kition/${releasedId(k.kit)}-`)
       expect(k.source.catalogue, k.kit).toContain(`@${k.version}`)
     }
     expect(COMMAND_KITS.map((k) => k.kit).sort()).toEqual(KITS.map((k) => k.id).sort())
     expect(PUBLISHED_COMMAND_KITS.map((k) => k.kit).sort()).toEqual([...PUBLISHED_KITS].sort())
-    expect(UNPUBLISHED_COMMAND_KITS).toEqual([])
+    expect(UNPUBLISHED_COMMAND_KITS.map((k) => k.kit)).toEqual(UNRELEASED)
     expect(DEV_COMMANDS_SOURCE).toMatch(/^@kition\/kits@\S+ and @kition\/cli@\S+/)
   })
 

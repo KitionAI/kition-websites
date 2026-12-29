@@ -1,4 +1,6 @@
 import FORMATS from '../generated/viewer-formats/viewer-formats.json'
+import { siteKit } from './next-release.mjs'
+import { kitName } from './kits'
 import { LIVE_KITS, type LiveKitId } from './kits-origin'
 
 
@@ -18,7 +20,10 @@ export interface ViewerFormatsRow {
   source: string
 }
 
-export const VIEWER_FORMATS: ViewerFormatsRow[] = FORMATS.kits
+export const VIEWER_FORMATS: ViewerFormatsRow[] = FORMATS.kits.flatMap((row) => {
+  const kit = siteKit(row.kit)
+  return kit ? [kit === row.kit ? row : { ...row, kit, name: kitName(kit) }] : []
+})
 
 /** The kits at each KHP level, by name, from the published kits' manifests. */
 export const kitsAtLevel = (level: string): string[] => VIEWER_FORMATS.filter((row) => row.level === level).map((row) => row.name)

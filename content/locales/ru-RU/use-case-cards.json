@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "Иллюстрация холста со стопкой слоёв изображения рядом с панелью слоёв"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "Редактируйте векторную графику на монтажных областях"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "Один плакат во всех размерах"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "Загрузите графику в SVG, AI или EPS и редактируйте фигуры, контуры, заливку и текст на монтажных областях, а агент добавит новые области за вас."
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "Агент сделает плакат с вашим текстом, превратит его в квадратный пост, сторис и картинку для ссылки и сразу везде поменяет дату."
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "Иллюстрация · Иконки · Фирменная графика"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "Мероприятия · Магазины · Соцсети"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "Векторная иллюстрация"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "Плакаты и посты"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "Иллюстрация векторной монтажной области с кривым контуром, его опорными точками и маркерами"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "Иллюстрация: один дизайн плаката в виде вертикальной страницы, квадратного поста и широкого баннера"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "Верстайте страницы с фреймами и стилями"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "Проектируйте экраны приложений из компонентов"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "Откройте файл IDML или макет .klayout и работайте со страницами, фреймами, материалами, стилями абзацев, образцами цвета и таблицами вместе с агентом."
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "Соберите с агентом экраны из фреймов, автолейаута и компонентов, проверьте, не выходит ли текст за границы и хватает ли контраста, и передайте их разработчикам."
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "Флаеры · Буклеты · Макеты страниц"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "Экраны приложений · Сайты · Прототипы"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "Вёрстка"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "Дизайн сайтов и приложений"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "Иллюстрация разворота с текстовыми фреймами, фреймом изображения и образцами цвета"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "Иллюстрация: три экрана приложения, связанные в сценарий, с общим компонентом кнопки"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "Музыка точно по длине вашего видео"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "Агент запишет фоновую музыку нотами, подгонит её под точную длину видео и экспортирует WAV, который заканчивается вместе с картинкой."
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "Видео · Подкасты · Игры"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "Музыка"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "Иллюстрация: разделы песни над рядами клипов ударных, баса и клавишных"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

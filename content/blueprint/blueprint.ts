@@ -108,7 +108,7 @@ export const BLUEPRINT_SITE_COPY: Record<BlueprintLocale, {
   },
 }
 
-const KITS_16 = 'Board, CAD, Design, Doc, Film, HTML, Layout, Motion, Note, PDF, Photo, Scene, Sheet, Slide, Table and Vector'
+const KITS_16 = 'Board, CAD, Design, Doc, Film, HTML, Mockup, Motion, Music, Note, PDF, Photo, Scene (3D), Sheet, Slide and Table'
 const DEV = 'https://developer.kition.ai'
 const ONE = 'https://one.kition.ai'
 
@@ -642,7 +642,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
             heading: '2. One way to name them',
             requires: ['D72', 'D73'],
             paragraphs: [
-              'A command id is `namespace.action`, each part in lower camel case: `page.add`, `text.insert`, `format.bold`. A third part may name a part of the object: `layer.clippingMask.toggle`.',
+              'A command id is `namespace.action`, each part in lower camel case: `page.add`, `text.insert`, `format.bold`. A third part may name a part of the object: `layer.mask.invert`.',
               'The namespace is the object the command acts on (`layer`, `page`, `clip`), not the menu, ribbon tab or panel where the editor shows it: bold is `format.bold`, not the name of the tab its button sits on. An object has one name in every kit: a file is `file`, never `document`.',
               'Of the {{agentCommands}} commands the kits offer agents, {{namedCommands}} are named this way.',
               'The action says what is done. The common verbs each have one meaning:',
@@ -770,7 +770,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
             heading: '2. 一种起名方式',
             requires: ['D72', 'D73'],
             paragraphs: [
-              '命令 id 写成 `命名空间.动作`，每一段都是小驼峰：`page.add`、`text.insert`、`format.bold`。第三段可以指对象的一个组成部分：`layer.clippingMask.toggle`。',
+              '命令 id 写成 `命名空间.动作`，每一段都是小驼峰：`page.add`、`text.insert`、`format.bold`。第三段可以指对象的一个组成部分：`layer.mask.invert`。',
               '命名空间是命令操作的对象（`layer`、`page`、`clip`），不是编辑器把它放在哪个菜单、哪个功能区选项卡、哪个面板：加粗是 `format.bold`，不跟着按钮所在的选项卡起名。同一种对象在每个 kit 里叫同一个名字：文件就是 `file`，不叫 `document`。',
               'kit 提供给 agent 的 {{agentCommands}} 条命令里，有 {{namedCommands}} 条是这样命名的。',
               '动作说的是做什么。常用的动词，每个只有一个意思：',
@@ -916,7 +916,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
               'Real-time co-editing is part of **Kition One**, the self-hosted team workspace built on the same kits. Its server puts everyone’s changes in one order.',
             ],
             bullets: [
-              'Several people edit the same file at once, in every one of the sixteen kinds, each in their own color. Typing merges; the cell, shape or layer someone is changing stays theirs until they finish.',
+              'Several people edit the same file at once, in every kind that opens today, each in their own color. Typing merges; the cell, shape or layer someone is changing stays theirs until they finish.',
               'People who can only view a file follow it live, and see each change as it happens.',
               'A server restart loses no acknowledged edit.',
               '**Kition One** is free for up to 10 concurrent connections, with every feature; beyond 10, $240 per connection per year. See [one.kition.ai](https://one.kition.ai).',

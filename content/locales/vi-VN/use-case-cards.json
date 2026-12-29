@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "Hình minh họa canvas gồm các layer ảnh xếp chồng bên cạnh bảng layer"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "Chỉnh sửa hình vector trên artboard"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "Một áp phích, đủ mọi kích thước"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "Đưa hình SVG, AI hoặc EPS vào và chỉnh sửa hình khối, path, màu tô và chữ trên artboard, còn Agent thêm artboard giúp bạn."
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "Để Agent làm áp phích từ lời của bạn, chuyển thành bài đăng vuông, story và ảnh liên kết, rồi đổi ngày trên tất cả cùng một lúc."
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "Minh họa · Biểu tượng · Đồ họa thương hiệu"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "Sự kiện · Cửa hàng · Mạng xã hội"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "Minh họa vector"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "Áp phích và bài đăng"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "Hình minh họa một artboard vector với một path cong, các điểm neo và tay nắm"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "Hình minh họa một thiết kế áp phích ở dạng trang dọc, bài đăng vuông và banner ngang"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "Dàn trang với khung và style"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "Thiết kế màn hình ứng dụng bằng component"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "Mở tệp IDML hoặc bố cục .klayout và làm việc với trang, khung, story, style đoạn văn, mẫu màu và bảng cùng với Agent."
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "Cùng Agent dựng màn hình từ khung, auto layout và component, kiểm tra chữ bị tràn và độ tương phản thấp, rồi bàn giao cho lập trình viên."
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "Tờ rơi · Brochure · Dàn trang"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "Màn hình ứng dụng · Trang web · Nguyên mẫu"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "Dàn trang"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "Thiết kế trang web và ứng dụng"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "Hình minh họa bố cục hai trang với khung chữ, khung ảnh và các mẫu màu"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "Hình minh họa ba màn hình ứng dụng nối thành một luồng, dùng chung một component nút bấm"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "Viết nhạc dài đúng bằng video của bạn"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "Nhờ Agent viết nhạc nền bằng nốt nhạc, khớp với đúng độ dài video và xuất tệp WAV kết thúc cùng lúc với hình."
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "Video · Podcast · Trò chơi"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "Âm nhạc"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "Hình minh họa một bài hát với các đoạn nằm trên những hàng clip trống, bass và phím đàn"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

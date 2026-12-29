@@ -70,7 +70,7 @@ describe('the kition-showcase checkout', () => {
   })
 
   it('lists the kits in the order of Kition Desktop\'s create menu, group by group', () => {
-    expect(SITE_KIT_ORDER).toEqual(['note', 'table', 'board', 'doc', 'sheet', 'slide', 'pdf', 'html', 'photo', 'vector', 'layout', 'design', 'film', 'motion', 'cad', 'scene'])
+    expect(SITE_KIT_ORDER).toEqual(['note', 'table', 'board', 'doc', 'sheet', 'slide', 'pdf', 'html', 'photo', 'design', 'mockup', 'film', 'motion', 'music', 'cad', 'scene'])
     expect(SITE_KIT_ORDER).toEqual(CREATE_MENU.flatMap((g) => g.kits))
     expect(CREATE_MENU.map((g) => g.label)).toEqual(['Office', 'Design', 'Media', 'Engineering'])
   })

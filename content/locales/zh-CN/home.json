@@ -476,8 +476,8 @@
     "text": "个 kit"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "动画、视频、照片、幻灯片、矢量、3D、电子表格、文档等"
+    "source": "2954ed50b94e",
+    "text": "视频、音乐、照片、海报、3D、幻灯片、电子表格、文档等"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "模型对一个工具越熟悉，就用得越好。所以 kit 是开放的，它们的命令遵循同一套标准。"
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "通用操作名称相同。edit.undo 和 edit.redo 在全部 {kits} 个 kit 中都有，edit.copy 和 edit.paste 则有 {copies} 个 kit 支持。"
+    "source": "afc9070c3e36",
+    "text": "通用操作名称相同。edit.undo 和 edit.redo 在已发布的全部 {kits} 个 kit 中都有，edit.copy 和 edit.paste 则有 {copies} 个 kit 支持。"
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "使用场景"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "动画、视频、照片、矢量、排版和幻灯片工作，以及研究、文档审阅和报告。"
+    "source": "b64fa044e7be",
+    "text": "动画、视频、音乐、照片、海报和幻灯片工作，以及研究、文档审阅和报告。"
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "文档"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "AI 文档编辑、AI 表格、排版和设计导出的指南。"
+    "source": "fe226a3df44f",
+    "text": "AI 文档编辑、AI 表格、海报和导出的指南。"
   },
   "faq.label": {
     "source": "a4bee3a98d59",

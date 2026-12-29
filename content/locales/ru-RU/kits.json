@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "Редактирование изображений по слоям: открывает и сохраняет файлы PSD, PSB и .kphoto, экспортирует сведённые копии в PNG, JPEG, TIFF и WebP и видео MP4."
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "Рисуйте."
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "Векторная иллюстрация"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": "Векторная иллюстрация: открывает и сохраняет файлы .svg и .kvector, читает AI и EPS и экспортирует SVG, PDF, AI, EPS, DXF, PNG и другие форматы изображений."
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "Верстайте."
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "Макеты и графика для соцсетей"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": "Вёрстка страниц: открывает файлы .klayout и IDML, сохраняет .klayout и экспортирует PDF, PNG, JPEG, HTML, IDML и EPUB."
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "Оформляйте."
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "Плакаты, обложки и посты"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": "Плакаты, обложки, посты и баннеры в файлах .kdesign: закончите одну страницу, получите её во всех остальных нужных размерах и экспортируйте в PNG, JPEG, SVG или PDF."
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "Прототипируйте."
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "Дизайн интерфейсов"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "Дизайн сайтов и приложений"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": "Дизайн интерфейсов и прототипирование: открывает и сохраняет файлы .kdesign, читает файлы .fig и Sketch и экспортирует SVG, PNG, JPEG, WebP, PDF, .fig и видео MP4."
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": "Дизайн и прототипирование сайтов и приложений: открывает и сохраняет файлы .kmockup, читает файлы .fig и Sketch и экспортирует SVG, PNG, JPEG, WebP, PDF, .fig и видео MP4."
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": "Моушн-графика и визуальные эффекты в проектах .kmotion с экспортом в MP4, WebM, GIF или Lottie либо в виде кадров и звука."
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "Сочиняйте."
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "Песни и фоновая музыка"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": "Песни и фоновая музыка, записанные нотами в файлах .kmusic, с инструментами и микшером: точно по длине вашего видео, с экспортом в WAV или MIDI."
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "Проектируйте."
@@ -180,8 +180,8 @@
     "text": "2D-черчение: открывает и сохраняет файлы DXF и экспортирует PDF, SVG и PNG."
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "Моделируйте."
+    "source": "822be3051cad",
+    "text": "Моделируйте в 3D."
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

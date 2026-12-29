@@ -139,7 +139,7 @@ export const POSTS_GETTING_STARTED: BlogPost[] = [
         heading: 'In one sentence',
         paragraphs: [
           'Kition Desktop is **the open pro suite for AI**: sixteen professional editors in one free desktop app, used by you and your AI agent on the same files.',
-          'Each editor is a **kit**: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Vector, Layout, Design, Film, Motion, CAD and Scene. A kit opens a real file, such as a `.docx`, `.xlsx`, `.pptx`, `.pdf`, `.psd` or `.dxf`, edits it, and saves it in the same format, so the file still opens everywhere else. Kition Desktop is free and open source under the Apache License 2.0, and it is in beta.',
+          'Each editor is a **kit**: Note, Table, Board, Doc, Sheet, Slide, PDF, HTML, Photo, Design, Mockup, Film, Motion, Music, CAD and Scene (3D). Design (posters and covers), Mockup and Music come with the next release; the current one has Mockup under its old name, Design. A kit opens a real file, such as a `.docx`, `.xlsx`, `.pptx`, `.pdf`, `.psd` or `.dxf`, edits it, and saves it in the same format, so the file still opens everywhere else. Kition Desktop is free and open source under the Apache License 2.0, and it is in beta.',
         ],
       },
       {
@@ -153,7 +153,7 @@ export const POSTS_GETTING_STARTED: BlogPost[] = [
         heading: 'What is in the app',
         bullets: [
           '**A workspace** is an ordinary folder you choose. Your files stay in it, on your computer; Kition does not move them to a server.',
-          '**Sixteen kits** in four groups of the create menu: Office (Note, Table, Board, Doc, Sheet, Slide, PDF, HTML), Design (Photo, Vector, Layout, Design), Media (Film, Motion) and Engineering (CAD, Scene). Doc, Sheet, Slide and PDF open with a classic ribbon by default; kits such as Photo, Film and Vector open with menus, and you can switch.',
+          '**Sixteen kits** in four groups of the create menu: Office (Note, Table, Board, Doc, Sheet, Slide, PDF, HTML), Design (Photo, Design, Mockup), Media (Film, Motion, Music) and Engineering (CAD, Scene). Doc, Sheet, Slide and PDF open with a classic ribbon by default; kits such as Photo, Film and Mockup open with menus, and you can switch.',
           '**Save As and export**: Save As writes a copy in the kit’s own format, and each kit exports to the formats it supports, such as PDF, PNG, CSV or MP4.',
           '**A read-only viewer** for pictures, video, audio and text that no kit edits.',
           '**Version history** for kit documents: a version is kept when you save, after the agent edits and every few minutes while you work, and you can restore any of them.',

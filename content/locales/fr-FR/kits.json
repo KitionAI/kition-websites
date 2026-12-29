@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "L’édition d’images par calques, qui ouvre et enregistre les fichiers PSD, PSB et .kphoto, et exporte des copies aplaties en PNG, JPEG, TIFF et WebP ainsi que des vidéos MP4."
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "Illustrez."
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "Illustration vectorielle"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": "L’illustration vectorielle, qui ouvre et enregistre les fichiers .svg et .kvector, lit AI et EPS, et exporte en SVG, PDF, AI, EPS, DXF, PNG et d’autres formats d’image."
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "Mettez en page."
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "Mises en page et visuels pour les réseaux sociaux"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": "La mise en page, qui ouvre les fichiers .klayout et IDML, enregistre en .klayout et exporte en PDF, PNG, JPEG, HTML, IDML et EPUB."
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "Créez."
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "Affiches, couvertures et publications"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": "Des affiches, couvertures, publications et bannières dans des fichiers .kdesign : terminez une page, obtenez-la dans tous les autres formats voulus et exportez en PNG, JPEG, SVG ou PDF."
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "Prototypez."
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "Design d’interface"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "Design de sites et d’applications"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": "Le design et le prototypage d’interfaces, qui ouvre et enregistre les fichiers .kdesign, lit les fichiers .fig et Sketch, et exporte en SVG, PNG, JPEG, WebP, PDF, .fig et vidéo MP4."
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": "Le design et le prototypage de sites et d’applications, qui ouvre et enregistre les fichiers .kmockup, lit les fichiers .fig et Sketch, et exporte en SVG, PNG, JPEG, WebP, PDF, .fig et vidéo MP4."
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": "Le motion design et les effets visuels dans des projets .kmotion, exportés en MP4, WebM, GIF ou Lottie, ou en images et en audio."
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "Composez."
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "Chansons et musiques de fond"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": "Des chansons et des musiques de fond écrites en notes dans des fichiers .kmusic, avec des instruments et une table de mixage, à la durée exacte de votre vidéo, exportées en WAV ou MIDI."
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "Concevez."
@@ -180,8 +180,8 @@
     "text": "Le dessin 2D, qui ouvre et enregistre les fichiers DXF et exporte en PDF, SVG et PNG."
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "Modélisez."
+    "source": "822be3051cad",
+    "text": "Modélisez en 3D."
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

@@ -36,8 +36,8 @@
     "text": "각 샘플에는 그것을 만든 단계와 kit이 저장한 파일이 포함됩니다. 일부 샘플은 재생도 볼 수 있습니다."
   },
   "D83": {
-    "source": "041ac06627c5",
-    "text": "{kits}개 kit 각각의 편집 스킬이 Claude Code와 DeepSeek Harness 플러그인에 들어 있습니다."
+    "source": "8671cb0bfad0",
+    "text": "공개된 {kits}개 kit 각각의 편집 스킬이 Claude Code와 DeepSeek Harness 플러그인에 들어 있습니다."
   },
   "D86": {
     "source": "7f745e69a56b",

@@ -3,6 +3,7 @@ import { Link } from '@kition-websites/ui/routed/router'
 import ReactMarkdown, { type Components } from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { commandHref } from '@kition-websites/content/kits/dev-commands'
+import { siteKit } from '@kition-websites/content/kits/next-release.mjs'
 import { CodeBlock } from './DevDocs'
 
 /**
@@ -90,7 +91,7 @@ export function skillLinkTarget(href: string, commandPages: ReadonlySet<string>)
   if (/^https?:\/\//.test(href)) return { kind: 'url', href }
   const command = /^\/kits\/([a-z]+)\/commands\/([^/?#]+)\/?$/.exec(href)
   if (command) {
-    const page = commandHref(command[1], decodeURIComponent(command[2]))
+    const page = commandHref(siteKit(command[1]) ?? command[1], decodeURIComponent(command[2]))
     return commandPages.has(page) ? { kind: 'route', href: page } : null
   }
   return null

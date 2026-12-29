@@ -53,13 +53,13 @@ export const FEATURE_REDIRECTS: Record<string, string> = {
   // A kit's features are on its showcase Info tab since 2026-12-10 (owner): the kit feature pages
   // and their earlier names go there.
   board: '/showcase/board/info',
-  layout: '/showcase/layout/info',
+  layout: '/showcase/design/info',
   note: '/showcase/note/info',
   table: '/showcase/table/info',
   whiteboards: '/showcase/board/info',
   'data-tables': '/showcase/table/info',
   'document-editor': '/showcase/note/info',
-  'layout-studio': '/showcase/layout/info',
+  'layout-studio': '/showcase/design/info',
 }
 
 export default function FeatureDetail() {

@@ -169,7 +169,7 @@
     "label": "(06) The whole pitch",
     "title": "Two numbers.",
     "kits": "kits",
-    "kitsNote": "Animation, film, photo, slides, vector, 3D, sheets, docs and more",
+    "kitsNote": "Film, music, photo, posters, 3D, slides, sheets, docs and more",
     "tools": "toolset"
   },
   "why": {
@@ -187,7 +187,7 @@
     "label": "(07) Built to be learned",
     "title": "Built for models <em>to learn.</em>",
     "lede": "A model uses a tool well when it already knows it. So the kits are open, and their commands follow one standard.",
-    "naming": "Shared actions have the same names. edit.undo and edit.redo are in all {kits} kits, edit.copy and edit.paste in {copies}.",
+    "naming": "Shared actions have the same names. edit.undo and edit.redo are in all {kits} published kits, edit.copy and edit.paste in {copies}.",
     "points": {
       "D68": {
         "title": "One naming standard",
@@ -288,7 +288,7 @@
     "hubs": {
       "use-cases": {
         "title": "Use cases",
-        "body": "Animation, video, photo, vector, layout and slide work, then research, document review and reporting."
+        "body": "Animation, video, music, photo, poster and slide work, then research, document review and reporting."
       },
       "skills": {
         "title": "Skills",
@@ -308,7 +308,7 @@
       },
       "docs": {
         "title": "Docs",
-        "body": "Guides for AI document editing, AI tables, layouts and design exports."
+        "body": "Guides for AI document editing, AI tables, posters and exports."
       }
     }
   },

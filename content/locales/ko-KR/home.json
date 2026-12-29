@@ -476,8 +476,8 @@
     "text": "kit"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "애니메이션, 영상, 사진, 슬라이드, 벡터, 3D, 시트, 문서 등"
+    "source": "2954ed50b94e",
+    "text": "영상, 음악, 사진, 포스터, 3D, 슬라이드, 시트, 문서 등"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "모델은 이미 아는 도구를 잘 씁니다. 그래서 kit은 공개되어 있고, 명령은 하나의 표준을 따릅니다."
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "공통 작업은 이름이 같습니다. edit.undo와 edit.redo는 {kits}개 kit 모두에, edit.copy와 edit.paste는 {copies}개 kit에 있습니다."
+    "source": "afc9070c3e36",
+    "text": "공통 작업은 이름이 같습니다. edit.undo와 edit.redo는 공개된 {kits}개 kit 모두에, edit.copy와 edit.paste는 {copies}개 kit에 있습니다."
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "활용 사례"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "애니메이션, 영상, 사진, 벡터, 레이아웃, 슬라이드 작업, 그리고 리서치, 문서 검토, 보고."
+    "source": "b64fa044e7be",
+    "text": "애니메이션, 영상, 음악, 사진, 포스터, 슬라이드 작업, 그리고 리서치, 문서 검토, 보고."
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "문서"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "AI 문서 편집, AI 테이블, 레이아웃, 디자인 내보내기 가이드."
+    "source": "fe226a3df44f",
+    "text": "AI 문서 편집, AI 테이블, 포스터, 내보내기 가이드."
   },
   "faq.label": {
     "source": "a4bee3a98d59",

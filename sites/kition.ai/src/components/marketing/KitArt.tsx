@@ -191,42 +191,72 @@ const SCENES: Record<string, (c: string, seed: number) => ReactNode> = {
       ))}
     </>
   ),
-  // An artboard with a bezier path, its anchors and handles, and two shapes.
-  vector: (c) => (
+  // One poster in three sizes: a portrait page, a square post and a wide banner.
+  design: (c) => (
     <>
-      {panel(60, 32, 520, 320)}
-      <path d="M120 290C170 110 300 90 340 200S500 300 530 120" fill="none" stroke={c} strokeWidth="6" strokeLinecap="round" />
-      <line x1="120" y1="290" x2="170" y2="110" stroke={DIM} strokeWidth="1.5" />
-      <line x1="300" y1="90" x2="380" y2="310" stroke={DIM} strokeWidth="1.5" />
-      <line x1="500" y1="300" x2="530" y2="120" stroke={DIM} strokeWidth="1.5" />
-      {[[120, 290], [340, 200], [530, 120]].map(([x, y]) => (
-        <rect key={`${x}`} x={x - 7} y={y - 7} width="14" height="14" fill={INK} stroke="#fff" strokeWidth="2" />
-      ))}
-      {[[170, 110], [300, 90], [380, 310], [500, 300]].map(([x, y]) => (
-        <circle key={`${x}-${y}`} cx={x} cy={y} r="5" fill={c} />
-      ))}
-      <rect x="400" y="60" width="70" height="50" rx="2" fill="none" stroke={c} strokeOpacity="0.6" strokeWidth="3" />
-      <ellipse cx="180" cy="80" rx="34" ry="22" fill={c} opacity="0.35" />
+      <rect x="48" y="32" width="214" height="320" rx="6" fill={c} opacity="0.16" />
+      <circle cx="214" cy="84" r="62" fill={c} opacity="0.85" />
+      <rect x="70" y="168" width="150" height="24" rx="4" fill="#fff" opacity="0.9" />
+      <rect x="70" y="202" width="112" height="24" rx="4" fill="#fff" opacity="0.9" />
+      <rect x="70" y="272" width="170" height="58" rx="5" fill={c} opacity="0.35" />
+      <rect x="84" y="286" width="96" height="8" rx="3" fill="#fff" opacity="0.7" />
+      <rect x="84" y="304" width="66" height="8" rx="3" fill="#fff" opacity="0.7" />
+      <path d="M274 130h30M274 262h30" stroke={DIM} strokeWidth="2" strokeDasharray="5 5" />
+      <rect x="316" y="32" width="176" height="176" rx="6" fill={c} opacity="0.16" />
+      <circle cx="452" cy="72" r="38" fill={c} opacity="0.85" />
+      <rect x="334" y="104" width="104" height="17" rx="3" fill="#fff" opacity="0.9" />
+      <rect x="334" y="128" width="78" height="17" rx="3" fill="#fff" opacity="0.9" />
+      <rect x="334" y="164" width="116" height="28" rx="4" fill={c} opacity="0.35" />
+      <rect x="316" y="226" width="284" height="112" rx="6" fill={c} opacity="0.16" />
+      <circle cx="548" cy="278" r="38" fill={c} opacity="0.85" />
+      <rect x="334" y="246" width="136" height="17" rx="3" fill="#fff" opacity="0.9" />
+      <rect x="334" y="270" width="96" height="17" rx="3" fill="#fff" opacity="0.9" />
+      <rect x="334" y="302" width="116" height="20" rx="4" fill={c} opacity="0.35" />
     </>
   ),
-  // A two-page spread with text frames, a picture frame and a swatch row.
-  layout: (c) => (
+  // Three app screens linked into a flow, with the same button on each.
+  mockup: (c) => (
     <>
-      <rect x="70" y="32" width="250" height="320" rx="4" fill="rgba(255,255,255,0.05)" stroke={LINE} />
-      <rect x="320" y="32" width="250" height="320" rx="4" fill="rgba(255,255,255,0.05)" stroke={LINE} />
-      <rect x="96" y="60" width="180" height="20" rx="3" fill={c} />
-      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-        <rect key={i} x="96" y={100 + i * 18} width={i % 3 === 2 ? 120 : 198} height="7" rx="3" fill={DIM} />
+      {[0, 1, 2].map((i) => (
+        <g key={i}>
+          {panel(56 + i * 188, 36, 152, 312)}
+          <rect x={72 + i * 188} y="56" width="70" height="12" rx="4" fill={c} />
+          {i === 0 ? <rect x="72" y="84" width="120" height="92" rx="8" fill={c} opacity="0.2" /> : null}
+          {i === 1 ? [0, 1, 2].map((r) => (
+            <g key={r}>
+              <rect x="260" y={84 + r * 44} width="30" height="30" rx="8" fill={c} opacity="0.35" />
+              <rect x="298" y={92 + r * 44} width="66" height="7" rx="3" fill={DIM} />
+              <rect x="298" y={104 + r * 44} width="42" height="6" rx="3" fill={DIM} />
+            </g>
+          )) : null}
+          {i === 2 ? <circle cx="508" cy="142" r="44" fill="none" stroke={c} strokeWidth="9" strokeDasharray="190 90" strokeLinecap="round" /> : null}
+          <rect x={72 + i * 188} y="232" width="96" height="7" rx="3" fill={DIM} />
+          <rect x={72 + i * 188} y="248" width="70" height="7" rx="3" fill={DIM} />
+          <rect x={72 + i * 188} y="292" width="120" height="34" rx="17" fill={c} />
+        </g>
       ))}
-      <rect x="96" y="246" width="198" height="80" fill="none" stroke={c} strokeOpacity="0.5" strokeDasharray="6 5" strokeWidth="2" />
-      <rect x="346" y="60" width="198" height="150" fill={c} opacity="0.2" />
-      <path d="M346 60l198 150M544 60L346 210" stroke={c} strokeOpacity="0.5" strokeWidth="2" />
-      {[0, 1, 2, 3].map((i) => (
-        <rect key={i} x="346" y={230 + i * 18} width={i === 3 ? 110 : 198} height="7" rx="3" fill={DIM} />
+      <path d="M192 309C226 309 212 190 244 190M380 309C414 309 400 190 432 190" fill="none" stroke="#fff" strokeOpacity="0.6" strokeWidth="2.5" />
+    </>
+  ),
+  // A song: named sections above rows of clips, with their notes, and the playhead.
+  music: (c) => (
+    <>
+      {panel(40, 32, 560, 320)}
+      {[[128, 96], [228, 152], [384, 152], [540, 44]].map(([x, w], i) => (
+        <rect key={x} x={x} y="48" width={w} height="22" rx="4" fill={c} opacity={0.2 + (i % 2) * 0.25} />
       ))}
-      {[1, 0.7, 0.45, 0.25].map((o, i) => (
-        <rect key={o} x={346 + i * 30} y="314" width="22" height="22" rx="4" fill={c} opacity={o} />
+      {[[228, 308], [128, 408], [128, 456], [384, 152]].map(([x, w], r) => (
+        <g key={r}>
+          <rect x="56" y={96 + r * 62} width="52" height="8" rx="3" fill={DIM} />
+          <rect x="56" y={110 + r * 62} width="34" height="6" rx="3" fill={DIM} opacity="0.6" />
+          <rect x={x} y={84 + r * 62} width={w} height="48" rx="6" fill={c} fillOpacity="0.2" stroke={c} strokeOpacity="0.6" />
+          {Array.from({ length: Math.floor((w - 12) / 26) }, (_, k) => (
+            <rect key={k} x={x + 8 + k * 26} y={92 + r * 62 + ((k * (r + 2)) % 5) * 7} width={r === 2 ? 22 : 12} height="5" rx="2" fill={c} />
+          ))}
+        </g>
       ))}
+      <path d="M332 40v304" stroke="#fff" strokeWidth="2" />
+      <path d="M325 38h14l-7 9z" fill="#fff" />
     </>
   ),
   // A slide list beside the current slide with a title and placeholders.

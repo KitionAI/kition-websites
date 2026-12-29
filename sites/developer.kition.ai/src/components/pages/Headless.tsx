@@ -75,7 +75,7 @@ export default function Headless() {
             { call: 'doc.run(async (context) => …)', does: 'Load, edit and context.sync(): one batched change per sync; context.commands.run for any command of the kit.', guide: 'script' },
             { call: 'file.save() · saveAs()', does: 'Writes the file; nothing is written until you ask.', guide: 'headless' },
             { call: 'file.shutdown()', does: 'Stops the kit process.', guide: 'headless' },
-            { call: "import '@kition/sdk/script/kits/<kit>'", does: 'Typings per kit, generated from its schema: one subpath for each of the 16 kits (@kition/sdk/script/kits/note, …/sheet, …).', guide: 'script' },
+            { call: "import '@kition/sdk/script/kits/<kit>'", does: 'Typings per kit, generated from its schema: one subpath for each published kit (@kition/sdk/script/kits/note, …/sheet, …).', guide: 'script' },
           ]}
         />
       </section>

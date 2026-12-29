@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "Katmanlar panelinin yanında üst üste görsel katmanlarından oluşan bir tuval çizimi"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "Çizim yüzeylerinde vektör çizimleri düzenleyin"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "Tek bir afişi her boyutta hazırlayın"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "SVG, AI veya EPS çizimlerini içe aktarın; çizim yüzeylerinde şekilleri, yolları, boyayı ve yazıyı düzenleyin, Ajan da sizin için çizim yüzeyleri eklesin."
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "Ajan sizin sözlerinizle bir afiş hazırlasın, onu kare gönderiye, hikâyeye ve bağlantı görseline dönüştürsün ve tarihi hepsinde bir seferde değiştirsin."
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "İllüstrasyon · İkonlar · Marka grafikleri"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "Etkinlikler · Mağazalar · Sosyal medya"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "Vektör illüstrasyon"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "Afişler ve sosyal medya gönderileri"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "Eğri bir yol, bağlantı noktaları ve tutamaçları içeren bir vektör çizim yüzeyi çizimi"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "Tek bir afiş tasarımının dikey sayfa, kare gönderi ve geniş banner hâllerini gösteren çizim"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "Sayfaları çerçeveler ve stillerle düzenleyin"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "Uygulama ekranlarını bileşenlerle tasarlayın"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "Bir IDML dosyası ya da .klayout sayfa düzeni açın; Ajanla birlikte sayfalar, çerçeveler, metin akışları, paragraf stilleri, renk örnekleri ve tablolarla çalışın."
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "Ajanla birlikte çerçeveler, otomatik yerleşim ve bileşenlerden ekranlar kurun, taşan metinleri ve düşük kontrastı denetleyin ve geliştiricilere teslim edin."
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "El ilanları · Broşürler · Sayfa düzenleri"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "Uygulama ekranları · Web siteleri · Prototipler"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "Sayfa düzeni"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "Web sitesi ve uygulama tasarımı"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "Metin çerçeveleri, bir resim çerçevesi ve renk örnekleri içeren iki sayfalık düzen çizimi"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "Ortak bir düğme bileşeni kullanan, bir akışta birbirine bağlı üç uygulama ekranının çizimi"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "Videonuzla aynı uzunlukta müzik yazın"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "Ajan fon müziğini nota olarak yazsın, videonuzun tam uzunluğuna uydursun ve görüntüyle birlikte biten bir WAV dışa aktarsın."
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "Videolar · Podcast'ler · Oyunlar"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "Müzik"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "Davul, bas ve klavye klip sıralarının üstünde bölümleri olan bir şarkının çizimi"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

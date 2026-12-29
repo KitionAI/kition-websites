@@ -1,6 +1,7 @@
 import { useLocation } from '@kition-websites/ui/routed/router'
 import { CheckIcon, ChevronDownIcon, CopyIcon, ExternalLinkIcon, FileTextIcon, MessageSquareIcon, SparklesIcon } from '@kition/tessera/icons/react'
 import { DEV_ORIGIN } from '@kition-websites/content/kits/agent-setup'
+import { PUBLISHED_LINE } from '@kition-websites/content/kits/published-kits'
 import './dev-ai.css'
 
 /**
@@ -63,7 +64,7 @@ export const RULES: Record<string, string> = {
   kiv: 'kiv is not released yet: there is nothing to install. v0 handles slide files only (.pptx, .kslide); every command takes --json, and exit codes are 0 done, 1 conflicts, 2 a check failed, 4 usage or environment error.',
 }
 
-const BASE_RULE = 'Use only the APIs, options and commands these docs show; do not guess names. All 16 Kition kits are published.'
+const BASE_RULE = `Use only the APIs, options and commands these docs show; do not guess names. ${PUBLISHED_LINE}`
 
 /** The prompt "Copy a prompt for your assistant" copies. */
 export function pagePrompt({ title, path, topic, origin = DEV_ORIGIN }: { title: string; path: string; topic?: string; origin?: string }): string {

@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "插圖：疊放影像圖層的畫布，旁邊是圖層面板"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "在工作區域上編輯向量圖稿"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "一張海報，做成所有尺寸"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "匯入 SVG、AI 或 EPS 圖稿，在工作區域上編輯圖形、路徑、上色與文字，並由 Agent 幫你新增工作區域。"
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "讓 Agent 依你的文字做一張海報，再變成方形貼文圖、限時動態圖與連結預覽圖，日期改一次，所有尺寸一起改。"
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "插畫 · 圖示 · 品牌圖像"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "活動 · 店家 · 社群貼文"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "向量插畫"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "海報與社群貼文圖"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "插圖：一個向量工作區域，上面有一條曲線路徑及其錨點與控制把手"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "插圖：同一張海報設計的直式頁面、方形貼文圖與寬幅橫幅"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "用框架與樣式排版頁面"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "用元件設計 App 畫面"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "開啟 IDML 檔案或 .klayout 版面，和 Agent 一起處理頁面、框架、文章、段落樣式、色票與表格。"
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "和 Agent 一起用畫框、自動版面與元件組出畫面，檢查文字溢出與對比過低的問題，再交給開發者。"
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "傳單 · 手冊 · 頁面排版"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "App 畫面 · 網站 · 原型"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "頁面排版"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "網站與 App 介面設計"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "插圖：一個雙頁版面，有文字框、圖片框與色票"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "插圖：三個 App 畫面連成一個流程，共用同一個按鈕元件"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "寫一段和影片一樣長的音樂"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "讓 Agent 用音符寫一段配樂，長度剛好對上你的影片，再匯出和畫面同時結束的 WAV。"
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "影片 · Podcast · 遊戲"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "音樂"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "插圖：一首歌的段落，下方是鼓、貝斯與鍵盤的一排排片段"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

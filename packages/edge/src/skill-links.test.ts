@@ -1,10 +1,14 @@
 // The agent skills developer.kition.ai serves as they are (/skills/<name>/SKILL.md) link each kit
 // command as /kits/<kit>/commands/<id>/. Every such link that names a command of the reference must
-// reach that command's page on developer.kition.ai: the Worker sends it on with one 301.
+// reach that command's page on developer.kition.ai: the Worker sends it on with one 301, and with a
+// second one where the sites have the kit under another name than the release (next-release.mjs). A
+// link to a kit the sites no longer name reaches the kits' list.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
+// @ts-expect-error a plain module without type declarations (this package does not read JavaScript)
+import { siteKit } from '@kition-websites/content/kits/next-release.mjs'
 import { portalDist, run } from './fixtures'
 
 const GENERATED = fileURLToPath(new URL('../../../content/generated/', import.meta.url))
@@ -40,12 +44,23 @@ describe("the agent skills' links to kit commands", () => {
     const resolvable = links.filter((l) => commands.get(l.kit)?.has(l.id))
     // The 0.2.4 skills link 122 commands (the 0.2.1 skills linked more than 300).
     expect(resolvable.length).toBeGreaterThan(100)
-    const pages = Object.fromEntries(resolvable.map((l) => [`/docs/kits/${l.kit}/commands/${encodeURIComponent(l.id)}/index.html`, l.id]))
+    const pages = Object.fromEntries(
+      resolvable.filter((l) => siteKit(l.kit)).map((l) => [`/docs/kits/${siteKit(l.kit)}/commands/${encodeURIComponent(l.id)}/index.html`, l.id]),
+    )
     const wrong: string[] = []
     for (const link of resolvable) {
-      const moved = await run('developer.kition.ai', portalDist(pages), link.href)
-      const location = moved.response.headers.get('Location') ?? ''
-      if (moved.response.status !== 301 || decodeURIComponent(location) !== `/docs/kits/${link.kit}/commands/${link.id}`) {
+      let moved = await run('developer.kition.ai', portalDist(pages), link.href)
+      let location = moved.response.headers.get('Location') ?? ''
+      const kit = siteKit(link.kit)
+      if (!kit) {
+        if (moved.response.status === 301 && decodeURIComponent(location) === `/docs/kits/${link.kit}/commands/${link.id}`) location = (moved = await run('developer.kition.ai', portalDist(pages), location)).response.headers.get('Location') ?? ''
+        if (moved.response.status !== 301 || location !== '/docs/kits') wrong.push(`${link.skill}: ${link.href} → ${moved.response.status} ${location}`)
+        continue
+      }
+      if (kit !== link.kit && decodeURIComponent(location) === `/docs/kits/${link.kit}/commands/${link.id}`) {
+        location = (moved = await run('developer.kition.ai', portalDist(pages), location)).response.headers.get('Location') ?? ''
+      }
+      if (moved.response.status !== 301 || decodeURIComponent(location) !== `/docs/kits/${kit}/commands/${link.id}`) {
         wrong.push(`${link.skill}: ${link.href} → ${moved.response.status} ${location}`)
         continue
       }

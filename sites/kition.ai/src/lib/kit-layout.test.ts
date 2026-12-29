@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { countWord, heroRows, pickFanGrid, verbCycle } from './kit-layout'
 import type { Kit } from '@kition-websites/content/kits/kits'
 import { KITS } from '@kition-websites/content/kits/kits'
+import { releaseNote } from '@kition-websites/content/kits/next-release.mjs'
 
 describe('heroRows', () => {
   it('keeps one desktop row up to 20 kits, then two balanced rows', () => {
@@ -28,12 +29,12 @@ describe('pickFanGrid', () => {
 })
 
 describe('verbCycle', () => {
-  it('starts on the first shipped kit and contains each shipped kit once, including html and design', () => {
+  it('starts on the first shipped kit and contains each shipped kit once, including html', () => {
     const cycle = verbCycle(KITS)
     expect(cycle[0]).toEqual({ verb: 'Write.', id: 'note' })
     expect(cycle).toContainEqual({ verb: 'Publish.', id: 'html' })
-    expect(cycle).toContainEqual({ verb: 'Prototype.', id: 'design' })
-    expect(cycle).toHaveLength(16)
+    // Every kit the released app has under the name the sites give it, and no other.
+    expect(cycle.map((c) => c.id)).toEqual(KITS.map((k) => k.id).filter((id) => !releaseNote(id)))
   })
 
   it('excludes a soon kit via a test-only entry', () => {
@@ -43,7 +44,7 @@ describe('verbCycle', () => {
     }
     const cycle = verbCycle([...KITS, soonKit])
     expect(cycle.map((c) => c.id)).not.toContain('test-soon')
-    expect(cycle).toHaveLength(KITS.length)
+    expect(cycle).toEqual(verbCycle(KITS))
   })
 })
 

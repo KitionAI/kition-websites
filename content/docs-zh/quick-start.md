@@ -1,13 +1,13 @@
 <!--
 The Chinese (zh-CN) of content/pages/dev/sdk-quick-start.md (the docs' Quick start page, written for the site).
-Translated from English revision sha256 68f895b5842f6520187b1d2783e7bd4020f3786f4e1844c8279a316555e5d035
+Translated from English revision sha256 eebe6151eab1f7467554d842229b00204201235e6f179adb67d1cdf0d2599bc4
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 安装 @kition/sdk，把 kit 包（静态文件：编辑器及其 WebAssembly 引擎）放到你自己的 CDN 上，把编辑器挂载到一个元素上，并通过你自己的存储保存：四步得到一个可用的文档编辑器。
 -->
 # 快速开始：在你的页面中放一个真正的编辑器
 
-四步就能在你的页面中放一个真正的编辑器：安装软件包，把 kit 包放到你的 CDN 上，把编辑器挂载到一个元素上，并通过你自己的存储保存。每个 kit 都这样工作，16 个 kit 全部已发布；下面以 Note 为例（换成其他 kit 时只需改 kit 和文件）。它免费，不需要密钥。
+四步就能在你的页面中放一个真正的编辑器：安装软件包，把 kit 包放到你的 CDN 上，把编辑器挂载到一个元素上，并通过你自己的存储保存。每个已发布的 kit 都这样工作；下面以 Note 为例（换成其他 kit 时只需改 kit 和文件）。它免费，不需要密钥。
 
 ## 1. 安装
 

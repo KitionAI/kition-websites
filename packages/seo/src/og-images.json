@@ -10,7 +10,7 @@
       "/": "The open pro suite for AI."
     },
     "sub": "16 professional editors, one for each kind of file.",
-    "alt": "Kition: the open pro suite for AI. 16 professional editors, with a picture each kit made",
+    "alt": "Kition: the open pro suite for AI. 16 professional editors, with pictures the kits made",
     "inputs": {
       "design": 1,
       "card": {
@@ -71,19 +71,14 @@
               "sample": "photo/material-texture-swatches"
             },
             {
-              "name": "Vector",
-              "color": "#a6d64a",
-              "sample": "vector/weather-icon-set"
-            },
-            {
-              "name": "Layout",
-              "color": "#f57bbd",
-              "sample": "layout/community-garden-trifold"
-            },
-            {
               "name": "Design",
+              "color": "#f9a8d4",
+              "text": "Soon"
+            },
+            {
+              "name": "Mockup",
               "color": "#02da96",
-              "sample": "design/sales-analytics-dashboard"
+              "sample": "mockup/sales-analytics-dashboard"
             },
             {
               "name": "Film",
@@ -94,6 +89,11 @@
               "name": "Motion",
               "color": "#d27cf0",
               "sample": "motion/solar-output-bar-chart"
+            },
+            {
+              "name": "Music",
+              "color": "#5eead4",
+              "text": "Soon"
             },
             {
               "name": "CAD",
@@ -146,15 +146,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -164,6 +160,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -246,15 +246,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -264,6 +260,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -306,11 +306,11 @@
           "#ff7a6b",
           "#ff986b",
           "#4ccbf0",
-          "#a6d64a",
-          "#f57bbd",
+          "#f9a8d4",
           "#02da96",
           "#a3a7b8",
           "#d27cf0",
+          "#5eead4",
           "#8eabc8",
           "#e3a46b"
         ]
@@ -353,15 +353,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -371,6 +367,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -468,15 +468,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -486,6 +482,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -526,11 +526,11 @@
           "#ff7a6b",
           "#ff986b",
           "#4ccbf0",
-          "#a6d64a",
-          "#f57bbd",
+          "#f9a8d4",
           "#02da96",
           "#a3a7b8",
           "#d27cf0",
+          "#5eead4",
           "#8eabc8",
           "#e3a46b"
         ]
@@ -573,15 +573,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -591,6 +587,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -695,15 +695,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -713,6 +709,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -734,13 +734,13 @@
     ],
     "h1": null,
     "sub": null,
-    "alt": "Kition Showcase: 366 sample documents built by the kits' own commands, with one of each kit",
+    "alt": "Kition Showcase: 345 sample documents built by the kits' own commands, with one of each kit that has samples",
     "inputs": {
       "design": 1,
       "card": {
         "site": "Showcase",
         "eyebrow": "kition.ai/showcase",
-        "headline": "366 sample documents built by the kits' own **commands.**",
+        "headline": "345 sample documents built by the kits' own **commands.**",
         "size": "l",
         "sub": "Explore the build steps, download the files and watch selected samples play back.",
         "visual": {
@@ -792,19 +792,14 @@
               "sample": "photo/material-texture-swatches"
             },
             {
-              "name": "Vector",
-              "color": "#a6d64a",
-              "sample": "vector/weather-icon-set"
-            },
-            {
-              "name": "Layout",
-              "color": "#f57bbd",
-              "sample": "layout/community-garden-trifold"
-            },
-            {
               "name": "Design",
+              "color": "#f9a8d4",
+              "text": "Soon"
+            },
+            {
+              "name": "Mockup",
               "color": "#02da96",
-              "sample": "design/sales-analytics-dashboard"
+              "sample": "mockup/sales-analytics-dashboard"
             },
             {
               "name": "Film",
@@ -815,6 +810,11 @@
               "name": "Motion",
               "color": "#d27cf0",
               "sample": "motion/solar-output-bar-chart"
+            },
+            {
+              "name": "Music",
+              "color": "#5eead4",
+              "text": "Soon"
             },
             {
               "name": "CAD",
@@ -867,15 +867,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -885,6 +881,2166 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/note.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/note.<hash>.jpg",
+    "pages": [
+      "/showcase/note"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Note samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Notes. built by commands.",
+        "kit": {
+          "id": "note",
+          "name": "Note",
+          "color": "#8b7cf0",
+          "word": "Notes."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/table.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/table.<hash>.jpg",
+    "pages": [
+      "/showcase/table"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Table samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Tables. built by commands.",
+        "kit": {
+          "id": "table",
+          "name": "Table",
+          "color": "#3fd1bf",
+          "word": "Tables."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/board.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/board.<hash>.jpg",
+    "pages": [
+      "/showcase/board"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Board samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Boards. built by commands.",
+        "kit": {
+          "id": "board",
+          "name": "Board",
+          "color": "#ffd04d",
+          "word": "Boards."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/doc.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/doc.<hash>.jpg",
+    "pages": [
+      "/showcase/doc"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Doc samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Docs. built by commands.",
+        "kit": {
+          "id": "doc",
+          "name": "Doc",
+          "color": "#6b9bff",
+          "word": "Docs."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/sheet.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/sheet.<hash>.jpg",
+    "pages": [
+      "/showcase/sheet"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Sheet samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Sheets. built by commands.",
+        "kit": {
+          "id": "sheet",
+          "name": "Sheet",
+          "color": "#4fd17b",
+          "word": "Sheets."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/slide.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/slide.<hash>.jpg",
+    "pages": [
+      "/showcase/slide"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Slide samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Slides. built by commands.",
+        "kit": {
+          "id": "slide",
+          "name": "Slide",
+          "color": "#ff9a55",
+          "word": "Slides."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/pdf.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/pdf.<hash>.jpg",
+    "pages": [
+      "/showcase/pdf"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "PDF samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "PDFs. built by commands.",
+        "kit": {
+          "id": "pdf",
+          "name": "PDF",
+          "color": "#ff7a6b",
+          "word": "PDFs."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/html.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/html.<hash>.jpg",
+    "pages": [
+      "/showcase/html"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "HTML samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Pages. built by commands.",
+        "kit": {
+          "id": "html",
+          "name": "HTML",
+          "color": "#ff986b",
+          "word": "Pages."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/photo.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/photo.<hash>.jpg",
+    "pages": [
+      "/showcase/photo"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Photo samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Photos. built by commands.",
+        "kit": {
+          "id": "photo",
+          "name": "Photo",
+          "color": "#4ccbf0",
+          "word": "Photos."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/mockup.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/mockup.<hash>.jpg",
+    "pages": [
+      "/showcase/mockup"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Mockup samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Screens. built by commands.",
+        "kit": {
+          "id": "mockup",
+          "name": "Mockup",
+          "color": "#02da96",
+          "word": "Screens."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/film.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/film.<hash>.jpg",
+    "pages": [
+      "/showcase/film"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Film samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Films. built by commands.",
+        "kit": {
+          "id": "film",
+          "name": "Film",
+          "color": "#a3a7b8",
+          "word": "Films."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/motion.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/motion.<hash>.jpg",
+    "pages": [
+      "/showcase/motion"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Motion samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Titles. built by commands.",
+        "kit": {
+          "id": "motion",
+          "name": "Motion",
+          "color": "#d27cf0",
+          "word": "Titles."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/cad.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/cad.<hash>.jpg",
+    "pages": [
+      "/showcase/cad"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "CAD samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "Plans. built by commands.",
+        "kit": {
+          "id": "cad",
+          "name": "CAD",
+          "color": "#8eabc8",
+          "word": "Plans."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
+        ],
+        [
+          "CAD",
+          "#8eabc8"
+        ],
+        [
+          "Scene",
+          "#e3a46b"
+        ]
+      ]
+    }
+  },
+  "sites/kition.ai/src/assets/showcase/og/scene.jpg": {
+    "site": "ai",
+    "url": "/showcase/assets/scene.<hash>.jpg",
+    "pages": [
+      "/showcase/scene"
+    ],
+    "h1": null,
+    "sub": null,
+    "alt": "Scene samples in the Kition Showcase",
+    "inputs": {
+      "design": 1,
+      "card": {
+        "headline": "3D scenes. built by commands.",
+        "kit": {
+          "id": "scene",
+          "name": "Scene",
+          "color": "#e3a46b",
+          "word": "3D scenes."
+        },
+        "kits": [
+          {
+            "id": "note",
+            "color": "#8b7cf0"
+          },
+          {
+            "id": "table",
+            "color": "#3fd1bf"
+          },
+          {
+            "id": "board",
+            "color": "#ffd04d"
+          },
+          {
+            "id": "doc",
+            "color": "#6b9bff"
+          },
+          {
+            "id": "sheet",
+            "color": "#4fd17b"
+          },
+          {
+            "id": "slide",
+            "color": "#ff9a55"
+          },
+          {
+            "id": "pdf",
+            "color": "#ff7a6b"
+          },
+          {
+            "id": "html",
+            "color": "#ff986b"
+          },
+          {
+            "id": "photo",
+            "color": "#4ccbf0"
+          },
+          {
+            "id": "design",
+            "color": "#f9a8d4"
+          },
+          {
+            "id": "mockup",
+            "color": "#02da96"
+          },
+          {
+            "id": "film",
+            "color": "#a3a7b8"
+          },
+          {
+            "id": "motion",
+            "color": "#d27cf0"
+          },
+          {
+            "id": "music",
+            "color": "#5eead4"
+          },
+          {
+            "id": "cad",
+            "color": "#8eabc8"
+          },
+          {
+            "id": "scene",
+            "color": "#e3a46b"
+          }
+        ]
+      },
+      "kits": [
+        [
+          "Note",
+          "#8b7cf0"
+        ],
+        [
+          "Table",
+          "#3fd1bf"
+        ],
+        [
+          "Board",
+          "#ffd04d"
+        ],
+        [
+          "Doc",
+          "#6b9bff"
+        ],
+        [
+          "Sheet",
+          "#4fd17b"
+        ],
+        [
+          "Slide",
+          "#ff9a55"
+        ],
+        [
+          "PDF",
+          "#ff7a6b"
+        ],
+        [
+          "HTML",
+          "#ff986b"
+        ],
+        [
+          "Photo",
+          "#4ccbf0"
+        ],
+        [
+          "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
+          "#02da96"
+        ],
+        [
+          "Film",
+          "#a3a7b8"
+        ],
+        [
+          "Motion",
+          "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -975,19 +3131,14 @@
               "sample": "photo/material-texture-swatches"
             },
             {
-              "name": "Vector",
-              "color": "#a6d64a",
-              "sample": "vector/weather-icon-set"
-            },
-            {
-              "name": "Layout",
-              "color": "#f57bbd",
-              "sample": "layout/community-garden-trifold"
-            },
-            {
               "name": "Design",
+              "color": "#f9a8d4",
+              "text": "Soon"
+            },
+            {
+              "name": "Mockup",
               "color": "#02da96",
-              "sample": "design/sales-analytics-dashboard"
+              "sample": "mockup/sales-analytics-dashboard"
             },
             {
               "name": "Film",
@@ -998,6 +3149,11 @@
               "name": "Motion",
               "color": "#d27cf0",
               "sample": "motion/solar-output-bar-chart"
+            },
+            {
+              "name": "Music",
+              "color": "#5eead4",
+              "text": "Soon"
             },
             {
               "name": "CAD",
@@ -1050,15 +3206,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1068,6 +3220,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1111,11 +3267,11 @@
           "#ff7a6b",
           "#ff986b",
           "#4ccbf0",
-          "#a6d64a",
-          "#f57bbd",
+          "#f9a8d4",
           "#02da96",
           "#a3a7b8",
           "#d27cf0",
+          "#5eead4",
           "#8eabc8",
           "#e3a46b"
         ]
@@ -1158,15 +3314,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1176,6 +3328,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1282,15 +3438,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1300,6 +3452,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1344,11 +3500,11 @@
           "#ff7a6b",
           "#ff986b",
           "#4ccbf0",
-          "#a6d64a",
-          "#f57bbd",
+          "#f9a8d4",
           "#02da96",
           "#a3a7b8",
           "#d27cf0",
+          "#5eead4",
           "#8eabc8",
           "#e3a46b"
         ]
@@ -1391,15 +3547,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1409,6 +3561,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1455,11 +3611,11 @@
           "#ff7a6b",
           "#ff986b",
           "#4ccbf0",
-          "#a6d64a",
-          "#f57bbd",
+          "#f9a8d4",
           "#02da96",
           "#a3a7b8",
           "#d27cf0",
+          "#5eead4",
           "#8eabc8",
           "#e3a46b"
         ]
@@ -1502,15 +3658,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1520,6 +3672,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1594,15 +3750,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1612,6 +3764,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1686,15 +3842,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1704,6 +3856,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1732,12 +3888,12 @@
       "card": {
         "site": "One",
         "eyebrow": "Kition One · Inbox",
-        "eyebrowColor": "#a6d64a",
+        "eyebrowColor": "#f9a8d4",
         "headline": "Comments on the work, and an inbox for what needs you",
         "size": "xl",
         "sub": "Comment on a selection in a note, document, sheet or slide, or on the whole file. Mention a teammate with @ and it lands in their inbox, and in their e-mail through your own mail server.",
         "strip": [
-          "#a6d64a"
+          "#f9a8d4"
         ]
       },
       "kits": [
@@ -1778,15 +3934,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1796,6 +3948,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1870,15 +4026,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1888,6 +4040,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -1962,15 +4118,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -1980,6 +4132,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -2054,15 +4210,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -2072,6 +4224,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -2146,15 +4302,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -2164,6 +4316,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -2238,15 +4394,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -2256,6 +4408,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -2298,11 +4454,11 @@
           "#ff7a6b",
           "#ff986b",
           "#4ccbf0",
-          "#a6d64a",
-          "#f57bbd",
+          "#f9a8d4",
           "#02da96",
           "#a3a7b8",
           "#d27cf0",
+          "#5eead4",
           "#8eabc8",
           "#e3a46b"
         ]
@@ -2345,15 +4501,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -2363,6 +4515,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",
@@ -2404,11 +4560,11 @@
           "#ff7a6b",
           "#ff986b",
           "#4ccbf0",
-          "#a6d64a",
-          "#f57bbd",
+          "#f9a8d4",
           "#02da96",
           "#a3a7b8",
           "#d27cf0",
+          "#5eead4",
           "#8eabc8",
           "#e3a46b"
         ]
@@ -2451,15 +4607,11 @@
           "#4ccbf0"
         ],
         [
-          "Vector",
-          "#a6d64a"
-        ],
-        [
-          "Layout",
-          "#f57bbd"
-        ],
-        [
           "Design",
+          "#f9a8d4"
+        ],
+        [
+          "Mockup",
           "#02da96"
         ],
         [
@@ -2469,6 +4621,10 @@
         [
           "Motion",
           "#d27cf0"
+        ],
+        [
+          "Music",
+          "#5eead4"
         ],
         [
           "CAD",

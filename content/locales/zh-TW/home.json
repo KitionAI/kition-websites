@@ -476,8 +476,8 @@
     "text": "個 kit"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "動畫、影片、相片、簡報、向量、3D、試算表、文件等"
+    "source": "2954ed50b94e",
+    "text": "影片、音樂、相片、海報、3D、簡報、試算表、文件等"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "模型已經熟悉的工具，才用得好。所以這些 kit 是開放的，指令也遵循同一套標準。"
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "共用的動作名稱都一樣。edit.undo 與 edit.redo 存在於全部 {kits} 個 kit，edit.copy 與 edit.paste 存在於其中 {copies} 個。"
+    "source": "afc9070c3e36",
+    "text": "共用的動作名稱都一樣。edit.undo 與 edit.redo 存在於已發布的全部 {kits} 個 kit，edit.copy 與 edit.paste 存在於其中 {copies} 個。"
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "使用案例"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "動畫、影片、相片、向量、排版與簡報工作，還有研究、文件審閱與報告。"
+    "source": "b64fa044e7be",
+    "text": "動畫、影片、音樂、相片、海報與簡報工作，還有研究、文件審閱與報告。"
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "說明文件"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "AI 文件編輯、AI 表格、版面與設計匯出的指南。"
+    "source": "fe226a3df44f",
+    "text": "AI 文件編輯、AI 表格、海報與匯出的指南。"
   },
   "faq.label": {
     "source": "a4bee3a98d59",

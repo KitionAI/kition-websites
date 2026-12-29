@@ -54,7 +54,7 @@ export default function DocsIndex() {
     <>
       <Seo
         title="Kition Docs — Kition Desktop, the 16 kits and the AI agent"
-        description="Guides for Kition Desktop: the sixteen kits for documents, sheets, slides, PDFs, images, video and CAD, and the AI agent that edits them."
+        description="Guides for Kition Desktop: the sixteen kits for documents, sheets, slides, PDFs, photos, posters, app screens, video, music, CAD and 3D, and the AI agent that edits them."
         jsonLd={breadcrumbJsonLd(crumbs)}
       />
 

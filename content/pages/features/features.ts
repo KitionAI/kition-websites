@@ -74,7 +74,7 @@ export const FEATURES: Feature[] = [
       sections: [
         {
           title: 'Sixteen kits, one workspace',
-          body: 'Note, Table, Board, Doc, Sheet, Slide, PDF, and HTML for office work; Photo, Vector, Layout, and Design for design; Film and Motion for media; CAD and Scene for engineering. Each file opens in the kit that edits its format, such as `.docx` in Doc and `.psd` in Photo.',
+          body: 'Note, Table, Board, Doc, Sheet, Slide, PDF, and HTML for office work; Photo, Design for posters and covers, and Mockup for websites and apps; Film, Motion, and Music for media; CAD for drawings and Scene for 3D. Each file opens in the kit that edits its format, such as `.docx` in Doc and `.psd` in Photo.',
         },
         {
           title: 'The agent uses your commands',

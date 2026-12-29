@@ -476,8 +476,8 @@
     "text": "kit"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "Animasyon, film, fotoğraf, slayt, vektör, 3D, hesap tablosu, belge ve daha fazlası"
+    "source": "2954ed50b94e",
+    "text": "Film, müzik, fotoğraf, afiş, 3D, slayt, hesap tablosu, belge ve daha fazlası"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "Bir model bir aracı zaten tanıdığında iyi kullanır. Bu yüzden kitler açık ve komutları tek bir standarda uyar."
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "Ortak eylemlerin adları aynı. edit.undo ve edit.redo {kits} kitin hepsinde, edit.copy ve edit.paste {copies} kitte var."
+    "source": "afc9070c3e36",
+    "text": "Ortak eylemlerin adları aynı. edit.undo ve edit.redo yayımlanan {kits} kitin hepsinde, edit.copy ve edit.paste {copies} kitte var."
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "Kullanım örnekleri"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "Animasyon, video, fotoğraf, vektör, sayfa düzeni ve slayt işleri; ardından araştırma, belge incelemesi ve raporlama."
+    "source": "b64fa044e7be",
+    "text": "Animasyon, video, müzik, fotoğraf, afiş ve slayt işleri; ardından araştırma, belge incelemesi ve raporlama."
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "Belgeler"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "Yapay zekâyla belge düzenleme, yapay zekâ tabloları, sayfa düzenleri ve tasarım dışa aktarımları için kılavuzlar."
+    "source": "fe226a3df44f",
+    "text": "Yapay zekâyla belge düzenleme, yapay zekâ tabloları, afişler ve dışa aktarımlar için kılavuzlar."
   },
   "faq.label": {
     "source": "a4bee3a98d59",

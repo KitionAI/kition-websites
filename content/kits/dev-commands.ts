@@ -1,4 +1,5 @@
 import INDEX from '../generated/commands/index.json'
+import { siteCommandKits } from './next-release.mjs'
 
 
 /** A JSON Schema node, as the kit answers it. */
@@ -83,8 +84,8 @@ export type CommandKit = PublishedCommandKit | UnpublishedCommandKit
 /** Where the reference data came from (`@kition/kits@<version> and @kition/cli@<version> (<platform>)`). */
 export const DEV_COMMANDS_SOURCE: string = INDEX.source
 
-/** Every kit, those in the snapshot first (by id), then any it lacks. */
-export const COMMAND_KITS: CommandKit[] = INDEX.kits as CommandKit[]
+/** Every kit of the sites, those in the snapshot first (by id), then any it lacks. */
+export const COMMAND_KITS: CommandKit[] = siteCommandKits(INDEX.kits) as CommandKit[]
 
 export const PUBLISHED_COMMAND_KITS = COMMAND_KITS.filter((k): k is PublishedCommandKit => k.published)
 export const UNPUBLISHED_COMMAND_KITS = COMMAND_KITS.filter((k): k is UnpublishedCommandKit => !k.published)

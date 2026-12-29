@@ -2,6 +2,7 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { MemoryRouter } from '@kition-websites/ui/routed/router'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { CopyForAI, markdownPath, pagePrompt, RULES } from './CopyForAI'
+import { PUBLISHED_LINE } from '@kition-websites/content/kits/published-kits'
 import { wireCopyForAI } from '../../lib/copy-for-ai'
 
 describe('Copy for AI', () => {
@@ -21,7 +22,7 @@ describe('Copy for AI', () => {
     expect(p).toContain('https://developer.kition.ai/docs/embed.md')
     expect(p).toContain('https://developer.kition.ai/llms-full.txt')
     expect(p).toContain(`Rule of thumb: ${RULES.embed}`)
-    expect(p).toContain('All 16 Kition kits are published.')
+    expect(p).toContain(PUBLISHED_LINE)
     expect(p).not.toContain('still previews')
     // An unknown topic falls back to the overview's rule.
     expect(pagePrompt({ title: 'X', path: '/x', topic: 'nope' })).toContain(RULES.overview)

@@ -1,6 +1,7 @@
 import SKILLS_SOURCE from '../generated/skills/agent-skills/source.json'
 import DEV_SKILL from '../generated/skills/dev-skill/source.json'
 import { COMMAND_KITS, kitReferenceHref } from './dev-commands'
+import { siteSkills } from './next-release.mjs'
 
 
 export type SkillGroupId = 'general' | 'kit' | 'drafts' | 'office'
@@ -50,7 +51,7 @@ const kitRank = (s: AgentSkill) => (s.kit ? KIT_ORDER.indexOf(s.kit) : -1)
 /** Every skill: the general one, then the kit skills (in the reference's kit order), drafts, Office. */
 export const AGENT_SKILLS: AgentSkill[] = [
   GENERAL,
-  ...(SKILLS_SOURCE.skills as AgentSkill[]).slice().sort((a, b) => {
+  ...(siteSkills(SKILLS_SOURCE.skills) as AgentSkill[]).sort((a, b) => {
     const groups: SkillGroupId[] = ['general', 'kit', 'drafts', 'office']
     return groups.indexOf(a.group) - groups.indexOf(b.group) || kitRank(a) - kitRank(b) || a.name.localeCompare(b.name)
   }),

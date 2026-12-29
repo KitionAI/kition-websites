@@ -107,41 +107,29 @@
     "source": "fa2bff7c2015",
     "text": "多圖層影像編輯，可開啟與儲存 PSD、PSB 和 .kphoto 檔案，並匯出平面化的 PNG、JPEG、TIFF 與 WebP 副本以及 MP4 影片。"
   },
-  "vector.verb": {
-    "source": "9a61ad40d3f2",
-    "text": "繪製。"
-  },
-  "vector.blurb": {
-    "source": "40531054ea6a",
-    "text": "向量插畫"
-  },
-  "vector.summary": {
-    "source": "14282673da3e",
-    "text": "向量插畫工具，可開啟與儲存 .svg 和 .kvector 檔案，讀取 AI 和 EPS，並匯出 SVG、PDF、AI、EPS、DXF、PNG 與其他影像格式。"
-  },
-  "layout.verb": {
-    "source": "aa734f1414cf",
-    "text": "排版。"
-  },
-  "layout.blurb": {
-    "source": "9679e2e5c56d",
-    "text": "版面與社群圖像"
-  },
-  "layout.summary": {
-    "source": "129383ed28ca",
-    "text": "頁面排版工具，可開啟 .klayout 與 IDML 檔案，儲存為 .klayout，並匯出 PDF、PNG、JPEG、HTML、IDML 和 EPUB。"
-  },
   "design.verb": {
+    "source": "1164e7f89bfe",
+    "text": "做設計。"
+  },
+  "design.blurb": {
+    "source": "e2775d6d4a3d",
+    "text": "海報、封面與社群貼文圖"
+  },
+  "design.summary": {
+    "source": "1e84586b9f83",
+    "text": "在 .kdesign 檔案裡做海報、封面、社群貼文圖與橫幅：完成一頁，就能得到其他需要的尺寸，並匯出 PNG、JPEG、SVG 或 PDF。"
+  },
+  "mockup.verb": {
     "source": "2cc9edf56073",
     "text": "做原型。"
   },
-  "design.blurb": {
-    "source": "7bea759936a1",
-    "text": "介面設計"
+  "mockup.blurb": {
+    "source": "5034393327a4",
+    "text": "網站與 App 介面設計"
   },
-  "design.summary": {
-    "source": "0c9758c02b2c",
-    "text": "介面設計與原型製作，可開啟與儲存 .kdesign 檔案，讀取 .fig 與 Sketch 檔案，並匯出 SVG、PNG、JPEG、WebP、PDF、.fig 和 MP4 影片。"
+  "mockup.summary": {
+    "source": "d8a6e29c2d6d",
+    "text": "網站與 App 的介面設計與原型製作，開啟並儲存 .kmockup 檔案，讀取 .fig 與 Sketch 檔案，並匯出 SVG、PNG、JPEG、WebP、PDF、.fig 與 MP4 影片。"
   },
   "film.verb": {
     "source": "d4118273ed38",
@@ -167,6 +155,18 @@
     "source": "16497968e726",
     "text": "在 .kmotion 專案中製作動態圖像與視覺特效，匯出為 MP4、WebM、GIF 或 Lottie，也可匯出影格與音訊。"
   },
+  "music.verb": {
+    "source": "7cabbee7c2ef",
+    "text": "作曲。"
+  },
+  "music.blurb": {
+    "source": "51462e2d66da",
+    "text": "歌曲與配樂"
+  },
+  "music.summary": {
+    "source": "150f115e770d",
+    "text": "在 .kmusic 檔案裡用音符寫歌曲與配樂，附樂器與混音台，長度可以和影片一致，並匯出 WAV 或 MIDI。"
+  },
   "cad.verb": {
     "source": "e29d99f2290b",
     "text": "製圖。"
@@ -180,8 +180,8 @@
     "text": "2D 製圖工具，可開啟與儲存 DXF 檔案，並匯出 PDF、SVG 和 PNG。"
   },
   "scene.verb": {
-    "source": "4df615183b01",
-    "text": "建模。"
+    "source": "822be3051cad",
+    "text": "3D 建模。"
   },
   "scene.blurb": {
     "source": "b40cd7339c9c",

@@ -39,13 +39,13 @@
     "source": "d84eebada93e",
     "text": "Photo"
   },
-  "kinds.vector": {
-    "source": "a56ad3f24408",
-    "text": "Vector"
+  "kinds.design": {
+    "source": "0072e6b93494",
+    "text": "Design"
   },
-  "kinds.layout": {
-    "source": "a511909161e1",
-    "text": "Layout"
+  "kinds.mockup": {
+    "source": "686f1b5b0082",
+    "text": "Mockup"
   },
   "kinds.film": {
     "source": "113af97940c3",
@@ -55,6 +55,10 @@
     "source": "8ca344247c18",
     "text": "Motion"
   },
+  "kinds.music": {
+    "source": "6eb00b4b2614",
+    "text": "Music"
+  },
   "kinds.cad": {
     "source": "b2c48022f83b",
     "text": "CAD"
@@ -63,13 +67,13 @@
     "source": "07239dbd2a1a",
     "text": "HTML"
   },
-  "kinds.design": {
-    "source": "0072e6b93494",
-    "text": "Design"
-  },
   "kinds.scene": {
-    "source": "477e5af2fd7e",
-    "text": "Scene"
+    "source": "56a83fa9836d",
+    "text": "Scene (3D)"
+  },
+  "soon": {
+    "source": "cf0ee3547a4e",
+    "text": "即將推出"
   },
   "modules.docs.name": {
     "source": "7af023c43013",

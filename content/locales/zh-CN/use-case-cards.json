@@ -59,45 +59,65 @@
     "source": "72b926113c26",
     "text": "插图：叠放图像图层的画布，旁边是图层面板"
   },
-  "edit-vector-artwork.label": {
-    "source": "6f421b358ab1",
-    "text": "在画板上编辑矢量作品"
+  "posters-in-every-size.label": {
+    "source": "30d5806da215",
+    "text": "一张海报，做成所有尺寸"
   },
-  "edit-vector-artwork.teaser": {
-    "source": "91cf7c6e9609",
-    "text": "导入 SVG、AI 或 EPS 作品，在画板上编辑形状、路径、颜色和文字，由 Agent 帮你添加画板。"
+  "posters-in-every-size.teaser": {
+    "source": "e9f11531b1de",
+    "text": "让 Agent 按你的文字做一张海报，再变成方形配图、竖版快拍图和链接预览图，日期改一次，所有尺寸一起改。"
   },
-  "edit-vector-artwork.audience": {
-    "source": "37e1b7bdfbbf",
-    "text": "插画 · 图标 · 品牌图形"
+  "posters-in-every-size.audience": {
+    "source": "92504326a83b",
+    "text": "活动 · 店铺 · 社交媒体"
   },
-  "edit-vector-artwork.category": {
-    "source": "40531054ea6a",
-    "text": "矢量插画"
+  "posters-in-every-size.category": {
+    "source": "e5051972c284",
+    "text": "海报与社交媒体配图"
   },
-  "edit-vector-artwork.imageAlt": {
-    "source": "97fd2c5fdffb",
-    "text": "插图：矢量画板上的一条曲线路径，及其锚点和控制柄"
+  "posters-in-every-size.imageAlt": {
+    "source": "563b25754c98",
+    "text": "插图：同一张海报设计的竖版页面、方形配图和宽幅横幅"
   },
-  "lay-out-pages.label": {
-    "source": "251bb80a0f4f",
-    "text": "用框架和样式排版页面"
+  "design-app-screens.label": {
+    "source": "825c778b4b23",
+    "text": "用组件设计应用界面"
   },
-  "lay-out-pages.teaser": {
-    "source": "016780b7be0d",
-    "text": "打开 IDML 文件或 .klayout 版式，与 Agent 一起处理页面、框架、文章、段落样式、色板和表格。"
+  "design-app-screens.teaser": {
+    "source": "a37c5f36b428",
+    "text": "和 Agent 一起用画框、自动布局和组件搭出界面，检查文字溢出和对比度过低的问题，再交给开发者。"
   },
-  "lay-out-pages.audience": {
-    "source": "e9096a4ec25c",
-    "text": "传单 · 宣传册 · 页面版式"
+  "design-app-screens.audience": {
+    "source": "c486554be606",
+    "text": "应用界面 · 网站 · 原型"
   },
-  "lay-out-pages.category": {
-    "source": "fc7cdce7cf40",
-    "text": "页面排版"
+  "design-app-screens.category": {
+    "source": "5034393327a4",
+    "text": "网站与应用界面设计"
   },
-  "lay-out-pages.imageAlt": {
-    "source": "b556498c7b90",
-    "text": "插图：一个双页版式，带文本框、图片框和色板"
+  "design-app-screens.imageAlt": {
+    "source": "0c0013ff1a0c",
+    "text": "插图：三个应用界面连成一个流程，共用同一个按钮组件"
+  },
+  "music-for-a-video.label": {
+    "source": "1ac903f43df0",
+    "text": "写一段和视频一样长的音乐"
+  },
+  "music-for-a-video.teaser": {
+    "source": "68d8f3d98cc5",
+    "text": "让 Agent 用音符写一段配乐，长度正好对上你的视频，再导出和画面同时结束的 WAV。"
+  },
+  "music-for-a-video.audience": {
+    "source": "19b35dbd85c0",
+    "text": "视频 · 播客 · 游戏"
+  },
+  "music-for-a-video.category": {
+    "source": "6eb00b4b2614",
+    "text": "音乐"
+  },
+  "music-for-a-video.imageAlt": {
+    "source": "bdbeea7ce540",
+    "text": "插图：一首歌的段落，下方是鼓、贝斯和键盘的一排排片段"
   },
   "build-slides-from-pptx.label": {
     "source": "95edafde78ac",

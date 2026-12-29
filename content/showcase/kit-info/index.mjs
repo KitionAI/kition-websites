@@ -1,7 +1,8 @@
 // What each kit is, for the Info tab of its showcase page (<base>/<kit>/info); the Cases tab
 // (<base>/<kit>) lists its samples. One file per kit, keyed by kit id.
 //
-// Every statement must be true today and traceable: `sources` lists the files (repo and path)
+// Every statement must be true today and traceable (of the kit as it is in its repository, for one
+// that no release has yet): `sources` lists the files (repo and path)
 // that back it, and is not rendered. A kit's shape:
 //
 //   id          the kit id
@@ -24,8 +25,9 @@ import design from "./design.mjs";
 import doc from "./doc.mjs";
 import film from "./film.mjs";
 import html from "./html.mjs";
-import layout from "./layout.mjs";
+import mockup from "./mockup.mjs";
 import motion from "./motion.mjs";
+import music from "./music.mjs";
 import note from "./note.mjs";
 import pdf from "./pdf.mjs";
 import photo from "./photo.mjs";
@@ -33,6 +35,5 @@ import scene from "./scene.mjs";
 import sheet from "./sheet.mjs";
 import slide from "./slide.mjs";
 import table from "./table.mjs";
-import vector from "./vector.mjs";
 
-export const KIT_INFO = { board, cad, design, doc, film, html, layout, motion, note, pdf, photo, scene, sheet, slide, table, vector };
+export const KIT_INFO = { board, cad, design, doc, film, html, mockup, motion, music, note, pdf, photo, scene, sheet, slide, table };

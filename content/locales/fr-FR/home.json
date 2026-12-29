@@ -476,8 +476,8 @@
     "text": "kits"
   },
   "numbers.kitsNote": {
-    "source": "acc20f4112bd",
-    "text": "Animation, film, photo, présentations, vectoriel, 3D, tableurs, documents et plus encore"
+    "source": "2954ed50b94e",
+    "text": "Film, musique, photo, affiches, 3D, présentations, tableurs, documents et plus encore"
   },
   "numbers.tools": {
     "source": "5598149567a4",
@@ -524,8 +524,8 @@
     "text": "Un modèle utilise bien un outil quand il le connaît déjà. C’est pourquoi les kits sont ouverts et leurs commandes suivent une seule norme."
   },
   "learned.naming": {
-    "source": "34bab7647374",
-    "text": "Les actions communes portent le même nom. edit.undo et edit.redo existent dans les {kits} kits, edit.copy et edit.paste dans {copies}."
+    "source": "afc9070c3e36",
+    "text": "Les actions communes portent le même nom. edit.undo et edit.redo existent dans les {kits} kits publiés, edit.copy et edit.paste dans {copies}."
   },
   "learned.points.D68.title": {
     "source": "ea6272635ee8",
@@ -768,8 +768,8 @@
     "text": "Cas d’usage"
   },
   "explore.hubs.use-cases.body": {
-    "source": "7e76c1118a49",
-    "text": "Animation, vidéo, photo, vectoriel, mise en page et présentations, puis recherche, relecture de documents et rapports."
+    "source": "b64fa044e7be",
+    "text": "Animation, vidéo, musique, photo, affiches et présentations, puis recherche, relecture de documents et rapports."
   },
   "explore.hubs.skills.title": {
     "source": "66d0f523a379",
@@ -808,8 +808,8 @@
     "text": "Documentation"
   },
   "explore.hubs.docs.body": {
-    "source": "ce5ec24a72e9",
-    "text": "Des guides sur l’édition de documents avec l’IA, les tables IA, les mises en page et les exports de design."
+    "source": "fe226a3df44f",
+    "text": "Des guides sur l’édition de documents avec l’IA, les tables IA, les affiches et les exports."
   },
   "faq.label": {
     "source": "a4bee3a98d59",

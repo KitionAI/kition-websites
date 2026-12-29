@@ -37,7 +37,10 @@ export function legacyRedirectTable(): Record<string, string> {
   }
   const types = new Set(blogTypes().map((t) => t.slug))
   for (const category of BLOG_CATEGORIES) table[`${BLOG_PATH}/category/${category.slug}`] = types.has(category.slug) ? blogTypePath(category.slug) : BLOG_PATH
-  for (const path of tableKeys(guidesSource, 'DOC_PATH_ALIASES')) table[`/docs/${path}`] = `/docs/${canonicalDocPath(path)}`
+  for (const path of tableKeys(guidesSource, 'DOC_PATH_ALIASES')) {
+    table[`/docs/${path}`] = `/docs/${canonicalDocPath(path)}`
+    table[`/docs/${path}.md`] = `/docs/${canonicalDocPath(path)}.md`
+  }
   for (const slug of tableKeys(useCasesSource, 'LEGACY_USE_CASE_ALIASES')) {
     const useCase = getUseCase(slug)
     if (useCase) table[`/use-cases/${slug}`] = useCasePath(useCase)

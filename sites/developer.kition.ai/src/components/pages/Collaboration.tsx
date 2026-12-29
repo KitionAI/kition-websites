@@ -18,7 +18,7 @@ export default function Collaboration() {
         <h1 className="d">Edit the same file together</h1>
         <p className="pg-lede">
           The kits are single-user and free in every way in. <ClaimText id="D12" /> In Kition One several people edit the
-          same file at once, in every one of the sixteen kinds, and people who can only view it see each change as it
+          same file at once, in every kind it opens, and people who can only view it see each change as it
           happens.
         </p>
         <p className="dv-body"><a className="dv-more" href="https://one.kition.ai">Kition One</a></p>

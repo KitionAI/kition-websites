@@ -169,7 +169,7 @@ function HomeBody({ strip, showcase, newsletter }: HomeIslands) {
             <ul className="op-kinds" aria-label={t.files.kinds}>
               {ONE_KINDS.map((k) => {
                 const page = k.page ? oneModule(k.page) : undefined
-                const body = <><b>{mods.kinds[k.kit]}</b>{k.opens.join(' ')}</>
+                const body = <><b>{mods.kinds[k.kit]}</b>{k.opens.join(' ')}{k.soon && <i className="op-soon">{mods.soon}</i>}</>
                 const style = { '--c': kitColor(k.kit) } as CSSProperties
                 const kitHref = mainSiteKitHref(k.kit)
                 return (

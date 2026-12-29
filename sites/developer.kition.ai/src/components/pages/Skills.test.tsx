@@ -8,6 +8,7 @@ import { claim } from '@kition-websites/content/claims/claims'
 import { CLAUDE_PLUGIN, DSH_PLUGIN } from '@kition-websites/content/kits/agent-setup'
 import { AGENT_SKILLS, KIT_SKILL_COUNT, getAgentSkill, sdkFileUrl, skillGroups } from '@kition-websites/content/kits/agent-skills'
 import { PUBLISHED_COMMAND_KITS } from '@kition-websites/content/kits/dev-commands'
+import { releasedId } from '@kition-websites/content/kits/next-release.mjs'
 import { headingSlug, skillBody, skillHeadings, skillLinkTarget, tableCodePipes } from '../dev/SkillMarkdown'
 import { devPaths } from '../../lib/paths'
 // kition.ai's addresses, to check that it has no agent skill pages.
@@ -38,7 +39,7 @@ describe('agent skills data', () => {
     expect(AGENT_SKILLS[0]).toMatchObject({ name: 'kition-kits', group: 'general', from: 'docs/sdk/skill/SKILL.md', harnesses: [] })
     const groups = Object.fromEntries(skillGroups().map((g) => [g.id, g.skills.map((s) => s.name)]))
     expect(groups.general).toEqual(['kition-kits'])
-    expect(groups.kit).toEqual(PUBLISHED_COMMAND_KITS.map((k) => `${k.kit}-editing`))
+    expect(groups.kit).toEqual(PUBLISHED_COMMAND_KITS.map((k) => `${releasedId(k.kit)}-editing`))
     expect(groups.drafts).toEqual(['drafts-compare', 'drafts-discard', 'drafts-list', 'drafts-merge'])
     expect(groups.office).toEqual(['office', 'office-docx', 'office-pptx', 'office-xlsx'])
     expect(new Set(AGENT_SKILLS.map((s) => s.name)).size).toBe(AGENT_SKILLS.length)
@@ -46,7 +47,7 @@ describe('agent skills data', () => {
 
   it('claim D83 counts the kit skills, each in both plugins', () => {
     expect(KIT_SKILL_COUNT).toBe(PUBLISHED_COMMAND_KITS.length)
-    expect(claim('D83').text).toBe(`An editing skill for each of the ${KIT_SKILL_COUNT} kits, in the Claude Code and DeepSeek Harness plugins.`)
+    expect(claim('D83').text).toBe(`An editing skill for each of the ${KIT_SKILL_COUNT} published kits, in the Claude Code and DeepSeek Harness plugins.`)
     for (const s of AGENT_SKILLS.filter((x) => x.group === 'kit' || x.group === 'drafts')) {
       expect(s.harnesses, s.name).toEqual(['claude-code', 'deepseek-harness'])
       expect(s.deepseekHarness, s.name).toBe(`plugins/deepseek-harness/kition-kits/skills/${s.name}/SKILL.md`)

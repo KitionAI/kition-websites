@@ -2,6 +2,7 @@ import { FLAGS } from './flags'
 import { KIT_COMMANDS, KIT_COMMANDS_AS_OF } from '../kits/kit-commands'
 import { EMBED_MODULE_KB, LIVE_KITS } from '../kits/kits-origin'
 import { KIT_SKILL_COUNT } from '../kits/agent-skills'
+import { PUBLISHED_CLAIM, PUBLISHED_KITS } from '../kits/published-kits'
 import { DSH_KITS_HAS_OFFICE_SKILLS, DSH_KITS_VERSION, SDK_TAG } from '../kits/sdk-release'
 import { fmt } from '../locales/format'
 
@@ -11,7 +12,7 @@ import { fmt } from '../locales/format'
  * never typed into a translation.
  */
 export const CLAIM_TEMPLATES: Record<string, { text: string; values: Record<string, string | number> }> = {
-  D83: { text: 'An editing skill for each of the {kits} kits, in the Claude Code and DeepSeek Harness plugins.', values: { kits: KIT_SKILL_COUNT } },
+  D83: { text: 'An editing skill for each of the {kits} published kits, in the Claude Code and DeepSeek Harness plugins.', values: { kits: KIT_SKILL_COUNT } },
 }
 const filled = (id: string) => fmt(CLAIM_TEMPLATES[id].text, CLAIM_TEMPLATES[id].values)
 
@@ -34,9 +35,9 @@ export const CLAIMS: Record<string, Claim> = Object.fromEntries(
       ['O1', 'Self-hosted: runs on your own servers.', 'now'],
       ['O2', 'Free for up to 10 concurrent connections.', 'now'],
       ['O3', 'No telemetry: nothing phones home.', 'now'],
-      ['O4', 'All 16 kinds of professional file open natively.', 'now'],
+      ['O4', '14 kinds of professional file open natively. Design and Music come next.', 'now'],
       ['O5', 'New files are created with each kit’s own engine.', 'now'],
-      ['O6', 'Several people edit the same file at once, in every one of the 16 kinds, each in their own colour. Typing merges; the cell, shape or layer someone is changing stays theirs until they finish.', 'now'],
+      ['O6', 'Several people edit the same file at once, in every kind that opens today, each in their own colour. Typing merges; the cell, shape or layer someone is changing stays theirs until they finish.', 'now'],
       ['O83', 'People who can only view a file follow it live, and see each change as it happens.', 'now'],
       ['O84', 'Version history names who changed each version, in their colour; open any kept version read-only.', 'now'],
       ['O85', 'A server restart loses no acknowledged edit.', 'now'],
@@ -142,10 +143,10 @@ export const CLAIMS: Record<string, Claim> = Object.fromEntries(
       ['D34', 'kiv drivers for notes, tables, boards and film.', 'later'],
 
       // developer.kition.ai: which kit packages are published (PUBLISHED_KITS, content/kits/published-kits.ts)
-      ['D35', 'All 16 kits are published, on GitHub and on npm.', 'now'],
+      ['D35', PUBLISHED_CLAIM, 'now'],
 
       ['D36', '16 kits: an editor, its engine and agent tools for each kind of file.', 'now'],
-      ['D37', `${TOTAL_COMMANDS.toLocaleString('en-US')} commands across the 16 published kits, as of ${KIT_COMMANDS_AS_OF}.`, 'now'],
+      ['D37', `${TOTAL_COMMANDS.toLocaleString('en-US')} commands across the ${PUBLISHED_KITS.length} published kits, as of ${KIT_COMMANDS_AS_OF}.`, 'now'],
       ['D39', 'Free: no key, in development and in production.', 'now'],
       ['D40', 'Apache-2.0: the Kition SDK and all 16 kits are open source, on GitHub.', 'now'],
       ['D41', 'Real editors in your app. The same files for your AI agents.', 'now'],
