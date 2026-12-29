@@ -2,6 +2,7 @@
 // (HEAD redirects, one address per page, the earlier in-browser redirects as 301s), the showcase
 // section, the headers, the page-view records and the rules file itself.
 
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { acceptsMarkdown, markdownPathFor, pageForMarkdown } from './markdown'
 import { byteRange, cacheControlFor, contentTypeFor, ranged } from './headers'
@@ -219,6 +220,33 @@ describe('security probes (the Go lists)', () => {
     }
     for (const [path, query] of [['/pricing', ''], ['/public.key', ''], ['/redirect', ''], ['/docs/kits/sheet/commands/cell.set', ''], ['/showcase/doc/memo/showcase.yaml', '']]) {
       expect(isSecurityProbe(path, query), `${path}?${query}`).toBe(false)
+    }
+  })
+
+  it('answer no page of the documentation: every command has an address that opens', () => {
+    const data = (name: string) => JSON.parse(readFileSync(new URL(`../../../content/generated/commands/${name}.json`, import.meta.url), 'utf8'))
+    let keys = 0
+    for (const { kit } of data('index').kits as { kit: string }[]) {
+      const { commands, editor } = data(kit) as Record<'commands' | 'editor', { id: string }[]>
+      for (const { id } of [...commands, ...editor]) {
+        const path = `/docs/kits/${kit}/commands/${id}`
+        expect(isSecurityProbe(path, ''), path).toBe(false)
+        if (id.endsWith('.key')) keys++
+      }
+    }
+    expect(keys).toBeGreaterThan(1)
+  })
+
+  it('serve a command page whose name ends in .key, and still refuse a key file anywhere', async () => {
+    const page = '/docs/kits/scene/commands/modal.key'
+    const files = portalDist({ [`${page}/index.html`]: 'modal.key', [`${page}.md`]: '# modal.key' })
+    const served = await run(DEV, files, page)
+    expect([served.response.status, served.body]).toEqual([200, 'modal.key'])
+    const moved = await run(DEV, files, '/kits/scene/commands/modal.key')
+    expect([moved.response.status, moved.response.headers.get('Location')]).toEqual([301, page])
+    for (const target of ['/docs/tls.key', '/docs/kits/scene/commands/server.key', '/docs/kits/scene/commands/a/tls.key', '/tls.key', '/commands/tls.key']) {
+      expect(isSecurityProbe(target, ''), target).toBe(true)
+      expect((await run(DEV, files, target)).response.status, target).toBe(404)
     }
   })
 })

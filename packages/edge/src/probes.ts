@@ -59,6 +59,12 @@ function probePath(value: string): string {
   return cleaned === '.' || cleaned === '' ? '/' : cleaned
 }
 
+/**
+ * A command's page (`/docs/kits/scene/commands/modal.key`) and its earlier address, without `/docs`: its
+ * name may end as a key file does. Not in the Go server's rules, which answered these pages with a 404.
+ */
+const COMMAND_PAGE = /^(?:\/docs)?\/kits\/[^/]+\/commands\/[^/]+$/
+
 /** Go's `url.QueryUnescape` (`+` is a space); the raw text when it does not decode. */
 function queryUnescape(value: string): string {
   try {
@@ -82,7 +88,7 @@ export function isSecurityProbe(requestPath: string, rawQuery: string): boolean 
   if (base.includes('credential') || base.includes('service-account') || base.includes('service_account') || base.includes('private-key')) return true
   if (base.endsWith('.sql') || base.endsWith('.tfstate') || base.endsWith('.tfvars')) return true
   if (base === 'pom.properties' || base.endsWith('.application')) return true
-  if (base.endsWith('.key') && base !== 'public.key') return true
+  if (base.endsWith('.key') && base !== 'public.key' && !COMMAND_PAGE.test(normalized)) return true
   const query = queryUnescape(rawQuery.toLowerCase())
   if (query.includes('169.254.169.254') || query.includes('metadata.google.internal')) return true
   return FETCH_PATHS.has(normalized) && query !== ''
