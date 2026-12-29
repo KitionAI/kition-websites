@@ -11,7 +11,7 @@ import { useLocaleId } from '@kition-websites/ui/i18n/locale-context'
 import { useDocsText } from './docs-text'
 import { highlight } from './highlight'
 import { DocsNavTree } from './DocsNavTree'
-import { DOCS_LATEST, DOCS_VERSIONS, docsOf, getDocOf, isOtherDocsVersion, versionDocHref } from '@kition-websites/content/kits/dev-docs-versions'
+import { DOCS_LATEST, DOCS_VERSIONS, docSource, docsOf, getDocOf, isOtherDocsVersion, versionDocHref } from '@kition-websites/content/kits/dev-docs-versions'
 import { CopyButton } from './CopyForAI'
 import { DocSearchTrigger } from './DocSearch'
 import './dev-ai.css'
@@ -212,15 +212,9 @@ export function DevDocBody({ page, version = DOCS_LATEST }: { page: DevDocPage; 
   )
 }
 
-/** The GitHub page of a guide's source in kition-sdk (`page.source`: "kition-sdk docs/sdk/embed.md"). */
-export function devDocSourceUrl(page: Pick<DevDocPage, 'source'>): string | null {
-  const m = /^kition-sdk\s+(\S+)$/.exec(page.source ?? '')
-  return m ? `https://github.com/KitionAI/kition-sdk/blob/main/${m[1]}` : null
-}
-
-/** "From kition-sdk …" and a link to the source on GitHub, under each synced guide. */
-export function DevDocSource({ page }: { page: DevDocPage }) {
-  const url = devDocSourceUrl(page)
+/** "From kition-sdk …" (or kition-base) and a link to that file on GitHub, under each synced page. */
+export function DevDocSource({ page, version = DOCS_LATEST }: { page: DevDocPage; version?: string }) {
+  const url = docSource(page, version)?.url
   if (!page.source) return null
   if (page.source.startsWith('content/docs-zh/')) {
     const name = page.source.slice('content/docs-zh/'.length)
