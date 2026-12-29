@@ -59,7 +59,7 @@ export const DOCS_START: DocPage[] = [
         heading: 'What Kition Desktop is not',
         bullets: [
           'It is single-user. Real-time co-editing with other people is in **Kition One** (one.kition.ai), a separate product.',
-          'It is not an ad business: the app shows no ads, and it collects and sends no usage analytics (see [Privacy](/docs/privacy)).',
+          'It is not an ad business: the app shows no ads and sends no usage analytics, only an install ID that you can turn off (see [Privacy](/docs/privacy)).',
           'Developers who want the kits inside their own product use the **Kition SDK** (developer.kition.ai), not the desktop app.',
         ],
       },

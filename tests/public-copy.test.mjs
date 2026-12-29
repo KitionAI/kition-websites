@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { NOTE_KIT_HOST } from '../content/kits/dev-snippets.ts'
 import { NOTE_PACKAGE } from '../content/kits/published-kits.ts'
@@ -11,6 +11,7 @@ import { KIT_INFO } from '../content/showcase/kit-info/index.mjs'
 import { releasedId } from '../content/kits/next-release.mjs'
 import { VIEWER_FORMATS } from '../content/kits/viewer.ts'
 import { publicDocPages } from '../content/docs/guides/index.ts'
+import { getSimplePage } from '../content/pages/simple-pages.ts'
 
 const content = (name) => readFileSync(new URL('../content/' + name, import.meta.url), 'utf8')
 
@@ -134,4 +135,25 @@ test('websites-refresh-1222: the guides and the Blueprint use the app\'s names: 
   expect(content('blueprint/blueprint.ts')).not.toMatch(/\*\*(?:Live|Draft)\*\*/)
   expect(content('blueprint/blueprint.ts')).toContain('**Edit directly**')
   expect(content('blueprint/blueprint.ts')).toContain('**Draft first**')
+})
+
+// Kition Desktop sends an install ID (X-Kition-Instance) with update checks and its account's requests, on by
+// default (kition src/services/desktopSettings.ts `shareUsageStats`, crates/kition-desktop/src/instance.rs).
+test('launch-fix-1228: the pages that speak of usage data say that Kition Desktop sends an install ID, and how to turn it off', () => {
+  const policy = getSimplePage('privacy').sections.filter((section) => section.title.startsWith('Desktop app')).map((section) => section.body).join(' ')
+  for (const fact of ['install ID', 'update check', 'sign in', 'your account', 'on by default', 'Settings › Privacy', '**Include an anonymous install ID**']) expect(policy).toContain(fact)
+
+  const { items } = JSON.parse(content('locales/en/home.json')).faq
+  const at = items.findIndex((item) => item.q === 'Does Kition collect usage data?')
+  expect(items[at].a).toMatch(/install ID.*your account.*Settings › Privacy/)
+  const languages = readdirSync(new URL('../content/locales', import.meta.url), { withFileTypes: true }).filter((d) => d.isDirectory() && d.name !== 'en').map((d) => d.name)
+  expect(languages.length).toBeGreaterThan(10)
+  for (const language of languages) {
+    const answer = JSON.parse(content('locales/' + language + '/home.json'))['faq.items.' + at + '.a'].text
+    expect(answer, language).toMatch(/\bID\b|identifiant/)
+    expect(answer, language).toContain(' › ')
+  }
+
+  const said = [['/privacy', policy], ...items.map((item) => ['/', item.a]), ...publicDocPages().map((page) => ['/docs/' + page.path, guideText(page)])]
+  for (const [path, text] of said) if (/no usage analytics|usage data/i.test(text)) expect(text, path).toContain('install ID')
 })

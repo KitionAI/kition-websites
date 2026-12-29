@@ -119,15 +119,19 @@ export const SIMPLE_PAGES: Record<string, SimplePageContent> = {
     eyebrow: 'Legal',
     title: 'Privacy policy',
     subtitle:
-      'Last updated October 31, 2026. This policy explains what the desktop app and the kition.ai website collect, when network requests occur, and how analytics works.',
+      'Last updated December 28, 2026. This policy explains what the desktop app and the kition.ai website collect, when network requests occur, and how analytics works.',
     sections: [
       {
         title: 'What we collect',
         body: 'Kition keeps workspace content local by default. Data leaves the device when you use a networked feature: Kition Cloud, a bring-your-own AI provider, the Agent’s web search and fetch tools, updates, account/billing services, or feedback. The destination depends on the feature you choose.',
       },
       {
-        title: 'Desktop app: no usage analytics',
-        body: 'Kition Desktop collects and sends no usage analytics, and there is no setting that turns them on.',
+        title: 'Desktop app: an install ID, no usage analytics',
+        body: 'Kition Desktop sends no usage analytics: it does not report which features you use or which files you have. It does send an install ID to kition.ai, so that Kition can count active installs. The ID goes with each update check (at launch and every 6 hours while **Auto-check** is on, and when you check by hand) and with requests to your Kition account, such as when you sign in. It is 64 characters made from your computer’s machine ID with a one-way function: it stays the same when you reinstall Kition, and nobody can turn it back into the machine ID.',
+      },
+      {
+        title: 'Desktop app: what is kept with the install ID, and how to turn it off',
+        body: 'An update check also names the app version, the operating system, the processor type and the update channel. Kition keeps them with the install ID, together with the days the ID was seen. When you are signed in, Kition links the ID to your account. The ID is on by default. To turn it off, open Settings › Privacy in the app and turn off **Include an anonymous install ID**: update checks and your account then work without it, and Kition records nothing about the install. When kition.ai does not answer, the app looks for updates on GitHub, and never sends the ID there.',
       },
       {
         title: 'AI provider privacy',

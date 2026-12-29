@@ -860,8 +860,8 @@
     "text": "Kition 會收集使用資料嗎？"
   },
   "faq.items.5.a": {
-    "source": "85dbd4696bf6",
-    "text": "不會。Kition Desktop 不收集、也不傳送任何使用分析資料，也沒有任何可以開啟這類功能的設定。"
+    "source": "799629bc17bd",
+    "text": "不會收集你在應用程式裡做了什麼。檢查更新和登入時，Kition Desktop 會向 kition.ai 傳送一個安裝 ID，讓 Kition 統計使用中的安裝數量；登入後，這個 ID 會與你的帳號連結。它預設開啟，可以在「Settings › Privacy」關閉。"
   },
   "faq.items.6.q": {
     "source": "627b0997202a",

@@ -860,8 +860,8 @@
     "text": "Kition collecte-t-il des données d’utilisation ?"
   },
   "faq.items.5.a": {
-    "source": "85dbd4696bf6",
-    "text": "Non. Kition Desktop ne collecte ni n’envoie aucune statistique d’utilisation, et aucun réglage ne permet de les activer."
+    "source": "799629bc17bd",
+    "text": "Pas ce que vous faites dans l’application. Lors des vérifications de mise à jour et de la connexion, Kition Desktop envoie à kition.ai un identifiant d’installation, pour que Kition puisse compter les installations actives. Si vous êtes connecté, l’identifiant est associé à votre compte. Il est activé par défaut ; vous pouvez le désactiver dans « Paramètres › Confidentialité »."
   },
   "faq.items.6.q": {
     "source": "627b0997202a",

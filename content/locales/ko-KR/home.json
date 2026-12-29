@@ -860,8 +860,8 @@
     "text": "Kition은 사용 데이터를 수집하나요?"
   },
   "faq.items.5.a": {
-    "source": "85dbd4696bf6",
-    "text": "아니요. Kition Desktop은 사용 분석 데이터를 수집하거나 전송하지 않으며, 이를 켜는 설정도 없습니다."
+    "source": "799629bc17bd",
+    "text": "앱에서 하는 작업은 수집하지 않습니다. 업데이트를 확인하거나 로그인할 때 Kition Desktop은 활성 설치 수를 세기 위해 설치 ID를 kition.ai로 보냅니다. 로그인한 상태라면 이 ID가 계정에 연결됩니다. 기본으로 켜져 있으며 ‘Settings › Privacy’에서 끌 수 있습니다."
   },
   "faq.items.6.q": {
     "source": "627b0997202a",

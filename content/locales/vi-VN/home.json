@@ -860,8 +860,8 @@
     "text": "Kition có thu thập dữ liệu sử dụng không?"
   },
   "faq.items.5.a": {
-    "source": "85dbd4696bf6",
-    "text": "Không. Kition Desktop không thu thập và không gửi dữ liệu phân tích sử dụng nào, và không có cài đặt nào để bật chúng."
+    "source": "799629bc17bd",
+    "text": "Không thu thập những gì bạn làm trong ứng dụng. Khi kiểm tra bản cập nhật và khi đăng nhập, Kition Desktop gửi một ID cài đặt đến kition.ai để Kition đếm số bản cài đang hoạt động. Khi bạn đã đăng nhập, ID này được liên kết với tài khoản của bạn. ID được bật theo mặc định và bạn có thể tắt trong “Settings › Privacy”."
   },
   "faq.items.6.q": {
     "source": "627b0997202a",
