@@ -66,7 +66,7 @@ export const DOCS_KIT_NEXT: DocPage[] = [
       ] },
       { heading: 'Add sizes', steps: [
         'Finish one page first.',
-        'Choose **Page › Another size**. The new sizes are made from the first page, also when you are on another one.',
+        'Choose **Page › Another size**. The new sizes are made from the page you are on. If that page is itself another size, they are made from the page it follows.',
         'Choose as many sizes as you need. Sizes the design has already say **Already there**. For any other, enter a width and height under **Your own size**.',
         'Click **Make … sizes**. The new pages come after the others, and each says which page it follows.',
         'Look at each new page. If Kition says **Look over the new sizes: some of their layers may need to be moved**, the shape is very different from the first page.',

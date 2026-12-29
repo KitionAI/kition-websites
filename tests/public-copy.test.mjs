@@ -165,3 +165,10 @@ test('launch-fix-1228: the agent pages list the kinds of file the 16 kits have, 
   expect(agents).toContain('PDF、图片、设计稿、视频、CAD 等')
   expect(agents).not.toMatch(/\bvectors\b|矢量图/)
 })
+
+// kition-design web/src/panels/Pages.tsx: Another size starts at `active.source ?? active.id`.
+test('launch-fix-1228: Another size starts from the page you are on, in the guide and on the Info tab', () => {
+  const guide = guideText(publicDocPages().find((page) => page.path === 'kits/design/sizes'))
+  expect(guide).toContain('The new sizes are made from the page you are on.')
+  for (const text of [guide, content('showcase/kit-info/design.mjs')]) expect(text).not.toMatch(/made from the first page/)
+})
