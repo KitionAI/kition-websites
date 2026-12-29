@@ -16,11 +16,12 @@ export const UNRELEASED = ['design', 'music']
 
 /**
  * The kits above whose own packages (`@kition/<kit>` and `@kition/<kit>-<platform>`) are on npm already,
- * ahead of the kit index. `npm view @kition/<kit>` on 2026-12-28: Mockup and Music are there;
- * `@kition/design` is still the earlier editor, which is Mockup now. The other thirteen are at npm
- * under their id. `pnpm check:fresh` names a kit npm has another answer for.
+ * ahead of the kit index. `npm view @kition/<kit>` on 2026-12-28: all three are there. `@kition/design`
+ * is the new Design from 0.2.2026122914 on and the earlier editor, Mockup now, up to 0.2.2026122801, the
+ * version the index has. The other thirteen are at npm under their id. `pnpm check:fresh` names a kit
+ * npm has another answer for.
  */
-export const NPM_AHEAD = ['mockup', 'music']
+export const NPM_AHEAD = ['design', 'mockup', 'music']
 
 /** Kits the released packages have and the sites do not name. */
 export const RETIRED = ['vector', 'layout']

@@ -73,9 +73,10 @@ test('launch-fix-1228: the texts say which kits npm has and which the kit index 
   for (const kit of NPM_AHEAD) expect([...UNRELEASED, ...Object.keys(RELEASED_AS)], `${kit} is in the kit index: remove it from NPM_AHEAD`).toContain(kit)
   const missing = KIT_ORDER.filter((kit) => !onNpm(kit)).map((kit) => NAMES[kit])
   expect(NPM_KITS.startsWith(missing.length ? `every kit but ${missing.join(' and ')} is on npm (` : 'every kit is on npm (')).toBe(true)
-  for (const kit of UNRELEASED.filter((id) => NPM_AHEAD.includes(id))) {
-    expect(NPM_KITS).toContain(`${NAMES[kit]} is not in the index`)
-    expect(PUBLISHED_CLAIM).toContain(`The packages of ${NAMES[kit]} are on npm already`)
+  const ahead = UNRELEASED.filter((id) => NPM_AHEAD.includes(id)).map((kit) => NAMES[kit]).join(' and ')
+  if (ahead) {
+    expect(NPM_KITS).toContain(`the index does not have ${ahead}`)
+    expect(PUBLISHED_CLAIM).toContain(`the packages of ${ahead} are on npm too, but the index does not list them yet.`)
   }
   for (const [kit, id] of Object.entries(RELEASED_AS)) {
     expect(NPM_KITS).toContain(`has ${NAMES[kit]} as ${id} (kition kit install ${id},`)

@@ -34,12 +34,12 @@ export const NPM_KITS = [
   NOT_ON_NPM ? `every kit but ${NOT_ON_NPM} is on npm` : 'every kit is on npm',
   ' (its editor as @kition/<kit>, its headless executable as @kition/<kit>-<platform>)',
   ...Object.entries(RELEASED_AS).map(([kit, id]) => `; the kit index that kition installs from has ${NAMES[kit as keyof typeof NAMES]} as ${id} (kition kit install ${id}, and tools that start with ${id}_)`),
-  AHEAD ? `; ${AHEAD} is not in the index` : '',
+  AHEAD ? `; the index does not have ${AHEAD}` : '',
 ].join('')
 
 /** The same as claim D35 says it: published is on GitHub, on npm and in the kit index. */
 export const PUBLISHED_CLAIM = UNPUBLISHED
-  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} kits are published, on GitHub and on npm: all but ${UNPUBLISHED}.${AHEAD ? ` The packages of ${AHEAD} are on npm already, but the kit index that kition installs from does not list them.` : ''}`
+  ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} kits are published, on GitHub and on npm: all but ${UNPUBLISHED}.${AHEAD ? ` Published means in the kit index that kition installs from: the packages of ${AHEAD} are on npm too, but the index does not list them yet.` : ''}`
   : `All ${KIT_ORDER.length} kits are published, on GitHub and on npm.`
 
 /** @kition/sdk exports a script/kits/<kit> module with typings for every published kit. */
