@@ -4,6 +4,7 @@ import { SITE_URL } from '@kition-websites/ui/site'
 import { ogImage } from '@kition-websites/seo/og'
 import { Seo, breadcrumbJsonLd } from '@kition-websites/ui/routed/seo'
 import { HEADLESS, HEADLESS_EXAMPLE, HEADLESS_OUTPUT, REVIEW_SCRIPT, SAME_SCRIPT } from '@kition-websites/content/kits/dev-snippets'
+import { releasedId } from '@kition-websites/content/kits/next-release.mjs'
 import { ClaimText } from '@kition-websites/ui/components/sites/ClaimText'
 import { ApiList, ClaimChecks, Code, DevClose, Flow, Limits, More } from '../dev/DevSite'
 import { CopyForAI } from '../dev/CopyForAI'
@@ -37,8 +38,8 @@ export default function Headless() {
         <div className="dv-split mid">
           <div className="dv-copy">
             <p className="dv-body">
-              Every kit has a native executable, <code>kition-&lt;kit&gt;</code>, published on npm for macOS, Linux and
-              Windows. <code>kition kit install</code> puts it in the kit store, and <code>kition serve</code> runs the
+              Every kit has a native executable, <code>kition-&lt;kit&gt;</code>, for macOS, Linux and Windows; the
+              published kits’ are on npm. <code>kition kit install</code> puts it in the kit store, and <code>kition serve</code> runs the
               installed kits for one workspace folder: your program writes one JSON request per line and reads one answer per line.
             </p>
             <ul className="dv-body">
@@ -104,7 +105,7 @@ export default function Headless() {
         <div className="dv-cols">
           <Limits
             items={[
-              <>Each kit publishes its executable on npm as <code>@kition/&lt;kit&gt;-&lt;platform&gt;</code>, and <code>kition kit install &lt;kit&gt;</code> (<code>npm install -g @kition/cli</code>) puts it in the kit store; you can also build it from the kit’s repository (<code>cargo build --release -p kition-&lt;kit&gt;</code>). With the command line on your <code>PATH</code>, pass <code>{'{'} executable: 'kition' {'}'}</code> to <code>openHeadless</code>; without it, the call looks for the SDK bundle’s <code>kition-kits</code> (<code>KITION_KITS</code>, or on the <code>PATH</code>).</>,
+              <><ClaimText id="D35" /> A published kit’s executable is <code>@kition/&lt;kit&gt;-&lt;platform&gt;</code> (Mockup’s package is <code>@kition/{releasedId('mockup')}</code>), and <code>kition kit install &lt;kit&gt;</code> (<code>npm install -g @kition/cli</code>) puts it in the kit store; you can also build it from the kit’s repository (<code>cargo build --release -p kition-&lt;kit&gt;</code>). With the command line on your <code>PATH</code>, pass <code>{'{'} executable: 'kition' {'}'}</code> to <code>openHeadless</code>; without it, the call looks for the SDK bundle’s <code>kition-kits</code> (<code>KITION_KITS</code>, or on the <code>PATH</code>).</>,
               <>Files are confined to the workspace: nothing outside it, nothing hidden, no link out of it.</>,
               <>A kit writes a file only when asked to save, and a save commits only while the file is the version the kit read (<code>file_conflict</code> otherwise); a read-only open refuses writes.</>,
               <>Failures carry a stable reason (<code>KitProtocolError.reason</code>, the object model’s <code>BatchError</code>).</>,

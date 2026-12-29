@@ -8,6 +8,7 @@ import Code from '../Code.astro'
 import Crumbs from '../Crumbs.astro'
 import NextStep from '../NextStep.astro'
 import SampleView from '../SampleView.astro'
+import { releasedId } from '@kition-websites/content/kits/next-release.mjs'
 import type { Showcase } from '../../../lib/showcase/showcase'
 import { PLAIN_LINE } from '../../../lib/showcase/showcase-data.mjs'
 import { clock, fmt, kb, plural, playgroundUrl, yamlHtml } from '../../../lib/showcase/text.mjs'
@@ -48,7 +49,7 @@ const checkCount = values.length + 2
 {s.description ? <p class="desc"><Code text={s.description} ticks /></p> : null}
 {s.previewUrl ? <p class="desc preview-note">Animated sample: <a class="em" href={s.previewUrl}>watch the preview</a> (WebP animation).</p> : null}
 <section class="sec" aria-labelledby="steps-h"><div class="sec-head"><h2 class="d" id="steps-h">Steps</h2><span class="label">{plural(s.built.commands, 'step')}{s.prelude ? <Fragment> &middot; after the <code>{s.prelude}</code> prelude</Fragment> : null}</span></div>
-<p class="sum">These steps record the original build. Command names and parameters can change. Before reusing them, check the <a href={`https://developer.kition.ai/docs/kits/${kit.id}`}>current {kit.title} command reference</a>.</p>
+<p class="sum">These steps record the original build. Command names and parameters can change. Before reusing them, {releasedId(kit.id) ? <Fragment>check the <a href={`https://developer.kition.ai/docs/kits/${kit.id}`}>current {kit.title} command reference</a></Fragment> : <Fragment>have your agent look them up with <code>{kit.id}_commands</code>, as <a href={`/docs/kits/${kit.id}/agent`}>{kit.title} with your AI</a> shows</Fragment>}.</p>
 <div class="code" style={style}><div class="code-bar"><i></i><i></i><i></i><span class="tab">showcase.yaml</span><span class="lines">{plural(lines, 'line')}</span><button type="button" class="copy" id="copy">Copy</button></div>
 <pre tabindex="0" aria-label="The sample's steps" data-steps={s.stepLines ? JSON.stringify(s.stepLines) : undefined}><code set:html={yamlHtml(s.steps, s.stepsCut ? { plainOver: PLAIN_LINE } : undefined)} /></pre></div></section>
 <section class="sec" aria-labelledby="checks-h"><div class="sec-head"><h2 class="d" id="checks-h">Checks</h2><span class="label">{plural(checkCount, 'check')} on every build</span></div><ul class="checks">{values.map(([name, text]) => <li><span><code>{name}</code> = <code class="v">{text}</code></span></li>)}<li><span>Diagnostics: {s.diagnostics.length ? s.diagnostics.map((c: string, i: number) => <Fragment>{i ? ', ' : null}<code>{c}</code></Fragment>) : "none, the kit's own check finds nothing wrong"}</span></li><li><span>The saved document opens again, and its thumbnail matches <code>thumb.png</code> within the render tolerance</span></li></ul></section>

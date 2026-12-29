@@ -11,9 +11,9 @@ export { SITE_URL } from '@kition-websites/ui/site'
 
 export type Locale = string
 
-/** A path of this site (or an address of one of the sites) in `locale`: the localized page where it exists, else the English one. */
+/** A path of this site (or an address of one of the sites) in `locale`: the localized page where it exists, else the English one. Any other address (`mailto:…`) is itself. */
 export function localizePath(locale: Locale, canonicalPath: string): string {
-  const path = canonicalPath.startsWith('/') || /^https?:\/\//.test(canonicalPath) ? canonicalPath : `/${canonicalPath}`
+  const path = canonicalPath.startsWith('/') || /^[a-z][a-z0-9+.-]*:/i.test(canonicalPath) ? canonicalPath : `/${canonicalPath}`
   return localizeHref(locale, path)
 }
 

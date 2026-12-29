@@ -4,7 +4,7 @@
 
 import { describe, expect, it } from 'vitest'
 import { acceptsMarkdown, markdownPathFor, pageForMarkdown } from './markdown'
-import { byteRange, cacheControlFor, contentTypeFor } from './headers'
+import { byteRange, cacheControlFor, contentTypeFor, ranged } from './headers'
 import { cleanPath, extOf, matchesPattern } from './paths'
 import { isSecurityProbe } from './probes'
 import { edgeFile, hostRules, portalDist, run } from './fixtures'
@@ -304,6 +304,11 @@ describe('a sound in parts', () => {
     expect([beyond.status, beyond.headers.get('Content-Range')]).toEqual([416, 'bytes */10'])
     expect((await get({ Range: 'bytes=0-1,4-5' })).response.status).toBe(200)
     expect((await get({ Range: 'bytes=0-1', 'If-Range': '"another"' })).body).toBe('0123456789')
+    // If-Range: the part when the file is still the one named, by a strong tag only (RFC 9110 13.1.5).
+    const status = async (etag: string, tag: string) => (await ranged(new Request('https://kition.ai/s.mp3', { headers: { Range: 'bytes=0-1', 'If-Range': tag } }), '/s.mp3', new Response('0123456789', { headers: { ETag: etag } }))).status
+    expect([await status('"a"', '"a"'), await status('"b"', '"a"'), await status('W/"a"', 'W/"a"')]).toEqual([206, 200, 200])
+    // The unit's name in any case (RFC 9110 14.1).
+    expect((await get({ Range: 'Bytes=0-1' })).body).toBe('01')
     expect(byteRange('bytes=-', 10)).toBeNull()
   })
   it('leaves every other file whole', async () => {
@@ -336,6 +341,7 @@ describe('the kits renamed or retired on 2026-12-28', () => {
       '/showcase/design/info/index.html': 'the new Design',
       '/showcase/mockup/index.html': 'mockup', '/showcase/mockup.md': 'mockup',
       '/showcase/mockup/shop-app/index.html': 'shop app', '/showcase/mockup/shop-app.md': 'shop app', '/showcase/mockup/shop-app/thumb.png': 'png',
+      '/showcase/mockup/shop-app/replay/trace.json': '{}', '/showcase/mockup/shop-app/replay/frames/00.webp': 'webp',
       '/showcase/embed/mockup/index.html': 'embed',
     })
     for (const [from, to] of [
@@ -345,6 +351,10 @@ describe('the kits renamed or retired on 2026-12-28', () => {
       ['/showcase/design/shop-app.md', '/showcase/mockup/shop-app.md'],
       ['/showcase/design/shop-app/thumb.png', '/showcase/mockup/shop-app/thumb.png'],
       ['/showcase/embed/design', '/showcase/embed/mockup'],
+      ['/showcase/design/shop-app/replay/trace.json', '/showcase/mockup/shop-app/replay/trace.json'],
+      ['/showcase/design/shop-app/replay/frames/00.webp', '/showcase/mockup/shop-app/replay/frames/00.webp'],
+      // Mockup's file has another name: its sample's page has the download.
+      ['/showcase/design/shop-app/shop-app.kdesign', '/showcase/mockup/shop-app'],
     ]) expect(await at(AI, ai, from), from).toEqual([301, to])
     expect(await at(AI, ai, '/showcase/design/info')).toEqual([200, null])
     expect((await at(AI, ai, '/showcase/design/gone'))[0]).toBe(404)
@@ -356,6 +366,8 @@ describe('the kits renamed or retired on 2026-12-28', () => {
     expect(await at(DEV, dev, '/docs/kits/design.md')).toEqual([301, '/docs/kits/mockup.md'])
     expect(await at(DEV, dev, '/docs/kits/design/commands/page.add')).toEqual([301, '/docs/kits/mockup/commands/page.add'])
     expect(await at(DEV, dev, '/zh-CN/docs/kits/design')).toEqual([301, '/zh-CN/docs/kits/mockup'])
+    // A command neither has: the kit's list, in one redirect.
+    expect(await at(DEV, dev, '/docs/kits/design/commands/old.removed')).toEqual([301, '/docs/kits/mockup'])
   })
 
   it('send every page of Vector and Layout to Design, or to the list it was in', async () => {
@@ -364,7 +376,12 @@ describe('the kits renamed or retired on 2026-12-28', () => {
         expect(await at(AI, portalDist(), path), path).toEqual([301, 'https://kition.ai/showcase/design/info'])
       }
       expect(await at(AI, portalDist(), `/showcase/${kit}.md`)).toEqual([301, 'https://kition.ai/showcase/design/info.md'])
-      expect(await at(AI, portalDist(), `/use-cases/${kit}`)).toEqual([301, '/use-cases/design/posters-in-every-size'])
+      expect(await at(AI, portalDist(), `/showcase/${kit}/info.md`)).toEqual([301, 'https://kition.ai/showcase/design/info.md'])
+      expect(await at(AI, portalDist(), `/kits/${kit}`)).toEqual([301, 'https://kition.ai/showcase/design/info'])
+      expect(await at(AI, portalDist(), `/og/showcase/${kit}/a-sample.jpg`)).toEqual([301, 'https://kition.ai/og/showcase/design/spring-tea-festival-poster.jpg'])
+      // A use case's own page is in English only, whatever language the old address was in.
+      for (const from of [`/use-cases/${kit}`, `/zh-CN/use-cases/${kit}`]) expect(await at(AI, portalDist(), from), from).toEqual([301, 'https://kition.ai/use-cases/design/posters-in-every-size'])
+      expect(await at(AI, portalDist(), `/use-cases/${kit}/a-case.md`)).toEqual([301, 'https://kition.ai/use-cases/design/posters-in-every-size.md'])
       expect(await at(DEV, portalDist(), `/docs/kits/${kit}`)).toEqual([301, '/docs/kits'])
       expect(await at(DEV, portalDist(), `/docs/kits/${kit}/commands/edit.undo`)).toEqual([301, '/docs/kits'])
       expect(await at(DEV, portalDist(), `/zh-CN/docs/kits/${kit}`)).toEqual([301, '/zh-CN/docs/kits'])

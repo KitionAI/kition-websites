@@ -5,7 +5,7 @@
 // pages mark no kit as one to come (owner, 2026-12-28).
 //
 // When @kition/kits lists `mockup`, `music` and the new `design`, run the sync tools and empty the
-// three constants: tests/next-release.test.mjs fails until that is done. A plain module, so the
+// four constants: tests/next-release.test.mjs fails until that is done. A plain module, so the
 // build scripts read it in Node as it is.
 
 /** A kit's id on the sites to the id the released packages have it under. */
@@ -16,6 +16,16 @@ export const UNRELEASED = ['design', 'music']
 
 /** Kits the released packages have and the sites do not name. */
 export const RETIRED = ['vector', 'layout']
+
+/**
+ * What the `kit.json` of each kit above says about its files, read from its repository: the released
+ * data (content/generated/viewer-formats/) has the old row, or none. The same fields as there.
+ */
+export const MANIFESTS = {
+  mockup: { edit: ['kmockup'], view: ['fig', 'sketch'], exports: ['png', 'jpg', 'webp', 'svg', 'pdf', 'xml', 'fig', 'mp4'], level: 'agent-ready', source: 'kition-mockup@3a8880b' },
+  design: { edit: ['kdesign', 'svg'], view: [], exports: ['png', 'jpg', 'svg', 'pdf'], level: 'agent-ready', source: 'kition-design@3d785cd' },
+  music: { edit: ['kmusic'], view: [], exports: ['wav', 'mid'], level: 'agent-ready', source: 'kition-music@11a24f3' },
+}
 
 /** The id the released packages have a site's kit under, or null when no release has it. */
 export const releasedId = (kit) => (UNRELEASED.includes(kit) ? null : (RELEASED_AS[kit] ?? kit))
@@ -48,6 +58,12 @@ export const siteCommandKits = (kits) => [
 /** A kit's commands with the addresses of their pages here (`/docs/kits/<kit>/commands/<id>`). */
 export const siteCommands = (kit, commands) =>
   releasedId(kit) === kit ? commands : commands.map((c) => ({ ...c, url: c.url.replace(`/docs/kits/${releasedId(kit)}/`, `/docs/kits/${kit}/`) }))
+
+/** The rows of the released viewer formats as the sites list them: every kit's, under its name here (MANIFESTS). */
+export const siteFormats = (rows) => [
+  ...rows.filter((row) => siteKit(row.kit) === row.kit && !MANIFESTS[row.kit]),
+  ...Object.entries(MANIFESTS).map(([kit, manifest]) => ({ kit, id: `kit.${kit}`, name: NAMES[kit], ...manifest })),
+]
 
 /** The released packages' editing skills (`<kit>-editing`) the sites show, each with the site's kit. */
 export const siteSkills = (skills) => skills.filter((s) => !s.kit || siteKit(s.kit)).map((s) => (s.kit ? { ...s, kit: siteKit(s.kit) } : s))

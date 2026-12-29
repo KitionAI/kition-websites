@@ -18,9 +18,6 @@ import { publishedKits } from './sync-commands.mjs'
 const TOOL = 'tools/sync-viewer-formats.mjs'
 export const GROUP = 'content/generated/viewer-formats'
 
-/** The 16 kits, in the site's kit order (content/kits/kits.ts). */
-export const VIEWER_KITS = ['note', 'table', 'board', 'doc', 'sheet', 'slide', 'pdf', 'html', 'photo', 'vector', 'layout', 'design', 'film', 'motion', 'cad', 'scene']
-
 /**
  * One kit's row from its manifest: the extensions of its `formats`, lower case, without the dot,
  * in the manifest's order, split by role. A format without a role is opened and saved (`edit`).
@@ -48,11 +45,10 @@ export function releaseFacts(manifest) {
 
 async function build() {
   const { platform, indexVersion, indexTarball, kits } = await publishedKits()
-  const byKit = new Map(kits.map((k) => [k.kit, k]))
   const rows = []
-  for (const kit of VIEWER_KITS) {
-    const k = byKit.get(kit)
-    if (!k) throw new Error(`${kit}: not in ${SCOPE}/kits@${indexVersion}`)
+  // Every kit the index has; content/kits/viewer.ts puts the ones the sites name in their order.
+  for (const k of kits) {
+    const { kit } = k
     if (!k.built) throw new Error(`${k.spec}: its package.json names no build commit`)
     const row = formatsRow(kit, k.manifest, k.built)
     rows.push({ ...row, ...releaseFacts(k.manifest), version: k.version })
@@ -63,7 +59,7 @@ async function build() {
     source: `${SCOPE}/kits@${indexVersion} (${platform})`,
     kits: rows,
   }
-  const upstream = [`${SCOPE}/kits@${indexVersion} (npm, tarball sha256 ${indexTarball})`, ...VIEWER_KITS.map((kit) => `${byKit.get(kit).spec} (npm, tarball sha256 ${byKit.get(kit).tarball})`)]
+  const upstream = [`${SCOPE}/kits@${indexVersion} (npm, tarball sha256 ${indexTarball})`, ...kits.map((k) => `${k.spec} (npm, tarball sha256 ${k.tarball})`)]
   return [{ group: GROUP, files: { 'viewer-formats.json': JSON.stringify(out, null, 2) + '\n' }, upstream, tool: TOOL }]
 }
 

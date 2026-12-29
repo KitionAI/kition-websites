@@ -142,6 +142,7 @@
         im.decoding = "async";
         const f = (pics[name] = { im, ready: false });
         im.onload = () => { f.ready = true; if (paused || !raf) draw(); };
+        im.onerror = () => { f.failed = true; };
         im.src = base + name;
       }
       return pics[name];
@@ -1185,13 +1186,14 @@
       capEl = opts.cap || hudEl;
       capEl.insertAdjacentHTML("beforeend", '<p class="stg-cap"><span class="stg-tag">Replay</span><span class="stg-capt"></span></p>'
         + (opts.note ? '<p class="stg-note">' + esc(opts.note) + "</p>" : ""));
-      hudEl.addEventListener("click", (e) => {
-        const b = e.target.closest("button");
-        if (!b) return;
-        if (b.dataset.a === "play") { if (paused) self.play(true); else self.pause(); }
-        else if (b.dataset.a === "again") { seek(0); self.play(true); }
-        else if (b.dataset.beat) { seek(Number(b.dataset.beat)); self.play(true); }
-      });
+      hudEl.addEventListener("click", onHudClick);
+    }
+    function onHudClick(e) {
+      const b = e.target.closest("button");
+      if (!b) return;
+      if (b.dataset.a === "play") { if (paused) self.play(true); else self.pause(); }
+      else if (b.dataset.a === "again") { seek(0); self.play(true); }
+      else if (b.dataset.beat) { seek(Number(b.dataset.beat)); self.play(true); }
     }
     function hudTrace() {
       if (!hudEl || !self.trace) return;
@@ -1252,9 +1254,10 @@
         setSkin(self.skin, true);
         hudTrace();
         seek(0);
-        return new Promise((resolve) => {
+        return new Promise((resolve, reject) => {
           const f = pic(t.frame0), g = pic(beats[0].frame);
-          const go = () => { if (ticket !== loading) resolve(self); else if (f.ready && g.ready) { started = true; draw(); resolve(self); } else setTimeout(go, 40); };
+          // A first picture that does not load: the caller keeps the finished sample's still picture.
+          const go = () => { if (ticket !== loading) resolve(self); else if (f.failed || g.failed) reject(new Error("a picture of the replay did not load")); else if (f.ready && g.ready) { started = true; draw(); resolve(self); } else setTimeout(go, 40); };
           go();
         });
       });
@@ -1296,7 +1299,8 @@
       document.removeEventListener("visibilitychange", onVis);
       if (io) io.disconnect();
       if (ro) ro.disconnect();
-      if (hudEl) hudEl.innerHTML = "";
+      // The control strip stays in the page after the stage: the next stage in it adds its own handler.
+      if (hudEl) { hudEl.removeEventListener("click", onHudClick); hudEl.innerHTML = ""; }
       if (capEl) capEl.innerHTML = "";
     };
     const onResize = () => layout();

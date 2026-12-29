@@ -12,7 +12,8 @@
 #   dropPrefix  the path without the prefix (`/` when nothing is left), through `tree`
 #   move     the path and every path below it keep the rest of the path and the query
 #   retired  a page that no longer exists: a `from` ending in / covers the path and below; a
-#            locale prefix (/zh-CN) is kept for a target on this host and dropped for an absolute one
+#            locale prefix (/zh-CN) is kept for a target on this host and dropped for an absolute one;
+#            a Markdown copy below such a `from` goes to the target's Markdown copy
 #   whenMissing  the target only when the build has no such file
 # Redirects are 301 (the console's move to kition.ai is a 302: `consoleOn`).
 
@@ -80,6 +81,8 @@ hosts:
       exact:
         /sdk: https://developer.kition.ai/
         /kits: https://kition.ai/showcase
+        /kits/vector: https://kition.ai/showcase/design/info
+        /kits/layout: https://kition.ai/showcase/design/info
         # An article the earlier site renamed. Every other article's address under the docs
         # (/docs/articles/<slug> and its .md) goes to the Blog through the list kition.ai's build
         # makes from the articles (sites/kition.ai/.edge/not-found-redirects.json, which
@@ -105,10 +108,13 @@ hosts:
         /showcase/layout.md: https://kition.ai/showcase/design/info.md
         /showcase/embed/vector/: https://kition.ai/showcase/design/info
         /showcase/embed/layout/: https://kition.ai/showcase/design/info
-        /use-cases/vector/: /use-cases/design/posters-in-every-size
-        /use-cases/layout/: /use-cases/design/posters-in-every-size
-        /use-cases/vector.md: /use-cases/design/posters-in-every-size.md
-        /use-cases/layout.md: /use-cases/design/posters-in-every-size.md
+        /og/showcase/vector/: https://kition.ai/og/showcase/design/spring-tea-festival-poster.jpg
+        /og/showcase/layout/: https://kition.ai/og/showcase/design/spring-tea-festival-poster.jpg
+        # Absolute: a use case's own page is in English only.
+        /use-cases/vector/: https://kition.ai/use-cases/design/posters-in-every-size
+        /use-cases/layout/: https://kition.ai/use-cases/design/posters-in-every-size
+        /use-cases/vector.md: https://kition.ai/use-cases/design/posters-in-every-size.md
+        /use-cases/layout.md: https://kition.ai/use-cases/design/posters-in-every-size.md
         /ai-docs: https://kition.ai/showcase/note/info
         /docs/design/: https://kition.ai/showcase/design/info
         /docs/agent/browser-tool: /docs/agent/web-research
@@ -132,12 +138,16 @@ hosts:
         /use-cases/email-operations: /use-cases
         /examples/email-inbox-sync-table-example: /skills
     # The kit called Design until 2026-12-28 is Mockup, and its samples are under Mockup. An address
-    # under /showcase/design that this build has no page or file for is one of theirs.
+    # under /showcase/design that this build has no page or file for is one of theirs. A file Mockup
+    # no longer has under that name (a sample's .kdesign) goes to its sample's page.
     missingPattern:
       /showcase/design: /showcase/mockup
       /showcase/design.md: /showcase/mockup.md
       /showcase/design/:slug: /showcase/mockup/:slug
       /showcase/design/:slug/:file: /showcase/mockup/:slug/:file
+      /showcase/design/:slug/replay/:file: /showcase/mockup/:slug/replay/:file
+      /showcase/design/:slug/replay/frames/:file: /showcase/mockup/:slug/replay/frames/:file
+      /showcase/mockup/:slug/:file: /showcase/mockup/:slug
       /showcase/embed/design: /showcase/embed/mockup
       /showcase/embed/design/:slug: /showcase/embed/mockup/:slug
       /og/showcase/design/:file: /og/showcase/mockup/:file
@@ -228,8 +238,13 @@ hosts:
     redirects:
       # The agent skills' SKILL.md files, served byte for byte at /skills/<name>/SKILL.md, link a kit
       # command as /kits/<kit>/commands/<id>/ (the address the kits' own documentation gives it); on
-      # this site a command's page is under /docs/kits.
+      # this site a command's page is under /docs/kits. The released skills name the kits as they were
+      # before 2026-12-28 (content/kits/next-release.mjs): Design is Mockup here, and Vector and Layout
+      # are gone. Remove the first three when the skills of the new Design are synced.
       pattern:
+        /kits/design/commands/:id: /docs/kits/mockup/commands/:id
+        /kits/vector/commands/:id: /docs/kits
+        /kits/layout/commands/:id: /docs/kits
         /kits/:kit/commands/:id: /docs/kits/:kit/commands/:id
       # Vector and Layout left the sites on 2026-12-28 (owner).
       retired:
@@ -249,7 +264,7 @@ hosts:
     # The site keeps the latest docs version and the one before; a guide of an older version goes to
     # the latest version's, where the build has it.
     # The kit called Design until 2026-12-28 is Mockup: its command pages are under Mockup until the
-    # new Design has a page of its own there.
+    # new Design has a page of its own there, and a command Mockup does not have goes to its list.
     missingPattern:
       /docs/kits/design: /docs/kits/mockup
       /docs/kits/design.md: /docs/kits/mockup.md

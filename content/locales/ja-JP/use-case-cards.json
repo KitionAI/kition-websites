@@ -104,8 +104,8 @@
     "text": "動画と同じ長さの音楽を書く"
   },
   "music-for-a-video.teaser": {
-    "source": "68d8f3d98cc5",
-    "text": "エージェントが BGM を音符で書き、動画の長さにぴったり合わせ、映像と同時に終わる WAV を書き出します。"
+    "source": "96c856245952",
+    "text": "エージェントが BGM を音符で書き、動画の長さに合わせ、映像の下に敷く WAV を書き出します。"
   },
   "music-for-a-video.audience": {
     "source": "19b35dbd85c0",

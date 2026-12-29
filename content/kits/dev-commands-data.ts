@@ -19,7 +19,10 @@ import { PUBLISHED_COMMAND_KITS, REFERENCE_HREF, commandHref, kitReferenceHref, 
 const FILES: Record<string, object> = { board: BOARD, cad: CAD, design: DESIGN, doc: DOC, film: FILM, html: HTML, motion: MOTION, note: NOTE, pdf: PDF, photo: PHOTO, scene: SCENE, sheet: SHEET, slide: SLIDE, table: TABLE }
 
 const listsOf = (kit: string, list: 'commands' | 'editor'): object[] => {
-  const file = FILES[releasedId(kit) ?? ''] as Partial<Record<typeof list, Array<{ url: string }>>> | undefined
+  const id = releasedId(kit)
+  if (!id) return []
+  const file = FILES[id] as Partial<Record<typeof list, Array<{ url: string }>>> | undefined
+  if (!file && PUBLISHED_COMMAND_KITS.some((k) => k.kit === kit)) throw new Error(`dev-commands-data.ts: import ../generated/commands/${id}.json and add it to FILES`)
   return siteCommands(kit, file?.[list] ?? [])
 }
 const once = <T,>(read: (kit: string) => T) => {

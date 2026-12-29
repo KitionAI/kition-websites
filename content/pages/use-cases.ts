@@ -320,7 +320,7 @@ export const USE_CASES: UseCase[] = [
     kit: 'music',
     label: 'Write music as long as your video',
     teaser:
-      'Have the Agent write a backing track as notes, fit it to the exact length of your video, and export a WAV that ends when the picture does.',
+      'Have the Agent write a backing track as notes, fit it to the length of your video, and export a WAV to put under the picture.',
     audience: 'Videos · Podcasts · Games',
     category: 'Music',
     tint: 'bg-tint-sky',
@@ -329,7 +329,7 @@ export const USE_CASES: UseCase[] = [
     layout: 'wide',
     copy: {
       title: 'Write music that is as long as your video',
-      tagline: 'The last chord lands when the picture ends.',
+      tagline: 'The song ends on its own ending, not on a cut.',
       hero:
         'Tell the Agent the mood, the instruments and the length. It writes the song as notes in the Music kit: chords, a bass line, a melody and a beat. When the video gets longer, the song repeats whole phrases and still ends on its ending.',
       who:
@@ -339,7 +339,7 @@ export const USE_CASES: UseCase[] = [
       solution:
         'The Music kit keeps the song as sections, tracks and patterns of notes, played by instruments that come with it. Fit to length repeats or drops whole phrases and then changes the tempo a little. The Agent measures loudness and balance as numbers. Whether it sounds good is for you to hear.',
       input: 'The length of the video in seconds, the mood, the instruments, and where something should happen.',
-      output: 'An editable .kmusic song, and a WAV for the video or a WAV for each track.',
+      output: 'An editable .kmusic song, and a WAV for the video or a WAV for each track. The last notes ring out a little after the end of the song.',
       workflow: [
         {
           title: 'Say what the music is for',
@@ -364,7 +364,7 @@ export const USE_CASES: UseCase[] = [
         'Play the end twice: the last note should ring out.',
       ],
       outcomes: [
-        'The song ends with the picture',
+        'The song is as long as the picture',
         'Every note can still be changed',
         'New instruments without writing it again',
         'The song you make is yours',

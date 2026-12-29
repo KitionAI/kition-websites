@@ -104,8 +104,8 @@
     "text": "영상과 길이가 같은 음악 쓰기"
   },
   "music-for-a-video.teaser": {
-    "source": "68d8f3d98cc5",
-    "text": "에이전트가 배경 음악을 음표로 쓰고, 영상 길이에 정확히 맞춘 뒤, 화면과 함께 끝나는 WAV로 내보냅니다."
+    "source": "96c856245952",
+    "text": "에이전트가 배경 음악을 음표로 쓰고, 영상 길이에 맞춘 뒤, 화면에 깔 WAV로 내보냅니다."
   },
   "music-for-a-video.audience": {
     "source": "19b35dbd85c0",

@@ -1,7 +1,7 @@
 import { useLocation } from '@kition-websites/ui/routed/router'
 import { CheckIcon, ChevronDownIcon, CopyIcon, ExternalLinkIcon, FileTextIcon, MessageSquareIcon, SparklesIcon } from '@kition/tessera/icons/react'
 import { DEV_ORIGIN } from '@kition-websites/content/kits/agent-setup'
-import { PUBLISHED_LINE } from '@kition-websites/content/kits/published-kits'
+import { NPM_KITS, PUBLISHED_LINE } from '@kition-websites/content/kits/published-kits'
 import './dev-ai.css'
 
 /**
@@ -58,7 +58,7 @@ export const RULES: Record<string, string> = {
   agents: 'Use the kit tools over MCP: _inspect before editing, find real command ids with _commands, edit with _run, then _check and fix what it reports. Never merge a draft: a person does.',
   collab: 'The SDK editors are single-user; real-time co-editing is part of Kition One. The sync protocol kition-sync/1 is open, with its client in @kition/sdk/sync.',
   collaboration: 'The SDK editors are single-user; real-time co-editing is part of Kition One. The sync protocol kition-sync/1 is open, with its client in @kition/sdk/sync.',
-  distribution: 'Install kition from npm (@kition/cli) and the kits with kition kit install; every kit is on npm (@kition/<kit>, @kition/<kit>-<platform>) and the kit index is @kition/kits.',
+  distribution: `Install kition from npm (@kition/cli) and the kits with kition kit install; ${NPM_KITS}, and the kit index is @kition/kits.`,
   viewer: 'Kition Viewer opens a file read-only with no toolbar, the kit picked by the file name: KitionViewer.mount (or KitionEmbed.mount with permissions: { mode: \'view\' } and ui: { toolbar: \'none\' }) over a storage that only reads. Your assistant reads through the agent port (_inspect, _query, _check, and _run for commands that only read); every write is refused with read-only. The SDK ships no chat and no model. ' + KIT_PACKAGE_MODEL,
   url: 'Run @kition/sdk/embed/server on your server and frame one signed iframe link; it is single-user; real-time co-editing is part of Kition One.',
   kiv: 'kiv is not released yet: there is nothing to install. v0 handles slide files only (.pptx, .kslide); every command takes --json, and exit codes are 0 done, 1 conflicts, 2 a check failed, 4 usage or environment error.',

@@ -54,7 +54,10 @@ function retiredTarget(retired: Record<string, string>, path: string): string | 
   rest = rest.endsWith('/') ? rest.slice(0, -1) : rest
   for (const [from, to] of Object.entries(retired)) {
     const prefix = from.replace(/\/$/, '')
-    if (rest !== prefix && !(from.endsWith('/') && rest.startsWith(from))) continue
+    const below = from.endsWith('/') && rest.startsWith(from)
+    if (rest !== prefix && !below) continue
+    // A page's Markdown copy below it (not a skill's own SKILL.md): the target's Markdown copy, where the target is a page with one.
+    if (below && rest.endsWith('.md') && !rest.endsWith('/SKILL.md') && !/(?:\/|\.[a-z0-9]+)$/.test(to)) return `${to.startsWith('https://') ? to : locale + to}.md`
     return to.startsWith('https://') ? to : locale + to
   }
   return null

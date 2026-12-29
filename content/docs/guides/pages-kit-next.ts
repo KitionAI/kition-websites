@@ -22,11 +22,11 @@ export const DOCS_KIT_NEXT: DocPage[] = [
       ] },
       { heading: 'Make your first poster', steps: [
         'Choose **New page** (+) in the sidebar and pick **Design** in the **Design** group. Kition creates **Untitled design.kdesign** and opens it.',
-        'Under **What are you making?**, pick a size: a portrait or square post, a story, an article cover, a link picture, a poster, a business card and others. **Your own size** takes any width and height, and **Begin with this page** keeps the 1080 × 1440 page.',
+        'Under **What are you making?**, pick a size: a portrait or square post, a story, an article cover, a link picture, a poster, a business card and others. **Begin with this page** keeps the 1080 × 1440 page. For any other size, set the **Width** and **Height** of the page in **Properties**.',
         'Choose the Text tool (**T**), click on the page and write the heading. Press Escape when you are done.',
         'Set the font, weight, size and color in the **Text** section of the **Properties** panel.',
         'Add a shape (Rectangle **R**, Ellipse **O**, Line **L**, or **Insert › Shape** for triangles, stars, hearts and arrows) and a picture (**Insert › Image**).',
-        'For the date, the place and other facts, draw a frame (**F**) and put the texts in it. Set **Layers lie** to **In a column**: when a text gets longer, the frame makes room.',
+        'For the date, the place and other facts, draw a frame (**F**) and put the texts in it. Set **Layers lie** to **In a column** and **Height follows** to **What is in it**: when a text gets longer, the frame makes room.',
         'Design saves by itself a moment after each change.',
       ] },
       { heading: 'Main areas', table: { caption: 'The Design window', headers: ['Area', 'What is there'], rows: [
@@ -65,8 +65,8 @@ export const DOCS_KIT_NEXT: DocPage[] = [
         'A campaign needs the same design as a poster, a square post, a story and the picture of a link. In Design these are pages of one `.kdesign` file. A page made with **Another size** follows the page it came from: its words, colors and pictures are the first page\'s, placed anew for the new shape.',
       ] },
       { heading: 'Add sizes', steps: [
-        'Finish one page first, and select it in the **Pages** list.',
-        'Choose **Page › Another size**.',
+        'Finish one page first.',
+        'Choose **Page › Another size**. The new sizes are made from the first page, also when you are on another one.',
         'Choose as many sizes as you need. Sizes the design has already say **Already there**. For any other, enter a width and height under **Your own size**.',
         'Click **Make … sizes**. The new pages come after the others, and each says which page it follows.',
         'Look at each new page. If Kition says **Look over the new sizes: some of their layers may need to be moved**, the shape is very different from the first page.',
@@ -106,10 +106,10 @@ export const DOCS_KIT_NEXT: DocPage[] = [
         ['JPEG', 'Pictures with photos, smaller files', 'No transparency'],
         ['SVG', 'Drawings for a website or another program', 'One file a page'],
         ['PDF', 'Handing on, printing on an office printer', 'The page\'s own size, without bleed, crop marks or CMYK'],
-        ['.kdesign', 'Further editing', 'Saved by itself'],
+        ['.kdesign', 'Further editing', 'Saved by itself. To give it to someone, use **File › Send a Copy…**, which puts its pictures with it'],
       ] } },
       { heading: 'Bring files in', paragraphs: [
-        '**File › Import** brings a file into the open design. An `.svg` comes in as layers you can change; parts with a mask, a filter or a pattern become a picture of themselves. A `.pdf`, and an `.ai` saved with its PDF, comes in as a picture for each page, so its words cannot be changed. PNG, JPEG, WebP and GIF files are pictures.',
+        '**File › Import** brings a file into the open design. An `.svg` comes in as layers you can change; parts with a mask, a filter or a pattern become a picture of themselves, and some words become shapes. A drawing of more than 5,000 layers comes in as one picture, and a picture the `.svg` only links to is left out. A `.pdf`, and an `.ai` saved with its PDF, comes in as a picture for each page, so its words cannot be changed. PNG, JPEG, WebP and GIF files are pictures.',
         'When a font of the file is not here, Kition names it and another stands in.',
       ] },
       { heading: 'QR codes', paragraphs: [
@@ -214,10 +214,11 @@ export const DOCS_KIT_NEXT: DocPage[] = [
   nextGuide({
     ...music,
     path: 'kits/music/export', group: 'music', title: 'Export a song as WAV or MIDI, and fit it to a video',
-    summary: 'Music writes a song as one WAV, as a WAV for each track, or as a MIDI file. Fit to length repeats or drops whole phrases so the music ends with the picture.',
+    summary: 'Music writes a song as one WAV, as a WAV for each track, or as a MIDI file. Fit to length repeats or drops whole phrases until the song is as long as your video.',
     body: [
       { heading: 'Make the song as long as the picture', paragraphs: [
         'Run **Fit length** and give the seconds the song should last. Music repeats or drops whole phrases of the sections marked **Repeat to Fit a Length**, and then changes the tempo a little. An intro and an ending stay as they are, so the song still ends on its ending. When it cannot reach the length, it names the lengths it can. The agent does this too: ask it for "42 seconds".',
+        'The WAV runs a little longer than that: the last notes and the reverb ring out after the end of the song. When nothing may sound after the picture, fade the end in your film.',
       ] },
       { heading: 'Export', steps: [
         'Listen to the song once from the start.',
@@ -229,7 +230,7 @@ export const DOCS_KIT_NEXT: DocPage[] = [
         ['WAV', 'A film, a podcast, a finished song', 'The song as it sounds; 512 MB at most for one file'],
         ['WAV for each track', 'Mixing in another program', 'A file for each track or submix that plays into the master'],
         ['MIDI', 'Notes for other music software', 'Notes, tempos, volume and pan; no effects, no automation and no recordings'],
-        ['.kmusic', 'Further editing', 'Saved by itself'],
+        ['.kmusic', 'Further editing', 'Saved by itself. To give it to someone, use **File › Send a Copy…**, which puts its recordings with it'],
       ] } },
       { heading: 'Bring a MIDI file in', paragraphs: [
         '**File › Import** reads a `.mid` file with its notes, tempos, time signatures, key and markers. Each track gets the instrument here that is nearest to the one it asks for.',
@@ -256,7 +257,7 @@ export const DOCS_KIT_NEXT: DocPage[] = [
         'Name the length in seconds, the mood, the instruments and where something should happen, for example "drums come in at 8 seconds". Say what it must not do, such as no melody while someone speaks.',
       ] },
       { heading: 'Example requests', table: { caption: 'Requests and the commands they lead to', headers: ['You ask', 'The agent runs'], rows: [
-        ['"A calm 30-second track with piano and soft strings"', '`track.add`, `pattern.add`, `clip.add`, then `song.fit`'],
+        ['"A calm 30-second track with piano and soft strings"', '`track.add`, `pattern.add`, `clip.add`, `section.add`, then `song.fit`'],
         ['"Make it 42 seconds"', '`song.fit` with 42 seconds'],
         ['"Softer drums in the chorus"', '`automation.set` on the volume of the drums'],
         ['"Make the second verse different"', '`clip.makeUnique`, then changes to the new pattern'],

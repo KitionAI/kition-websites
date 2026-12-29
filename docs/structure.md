@@ -95,7 +95,7 @@ read published npm packages and the public kition-sdk repository at a release ta
 pinned commit after it, `DOCS_LATEST`), never a local checkout; each one runs again with `--check` to say whether the group is what it would write
 ([development.md](development.md#synced-data-the-published-kits-and-the-kition-sdk-release)).
 
-Example: `content/generated/commands/index.json` (every kit's agent and editor commands, 5,809) has
+Example: `content/generated/commands/index.json` (every released kit's agent and editor commands, 5,812) has
 `content/generated/commands/source.json`, whose `upstream` names the npm packages the commands were
 read from; to change it, re-run `node tools/sync-commands.mjs`, never edit it. The groups are
 `commands/`, `sdk-docs/`, `sdk-docs-versions/`, `sdk-docs-zh/`, `sdk-release/`, `skills/` and
@@ -278,7 +278,7 @@ demo). Where its content comes from:
 `src/lib/paths.ts` lists every address; `src/pages.test.ts` checks that the page files build exactly
 those, and that there are at least as many as the earlier build had.
 
-The command reference is about 5,800 pages, one per command of every kit's catalogue. Its page file
+The command reference is about 4,700 pages, one per command of every released kit the sites name. Its page file
 (`src/pages/docs/kits/[kit]/commands/[command].astro`) gives each page only its kit and command id;
 the command data (`content/kits/dev-commands-data.ts`, one JSON file per kit) is read once for the
 whole build, and each page looks up its command and its neighbours. Its HTML has no script but the

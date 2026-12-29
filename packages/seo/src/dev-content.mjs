@@ -69,8 +69,8 @@ export function loadDevDocImages(docs = loadDevDocs()) {
 
 /**
  * The kits and the agent commands of those in the reference snapshot. `published` in
- * dev-commands/index.json is the snapshot's own field: the kits it has commands for (Note and Table
- * when it was last synced); the others have no release yet (content/kits/next-release.mjs).
+ * dev-commands/index.json is the snapshot's own field: the kits it has commands for. The kits no
+ * release has are listed too, without commands (content/kits/next-release.mjs).
  */
 export function loadDevCommands() {
   const index = readJson('dev-commands/index.json')

@@ -219,14 +219,14 @@ function hub(locale: AgentLocale): AgentPageCopy {
         paras: [],
         list: zh
           ? [
-              `打开 ${N} 种文件：文档、表格、幻灯片、PDF、图片、矢量图、版式、界面设计、视频、动效、CAD、3D 场景、白板、笔记、数据表、网页。`,
+              `打开 ${N} 种文件：文档、表格、幻灯片、PDF、图片、海报、界面设计、视频、动效、音乐、CAD、3D 场景、白板、笔记、数据表、网页。`,
               '用 kit 真实的命令去改，不是生成一份相似的文件：命令的 id 和参数都来自 kit 本身。',
               '改完让 kit 自己检查（_check），按错误码修，直到没有问题。',
               '改动先进草稿：原文件不动，由你对比、合并或丢弃。',
               '所有 Agent 共用一个 kit 仓库：kit 装一次，Claude Code、Codex、Cursor、DeepSeek Harness 都能用。',
             ]
           : [
-              `Open ${N} kinds of file: documents, spreadsheets, slides, PDF, images, vectors, layouts, interface designs, video, motion, CAD, 3D scenes, whiteboards, notes, tables and web pages.`,
+              `Open ${N} kinds of file: documents, spreadsheets, slides, PDF, images, posters, interface designs, video, motion, music, CAD, 3D scenes, whiteboards, notes, tables and web pages.`,
               'Edit with the kit’s real commands, not by writing a look-alike file: command ids and parameters come from the kit.',
               'Have the kit check its work (_check) and fix what it reports, by error code, until it is clean.',
               'Work in a draft: the file stays as it is until you compare and merge it, or discard it.',

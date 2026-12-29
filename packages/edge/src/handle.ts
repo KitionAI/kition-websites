@@ -173,11 +173,20 @@ function markdownResponse(file: Response, md: string, pagePath: string, negotiat
   return res
 }
 
-/** The page or file `missingPattern` sends an address the build lacks to, when the build has it; else null. */
+/**
+ * The page or file `missingPattern` sends an address the build lacks to, when the build has it; else
+ * where the patterns send that one (a command of a renamed kit that is gone too: its kit's list), so
+ * the answer is one redirect; null when none of them exists.
+ */
 async function missingParent(rules: HostRules, assets: Assets, cleaned: string): Promise<string | null> {
-  const parent = patternTarget(rules.missingPattern, cleaned)
-  if (!parent || parent === cleaned) return null
-  return (await assets.has(pageFileFor(parent))) || (extOf(parent) && (await assets.has(parent))) ? parent : null
+  let at = cleaned
+  for (let step = 0; step < 3; step++) {
+    const parent = patternTarget(rules.missingPattern, at)
+    if (!parent || parent === at) return null
+    if ((await assets.has(pageFileFor(parent))) || (extOf(parent) && (await assets.has(parent)))) return parent
+    at = parent
+  }
+  return null
 }
 
 /** An address the build has no page for: an earlier address that moved (301), else the 404 page. */

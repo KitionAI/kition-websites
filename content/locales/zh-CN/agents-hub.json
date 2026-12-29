@@ -68,8 +68,8 @@
     "text": "你的 Agent 能做什么"
   },
   "sections.0.list.0": {
-    "source": "9d96809ac7c7",
-    "text": "打开 {kits} 种文件：文档、电子表格、幻灯片、PDF、图片、矢量图、版式、界面设计、视频、动态图形、CAD、3D 场景、白板、笔记、数据表、网页。"
+    "source": "6bfd75a4af3d",
+    "text": "打开 {kits} 种文件：文档、电子表格、幻灯片、PDF、图片、海报、界面设计、视频、动态图形、音乐、CAD、3D 场景、白板、笔记、数据表、网页。"
   },
   "sections.0.list.1": {
     "source": "156cea1eaa99",

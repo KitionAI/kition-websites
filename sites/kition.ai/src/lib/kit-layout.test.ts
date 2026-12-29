@@ -31,6 +31,7 @@ describe('verbCycle', () => {
     const cycle = verbCycle(KITS)
     expect(cycle[0]).toEqual({ verb: 'Write.', id: 'note' })
     expect(cycle).toContainEqual({ verb: 'Publish.', id: 'html' })
+    expect(cycle).toContainEqual({ verb: 'Prototype.', id: 'mockup' })
     expect(cycle.map((c) => c.id)).toEqual(KITS.map((k) => k.id))
   })
 })

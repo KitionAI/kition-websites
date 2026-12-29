@@ -60,9 +60,12 @@ export function contentTypeFor(name: string): string | null {
 /** The files a player reads in parts: some browsers play a sound only when the server answers ranges. */
 const RANGED = new Set(['.mp3'])
 
+/** A `Range` header with one range of bytes (RFC 9110 14.1: the unit's case does not matter). */
+const ONE_RANGE = /^bytes=(\d*)-(\d*)$/i
+
 /** The first and last byte of a `Range` header with one range, null when it is not one, 'none' when the file has no such bytes. */
 export function byteRange(range: string, size: number): [number, number] | 'none' | null {
-  const m = /^bytes=(\d*)-(\d*)$/.exec(range.trim())
+  const m = ONE_RANGE.exec(range.trim())
   if (!m || (!m[1] && !m[2])) return null
   // `bytes=-500`: the last 500 bytes.
   const first = m[1] ? Number(m[1]) : Math.max(0, size - Number(m[2]))
@@ -79,8 +82,12 @@ export async function ranged(request: Request, name: string, file: Response): Pr
   if (!RANGED.has(extOf(name).toLowerCase())) return file
   file.headers.set('Accept-Ranges', 'bytes')
   const range = request.headers.get('Range')
+  // Several ranges, another unit, or no range at all: the whole file, passed on as it comes.
+  if (!range || request.method !== 'GET' || file.status !== 200 || byteRange(range, 1) === null) return file
+  // The file the first part came from has changed, or its tag is a weak one, which proves nothing
+  // about its bytes (RFC 9110 13.1.5): the whole file.
   const tag = request.headers.get('If-Range')
-  if (!range || request.method !== 'GET' || file.status !== 200 || (tag && tag !== file.headers.get('ETag'))) return file
+  if (tag && (tag.startsWith('W/') || tag !== file.headers.get('ETag'))) return file
   const bytes = await file.arrayBuffer()
   const headers = new Headers(file.headers)
   const part = byteRange(range, bytes.byteLength)
@@ -93,7 +100,7 @@ export async function ranged(request: Request, name: string, file: Response): Pr
   const [first, last] = part
   headers.set('Content-Range', `bytes ${first}-${last}/${bytes.byteLength}`)
   headers.set('Content-Length', String(last - first + 1))
-  return new Response(bytes.slice(first, last + 1), { status: 206, headers })
+  return new Response(new Uint8Array(bytes, first, last - first + 1), { status: 206, headers })
 }
 
 export { BASELINE } from './baseline'

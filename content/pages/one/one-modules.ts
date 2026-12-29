@@ -343,12 +343,13 @@ export const ONE_PAGE_MOVED: Record<string, string> = { drive: 'docs' }
 /** The kinds of file the home page lists, in the kit order of the sites. */
 export const ONE_KINDS: { kit: string; name: string; opens: string[]; page?: string }[] = [
   { kit: 'note', name: 'Note', opens: ['.md', '.markdown'] },
+  { kit: 'table', name: 'Table', opens: ['.ktable'], page: 'bases' },
+  { kit: 'board', name: 'Board', opens: ['.kboard'], page: 'whiteboards' },
   { kit: 'doc', name: 'Doc', opens: ['.docx', '.html', '.htm'] },
   { kit: 'sheet', name: 'Sheet', opens: ['.xlsx', '.xlsm', '.xls', '.ods', '.csv'], page: 'sheets' },
   { kit: 'slide', name: 'Slides', opens: ['.kslide', '.pptx'], page: 'slides' },
   { kit: 'pdf', name: 'PDF', opens: ['.pdf'] },
-  { kit: 'table', name: 'Table', opens: ['.ktable'], page: 'bases' },
-  { kit: 'board', name: 'Board', opens: ['.kboard'], page: 'whiteboards' },
+  { kit: 'html', name: 'HTML', opens: ['.html', '.htm'] },
   { kit: 'photo', name: 'Photo', opens: ['.psd', '.psb', '.kphoto'] },
   { kit: 'design', name: 'Design', opens: ['.kdesign', '.svg'] },
   { kit: 'mockup', name: 'Mockup', opens: ['.kmockup', '.fig', '.sketch'] },
@@ -356,7 +357,6 @@ export const ONE_KINDS: { kit: string; name: string; opens: string[]; page?: str
   { kit: 'motion', name: 'Motion', opens: ['.kmotion'] },
   { kit: 'music', name: 'Music', opens: ['.kmusic'] },
   { kit: 'cad', name: 'CAD', opens: ['.dxf'] },
-  { kit: 'html', name: 'HTML', opens: ['.html', '.htm'] },
   { kit: 'scene', name: 'Scene (3D)', opens: ['.kscene'] },
 ]
 

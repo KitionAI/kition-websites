@@ -104,8 +104,8 @@
     "text": "写一段和视频一样长的音乐"
   },
   "music-for-a-video.teaser": {
-    "source": "68d8f3d98cc5",
-    "text": "让 Agent 用音符写一段配乐，长度正好对上你的视频，再导出和画面同时结束的 WAV。"
+    "source": "96c856245952",
+    "text": "让 Agent 用音符写一段配乐，长度对上你的视频，再导出 WAV 配到画面下面。"
   },
   "music-for-a-video.audience": {
     "source": "19b35dbd85c0",

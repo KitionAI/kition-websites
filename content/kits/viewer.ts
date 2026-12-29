@@ -1,8 +1,7 @@
 import FORMATS from '../generated/viewer-formats/viewer-formats.json'
-import { siteKit } from './next-release.mjs'
-import { kitName } from './kits'
+import { KIT_ORDER } from './kit-groups.mjs'
+import { siteFormats } from './next-release.mjs'
 import { LIVE_KITS, type LiveKitId } from './kits-origin'
-
 
 export interface ViewerFormatsRow {
   kit: string
@@ -20,12 +19,10 @@ export interface ViewerFormatsRow {
   source: string
 }
 
-export const VIEWER_FORMATS: ViewerFormatsRow[] = FORMATS.kits.flatMap((row) => {
-  const kit = siteKit(row.kit)
-  return kit ? [kit === row.kit ? row : { ...row, kit, name: kitName(kit) }] : []
-})
+/** Every kit's row, in the site's kit order. */
+export const VIEWER_FORMATS: ViewerFormatsRow[] = (siteFormats(FORMATS.kits) as ViewerFormatsRow[]).sort((a, b) => KIT_ORDER.indexOf(a.kit) - KIT_ORDER.indexOf(b.kit))
 
-/** The kits at each KHP level, by name, from the published kits' manifests. */
+/** The kits at each KHP level, by name, from the kits' manifests. */
 export const kitsAtLevel = (level: string): string[] => VIEWER_FORMATS.filter((row) => row.level === level).map((row) => row.name)
 
 export type ViewerTier = 'tested' | 'opens'

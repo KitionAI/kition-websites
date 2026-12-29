@@ -8,7 +8,8 @@ import { kitInfoTitle } from '../sites/kition.ai/src/lib/showcase/text.mjs'
 import { aiSummary } from '../packages/seo/src/site-public.mjs'
 import { claim } from '../content/claims/claims.ts'
 import { KIT_INFO } from '../content/showcase/kit-info/index.mjs'
-import { releasedId, siteKit } from '../content/kits/next-release.mjs'
+import { releasedId } from '../content/kits/next-release.mjs'
+import { VIEWER_FORMATS } from '../content/kits/viewer.ts'
 import { publicDocPages } from '../content/docs/guides/index.ts'
 
 const content = (name) => readFileSync(new URL('../content/' + name, import.meta.url), 'utf8')
@@ -41,21 +42,11 @@ test('WEB-COPY-1211: sample prompts and Sheet import guidance reflect available 
   expect(JSON.stringify(KIT_INFO.sheet.formats)).toMatch(/preserv\w* [^"]*macro/i)
 })
 
-/** The released viewer formats of the kits the sites have, by their names here: `.kdesign` of the released Design is Mockup's `.kmockup`. */
-const releasedFormats = () => {
-  const { kits } = JSON.parse(content('generated/viewer-formats/viewer-formats.json'))
-  return kits
-    .filter((k) => siteKit(k.kit))
-    .map((k) => {
-      const named = (exts) => exts.map((ext) => (siteKit(k.kit) !== k.kit && ext === 'k' + k.kit ? 'k' + siteKit(k.kit) : ext))
-      return { kit: siteKit(k.kit), edit: named(k.edit), view: named(k.view), exports: named(k.exports) }
-    })
-}
 /** The kits a release has the commands of: a kit no release has yet is not checked against one (tests/next-release.test.mjs ends that). */
 const RELEASED_KITS = Object.keys(KIT_INFO).filter((kit) => releasedId(kit))
 
 test('WEB-COPY-1211: kit format tables distinguish saving in place from exporting a copy', () => {
-  for (const { kit, edit, view } of releasedFormats()) {
+  for (const { kit, edit, view } of VIEWER_FORMATS) {
     const formats = KIT_INFO[kit].formats
     const writable = formats.filter((f) => f.open && f.save && !f.exports).map((f) => f.ext)
     expect(writable.sort(), kit).toEqual([...edit].sort())
@@ -64,7 +55,7 @@ test('WEB-COPY-1211: kit format tables distinguish saving in place from exportin
 })
 
 test('websites-refresh-1222: a kit page lists every format the published kit exports, and no other', () => {
-  for (const { kit, edit, exports } of releasedFormats()) {
+  for (const { kit, edit, exports } of VIEWER_FORMATS) {
     const listed = KIT_INFO[kit].formats.filter((f) => f.save && (!f.open || f.exports)).map((f) => f.ext)
     // An edit format that is also an export (Vector's .svg) is on the page as one it opens and saves.
     expect(listed.sort(), kit).toEqual(exports.filter((ext) => !edit.includes(ext)).sort())
@@ -126,13 +117,15 @@ test('websites-refresh-1222: a guide names only settings pages the released app 
 
 test('websites-refresh-1222: the commands an agent guide shows are ones the kit offers agents', () => {
   const guides = publicDocPages().filter((page) => /^kits\/[a-z]+\/agent$/.test(page.path) || page.path === 'whiteboards/agent-review')
-  expect(guides.length).toBeGreaterThan(10)
+  let checked = 0
   for (const page of guides) {
     const kit = page.path.match(/^kits\/([a-z]+)\//)?.[1] ?? { whiteboards: 'board' }[page.path.split('/')[0]]
     if (!releasedId(kit)) continue
+    checked++
     const agent = new Set(JSON.parse(content('generated/commands/' + releasedId(kit) + '.json')).commands.map((c) => c.id))
     expect(quotedCommands(page, kitCommands(kit)).filter((id) => !agent.has(id)), page.path).toEqual([])
   }
+  expect(checked).toBeGreaterThan(10)
 })
 
 test('websites-refresh-1222: the guides and the Blueprint use the app\'s names: How the agent writes, Edit directly, Draft first, Models & providers', () => {

@@ -11,7 +11,7 @@ import { LIVE_KITS, LIVE_KIT_IDS } from '@kition-websites/content/kits/kits-orig
 import { COMMAND_API, REVIEW_SCRIPT, SAME_SCRIPT, SCRIPT_API } from '@kition-websites/content/kits/dev-snippets'
 import { VIEWER_FORMATS } from '@kition-websites/content/kits/viewer'
 import { agentSteps } from '@kition-websites/content/pages/dev/dev-home'
-import { NOTE_PACKAGE } from '@kition-websites/content/kits/published-kits'
+import { NOTE_PACKAGE, NPM_KITS } from '@kition-websites/content/kits/published-kits'
 import { ClaimText } from '@kition-websites/ui/components/sites/ClaimText'
 import { Faq, type FaqItem } from '@kition-websites/ui/components/sites/Faq'
 import { CollabArt } from '../dev/CollabArt'
@@ -58,7 +58,7 @@ function homeFaq(): FaqItem[] {
     },
     {
       q: 'Which packages are on npm?',
-      a: 'One package, @kition/sdk: each library is a subpath of it (@kition/sdk/embed, @kition/sdk/embed/server, @kition/sdk/script, @kition/sdk/sync, @kition/sdk/kdm). Every kit is on npm too: its editor as @kition/<kit>, a static folder you host, and its headless executable as @kition/<kit>-<platform>; the kit index is @kition/kits. The command line @kition/cli is on npm too (npm install -g @kition/cli gives the kition command, which runs the agents’ MCP server and downloads kits on first use); without npm, each SDK release on GitHub has kition for macOS, Linux and Windows, with an install script and SHA-256 sums.',
+      a: `One package, @kition/sdk: each library is a subpath of it (@kition/sdk/embed, @kition/sdk/embed/server, @kition/sdk/script, @kition/sdk/sync, @kition/sdk/kdm). ${NPM_KITS.replace(/^e/, 'E')}. An editor package is a static folder you host; the kit index is @kition/kits. The command line @kition/cli is on npm too (npm install -g @kition/cli gives the kition command, which runs the agents’ MCP server and downloads kits on first use); without npm, each SDK release on GitHub has kition for macOS, Linux and Windows, with an install script and SHA-256 sums.`,
     },
     {
       q: 'Where are the kits hosted?',

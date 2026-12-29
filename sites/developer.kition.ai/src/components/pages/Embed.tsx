@@ -205,7 +205,7 @@ export default function Embed({ both, doc }: { both?: ReactNode; doc?: ReactNode
           <div className="dv-pair">
             <div className="dv-copy">
               <p className="dv-body">
-                Every kit has a comments panel, and the threads move with the text, cell or shape they are on. Formats that
+                Every kit but Design and Music has a comments panel, and the threads move with the text, cell or shape they are on. Formats that
                 hold comments, such as <code>.docx</code>, <code>.xlsx</code>, <code>.pptx</code> and <code>.pdf</code>, keep them in the file.
               </p>
               <Limits

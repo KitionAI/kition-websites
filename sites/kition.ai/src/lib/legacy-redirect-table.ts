@@ -43,7 +43,9 @@ export function legacyRedirectTable(): Record<string, string> {
   }
   for (const slug of tableKeys(useCasesSource, 'LEGACY_USE_CASE_ALIASES')) {
     const useCase = getUseCase(slug)
-    if (useCase) table[`/use-cases/${slug}`] = useCasePath(useCase)
+    if (!useCase) continue
+    table[`/use-cases/${slug}`] = useCasePath(useCase)
+    table[`/use-cases/${slug}.md`] = `${useCasePath(useCase)}.md`
   }
   // Use cases were filed flat (/use-cases/<slug>) until 2026-12-10; each now sits under its kit.
   for (const useCase of USE_CASES) {

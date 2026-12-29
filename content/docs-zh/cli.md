@@ -324,7 +324,7 @@ $ kition gateway --workspace ~/notes
 | `POST /mcp/kits` | 各 kit 的 MCP 服务器（Streamable HTTP，每条消息一个 JSON 应答）；请求头见下文 |
 | `GET /kit-files/<path>`（无前缀） | kit 读取到的工作区文件（`ETag` 是版本戳）：没有隐藏文件，不包含链接指向的外部内容 |
 | `GET /kits-ui/<kit>@<version>/<file>`（无前缀） | 编辑器包的文件，`immutable`（开发构建为 `no-cache`），带有 `ETag` 和单一范围请求 |
-| `GET /resources/<kind>/<sha256>.<extension>`（无前缀） | 各 kit 共用的一个字体或其他文件，按内容取：从 `~/.kition/resources/` 读取，不在那里时先下载；没有 kit 列出它时返回 `404`，现在取不到时返回 `503` 并说明原因 |
+| `GET /resources/<sha256>.<extension>`（无前缀） | 各 kit 共用的一个字体或其他文件，按内容取：从 `~/.kition/resources/` 读取，不在那里时先下载；没有 kit 列出它时返回 `404`，现在取不到时返回 `503` 并说明原因 |
 | `GET /page/`、`/page/review`（无前缀） | 编辑器页面（[gateway-page.md](gateway-page.md)） |
 
 `/api/v1/gateway` 和 `POST /api/v1/mcp/kits` 需要令牌本身；其他路由也接受 `Kition-Token` 中的页面会话，`/kit-files/`、`/kits-ui/`、`/page/` 下的读取以及桥的数据流接受签名 URL。

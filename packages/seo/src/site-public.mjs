@@ -8,6 +8,8 @@ import { INFRA_HTML, htmlIsNoindex, htmlToUrlPath, walk } from './generate-sitem
 import { REFERENCE_HREF, SKILLS_HREF, absolutizeLinks, agentConnect, commandsJsonl, demoteHeadings, kitDescription, kitHref, loadAgentSkills, loadDevCommands, loadDevDocImages, loadDevDocs, loadDevSkill, loadSdkRelease, markdownHref, skillBody, skillHref, skillLinks } from './dev-content.mjs'
 import { cliNode, cliRunsOn } from '@kition-websites/content/kits/sdk-release-text.mjs'
 import { KIT_ORDER } from '@kition-websites/content/kits/kit-groups.mjs'
+import { NAMES, RELEASED_AS, RETIRED } from '@kition-websites/content/kits/next-release.mjs'
+import { KIT_INFO } from '@kition-websites/content/showcase/kit-info/index.mjs'
 
 /** The One site's llms.txt; `origin` is its build origin (site.mjs ORIGINS.one, default https://one.kition.ai). */
 const oneLlms = (origin) => `# Kition One\n\n> A team workspace you host yourself, where professional files of every kind open in their kits' editors, built only on the Kition SDK. Free for up to 10 concurrent connections; beyond that, $240 per connection per year.\n\n- [Kition One](${origin}/): overview\n- [Pricing](${origin}/pricing): free up to 10 concurrent connections, then per connection per year\n- [Kition](https://kition.ai/): the brand site and free desktop app\n- [Kition for Developers](https://developer.kition.ai/): the Kition SDK, which One is built on (open source, Apache-2.0)\n`
@@ -130,6 +132,12 @@ function docGroupSections(docs, md) {
   })
 }
 
+/** A line that joins the names in the released docs and skills to the kits' names here, while they differ (content/kits/next-release.mjs). */
+function oldNames() {
+  const renamed = Object.entries(RELEASED_AS).map(([kit, id]) => `the kit they call \`${id}\` is ${NAMES[kit]} on this site`)
+  return renamed.length ? [`These guides and the skills are the released SDK's: ${renamed.join(', and ')}${RETIRED.length ? `; ${RETIRED.map((id) => `\`${id}\``).join(' and ')} are earlier kits` : ''}.`, ''] : []
+}
+
 export function devLlms({ origin, pages, docs, commands, skill, skills = loadAgentSkills(skill) }) {
   const md = (path) => `${origin}${markdownHref(path)}`
   const mdPaths = new Set(pages.map((p) => p.path))
@@ -146,6 +154,7 @@ export function devLlms({ origin, pages, docs, commands, skill, skills = loadAge
     '',
     '## Docs',
     '',
+    ...oldNames(),
     ...docs.pages.filter((p) => !p.group).map((p) => `- [${p.title}](${md(p.href)}): ${p.description}`),
     '',
     ...docGroupSections(docs, md),
@@ -167,7 +176,7 @@ export function devLlms({ origin, pages, docs, commands, skill, skills = loadAge
     '',
     moved(connect),
     '',
-    'The tools each kit adds (prefix = the kit, such as `note`):',
+    `The tools each kit adds (prefix = the kit, such as \`note\`${commands.published.filter((k) => k.prefix !== k.kit).map((k) => `; ${k.name}'s is \`${k.prefix}\``).join('')}):`,
     '',
     moved(table),
     '',
@@ -248,7 +257,7 @@ export async function aiLlmsFull({ dist, origin, pages, blueprint, commands, des
   const out = [
     '# Kition: the full text',
     '',
-    `> ${aiSummary(commands)}`,
+    `> ${aiSummary()}`,
     '',
     `The main pages of ${origin}, the blueprint's chapters and the docs index, each under its own \`#\` heading with its address. The index is [llms.txt](${origin}/llms.txt); the developer docs are in [developer.kition.ai/llms-full.txt](https://developer.kition.ai/llms-full.txt).`,
     '',
@@ -274,6 +283,9 @@ export function aiSummary() {
   const n = KIT_ORDER.length
   return `Kition is the open pro suite for AI: ${n} professional editors, called kits, that you and your AI agent use on the same real files (.docx, .xlsx, .pptx, .pdf, .psd, .dxf and more). Ask your agent to update a cell, move a layer or trim a clip, then check the result. Agents drive the kits over MCP, following the Kit Harness Protocol (KHP), with a window or headless. Kition Desktop, the desktop app, is free for macOS, Windows and Linux; the Kition SDK and all ${n} kits are open source under Apache-2.0.`
 }
+
+/** The files a kit opens and saves in place, as its Info page says it: ".kdesign, .svg". */
+const savedFiles = (kit) => KIT_INFO[kit].formats.filter((f) => f.open && f.save && !f.exports).map((f) => `.${f.ext}`).join(', ')
 
 /** The agent install line (claim D61, content/kits/agent-setup.ts AGENT_INSTALL). */
 const AGENT_INSTALL = 'npm i -g @kition/cli && kition agent add claude'
@@ -354,11 +366,12 @@ export function aiLlms({ origin, pages, blueprint, commands, skill, desktop = nu
   const chapters = blueprint.filter((path) => byPath.has(path))
   const zhIndex = byPath.get('/zh-CN/blueprint')
   const showcase = `${origin}/showcase`
+  const names = Object.fromEntries([...commands.published, ...commands.unpublished].map((k) => [k.kit, k.name]))
   const agentCommands = commands.published.reduce((sum, k) => sum + k.commands, 0)
   const out = [
     '# Kition',
     '',
-    `> ${aiSummary(commands)}`,
+    `> ${aiSummary()}`,
     '',
     `Every kition.ai link below is the Markdown copy of a page (the HTML page is the same address without \`.md\`; each copy names it in its front matter). Every page is in the [sitemap](${origin}/sitemap.xml).`,
     '',
@@ -391,7 +404,7 @@ export function aiLlms({ origin, pages, blueprint, commands, skill, desktop = nu
     '',
     `- [Kition Showcase](${showcase}): sample documents made by every kit with the kit's own commands`,
     `- [Kition Showcase llms.txt](${showcase}/llms.txt): every sample by kit, with its page and its showcase.yaml (the kit commands that build it, and its checks)`,
-    ...commands.published.map((k) => `- [${k.name}](${showcase}/${k.kit}/info): the ${k.name} kit and its samples; files: ${k.fileTypes}`),
+    ...KIT_ORDER.map((kit) => `- [${names[kit]}](${showcase}/${kit}/info): the ${names[kit]} kit and its samples; files: ${savedFiles(kit)}`),
     `- [Kit command reference](${dev}${markdownHref(REFERENCE_HREF)}): every command an agent can call, kit by kit, with its parameters`,
     '',
     ...AI_LISTS.flatMap(([heading, items]) => {

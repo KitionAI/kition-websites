@@ -128,8 +128,8 @@ export const EMBED_COMPARE: EmbedCompareRow[] = [
   },
   {
     row: 'Comments',
-    page: 'In every kit. storage.documentData keeps the threads a .md, .html, .dxf or .svg file cannot hold; your page hears comments and commentChanged',
-    link: 'In every kit. GET and PUT /files/{file}/data keep the threads; without them, comments on a .md, .html, .dxf or .svg file last only the session',
+    page: 'In every kit but Design and Music. storage.documentData keeps the threads a .md, .html, .dxf or .svg file cannot hold; your page hears comments and commentChanged',
+    link: 'In every kit but Design and Music. GET and PUT /files/{file}/data keep the threads; without them, comments on a .md, .html, .dxf or .svg file last only the session',
     source: 'docs/sdk/embed.md (Document data); docs/sdk/comments.md (L0); docs/sdk/url.md §3 (the /data callbacks)',
   },
   {

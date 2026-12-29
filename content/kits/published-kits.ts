@@ -1,5 +1,5 @@
 import { KIT_ORDER } from './kit-groups.mjs'
-import { NAMES, UNRELEASED } from './next-release.mjs'
+import { NAMES, RELEASED_AS, UNRELEASED } from './next-release.mjs'
 import { KIT_VERSIONS } from './sdk-release'
 
 /**
@@ -8,12 +8,9 @@ import { KIT_VERSIONS } from './sdk-release'
  * published as `design`; Design and Music are not published yet). Every kit is open source
  * (Apache-2.0, KitionAI/kition-<kit> on GitHub), and a published one is on npm (@kition/<kit>, the
  * editor, and @kition/<kit>-<platform>, the headless executable; kition-sdk
- * docs/sdk/distribution.md). Update this list, and claim D35, when that file changes.
+ * docs/sdk/distribution.md). tests/next-release.test.mjs holds this list to the synced releases.
  */
-export const PUBLISHED_KITS: readonly string[] = [
-  'board', 'cad', 'doc', 'film', 'html', 'mockup', 'motion',
-  'note', 'pdf', 'photo', 'scene', 'sheet', 'slide', 'table',
-]
+export const PUBLISHED_KITS: readonly string[] = KIT_ORDER.filter((id) => !UNRELEASED.includes(id))
 
 /** The kits without a published package, in words: "Design and Music" (none after their release). */
 const UNPUBLISHED = UNRELEASED.map((id) => NAMES[id as keyof typeof NAMES]).join(' and ')
@@ -22,6 +19,16 @@ const UNPUBLISHED = UNRELEASED.map((id) => NAMES[id as keyof typeof NAMES]).join
 export const PUBLISHED_LINE = UNPUBLISHED
   ? `${PUBLISHED_KITS.length} of the ${KIT_ORDER.length} Kition kits are published, all but ${UNPUBLISHED}.`
   : `All ${KIT_ORDER.length} Kition kits are published.`
+
+/**
+ * Where the published kits are on npm and which are, for the texts that tell a developer or an AI
+ * what to install: a kit the sites name otherwise than its package is named with it.
+ */
+export const NPM_KITS = [
+  UNPUBLISHED ? `every kit but ${UNPUBLISHED} is on npm` : 'every kit is on npm',
+  ' (its editor as @kition/<kit>, its headless executable as @kition/<kit>-<platform>)',
+  ...Object.entries(RELEASED_AS).map(([kit, id]) => `; ${NAMES[kit as keyof typeof NAMES]} is there as ${id}: @kition/${id}, kition kit install ${id}, and tools that start with ${id}_`),
+].join('')
 
 /** The same as claim D35 says it. */
 export const PUBLISHED_CLAIM = UNPUBLISHED
@@ -36,9 +43,6 @@ export const NOTE_PACKAGE = {
   spec: `note@${KIT_VERSIONS.note}`,
   wasm: 'engine/kition_note_kit_bg.wasm',
 } as const
-
-/** Whether a kit's package is published (`id` is the kit's short id: `note`, `sheet`, …). */
-export const isPublishedKit = (id: string): boolean => PUBLISHED_KITS.includes(id)
 
 /** Whether the snippets import typings for a kit (`import '@kition/sdk/script/kits/<kit>'`). */
 export const hasScriptTypings = (id: string): boolean => SCRIPT_TYPED_KITS.includes(id)

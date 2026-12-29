@@ -8,8 +8,6 @@ vi.mock('../islands/embed-loader', () => ({ loadEmbed: (url: string) => loadEmbe
 
 import { LocaleProvider } from '@kition-websites/ui/routed/i18n'
 import { claim } from '@kition-websites/content/claims/claims'
-import { KITS } from '@kition-websites/content/kits/kits'
-import { releasedId } from '@kition-websites/content/kits/next-release.mjs'
 import { CHROME } from '@kition-websites/ui/lib/site-nav'
 import { devPaths } from '../../lib/paths'
 import Viewer from './Viewer'
@@ -58,8 +56,8 @@ describe('developer.kition.ai/viewer', () => {
     const compare = screen.getByRole('table', { name: 'Editor and Kition Viewer: the differences' })
     expect(within(compare).getByRole('rowheader', { name: 'Your assistant' })).toBeInTheDocument()
     const files = screen.getByRole('table', { name: 'The files Kition Viewer opens, by kit' })
-    // The header, and a row for every kit a release has.
-    expect(within(files).getAllByRole('row')).toHaveLength(1 + KITS.filter((k) => releasedId(k.id)).length)
+    // The header, and a row for every kit.
+    expect(within(files).getAllByRole('row')).toHaveLength(17)
     expect(within(files).getByText('.xltm .xls .xlt .et .ett .xlsb .ods .csv')).toBeInTheDocument()
     expect(document.body).toHaveTextContent('Not opened yet: .doc, .ppt, images (.png, .jpg), plain text (.txt)')
     expect(document.body).toHaveTextContent('PDF is not live on this site yet.')

@@ -179,6 +179,11 @@ async function main() {
       await page.waitForFunction(() => document.querySelector('#view')?.classList.contains('replaying'))
       await page.waitForTimeout(600)
       report((await page.locator('#vbar .watchbtn').getAttribute('aria-pressed')) === 'true', 'replay page: the replay plays')
+      // The result, then the replay again: its Pause button still pauses (one handler, not two).
+      await page.locator('#vbar .watchbtn').click()
+      await page.locator('#vbar .watchbtn').click()
+      await page.locator('#vdock [data-a="play"]').click()
+      report((await page.locator('#vdock .stg-state').textContent()) === 'paused', 'replay page: Pause pauses the replay started a second time')
       report(errors.length === 0, 'replay page: no page or console errors', errors.slice(0, 3).join(' | '))
       await page.close()
     }

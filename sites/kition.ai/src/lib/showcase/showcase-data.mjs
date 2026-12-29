@@ -362,11 +362,10 @@ export async function loadShowcase({ dir, siteDir, base = '/showcase', origin = 
       thumbSize: pngSize(path.join(sample.dir, 'thumb.png')),
       previewUrl: sample.preview ? u.file(sample, 'preview.webp') : null,
       // What a sample of a kit that makes sound sounds like (kition-showcase renders it with the kit).
-      sound: sample.build.sound ? { url: u.file(sample, sample.build.sound.file), seconds: sample.build.sound.seconds, bytes: sample.build.sound.bytes } : null,
+      sound: sample.build.sound ? { url: u.file(sample, sample.build.sound.file), seconds: sample.build.sound.seconds } : null,
       // The replay the pages play, under its content's hash (immutable), and the folder beside the
       // sample's page that has always had it (its public address, revalidated).
       replayUrl: replay ? `${u.asset(`assets/replay/${replayHash(replayDir)}`)}/` : null,
-      replayPath: replay ? `${u.file(sample, 'replay')}/` : null,
       replayDir,
       replayTrace: replay,
       replayBeats: replay ? replay.beats.length : 0,
