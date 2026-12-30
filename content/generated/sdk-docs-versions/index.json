@@ -6,7 +6,8 @@
       "label": "0.2.2026122901",
       "released": true,
       "latest": true,
-      "source": "kition-sdk@sdk-v0.2.2026122901 (f86d5fa)"
+      "source": "kition-sdk@sdk-v0.2.2026122901 (f86d5fa)",
+      "base": "343e15f77f587445589693109d1a4cf273300b9f"
     }
   ]
 }

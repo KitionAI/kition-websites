@@ -4,11 +4,14 @@ import { SITE_URL } from '@kition-websites/ui/site'
 import { ogImage } from '@kition-websites/seo/og'
 import { Seo, breadcrumbJsonLd } from '@kition-websites/ui/routed/seo'
 import { HEADLESS, HEADLESS_EXAMPLE, HEADLESS_OUTPUT, REVIEW_SCRIPT, SAME_SCRIPT } from '@kition-websites/content/kits/dev-snippets'
-import { releasedId } from '@kition-websites/content/kits/next-release.mjs'
+import { RELEASED_AS } from '@kition-websites/content/kits/next-release.mjs'
 import { ClaimText } from '@kition-websites/ui/components/sites/ClaimText'
 import { ApiList, ClaimChecks, Code, DevClose, Flow, Limits, More } from '../dev/DevSite'
 import { CopyForAI } from '../dev/CopyForAI'
 import { HEADLESS_WAYS, SERVE_SESSION } from '@kition-websites/content/kits/cli'
+
+/** Mockup's id in the released kit index, while it has another there (next-release.mjs). */
+const indexed = (RELEASED_AS as Record<string, string>).mockup
 
 export default function Headless() {
   const node = SAME_SCRIPT.find((p) => p.label === 'In Node')!
@@ -105,7 +108,7 @@ export default function Headless() {
         <div className="dv-cols">
           <Limits
             items={[
-              <><ClaimText id="D35" /> A published kit’s executable is <code>@kition/&lt;kit&gt;-&lt;platform&gt;</code> (Mockup’s package is <code>@kition/{releasedId('mockup')}</code>), and <code>kition kit install &lt;kit&gt;</code> (<code>npm install -g @kition/cli</code>) puts it in the kit store; you can also build it from the kit’s repository (<code>cargo build --release -p kition-&lt;kit&gt;</code>). With the command line on your <code>PATH</code>, pass <code>{'{'} executable: 'kition' {'}'}</code> to <code>openHeadless</code>; without it, the call looks for the SDK bundle’s <code>kition-kits</code> (<code>KITION_KITS</code>, or on the <code>PATH</code>).</>,
+              <><ClaimText id="D35" /> A published kit’s executable is <code>@kition/&lt;kit&gt;-&lt;platform&gt;</code>, and <code>kition kit install &lt;kit&gt;</code> (<code>npm install -g @kition/cli</code>) puts it in the kit store{indexed ? <> (Mockup with <code>kition kit install {indexed}</code>, its name in the kit index)</> : null}; you can also build it from the kit’s repository (<code>cargo build --release -p kition-&lt;kit&gt;</code>). With the command line on your <code>PATH</code>, pass <code>{'{'} executable: 'kition' {'}'}</code> to <code>openHeadless</code>; without it, the call looks for the SDK bundle’s <code>kition-kits</code> (<code>KITION_KITS</code>, or on the <code>PATH</code>).</>,
               <>Files are confined to the workspace: nothing outside it, nothing hidden, no link out of it.</>,
               <>A kit writes a file only when asked to save, and a save commits only while the file is the version the kit read (<code>file_conflict</code> otherwise); a read-only open refuses writes.</>,
               <>Failures carry a stable reason (<code>KitProtocolError.reason</code>, the object model’s <code>BatchError</code>).</>,

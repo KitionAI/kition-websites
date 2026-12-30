@@ -68,8 +68,8 @@
     "text": "Dateien"
   },
   "files.body": {
-    "source": "10edaa610d63",
-    "text": "Eine Photoshop-Datei ist kein Anhang, und eine Tabellenkalkulation ist keine Vorschau. Jede Datei liegt in Docs, jede Dateiart öffnet sich in dem Editor, der für sie gebaut ist, in einem eigenen Browser-Tab, und wird in ihrem eigenen Format gespeichert; einige importierte Formate wie Figma, Sketch, InDesign und ältere Excel-Dateien lassen sich nur schreibgeschützt öffnen."
+    "source": "bea7503de793",
+    "text": "Eine Photoshop-Datei ist kein Anhang, und eine Tabellenkalkulation ist keine Vorschau. Jede Datei liegt in Docs, jede Dateiart öffnet sich in dem Editor, der für sie gebaut ist, in einem eigenen Browser-Tab, und wird in ihrem eigenen Format gespeichert; einige importierte Formate wie Figma, Sketch und ältere Excel-Dateien lassen sich nur schreibgeschützt öffnen."
   },
   "files.kinds": {
     "source": "122d143f8ea8",

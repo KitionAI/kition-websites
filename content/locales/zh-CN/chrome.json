@@ -247,6 +247,10 @@
     "source": "65aae3f13428",
     "text": "免费 · macOS、Windows 和 Linux"
   },
+  "download.whichMac": {
+    "source": "c783933730da",
+    "text": "哪种 Mac？<a1>Apple 芯片（M1 及更新）</a1> · <a2>Intel</a2>"
+  },
   "download.alsoFor": {
     "source": "3bf23d72cfe3",
     "text": "也有 <os/> 版 →"

@@ -860,8 +860,8 @@
     "text": "Kition 会收集使用数据吗？"
   },
   "faq.items.5.a": {
-    "source": "85dbd4696bf6",
-    "text": "不会。Kition Desktop 不收集、不发送任何使用分析数据，也没有可以开启它的设置。"
+    "source": "799629bc17bd",
+    "text": "不会收集你在应用里做了什么。检查更新和登录时，Kition Desktop 会向 kition.ai 发送一个安装 ID，供 Kition 统计活跃安装数；登录后，这个 ID 会与你的账号关联。它默认开启，可以在“设置 › 隐私”里关闭。"
   },
   "faq.items.6.q": {
     "source": "627b0997202a",

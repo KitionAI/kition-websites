@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "license": "Apache-2.0",
-  "description": "Checks of a built site: the static SEO audit, the page-by-page parity check against another build, and the browser checks (landing pages, horizontal overflow, the header's row), and the checks of a live host (check-live.mjs, with a stand-in origin for local runs).",
+  "description": "Checks of a built site: the static SEO audit, the page-by-page parity check against another build, and the browser checks (landing pages, horizontal overflow, the header's row), the checks of a live host (check-live.mjs, with a stand-in origin for local runs), and the check that the agent calls a page shows exist (shown-commands.mjs).",
   "bin": {
     "kition-audit": "./src/audit-static-seo.mjs",
     "kition-parity": "./src/parity.mjs",

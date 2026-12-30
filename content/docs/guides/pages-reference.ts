@@ -98,9 +98,9 @@ export const DOCS_REFERENCE = [
       {
         heading: 'Privacy',
         bullets: [
-          '**Include an anonymous install ID**: on by default. The text under the switch says what it covers; you can turn it off here.',
+          '**Include an anonymous install ID**: on by default. Update checks and sign-in carry the ID, so that Kition can count active installs; you can turn it off here. [Privacy](/docs/privacy) says what is kept with it.',
           '**Copy diagnostics** copies a summary of the app’s state for a support request, without documents, prompts, paths, keys, tokens or logs.',
-          '**Open Privacy Policy** opens the policy in your browser. See also [Privacy](/docs/privacy).',
+          '**Open Privacy Policy** opens the policy in your browser.',
         ],
       },
       {
@@ -252,13 +252,20 @@ export const DOCS_REFERENCE = [
 
   guide({
     path: 'privacy', group: 'reference', title: 'Privacy: what leaves your computer',
-    summary: 'Kition Desktop collects and sends no usage analytics; this page says when the app uses the internet, what for, and how to keep more on your computer.',
+    summary: 'Kition Desktop sends no usage analytics, only an install ID you can turn off. This page says when the app uses the internet, what for, and how to keep more on your computer.',
     body: [
       {
         heading: 'No analytics, and files in your folders',
         paragraphs: [
-          'Kition Desktop collects and sends no usage analytics. There are no ads in the app or in the kits. Your files are ordinary files in folders you choose; Kition does not copy them to a server.',
+          'Kition Desktop sends no usage analytics: it does not report what you do in it. There are no ads in the app or in the kits. Your files are ordinary files in folders you choose; Kition does not copy them to a server.',
           'The app talks to the internet for the features you use, and goes through your proxy when one is set in Settings › Network. Settings › **Privacy** has the app’s privacy switch, **Copy diagnostics** and **Open Privacy Policy**. The policy is the full text on how Kition handles data.',
+        ],
+      },
+      {
+        heading: 'The install ID',
+        paragraphs: [
+          'With update checks and with requests to your Kition account, such as signing in, the app sends kition.ai an install ID, so that Kition can count active installs. It is made from your computer’s machine ID with a one-way function: it stays the same when you reinstall Kition, and cannot be turned back into the machine ID. Kition keeps it with the days it was seen, and with the app version, operating system, processor type and update channel that an update check names. When you are signed in, the ID is linked to your account.',
+          'It is on by default. To turn it off, open Settings › **Privacy** and turn off **Include an anonymous install ID**.',
         ],
       },
       {
@@ -267,8 +274,8 @@ export const DOCS_REFERENCE = [
           caption: 'What makes Kition Desktop go online',
           headers: ['When', 'Goes to', 'What for'],
           rows: [
-            ['Update checks, at launch and every 6 hours while **Auto-check** is on', 'kition.ai first, GitHub if that fails', 'To learn whether there is a newer version for your system, and to download it when you say so'],
-            ['Kition Account: sign-in, credits and plan', 'kition.ai', 'To sign you in and show your credits'],
+            ['Update checks, at launch and every 6 hours while **Auto-check** is on', 'kition.ai first, GitHub if that fails', 'To learn whether there is a newer version for your system, and to download it when you say so. The install ID goes to kition.ai only, never to GitHub'],
+            ['Kition Account: sign-in, credits and plan', 'kition.ai', 'To sign you in and show your credits, with the install ID'],
             ['AI Chat, AI features of kits, AI fields in tables', 'The model provider you chose: Kition Cloud or your own', 'Sends your message, the context you added, and what the agent reads to answer'],
             ['AI Chat with an agent installed on this computer', 'That agent’s own service', 'The agent connects with its own sign-in and under its own terms'],
             ['The agent fetches a web page, saves an article or downloads a picture', 'The site named', 'Loads that page or file. The agent asks first unless you named the site yourself'],
@@ -295,6 +302,7 @@ export const DOCS_REFERENCE = [
           'Before you send, look at the documents and files attached to the message and remove any you do not need.',
           'Read each approval before you allow it. **Always allow** remembers the answer.',
           'Turn off **Auto-check** in Settings › Updates if the app should not look for updates by itself. Then check by hand.',
+          'Turn off **Include an anonymous install ID** in Settings › Privacy if Kition should not count your install.',
           'Prefer **Copy diagnostics** to sending log files: it leaves out documents, prompts, paths, keys, tokens and logs, while log files are not filtered.',
           'If you use no AI at all, connect no provider. The kits work without one.',
         ],
@@ -314,7 +322,7 @@ export const DOCS_REFERENCE = [
       },
     ],
     related: ['secure-api-key', 'agent/agent-permissions', 'desktop/log-and-config-locations', 'desktop/uninstall-and-data'],
-    sources: [{ label: 'No analytics, no ads', path: 'README.md' }, settingsStrings, { label: 'Update checks', path: 'src-tauri/src/updates.rs' }, { label: 'What the app remembers about its use', path: 'src/services/desktopState.ts' }, { label: 'Feedback', path: 'src-tauri/src/feedback.rs' }, { label: 'Files in a chat', path: 'crates/kition-agent/src/attachments.rs' }, { label: 'Web fetch approvals', path: 'crates/kition-agent/src/tools/fetch_policy.rs' }, { label: 'Pictures pasted by address', path: 'crates/kition-api/src/kit_images.rs' }, { label: 'Attachments store', path: 'src-tauri/src/workspace/assets.rs' }, { label: 'What Send a Copy packs', path: 'src-tauri/src/workspace/package.rs' }],
+    sources: [{ label: 'No analytics, no ads', path: 'README.md' }, settingsStrings, { label: 'Update checks', path: 'src-tauri/src/updates.rs' }, { label: 'The install ID', path: 'crates/kition-desktop/src/instance.rs' }, { label: 'What the app remembers about its use', path: 'src/services/desktopState.ts' }, { label: 'Feedback', path: 'src-tauri/src/feedback.rs' }, { label: 'Files in a chat', path: 'crates/kition-agent/src/attachments.rs' }, { label: 'Web fetch approvals', path: 'crates/kition-agent/src/tools/fetch_policy.rs' }, { label: 'Pictures pasted by address', path: 'crates/kition-api/src/kit_images.rs' }, { label: 'Attachments store', path: 'src-tauri/src/workspace/assets.rs' }, { label: 'What Send a Copy packs', path: 'src-tauri/src/workspace/package.rs' }],
   }, 3),
 
   guide({

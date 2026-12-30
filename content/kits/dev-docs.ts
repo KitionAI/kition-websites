@@ -22,7 +22,7 @@ export interface DevDocPage {
   /** The sidebar label. */
   nav: string
   description: string
-  /** Where the page comes from in kition-sdk; null when written for the site. */
+  /** The file the page comes from, with its repository ("kition-sdk docs/sdk/embed.md"); null when written for the site. */
   source: string | null
   headings: DevDocHeading[]
   /** The images the page shows (synced SVGs under /docs/images/), with their size. */

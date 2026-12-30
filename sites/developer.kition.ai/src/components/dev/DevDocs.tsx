@@ -7,11 +7,12 @@ import { DEV_DOCS, DEV_DOCS_REFERENCE, devDocHref, nextDevDoc, type DevDocLink, 
 import { MACHINE_DOCS } from '@kition-websites/content/kits/agent-setup'
 // The Chinese pages at /zh-CN/docs/<slug> (content/kits/dev-docs-zh.ts).
 import { DEV_DOCS_ZH_LOCALE, getDevDocZh } from '@kition-websites/content/kits/dev-docs-zh'
+import { NAMES, RELEASED_AS, RETIRED } from '@kition-websites/content/kits/next-release.mjs'
 import { useLocaleId } from '@kition-websites/ui/i18n/locale-context'
 import { useDocsText } from './docs-text'
 import { highlight } from './highlight'
 import { DocsNavTree } from './DocsNavTree'
-import { DOCS_LATEST, DOCS_VERSIONS, docsOf, getDocOf, isOtherDocsVersion, versionDocHref } from '@kition-websites/content/kits/dev-docs-versions'
+import { DOCS_LATEST, DOCS_VERSIONS, docSource, docsOf, getDocOf, isOtherDocsVersion, versionDocHref } from '@kition-websites/content/kits/dev-docs-versions'
 import { CopyButton } from './CopyForAI'
 import { DocSearchTrigger } from './DocSearch'
 import './dev-ai.css'
@@ -201,26 +202,44 @@ function components(page: DevDocPage): Components {
   }
 }
 
+const title = (id: string) => id[0].toUpperCase() + id.slice(1)
+const RENAMED = Object.entries(RELEASED_AS).map(([kit, id]) => ({ id, was: title(id), now: NAMES[kit as keyof typeof NAMES] }))
+/** A kit under a name of the released SDK that the sites do not use: `Vector`, `kit.vector`, `kit.design`. */
+const OLD_KIT = RETIRED.length ? new RegExp(`\\b(?:${RETIRED.map(title).join('|')})\\b|\\bkit\\.(?:${[...RETIRED, ...RENAMED.map((r) => r.id)].join('|')})\\b`) : null
+
+/**
+ * Under a guide's introduction when it names kits as the released SDK does and the sites do not
+ * (content/kits/next-release.mjs): a guide describes the release, so its text stays, and this line says
+ * which kits it means. Nothing once the release has the sites' list.
+ */
+export function OldKitNames({ markdown, version }: { markdown: string; version: string }) {
+  const t = useDocsText()
+  if (!OLD_KIT?.test(markdown)) return null
+  const renamed = RENAMED.map((r) => t(`The kit it calls ${r.was} is ${r.now} on this site`, `其中的 ${r.was} 在本站叫 ${r.now}`)).join(t('; ', '；'))
+  const retired = RETIRED.map(title).join(t(' and ', ' 和 '))
+  return (
+    <p className="mb-8 rounded-lg border border-hairline bg-white/[0.03] px-3 py-2 text-sm leading-relaxed text-white/60" data-old-kit-names="">
+      {t(`This guide describes Kition SDK ${version}. ${renamed}; ${retired} are earlier kits.`, `本页描述 Kition SDK ${version}。${renamed}；${retired} 是较早的 kit。`)}
+    </p>
+  )
+}
+
 /** A docs page's Markdown body. */
 export function DevDocBody({ page, version = DOCS_LATEST }: { page: DevDocPage; version?: string }) {
+  const markdown = devDocMarkdown(page.slug, useLocaleId(), version)
   return (
     <div className="dev-doc">
+      {page.group ? null : <OldKitNames markdown={markdown} version={version} />}
       <ReactMarkdown remarkPlugins={[remarkGfm]} components={components(page)}>
-        {devDocMarkdown(page.slug, useLocaleId(), version)}
+        {markdown}
       </ReactMarkdown>
     </div>
   )
 }
 
-/** The GitHub page of a guide's source in kition-sdk (`page.source`: "kition-sdk docs/sdk/embed.md"). */
-export function devDocSourceUrl(page: Pick<DevDocPage, 'source'>): string | null {
-  const m = /^kition-sdk\s+(\S+)$/.exec(page.source ?? '')
-  return m ? `https://github.com/KitionAI/kition-sdk/blob/main/${m[1]}` : null
-}
-
-/** "From kition-sdk …" and a link to the source on GitHub, under each synced guide. */
-export function DevDocSource({ page }: { page: DevDocPage }) {
-  const url = devDocSourceUrl(page)
+/** "From kition-sdk …" (or kition-base) and a link to that file on GitHub, under each synced page. */
+export function DevDocSource({ page, version = DOCS_LATEST }: { page: DevDocPage; version?: string }) {
+  const url = docSource(page, version)?.url
   if (!page.source) return null
   if (page.source.startsWith('content/docs-zh/')) {
     const name = page.source.slice('content/docs-zh/'.length)

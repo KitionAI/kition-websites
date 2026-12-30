@@ -2,6 +2,7 @@ import { PLATFORM_LABELS, type Platform } from '@kition-websites/ui/lib/os-detec
 import { downloadAttrs, downloadView, type DownloadWords } from '@kition-websites/ui/lib/download'
 import EN from '@kition-websites/content/locales/en/chrome.json'
 import { SITE_LINKS } from '@kition-websites/content/site/site-links'
+import { MacDownloads } from './MacDownloads'
 import { OsIcon } from './os-icons'
 
 const OS_ROW: Platform[] = ['mac', 'windows', 'linux']
@@ -25,6 +26,7 @@ export function DownloadButton({ words = EN.download }: { words?: DownloadWords 
           {words.viewOnGithub}
         </a>
       </div>
+      {released ? <MacDownloads placement="download-primary" words={words} className="text-sm text-white/70" /> : null}
       {released ? <div className="flex items-center gap-5">
         {OS_ROW.map((p) => (
           <button

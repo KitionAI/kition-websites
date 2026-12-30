@@ -148,7 +148,7 @@ function DocPage({ page, version = DOCS_LATEST }: { page: DevDocPage & { stale?:
           <div className="mt-10">
             <DevDocBody page={page} version={version} />
           </div>
-          <DevDocSource page={page} />
+          <DevDocSource page={page} version={version} />
           <DevDocNext page={page} version={version} />
         </article>
       </DocsLayout>

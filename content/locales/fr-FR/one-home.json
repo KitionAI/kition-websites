@@ -68,8 +68,8 @@
     "text": "Fichiers"
   },
   "files.body": {
-    "source": "10edaa610d63",
-    "text": "Un fichier Photoshop n’est pas une pièce jointe et une feuille de calcul n’est pas un aperçu. Chaque fichier vit dans Docs, et chaque type s’ouvre dans l’éditeur conçu pour lui, dans son propre onglet du navigateur, et s’enregistre dans son propre format ; quelques formats importés, comme Figma, Sketch, InDesign et les anciens fichiers Excel, s’ouvrent en lecture seule."
+    "source": "bea7503de793",
+    "text": "Un fichier Photoshop n’est pas une pièce jointe et une feuille de calcul n’est pas un aperçu. Chaque fichier vit dans Docs, et chaque type s’ouvre dans l’éditeur conçu pour lui, dans son propre onglet du navigateur, et s’enregistre dans son propre format ; quelques formats importés, comme Figma, Sketch et les anciens fichiers Excel, s’ouvrent en lecture seule."
   },
   "files.kinds": {
     "source": "122d143f8ea8",

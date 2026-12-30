@@ -68,8 +68,8 @@
     "text": "Arquivos"
   },
   "files.body": {
-    "source": "10edaa610d63",
-    "text": "Um arquivo do Photoshop não é um anexo e uma planilha não é uma prévia. Todo arquivo fica no Docs, e cada tipo abre no editor feito para ele, na sua própria aba do navegador, e é salvo de volta no seu próprio formato; alguns formatos importados, como Figma, Sketch, InDesign e arquivos antigos do Excel, abrem somente para leitura."
+    "source": "bea7503de793",
+    "text": "Um arquivo do Photoshop não é um anexo e uma planilha não é uma prévia. Todo arquivo fica no Docs, e cada tipo abre no editor feito para ele, na sua própria aba do navegador, e é salvo de volta no seu próprio formato; alguns formatos importados, como Figma, Sketch e arquivos antigos do Excel, abrem somente para leitura."
   },
   "files.kinds": {
     "source": "122d143f8ea8",

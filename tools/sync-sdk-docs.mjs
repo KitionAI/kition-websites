@@ -801,7 +801,7 @@ async function build() {
     ? [`github.com/KitionAI/kition-sdk at ${tag} (${sdk.commit}) and its descendant ${pin.commit} (docs ${pin.version}): ${DOCS_PATHS.join(', ')}`, ...sharedFrom, `this repository: ${QUICK_START} (as quick-start.md)`]
     : [`github.com/KitionAI/kition-sdk at ${tag} (${sdk.commit}): ${DOCS_PATHS.join(', ')}`, ...sharedFrom, `this repository: ${QUICK_START} (as quick-start.md)`]
   // The older versions: the release, when /docs shows a later commit.
-  const versions = [{ id: latestId, label: latestId, released: !pin, latest: true, source: latestSource }]
+  const versions = [{ id: latestId, label: latestId, released: !pin, latest: true, source: latestSource, ...(latestSdk.base ? { base: latestSdk.base.commit } : {}) }]
   const vfiles = {}
   const zhVersions = [{ id: latestId, prefix: '', ref: pin ? pin.commit : tag, index: latest.index, site: latest.site, read: (name) => latestSdk.read(`docs/sdk/${name}`) }]
   if (pin) {

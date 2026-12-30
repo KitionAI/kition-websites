@@ -68,8 +68,8 @@
     "text": "文件"
   },
   "files.body": {
-    "source": "10edaa610d63",
-    "text": "Photoshop 文件不是附件，电子表格也不只是预览。每个文件都在 Docs 中，每种文件都在为它打造的编辑器中、在独立的浏览器标签页里打开，并以原格式保存；少数导入格式，如 Figma、Sketch、InDesign 和旧版 Excel 文件，以只读方式打开。"
+    "source": "bea7503de793",
+    "text": "Photoshop 文件不是附件，电子表格也不只是预览。每个文件都在 Docs 中，每种文件都在为它打造的编辑器中、在独立的浏览器标签页里打开，并以原格式保存；少数导入格式，如 Figma、Sketch 和旧版 Excel 文件，以只读方式打开。"
   },
   "files.kinds": {
     "source": "122d143f8ea8",

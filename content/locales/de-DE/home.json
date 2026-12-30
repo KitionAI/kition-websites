@@ -860,8 +860,8 @@
     "text": "Erfasst Kition Nutzungsdaten?"
   },
   "faq.items.5.a": {
-    "source": "85dbd4696bf6",
-    "text": "Nein. Kition Desktop erfasst und sendet keine Nutzungsanalysen, und es gibt keine Einstellung, die sie einschaltet."
+    "source": "799629bc17bd",
+    "text": "Nicht, was Sie in der App tun. Bei Update-Prüfungen und bei der Anmeldung sendet Kition Desktop eine Installations-ID an kition.ai, damit Kition aktive Installationen zählen kann. Wenn Sie angemeldet sind, wird die ID mit Ihrem Konto verknüpft. Sie ist standardmäßig eingeschaltet; ausschalten können Sie sie unter „Settings › Privacy“."
   },
   "faq.items.6.q": {
     "source": "627b0997202a",

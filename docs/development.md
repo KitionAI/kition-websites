@@ -214,7 +214,10 @@ the titles and descriptions of `PAGES`). A group page without a header fails the
 address, across the groups and the guides, with its anchor (a GitHub heading slug such as
 `#51-where-…` is pointed at the page's id); a link to a heading the target page lacks fails the sync;
 any other file (schemas, tools, a guide the site does not show) is its GitHub page at the docs
-version's commit. A group page's SVG figures are served at `/docs/images/<group>/<path>.svg`. The
+version's commit. A group page's SVG figures are served at `/docs/images/<group>/<path>.svg`. The link under
+a page (`docSource`, `content/kits/dev-docs-versions.ts`) opens the file it came from, in kition-sdk or
+kition-base, at the revision it was read at; `tests/doc-sources.test.mjs` looks each one up in the
+repository's checkout beside this one, when there is one. The
 older versions have the guides only: their links into these folders go to GitHub at their tag.
 
 The same sync writes the Chinese pages (`content/generated/sdk-docs-zh`) from the translations in

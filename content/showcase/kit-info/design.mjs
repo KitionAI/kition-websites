@@ -13,8 +13,8 @@ export default {
       lead: 'Finish one page, then make the others from it.',
       items: [
         'Pages of any size, with presets for posts, stories, covers, link pictures, print and screens',
-        'Another size: choose as many as you need, and each is made from the first page',
-        'Words and colors follow the first page until you change them on another',
+        'Another size: choose as many as you need, and each is made from the page you are on',
+        'Words and colors follow the page a size was made from, until you change them on that size',
         'A size with less room can leave layers out',
         'Every page in one file, in the order you want',
       ],

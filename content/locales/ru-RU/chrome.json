@@ -247,6 +247,10 @@
     "source": "65aae3f13428",
     "text": "Бесплатно · macOS, Windows и Linux"
   },
+  "download.whichMac": {
+    "source": "c783933730da",
+    "text": "Какой у вас Mac? <a1>Apple silicon (M1 и новее)</a1> · <a2>Intel</a2>"
+  },
   "download.alsoFor": {
     "source": "3bf23d72cfe3",
     "text": "Также для <os/> →"

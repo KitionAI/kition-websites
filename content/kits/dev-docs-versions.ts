@@ -14,7 +14,17 @@ export interface DocsVersion {
   latest: boolean
 }
 
-type VersionEntry = DocsVersion & { source: string; pages?: DevDocPage[] }
+/**
+ * What a version's pages were read from: `source` names kition-sdk's tag, or its commit when the docs
+ * are ahead of the release (`kition-sdk@sdk-v0.2.6 (b6981ae)`); `base` is the kition-base commit that
+ * revision has as its submodule, when it has one.
+ */
+export interface DocsRead {
+  source: string
+  base?: string
+}
+
+type VersionEntry = DocsVersion & DocsRead & { pages?: DevDocPage[] }
 
 /** The latest docs version: its pages are /docs/<slug>. */
 export const DOCS_LATEST: string = VERSIONS.latest
@@ -35,6 +45,24 @@ export const docsVersion = (id: string): DocsVersion | undefined => DOCS_VERSION
 export const docsOf = (version: string = DOCS_LATEST): DevDocPage[] => PAGES_OF[version] ?? []
 
 export const getDocOf = (version: string, slug: string): DevDocPage | undefined => docsOf(version).find((p) => p.slug === slug)
+
+const REPOSITORIES: Record<string, string> = { 'kition-sdk': 'https://github.com/KitionAI/kition-sdk', 'kition-base': 'https://github.com/KitionPkg/kition-base' }
+
+/**
+ * Where a page was synced from (`page.source`: "kition-sdk docs/sdk/embed.md", "kition-base
+ * docs/platform/sets/model.md"): the file on GitHub at the revision it was read at, which keeps it when
+ * main moves it. Null for a page written for the site.
+ */
+export function docSource(
+  page: Pick<DevDocPage, 'source'>,
+  version: string = DOCS_LATEST,
+  read: DocsRead | undefined = (VERSIONS.versions as VersionEntry[]).find((v) => v.id === version),
+): { revision: string; url: string } | null {
+  const [, name, path] = /^(kition-sdk|kition-base) (docs\/\S+)$/.exec(page.source ?? '') ?? []
+  if (!name || !read) return null
+  const revision = name === 'kition-base' ? read.base : /^kition-sdk@(\S+) /.exec(read.source)?.[1]
+  return revision ? { revision, url: `${REPOSITORIES[name]}/blob/${revision}/${path}` } : null
+}
 
 /** A page's address in a version (the latest: /docs/<slug>; others: /docs/<version>/<slug>). */
 export function versionDocHref(version: string, slug: string, anchor?: string): string {

@@ -337,7 +337,7 @@
       },
       {
         "q": "Does Kition collect usage data?",
-        "a": "No. Kition Desktop collects and sends no usage analytics, and there is no setting that turns them on."
+        "a": "Not what you do in the app. With update checks and sign-in, Kition Desktop sends kition.ai an install ID, so that Kition can count active installs. When you are signed in, the ID is linked to your account. It is on by default, and you can turn it off in Settings › Privacy."
       },
       {
         "q": "What is the Kit Harness Protocol?",

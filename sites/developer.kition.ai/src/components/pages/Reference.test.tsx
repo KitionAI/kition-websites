@@ -7,7 +7,7 @@ import { COMMAND_KITS, DEV_COMMANDS_SOURCE, PUBLISHED_COMMAND_KITS, UNPUBLISHED_
 import { devCommandPaths, getCommand, kitCommands, kitEditorCommands } from '@kition-websites/content/kits/dev-commands-data'
 import { DEV_DOCS_REFERENCE } from '@kition-websites/content/kits/dev-docs'
 import { KITS } from '@kition-websites/content/kits/kits'
-import { UNRELEASED, releasedId } from '@kition-websites/content/kits/next-release.mjs'
+import { RELEASED_AS, UNRELEASED, releasedId } from '@kition-websites/content/kits/next-release.mjs'
 import { devPaths } from '../../lib/paths'
 import * as content from '@kition-websites/seo/dev-content.mjs'
 import Reference from './Reference'
@@ -66,6 +66,18 @@ describe('kit command reference data', () => {
     const paths = devPaths()
     for (const p of devCommandPaths()) expect(paths).toContain(p)
     expect(paths).toContain('/docs/kits/note/commands/text.read')
+  })
+
+  // npm has each kit under its own name (@kition/mockup; @kition/design is the new Design): the earlier id is the index's.
+  it('says under which id the kit index has a kit that is released with another, and names no package by it', async () => {
+    for (const [kit, id] of Object.entries(RELEASED_AS)) {
+      const page = PUBLISHED_COMMAND_KITS.find((k) => k.kit === kit)!
+      await at(`/docs/kits/${kit}`)
+      const header = document.querySelector('header')!.textContent
+      expect(header).toContain(`The kit index that kition installs from has the ${page.name} kit as ${id}, and there its tools begin with ${id}_.`)
+      expect(header).not.toContain(`@kition/${id}`)
+      cleanup()
+    }
   })
 
   it('exposes the reference to the docs sidebar', () => {

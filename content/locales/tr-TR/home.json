@@ -860,8 +860,8 @@
     "text": "Kition kullanım verisi topluyor mu?"
   },
   "faq.items.5.a": {
-    "source": "85dbd4696bf6",
-    "text": "Hayır. Kition Desktop hiçbir kullanım analizi toplamaz ve göndermez; bunu açan bir ayar da yoktur."
+    "source": "799629bc17bd",
+    "text": "Uygulamada ne yaptığınızı toplamaz. Kition Desktop, güncelleme denetimlerinde ve oturum açarken kition.ai adresine bir kurulum ID’si gönderir; Kition etkin kurulumları böyle sayar. Oturumunuz açıksa bu ID hesabınıza bağlanır. Varsayılan olarak açıktır; “Settings › Privacy” bölümünden kapatabilirsiniz."
   },
   "faq.items.6.q": {
     "source": "627b0997202a",

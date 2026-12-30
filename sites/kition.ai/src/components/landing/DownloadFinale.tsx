@@ -3,7 +3,8 @@ import CHROME from '@kition-websites/content/locales/en/chrome.json'
 import { rich } from '@kition-websites/ui/i18n/rich'
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { downloadAttrs, type DownloadWords } from '@kition-websites/ui/lib/download'
-import { useDownloadView } from '@kition-websites/ui/lib/use-download-view'
+import { useDownloadView, useWhichMac } from '@kition-websites/ui/lib/use-download-view'
+import { MacDownloads } from '../marketing/MacDownloads'
 import { canAnimate } from './motion'
 import { graphemes } from '../../lib/graphemes'
 
@@ -25,6 +26,7 @@ export interface FinaleCopy { finale: typeof HOME.finale; dl: DownloadWords }
 export function DownloadFinale({ copy = { finale: HOME.finale, dl: CHROME.download } }: { copy?: FinaleCopy }) {
   const f = copy.finale
   const dl = useDownloadView(copy.dl)
+  const whichMac = useWhichMac()
   const [lead, word] = dl.released ? [f.lead, f.word] : [f.leadBefore, f.wordBefore]
   const secRef = useRef<HTMLElement>(null)
   const stageRef = useRef<HTMLDivElement>(null)
@@ -126,6 +128,7 @@ export function DownloadFinale({ copy = { finale: HOME.finale, dl: CHROME.downlo
                   {rich(f.other, { os: <span data-download-text="otherLabel">{dl.otherLabel}</span> })} <span className="arr" aria-hidden="true">↓</span>
                 </button>
               ) : null}
+              {dl.released ? <MacDownloads placement="finale" words={copy.dl} show={whichMac} className="dl-mac" /> : null}
             </div>
           </div>
         </div>

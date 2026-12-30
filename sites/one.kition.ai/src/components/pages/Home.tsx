@@ -20,7 +20,7 @@ import { ClaimText } from '@kition-websites/ui/components/sites/ClaimText'
 import { ComparisonTable } from '@kition-websites/ui/components/sites/ComparisonTable'
 import { Faq, type FaqItem } from '@kition-websites/ui/components/sites/Faq'
 import { OneShot, SHOT_SIZES, type OneShotPlacement } from '../OneShot'
-import { ONE_KINDS, oneModule, oneModulePath, oneModuleShown } from '@kition-websites/content/pages/one/one-modules'
+import { oneModule, oneModulePath, oneModuleShown, shownOneKinds } from '@kition-websites/content/pages/one/one-modules'
 import { ClaimList, CloseCta, OneCta, PriceCards } from '../OneSite'
 import { OnePage } from '../OnePage'
 
@@ -167,7 +167,7 @@ function HomeBody({ strip, showcase, newsletter }: HomeIslands) {
             <p className="op-body">{t.files.body}</p>
             <ClaimList ids={['O4', 'O5', 'O6', 'O83', 'O76']} />
             <ul className="op-kinds" aria-label={t.files.kinds}>
-              {ONE_KINDS.map((k) => {
+              {shownOneKinds().map((k) => {
                 const page = k.page ? oneModule(k.page) : undefined
                 const body = <><b>{mods.kinds[k.kit]}</b>{k.opens.join(' ')}</>
                 const style = { '--c': kitColor(k.kit) } as CSSProperties

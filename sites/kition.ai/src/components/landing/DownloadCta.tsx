@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { downloadAttrs, type DownloadWords } from '@kition-websites/ui/lib/download'
-import { useDownloadView } from '@kition-websites/ui/lib/use-download-view'
+import { useDownloadView, useWhichMac } from '@kition-websites/ui/lib/use-download-view'
+import { MacDownloads } from '../marketing/MacDownloads'
 import { fmt } from '@kition-websites/content/locales/format'
 import { rich } from '@kition-websites/ui/i18n/rich'
 import EN from '@kition-websites/content/locales/en/chrome.json'
@@ -12,6 +13,7 @@ import { latinNames } from '@kition-websites/ui/i18n/latin-names'
  */
 export function DownloadCta({ placement, children, words = EN.download }: { placement: string; children?: ReactNode; words?: DownloadWords }) {
   const dl = useDownloadView(words)
+  const whichMac = useWhichMac()
   return (
     <div className="ctas">
       <button type="button" className="btn btn-primary btn-xl btn-glow" {...downloadAttrs(placement)}>
@@ -25,6 +27,7 @@ export function DownloadCta({ placement, children, words = EN.download }: { plac
         </span>
         <span className="arr" aria-hidden="true">{dl.released ? '↓' : '→'}</span>
       </button>
+      {dl.released ? <MacDownloads placement={placement} words={words} show={whichMac} className="dl-mac" /> : null}
       <div className="dl-meta label">{latinNames(fmt(words.meta, { note: dl.note ?? words.noAccount }))}</div>
       <div className="cta-row">
         {dl.showOther ? <button type="button" className="alt-os" {...downloadAttrs(placement, 'other')}>{rich(words.alsoFor, { os: <span data-download-text="otherLabel">{dl.otherLabel}</span> })}</button> : null}
