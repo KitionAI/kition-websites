@@ -318,7 +318,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         ['Menus', 'File, Edit, View, Object, Text, Arrange, Vector, Preferences, Libraries, Help'],
       ] } },
       { heading: 'What it does not do yet', bullets: [
-        'Mockup does not open the `.kdesign` files made when this kit was called Design. Export what you want to keep as SVG, PNG or PDF as well.',
+        'A `.kdesign` file made when this kit was called Design does not open as it is: Kition Desktop makes a `.kmockup` file with the same content beside it when you open it, and moves the old file to the Trash.',
         'There is no **Share** button and no live sharing from the editor.',
         'No plug-ins or widgets and no spell check.',
         'HEIC pictures cannot be placed. A video fill plays without sound when you present.',
