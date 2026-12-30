@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/embed.md.
-Translated from English revision sha256 ee8b940ab51e4ec65bdef8d172e00a1f8b710d4211dbb1d2c4a00b5e33680908
+Translated from English revision sha256 a658844a84dbfaef304bc6c5c7b42db2cec940a14c2cc8fc7ff6fc899f8dcdbe
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 用 KitionEmbed.mount 基于你的存储和你的用户挂载一个 kit 的编辑器（编辑器及其 WebAssembly 引擎从你的 CDN 加载），检查文档，并审阅 agent 的草稿，或者让你的 agent 在打开的编辑器中工作。
@@ -20,10 +20,10 @@ const editor = await KitionEmbed.mount(element, {
 })
 ```
 
-- **Kit 包**（每个 kit 的编辑器，即 npm 包 `@kition/<kit>`，其中包含文件夹 `<kit>-ui/`；[distribution.md](distribution.md#kit-packages-and-the-kit-index)）是静态文件夹：把它们托管在它们自己的源上，并使用[嵌入参考](../platform/reference/embed.md)第 3 节中的策略。
+- **Kit 包**是静态文件夹。`npx -y @kition/cli kit export note --out kition`（[cli.md](cli.md#kits-for-a-web-server-of-your-own)）写出 `kition/note-ui/`，即这个 kit 的编辑器，以及 `kition/resources/`，即 kit 带来的字体和其他文件，你导出的所有 kit 共用一份（kit 不带这类文件时，不会写出它）。把这个文件夹原样托管在它自己的源上，并使用[嵌入参考](../platform/reference/embed.md)第 3 节中的策略。npm 包 `@kition/<kit>`（[distribution.md](distribution.md#kit-packages-and-the-kit-index)）只包含编辑器，没有 `resources/`。
 - **存储**是你的。一次写入带着它读取时的版本；用 `EmbedConflictError` 拒绝过期的版本，并用当前版本应答 `stamp`，这样在别处做的编辑（某个 agent 的保存）永远不会被覆盖。编辑器一次只写一个保存，每次都写在前一次写出的版本之上，并且不会连续两次写入相同的字节，所以过期的版本总是意味着文件在别处被修改了。
 - **文档数据**也是你的，放在文件旁边：`storage.documentData` 保存每个文档的 KDM 状态（[它是什么](architecture.md#the-file-is-the-document)）和批注部件，两者一起提交（`read(fileId, parts)` 应答这些部件和一个版本；`commit(fileId, parts, { fileVersion, expected })` 要么全部写入、要么都不写，版本已经前移时抛出 `EmbedConflictError`）。批注部件（`kition-comments/1`）是公开的 JSON，你不用启动 kit 就能读取它，用来做收件箱或搜索；对于无法容纳批注的文件（`.md`），它是批注线程的记录，KDM 状态里也有这些线程。没有 `documentData` 时，这类批注只在本次会话中存在：用户发第一条批注时，kit 会告诉他一次，`comment` 和 `edit` 模式都一样；打开这类格式的新建、未保存的文档时，kit 会关闭批注。它取代 `storage.replica`，`mount` 现在会拒绝后者。只有在什么都没保存时，才在 `read` 的应答中省略这些部件；保存的内容读不出来时就抛出异常：文件照常打开，在这次会话余下的时间里 kit 不会用任何数据覆盖你保存的内容，并会告诉用户。kit 无法使用的应答（通不过检查的批注部件、不完整的 KDM 状态、你的 blob 存储里缺少或者给不出的 blob）也按同样的方式处理；只有 KDM 状态读不出来时，通过检查的批注部件仍然会被带进文档。在任何读取之前（新文件的第一次保存），只有当你的 `read` 说什么都没保存时，编辑器才会提交；读取失败之后，它什么都不提交。抛出异常的 `commit` 不会让保存失败（`saved` 已经触发）；kit 会警告用户数据没有保存下来。保存过程中因冲突被拒绝的提交（`EmbedConflictError`）会由你的页面收到（`conflict`），而且 kit 的冲突提示在保存之后仍然保留：选择保留修改会重新读取数据并提交，重新加载会读取当前的数据。
-- **批注 id**：`comments` 和 `commentChanged` 事件中的 id 是 `thread:…` 和 `comment:…`。使用共享批注命令的七个 kit（Board、CAD、HTML、Note、Scene、Table、Vector）接受同样的字符串，所以你用收到的 id 回复即可；其他九个 kit 在它们的命令中用自己的方式指称线程和批注（[批注](comments.md#commands)）。
+- **批注 id**：`comments` 和 `commentChanged` 事件中的 id 是 `thread:…` 和 `comment:…`。使用共享批注命令的六个 kit（Board、CAD、HTML、Note、Scene、Table）接受同样的字符串，所以你用收到的 id 回复即可；其他九个 kit 在它们的命令中用自己的方式指称线程和批注（[批注](comments.md#commands)）。
 - **身份和权限**是你的：每个用户、每个文件是 `edit`、`comment` 或 `view`。[批注](comments.md)说明你的用户、提及和通知怎样到达各个 kit 的批注。
 - **每个文档一个编辑器**：嵌入层不做协同编辑。
 
@@ -68,7 +68,7 @@ const editor = await KitionEmbed.mount(element, {
 - 也可以由 `identity.permissions(fileId)` 决定模式；它和 `permissions` 中更严格的那个生效，`editor.mode` 告诉你用户得到的是哪一个。不能就地从查看切换到编辑：要让一个用户编辑，就销毁查看器，并以他的新模式重新挂载该文件。
 - 如果列出的 kit 都打不开某个文件，`mount` 会以 `EmbedError` `unsupported-file` 拒绝；这时改为提供下载。`kitForFile(name, kits)` 在挂载之前就能回答同一个问题。
 - 对于只预览文件的页面，`KitionViewer.mount` 是简写形式：查看模式和无工具栏是固定的，它的存储只需要 `read` 和 `stamp`，它的句柄没有 `save`、草稿或命令（[viewer.md](viewer.md)）。
-- 在 `KitionEmbed.mount` 中，被允许的导出可以通过 `storage.create` 创建文件。`KitionViewer` 提供只读的存储。
+- 在 `KitionEmbed.mount` 中，被允许的导出可以通过 `storage.create` 创建文件；在 `view` 和 `comment` 下，只有用户在页面中做过操作之后才可以。`KitionViewer` 提供只读的存储。
 - 对话属于你的页面：查看器旁边的一个面板，你服务器上的你的模型。agent 端口把文档交给这个模型：`<prefix>_inspect`（JSON 形式的文档和它的一张图片），以及在 kit 提供时的 `<prefix>_query`（它的对象）和 `<prefix>_check`（kit 发现的文档问题）。用 `relayAgentPort(editor.agentPort(),
   transport)` 把它转发到你的服务器。
 - 在 `view` 和 `comment` 下，`<prefix>_commands` 列出可用的读取命令。一个命令需要在 kit 的命令目录中显式声明 `mutates: false`。撤销和重做始终算作编辑。`<prefix>_run` 在执行任何步骤之前先检查每一步。在 kit 提供 `<prefix>_batch` 时，它可以加载对象，或者先执行一个读取命令再执行若干次加载。读取使用打开的文档，不会保存，也不会打开草稿。写入以及没有读取声明的命令会应答 `read-only`，包括 agent 请求草稿的时候。
@@ -140,11 +140,11 @@ const relay = createAgentRelay()
 // the agent's MCP messages -> relay.request(message)
 ```
 
-- agent 的编辑默认进入草稿（`agentPort({ draft: false })` 让它实时编辑）。它可以请求审阅（`<prefix>_draft_ready`），但没有合并或丢弃的工具：由用户在页面中做。
+- agent 的编辑默认进入草稿，带 `draft: false` 的调用则实时编辑。`agentPort({ draft: 'only' })` 会拒绝这样的调用，这样用户会审阅每一次编辑；`agentPort({ draft: false })` 把实时编辑变成默认。它可以请求审阅（`<prefix>_draft_ready`），但没有合并或丢弃的工具：由用户在页面中做。
 - 它所能编辑的不超过该用户被允许的范围（`view` 和 `comment` 以 `read-only` 拒绝写入），并且只能编辑打开的文档（`path` 必须是它的名字，否则为 `not-open`）。
 - 两端的认证由你自己负责：只转发给请求了 agent 的那个用户的页面。
 - 没有转发时，agent 以 **headless** 方式处理文件（`kition mcp`，[agent.md](agent.md)），页面把它的保存看作一个新版本（`storage.stamp` 变化；编辑器提示重新加载），而绝不是草稿。
 
 示例：[examples/embed-app](../../examples/embed-app)。设置 `EMBED_WORKSPACE=<folder>` 时，它的服务器把文件保存在一个文件夹中（`workspace.mjs`、`src/workspace-storage.ts`），agent 示例就是这样与它共享文件的；它的服务器还把一个 agent 转发给打开的编辑器（`agent-relay.mjs`、`/api/agent/<name>/mcp`），页面为 agent 的草稿显示一个审阅栏。[examples/agent-mcp/live.mjs](../../examples/agent-mcp/live.mjs) 就是这样一个 agent。
 
-Kition kit 平台：[嵌入](../platform/sets/embed.md)、Kit UI 协议（[参考](../platform/reference/ui-protocol.md)）、[kit 编辑器](../platform/kits/ui.md)。
+Kition kit 平台：[嵌入](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/embed.md)、Kit UI 协议（[参考](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)）、[kit 编辑器](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/ui.md)。

@@ -34,6 +34,8 @@ await startEmbedServer({
 })
 ```
 
+kit 包就是 `npx -y @kition/cli kit export note --out kition` 写出的文件夹（[kition CLI](/docs/cli#kits-for-a-web-server-of-your-own)）：`note-ui/`，以及在它旁边的 `resources/`，即各 kit 共用的字体，只有当 kit 带有字体时才有。`kitsUrl` 是你托管这个文件夹的地址；`kitsDir` 是这个文件夹本身，由服务器在 `kitsPort` 上提供。
+
 `createEmbedServer(config)` 以 Node `http` 处理函数的形式提供同样的功能，供你自己的服务器使用。编辑器页面的模块是已安装的 `@kition/sdk/embed` 的 `dist`；`embedDir` 可以指定另一个。
 
 或者不写任何自己的代码，从一个保存这些选项的文件运行它（`.json`，或者以这些选项为默认导出的模块，这样密钥可以来自 `process.env`）：
@@ -44,7 +46,7 @@ npx -p @kition/sdk kition-embed-server ./embed-server.config.mjs   # or kition-e
 
 ## 2. 生成 iframe URL
 
-在你的服务器上，为一个你已登录的用户和一个他可以打开的文件，用 `@kition/sdk/sync/openToken` 中的 `signOpenToken`（或 Rust crate `kition-open-token`）签发一个打开令牌（`ko1.`，与托管协同编辑的相同，[managed-collab.md](/docs/platform/managed-collab) 第 1 节）：
+在你的服务器上，为一个你已登录的用户和一个他可以打开的文件，用 `@kition/sdk/sync/openToken` 中的 `signOpenToken`（或 Rust crate `kition-open-token`）签发一个打开令牌（`ko1.`，与托管协同编辑的相同，[managed-collab.md](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/managed-collab.md) 第 1 节）：
 
 ```ts
 const token = await signOpenToken({

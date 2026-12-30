@@ -27,8 +27,8 @@
  * `kition-kits` `with_shared_types`), applied here to the manifest: a command the manifest's
  * `agent.editorOnly` keys (exactly, or by a family key `<namespace>.*`) is not listed; a parameter it
  * keys `<command>#<parameter>` is not listed; and Kition closes `file.inspect`, `file.render`,
- * `file.export`, the author and time of comments and the undo/redo `scope` in every kit unless the
- * manifest opens one with `false` (see AGENT_CLOSED below). Nothing is invented: a command's call is
+ * `file.export`, the author, name and time of comments and the undo/redo `scope` in every kit unless the
+ * manifest opens one with `false` (see AGENT_CLOSED below; who a comment is by stays closed). Nothing is invented: a command's call is
  * shown as a shape with typed placeholders, never as example values, and a missing result schema
  * stays null. The kits run in a scratch workspace with a scratch KITION_HOME; nothing outside them
  * is read or written.
@@ -90,14 +90,25 @@ export const AGENT_CLOSED = [
   'file.export',
   'comment.add#author',
   'comment.add#created',
+  'comment.add#name',
   'comment.reply#author',
   'comment.reply#created',
+  'comment.reply#name',
   'comment.edit#author',
+  'comment.resolve#author',
+  'comment.resolve#name',
   'comment.move#author',
   'comment.delete#author',
+  'comment.mark#author',
+  'comment.mark#name',
+  'comment.setReviewState#author',
+  'comment.setReviewState#name',
   'edit.undo#scope',
   'edit.redo#scope',
 ]
+
+/** Who a comment is by stays closed even where a manifest says `false`: Kition SDK `kition_kit::schema::stays_closed`. */
+export const staysClosed = (key) => AGENT_CLOSED.includes(key) && key.startsWith('comment.') && /#(?:author|name)$/.test(key)
 
 /**
  * The editor-only entries Kition applies to a kit (`[key, closed]`): the manifest's
@@ -115,7 +126,7 @@ export function editorOnlyEntries(agent = {}) {
   for (const [key, instead] of Object.entries(declared)) {
     if (instead === false) {
       if (!AGENT_CLOSED.includes(key)) throw new Error(`kit.json: \`agent.editorOnly.${key}\` is false, which only opens one of ${AGENT_CLOSED.join(', ')}`)
-      entries.push([key, false])
+      entries.push([key, staysClosed(key)])
     } else if (typeof instead === 'string' && instead.trim() && key) entries.push([key, true])
     else throw new Error(`kit.json: \`agent.editorOnly.${key}\` says what an agent uses instead`)
   }

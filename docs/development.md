@@ -225,7 +225,7 @@ them against the kit's whole catalogue (its `command.list` to a host) less what 
 agents, by the Kition SDK's rule: a command the manifest's `agent.editorOnly` names (exactly, or by a
 family key `<namespace>.*`) and a parameter it names as `<command>#<parameter>`, plus what Kition
 closes in every kit unless the manifest opens it with `false` (`file.inspect`, `file.render`,
-`file.export`, a comment's `author` and `created`, the undo/redo `scope`). When the two disagree, or a
+`file.export`, a comment's `author`, `name` and `created`, the undo/redo `scope`; the first two no manifest opens). When the two disagree, or a
 kit does not answer, the sync reads every kit first and then fails naming each one.
 
 The commands Kition keeps from agents are recorded too, as each kit file's `editor` (with what the

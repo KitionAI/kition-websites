@@ -1,18 +1,18 @@
 {
   "upstream": [
-    "github.com/KitionAI/kition-sdk at sdk-v0.2.2026122601 (b6981ae870786dd3dd09aa4994b91ae332477340): sdk.json",
-    "@kition/cli@0.2.2026122601 (npm, tarball sha256 93d51e9585b0d9a12d1fc883a218658852d23c0f6994f650098184c9e908e7d2)",
-    "@kition/cli-darwin-arm64@0.2.2026122601 (npm metadata: os, cpu, libc)",
-    "@kition/cli-darwin-x64@0.2.2026122601 (npm metadata: os, cpu, libc)",
-    "@kition/cli-linux-arm64@0.2.2026122601 (npm metadata: os, cpu, libc)",
-    "@kition/cli-linux-x64@0.2.2026122601 (npm metadata: os, cpu, libc)",
-    "@kition/cli-win32-x64@0.2.2026122601 (npm metadata: os, cpu, libc)",
-    "@kition/sdk@0.2.2026122601 (npm metadata)",
-    "@kition/dsh-kits@0.2.2026122601 (npm, tarball sha256 3d5f212045db9e8055fffdf860e33467aced2234614181c901d94e829c9b2343)",
-    "@kition/kits@0.2.12 (npm, tarball sha256 49d886c78ed7afd0f23acb669d24f1a788b03ab51b7957ae6fa63460fe7695d1)"
+    "github.com/KitionAI/kition-sdk at sdk-v0.2.2026122901 (f86d5fab253c595c437a017d99d24af787db2229): sdk.json",
+    "@kition/cli@0.2.2026122901 (npm, tarball sha256 f57d5e0aa8e0b124c554791c4afcf6bab2a72ca86bb4739c315ca0f317a04b1b)",
+    "@kition/cli-darwin-arm64@0.2.2026122901 (npm metadata: os, cpu, libc)",
+    "@kition/cli-darwin-x64@0.2.2026122901 (npm metadata: os, cpu, libc)",
+    "@kition/cli-linux-arm64@0.2.2026122901 (npm metadata: os, cpu, libc)",
+    "@kition/cli-linux-x64@0.2.2026122901 (npm metadata: os, cpu, libc)",
+    "@kition/cli-win32-x64@0.2.2026122901 (npm metadata: os, cpu, libc)",
+    "@kition/sdk@0.2.2026122901 (npm metadata)",
+    "@kition/dsh-kits@0.2.2026122901 (npm, tarball sha256 a741bdeda27c293b81e0c4477bfb8d619d3bae23a66f09cd73ad5731be753fa0)",
+    "@kition/kits@0.2.14 (npm, tarball sha256 3f15e163eb679a3200ac82b2fde94f71226579058ded1e58db49be0832df92cb)"
   ],
   "tool": "tools/sync-sdk-release.mjs",
   "files": {
-    "release.json": "0576427be04812f0d7ac8f56ddb7e95ced7e9ea2f30998b61400d421d6be453c"
+    "release.json": "2871bbc1b77b438c8d6f0efb2e43ca0559d976bdca5746a0de4e4550ee8dd132"
   }
 }

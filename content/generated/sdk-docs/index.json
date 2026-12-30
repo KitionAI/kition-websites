@@ -1,5 +1,5 @@
 {
-  "source": "kition-sdk@sdk-v0.2.2026122601 (b6981ae)",
+  "source": "kition-sdk@sdk-v0.2.2026122901 (f86d5fa)",
   "pages": [
     {
       "slug": "overview",
@@ -867,6 +867,11 @@
           "id": "kits-that-are-not-in-the-index-and-machines-without-a-network"
         },
         {
+          "depth": 3,
+          "text": "Kits for a web server of your own",
+          "id": "kits-for-a-web-server-of-your-own"
+        },
+        {
           "depth": 2,
           "text": "Local media",
           "id": "local-media"
@@ -925,6 +930,11 @@
           "depth": 2,
           "text": "Building it",
           "id": "building-it"
+        },
+        {
+          "depth": 2,
+          "text": "The store in another program",
+          "id": "the-store-in-another-program"
         }
       ]
     },
@@ -950,6 +960,11 @@
           "depth": 2,
           "text": "Errors",
           "id": "errors"
+        },
+        {
+          "depth": 2,
+          "text": "Encrypted files",
+          "id": "encrypted-files"
         },
         {
           "depth": 2,
@@ -1025,6 +1040,11 @@
           "depth": 2,
           "text": "Drafts",
           "id": "drafts"
+        },
+        {
+          "depth": 2,
+          "text": "Encrypted files",
+          "id": "encrypted-files"
         },
         {
           "depth": 2,
@@ -1113,7 +1133,7 @@
       "title": "Kition architecture: the map",
       "nav": "Kition architecture",
       "description": "The map of Kition's architecture: the layers, what each one owns, the rules that hold everywhere, and which page to read next.",
-      "source": "kition-sdk docs/architecture/README.md",
+      "source": "kition-base docs/architecture/README.md",
       "group": "architecture",
       "headings": [
         {
@@ -1154,7 +1174,7 @@
       "title": "The hosts and what each provides",
       "nav": "The hosts and what each provides",
       "description": "The hosts of a kit: who runs the engine, who stores the file and its document data, which services each offers a kit, and which guide covers it.",
-      "source": "kition-sdk docs/architecture/hosts.md",
+      "source": "kition-base docs/architecture/hosts.md",
       "group": "architecture",
       "headings": [
         {
@@ -1215,7 +1235,7 @@
       "title": "The layers and where the code is",
       "nav": "The layers and where the code is",
       "description": "The six runtime layers one by one: what each owns, what crosses its boundary in which protocol, every crate and package placed in one, and their dependencies.",
-      "source": "kition-sdk docs/architecture/layers.md",
+      "source": "kition-base docs/architecture/layers.md",
       "group": "architecture",
       "headings": [
         {
@@ -1255,6 +1275,11 @@
         },
         {
           "depth": 2,
+          "text": "The base and the SDK",
+          "id": "the-base-and-the-sdk"
+        },
+        {
+          "depth": 2,
           "text": "A kit repository on the same layers",
           "id": "a-kit-repository-on-the-same-layers"
         },
@@ -1271,7 +1296,7 @@
       "title": "What a kit is made of",
       "nav": "What a kit is made of",
       "description": "The parts of one kit (engine, KDM bridge and schema, command catalogue, agent settings, editor, manifest, cases) and what builds, binds and checks each.",
-      "source": "kition-sdk docs/architecture/kit-anatomy.md",
+      "source": "kition-base docs/architecture/kit-anatomy.md",
       "group": "architecture",
       "headings": [
         {
@@ -1332,7 +1357,7 @@
       "title": "A document from open to save",
       "nav": "A document from open to save",
       "description": "One document through the layers: open, a person's edit, save, an agent's draft, close; the message of each step and what a failure tells whom.",
-      "source": "kition-sdk docs/architecture/document-lifecycle.md",
+      "source": "kition-base docs/architecture/document-lifecycle.md",
       "group": "architecture",
       "headings": [
         {
@@ -1373,7 +1398,7 @@
       "title": "One agent call, end to end",
       "nav": "One agent call, end to end",
       "description": "One agent tool call from an MCP client to its receipt: kition mcp, checks before anything runs, premises, headless or live steps, rollback, drafts, save.",
-      "source": "kition-sdk docs/architecture/agent-path.md",
+      "source": "kition-base docs/architecture/agent-path.md",
       "group": "architecture",
       "headings": [
         {
@@ -1444,7 +1469,7 @@
       "title": "Standards",
       "nav": "Standards",
       "description": "The index of Kition's standards: the rules every kit follows, each stated once with the check that enforces it.",
-      "source": "kition-sdk docs/standards/README.md",
+      "source": "kition-base docs/standards/README.md",
       "group": "standards",
       "headings": [
         {
@@ -1460,7 +1485,7 @@
       "title": "Command naming",
       "nav": "Command naming",
       "description": "How kits name commands and parameters: namespace.action ids, shared namespaces and verbs, catalogue entries, run steps, and the steps for a new kit.",
-      "source": "kition-sdk docs/standards/commands.md",
+      "source": "kition-base docs/standards/commands.md",
       "group": "standards",
       "headings": [
         {
@@ -1541,7 +1566,7 @@
       "title": "Agent interface: one way per thing",
       "nav": "Agent interface",
       "description": "One way to do each thing in what an agent sees of a kit: ids, closed commands, value forms, reads, refusals, the start guide and the tests a kit needs.",
-      "source": "kition-sdk docs/standards/agent-interface.md",
+      "source": "kition-base docs/standards/agent-interface.md",
       "group": "standards",
       "headings": [
         {
@@ -1582,7 +1607,7 @@
       "title": "Vocabulary: one name per concept",
       "nav": "Vocabulary",
       "description": "One name, shape and unit per concept in the 16 kits, for stored fields, command parameters, read outputs, enum values and units.",
-      "source": "kition-sdk docs/standards/vocabulary.md",
+      "source": "kition-base docs/standards/vocabulary.md",
       "group": "standards",
       "headings": [
         {
@@ -1623,7 +1648,7 @@
       "title": "Vocabulary lock: the check that keeps the kits on one vocabulary",
       "nav": "Vocabulary lock",
       "description": "The vocabulary check and its lock file: the rules S1-S7, C1-C4, X1-X2 that tools/vocabulary.mjs applies to every kit, and who may change its lists.",
-      "source": "kition-sdk docs/standards/vocabulary-lock.md",
+      "source": "kition-base docs/standards/vocabulary-lock.md",
       "group": "standards",
       "headings": [
         {
@@ -1663,8 +1688,8 @@
       "order": 30,
       "title": "Document data: where a document's data lives",
       "nav": "Document data",
-      "description": "Where a document's data lives: its file, its document data kept by the host's fileId, and the workspace's attachment store. Rules D1-D19.",
-      "source": "kition-sdk docs/standards/document-data.md",
+      "description": "Where a document's data lives: its file, its document data kept by the host's fileId, and the workspace's attachment store. Rules D1-D21.",
+      "source": "kition-base docs/standards/document-data.md",
       "group": "standards",
       "headings": [
         {
@@ -1715,7 +1740,7 @@
       "title": "Kit attachments",
       "nav": "Kit attachments",
       "description": "A kit's attachments: documents hold only kition-asset references, the host keeps the bytes, and a copy sent away is one package.",
-      "source": "kition-sdk docs/standards/kit-assets.md",
+      "source": "kition-base docs/standards/kit-assets.md",
       "group": "standards",
       "headings": [
         {
@@ -1775,8 +1800,8 @@
       "order": 32,
       "title": "Kit resources",
       "nav": "Kit resources",
-      "description": "The files a kit brings for its engine (fonts, recordings): one folder in its package, a folder for each kind, read when a document needs them.",
-      "source": "kition-sdk docs/standards/kit-resources.md",
+      "description": "The files a kit brings for its engine (fonts, recordings): listed in its package, in one folder for all kits, and read when a document needs them.",
+      "source": "kition-base docs/standards/kit-resources.md",
       "group": "standards",
       "headings": [
         {
@@ -1831,8 +1856,8 @@
       "order": 33,
       "title": "Kit repository",
       "nav": "Kit repository",
-      "description": "What every kit repository has in common: the same top level and docs, shared files from kition-sdk templates, its rules in its docs, tests as the spec.",
-      "source": "kition-sdk docs/standards/kit-repository.md",
+      "description": "What every kit repository has in common: the same top level and docs, shared files from kition-base templates, its rules in its docs, tests as the spec.",
+      "source": "kition-base docs/standards/kit-repository.md",
       "group": "standards",
       "headings": [
         {
@@ -1868,7 +1893,7 @@
       "title": "Quality terms",
       "nav": "Quality terms",
       "description": "The words of Kition's quality system (case, layer, gating test, eval, dimension, expected result, maintainer) and the words not to use.",
-      "source": "kition-sdk docs/standards/quality-terms.md",
+      "source": "kition-base docs/standards/quality-terms.md",
       "group": "standards",
       "headings": [
         {
@@ -1909,7 +1934,7 @@
       "title": "Kition kit platform",
       "nav": "Kition kit platform",
       "description": "The directory of the Kition kit platform: how it differs from KHP, the roles, the capability sets and their versions, and where each requirement lives.",
-      "source": "kition-sdk docs/platform/index.md",
+      "source": "kition-base docs/platform/index.md",
       "group": "platform",
       "headings": [
         {
@@ -1967,7 +1992,7 @@
       "title": "Data architecture",
       "nav": "Data architecture",
       "description": "How a Kition document's data is organized: five layers, the container, content encoding, value rules, shared types, each kit's files and where the code is.",
-      "source": "kition-sdk docs/platform/data-architecture.md",
+      "source": "kition-base docs/platform/data-architecture.md",
       "group": "platform",
       "headings": [
         {
@@ -2058,7 +2083,7 @@
       "title": "The Kit Data Model: an introduction",
       "nav": "The Kit Data Model",
       "description": "The Kit Data Model explained: objects and field kinds, schema, transactions and changes, undo per author, drafts, live history, storage, performance rules.",
-      "source": "kition-sdk docs/platform/data-model.md",
+      "source": "kition-base docs/platform/data-model.md",
       "group": "platform",
       "headings": [
         {
@@ -2256,7 +2281,7 @@
       "title": "KitAgent 1.4: AI on real files",
       "nav": "KitAgent 1.4",
       "description": "How Kition's kits serve the KHP tools: observe, act, verify, recover, the Kit Process Protocol binding, the embed's agent port, the MCP server and drafts.",
-      "source": "kition-sdk docs/platform/sets/agent.md",
+      "source": "kition-base docs/platform/sets/agent.md",
       "group": "platform",
       "headings": [
         {
@@ -2412,7 +2437,7 @@
       "title": "Kit conformance levels",
       "nav": "Kit conformance levels",
       "description": "Kition's kit conformance levels L1 to L5 and how its tools test them, the levels for the Kit Data Model, and the Agent-ready stages and release tiers.",
-      "source": "kition-sdk docs/platform/kits/levels.md",
+      "source": "kition-base docs/platform/kits/levels.md",
       "group": "platform",
       "headings": [
         {
@@ -2438,7 +2463,7 @@
       "title": "KitModel 1.2: the Kit Data Model",
       "nav": "KitModel 1.2",
       "description": "The Kit Data Model's M and C rules: three kinds of change, schema, stored values, identity, transactions and undo, exchange, content encoding, files.",
-      "source": "kition-sdk docs/platform/sets/model.md",
+      "source": "kition-base docs/platform/sets/model.md",
       "group": "platform",
       "headings": [
         {
@@ -2489,7 +2514,7 @@
       "title": "KitFiles 1.2: files beyond the open document",
       "nav": "KitFiles 1.2",
       "description": "KitFiles: how a kit reads, creates and replaces files beyond its open document through host file handles and grants, prints, and opens new documents.",
-      "source": "kition-sdk docs/platform/sets/files.md",
+      "source": "kition-base docs/platform/sets/files.md",
       "group": "platform",
       "headings": [
         {
@@ -2600,7 +2625,7 @@
       "title": "KitHostActions 1.0: Kition Desktop's host actions",
       "nav": "KitHostActions 1.0",
       "description": "The host actions Kition Desktop serves a kit editor: printing, commands before a document closes, signing, mail, scanning, conversion, policy, fallbacks.",
-      "source": "kition-sdk docs/platform/sets/host-actions.md",
+      "source": "kition-base docs/platform/sets/host-actions.md",
       "group": "platform",
       "headings": [
         {
@@ -2661,7 +2686,7 @@
       "title": "KitLinks 1.0: links between files, previews, and opening",
       "nav": "KitLinks 1.0",
       "description": "KitLinks: links between files, linked reads, previews of other kits' files, opening files and addresses, the host's link index, and degradation.",
-      "source": "kition-sdk docs/platform/sets/links.md",
+      "source": "kition-base docs/platform/sets/links.md",
       "group": "platform",
       "headings": [
         {
@@ -2767,7 +2792,7 @@
       "title": "KitPointer 1.0: pointer tools and selection",
       "nav": "KitPointer 1.0",
       "description": "KitPointer: what each pointer tool role does with the same gesture, what a kit reports as selected, engine and editor tools, hit testing for agents.",
-      "source": "kition-sdk docs/platform/sets/pointer.md",
+      "source": "kition-base docs/platform/sets/pointer.md",
       "group": "platform",
       "headings": [
         {
@@ -2878,7 +2903,7 @@
       "title": "KitEmbed 1.10: a kit editor in any web page",
       "nav": "KitEmbed 1.10",
       "description": "KitEmbed rules EM1 to EM34 for a kit editor in another product's page: the page's storage and identity, files, links, shortcuts, and what is implemented.",
-      "source": "kition-sdk docs/platform/sets/embed.md",
+      "source": "kition-base docs/platform/sets/embed.md",
       "group": "platform",
       "headings": []
     },
@@ -2888,7 +2913,7 @@
       "title": "KitObjectModel 1.0: scripting a document",
       "nav": "KitObjectModel 1.0",
       "description": "KitObjectModel rules OM1 to OM10: model describe and model batch, targets, transactions and origins, read-only content, tool ids and agent names.",
-      "source": "kition-sdk docs/platform/sets/object-model.md",
+      "source": "kition-base docs/platform/sets/object-model.md",
       "group": "platform",
       "headings": []
     },
@@ -2898,7 +2923,7 @@
       "title": "KitCollab 1.3: co-editing",
       "nav": "KitCollab 1.3",
       "description": "KitCollab, not in force until Kition One's co-editing is redesigned: versions, rules, agents in co-edited documents, managed co-editing with open tokens.",
-      "source": "kition-sdk docs/platform/sets/collab.md",
+      "source": "kition-base docs/platform/sets/collab.md",
       "group": "platform",
       "headings": [
         {
@@ -2939,7 +2964,7 @@
       "title": "KitExtensions 1.0: extending kit editors",
       "nav": "KitExtensions 1.0",
       "description": "KitExtensions rules EX1 to EX7 for extensions that add commands and panels to kit editors: the manifest, activation, permissions and the host sandbox.",
-      "source": "kition-sdk docs/platform/sets/extensions.md",
+      "source": "kition-base docs/platform/sets/extensions.md",
       "group": "platform",
       "headings": []
     },
@@ -2949,7 +2974,7 @@
       "title": "KitText 1.0: a document's words for search",
       "nav": "KitText 1.0",
       "description": "KitText: how a host reads a document's words for search, from the object model or file.text, and what a kit implements with TextBuilder.",
-      "source": "kition-sdk docs/platform/sets/text.md",
+      "source": "kition-base docs/platform/sets/text.md",
       "group": "platform",
       "headings": [
         {
@@ -2990,7 +3015,7 @@
       "title": "KitDrawing 1.0: drawing objects",
       "nav": "KitDrawing 1.0",
       "description": "How every kit describes and edits drawing objects (DR rules): description, commands, gestures and undo, charts, ink, text warp, stored values and members.",
-      "source": "kition-sdk docs/platform/sets/drawing.md",
+      "source": "kition-base docs/platform/sets/drawing.md",
       "group": "platform",
       "headings": [
         {
@@ -3136,7 +3161,7 @@
       "title": "KitCommon 1.0: what is the same in every kit",
       "nav": "KitCommon 1.0",
       "description": "The CM rules every kit shares: common commands, file output, comments, shell habits, words, icons and keys, document properties.",
-      "source": "kition-sdk docs/platform/sets/common.md",
+      "source": "kition-base docs/platform/sets/common.md",
       "group": "platform",
       "headings": [
         {
@@ -3218,6 +3243,16 @@
           "depth": 2,
           "text": "10. Document properties (CM-P)",
           "id": "10-document-properties-cm-p"
+        },
+        {
+          "depth": 2,
+          "text": "11. One form of the comment commands (CM-C2a)",
+          "id": "11-one-form-of-the-comment-commands-cm-c2a"
+        },
+        {
+          "depth": 3,
+          "text": "11.1 Departures today",
+          "id": "11-1-departures-today"
         }
       ]
     },
@@ -3227,7 +3262,7 @@
       "title": "Kit package and manifest",
       "nav": "Kit package and manifest",
       "description": "The full kit.json of Kition's kits: product names, and rules K1 to K26 for engine, editor, headless, files, links and data model fields.",
-      "source": "kition-sdk docs/platform/kits/manifest.md",
+      "source": "kition-base docs/platform/kits/manifest.md",
       "group": "platform",
       "headings": [
         {
@@ -3243,43 +3278,12 @@
       ]
     },
     {
-      "slug": "platform/getting-the-sdk",
-      "order": 53,
-      "title": "Getting the SDK",
-      "nav": "Getting the SDK",
-      "description": "What the versioned Kition SDK bundle holds, how to install its npm package and kit packages, how its versions work, and which kits each SDK ships.",
-      "source": "kition-sdk docs/platform/getting-the-sdk.md",
-      "group": "platform",
-      "headings": [
-        {
-          "depth": 2,
-          "text": "1. What a bundle holds",
-          "id": "1-what-a-bundle-holds"
-        },
-        {
-          "depth": 2,
-          "text": "2. Using it",
-          "id": "2-using-it"
-        },
-        {
-          "depth": 2,
-          "text": "3. Versions",
-          "id": "3-versions"
-        },
-        {
-          "depth": 2,
-          "text": "4. The kits",
-          "id": "4-the-kits"
-        }
-      ]
-    },
-    {
       "slug": "platform/shared-types",
-      "order": 54,
+      "order": 53,
       "title": "Shared types",
       "nav": "Shared types",
       "description": "Every shared type a Kition document stores, with its members, in the description language of KitModel: generated from kition-sdk schemas/shared-types.json.",
-      "source": "kition-sdk docs/platform/shared-types.md",
+      "source": "kition-base docs/platform/shared-types.md",
       "group": "platform",
       "headings": [
         {
@@ -3731,11 +3735,11 @@
     },
     {
       "slug": "platform/kit-format-page",
-      "order": 55,
+      "order": 54,
       "title": "A kit's format page",
       "nav": "A kit's format page",
       "description": "The sections every kit's docs/format.md has, which are generated from the kit's model schema and which are written by hand, and when a page is complete.",
-      "source": "kition-sdk docs/platform/kit-format-page.md",
+      "source": "kition-base docs/platform/kit-format-page.md",
       "group": "platform",
       "headings": [
         {
@@ -3757,11 +3761,11 @@
     },
     {
       "slug": "platform/office-types",
-      "order": 56,
+      "order": 55,
       "title": "Office stored types",
       "nav": "Office stored types",
       "description": "The stored types Kition Doc, Sheet and Slide share in kition-office-core: their N rules, the grid, descriptions, text marks and what stays a kit's own.",
-      "source": "kition-sdk docs/platform/office-types.md",
+      "source": "kition-base docs/platform/office-types.md",
       "group": "platform",
       "headings": [
         {
@@ -3803,11 +3807,11 @@
     },
     {
       "slug": "platform/kits/call-context",
-      "order": 57,
+      "order": 56,
       "title": "Adopting call context in a kit",
       "nav": "Adopting call context in a kit",
       "description": "How a kit adopts call context: editor state, premises and receipts, guarded writes, carried consequences, ids in receipts, the editor path, a checklist.",
-      "source": "kition-sdk docs/platform/kits/call-context.md",
+      "source": "kition-base docs/platform/kits/call-context.md",
       "group": "platform",
       "headings": [
         {
@@ -3969,11 +3973,11 @@
     },
     {
       "slug": "platform/licence-format",
-      "order": 58,
+      "order": 57,
       "title": "Licence format (KITION1)",
       "nav": "Licence format (KITION1)",
       "description": "The KITION1 licence token of Kition One: its encoding, claims, verification in the kition-license crate, status values, key rotation and known limits.",
-      "source": "kition-sdk docs/platform/licence-format.md",
+      "source": "kition-base docs/platform/licence-format.md",
       "group": "platform",
       "headings": [
         {
@@ -4010,11 +4014,11 @@
     },
     {
       "slug": "platform/conformance",
-      "order": 59,
+      "order": 58,
       "title": "Conformance",
       "nav": "Conformance",
       "description": "When a kit, host, server or agent harness conforms to each capability set: the per-set tests, the Agent-ready suite, khp check on a Kition kit, the report.",
-      "source": "kition-sdk docs/platform/conformance.md",
+      "source": "kition-base docs/platform/conformance.md",
       "group": "platform",
       "headings": [
         {
@@ -4066,11 +4070,11 @@
     },
     {
       "slug": "platform/kits/engine",
-      "order": 60,
+      "order": 59,
       "title": "Engine contract",
       "nav": "Engine contract",
       "description": "The E rules a kit engine guarantees its host: the exported KitDocument, errors instead of panics, engine contract 2, performance rules, command schemas.",
-      "source": "kition-sdk docs/platform/kits/engine.md",
+      "source": "kition-base docs/platform/kits/engine.md",
       "group": "platform",
       "headings": [
         {
@@ -4112,11 +4116,11 @@
     },
     {
       "slug": "platform/kits/host",
-      "order": 61,
+      "order": 60,
       "title": "Host contract",
       "nav": "Host contract",
       "description": "The H rules a host that runs kit engines follows: a worker per document, file IO in its workspace, saves, Agent-ready hosts, linked documents, read scope.",
-      "source": "kition-sdk docs/platform/kits/host.md",
+      "source": "kition-base docs/platform/kits/host.md",
       "group": "platform",
       "headings": [
         {
@@ -4148,11 +4152,11 @@
     },
     {
       "slug": "platform/kits/ui",
-      "order": 62,
+      "order": 61,
       "title": "Kit editors",
       "nav": "Kit editors",
       "description": "The U rules for a kit's own editor in a host iframe: the UI contract, co-editing on the canvas, engine tools, editor tools and the KitCommon actions.",
-      "source": "kition-sdk docs/platform/kits/ui.md",
+      "source": "kition-base docs/platform/kits/ui.md",
       "group": "platform",
       "headings": [
         {
@@ -4194,11 +4198,11 @@
     },
     {
       "slug": "platform/reference/ui-protocol",
-      "order": 63,
+      "order": 62,
       "title": "Kit UI protocol",
       "nav": "Kit UI protocol",
       "description": "The Kit UI protocol kition-kit-ui/1 between a host and a kit editor iframe: every message both ways, theme, obligations and each capability's messages.",
-      "source": "kition-sdk docs/platform/reference/ui-protocol.md",
+      "source": "kition-base docs/platform/reference/ui-protocol.md",
       "group": "platform",
       "headings": [
         {
@@ -4290,6 +4294,11 @@
           "depth": 3,
           "text": "document/changed (notification)",
           "id": "document-changed-notification"
+        },
+        {
+          "depth": 3,
+          "text": "document/passwordRequired (notification)",
+          "id": "document-passwordrequired-notification"
         },
         {
           "depth": 3,
@@ -4439,12 +4448,43 @@
       ]
     },
     {
+      "slug": "platform/getting-the-sdk",
+      "order": 63,
+      "title": "Getting the SDK",
+      "nav": "Getting the SDK",
+      "description": "What the versioned Kition SDK bundle holds, how to install its npm package and kit packages, how its versions work, and which kits each SDK ships.",
+      "source": "kition-sdk docs/platform/getting-the-sdk.md",
+      "group": "platform",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "1. What a bundle holds",
+          "id": "1-what-a-bundle-holds"
+        },
+        {
+          "depth": 2,
+          "text": "2. Using it",
+          "id": "2-using-it"
+        },
+        {
+          "depth": 2,
+          "text": "3. Versions",
+          "id": "3-versions"
+        },
+        {
+          "depth": 2,
+          "text": "4. The kits",
+          "id": "4-the-kits"
+        }
+      ]
+    },
+    {
       "slug": "platform/kits/implementations",
       "order": 64,
       "title": "Implementations",
       "nav": "Implementations",
       "description": "Non-normative: the file or crate in Kition Desktop, the SDK and Kition Console that implements each platform requirement (E, H, U, K and others).",
-      "source": "kition-sdk docs/platform/kits/implementations.md",
+      "source": "kition-base docs/platform/kits/implementations.md",
       "group": "platform",
       "headings": [
         {
@@ -4475,7 +4515,7 @@
       "title": "Managed co-editing: open tokens, rooms per file, saves, host services",
       "nav": "Managed co-editing",
       "description": "A co-editing design for Kition One, not in force today: open tokens, one room per file, the save state machine, host services and comment anchors.",
-      "source": "kition-sdk docs/platform/managed-collab.md",
+      "source": "kition-base docs/platform/managed-collab.md",
       "group": "platform",
       "headings": [
         {
@@ -4576,7 +4616,7 @@
       "title": "Kition SDK Contract",
       "nav": "Kition SDK Contract",
       "description": "The kition-kit engine contract member by member: the KitDocument trait and its exported JavaScript class, lent files, links and engine tools.",
-      "source": "kition-sdk docs/platform/reference/contract.md",
+      "source": "kition-base docs/platform/reference/contract.md",
       "group": "platform",
       "headings": [
         {
@@ -4693,7 +4733,7 @@
       "title": "Extensions: @kition/sdk/extensions",
       "nav": "Extensions",
       "description": "The extensions package: the extension.json manifest, panels, permissions, how a host runs an extension in its sandbox, and an example.",
-      "source": "kition-sdk docs/platform/reference/extensions.md",
+      "source": "kition-base docs/platform/reference/extensions.md",
       "group": "platform",
       "headings": [
         {
@@ -4734,7 +4774,7 @@
       "title": "Kit Process Protocol, Version 1",
       "nav": "Kit Process Protocol, Version 1",
       "description": "The Kit Process Protocol, JSON-RPC between a host and a kit process: launch, lifecycle, documents and files, commands, view, editor context, errors.",
-      "source": "kition-sdk docs/platform/reference/kit-process-protocol.md",
+      "source": "kition-base docs/platform/reference/kit-process-protocol.md",
       "group": "platform",
       "headings": [
         {
@@ -4766,6 +4806,11 @@
           "depth": 4,
           "text": "Times in seconds (time.seconds)",
           "id": "times-in-seconds-time-seconds"
+        },
+        {
+          "depth": 4,
+          "text": "Long answers (answer.parts)",
+          "id": "long-answers-answer-parts"
         },
         {
           "depth": 3,
@@ -4930,7 +4975,7 @@
       "title": "The object model: @kition/sdk/script",
       "nav": "The object model",
       "description": "The script package: opening a document as typed objects, proxies and sync(), how it works, headless kits, generated typings and the sets it serves.",
-      "source": "kition-sdk docs/platform/reference/object-model.md",
+      "source": "kition-base docs/platform/reference/object-model.md",
       "group": "platform",
       "headings": [
         {
@@ -4976,7 +5021,7 @@
       "title": "Open sync protocol",
       "nav": "Open sync protocol",
       "description": "The kition-sync/1 protocol, not in force until Kition One's co-editing is redesigned: framing, rooms, members, saves, changes, presence, blobs, leases.",
-      "source": "kition-sdk docs/platform/reference/sync-protocol.md",
+      "source": "kition-base docs/platform/reference/sync-protocol.md",
       "group": "platform",
       "headings": [
         {
@@ -5262,7 +5307,7 @@
       "title": "Undo across later changes",
       "nav": "Undo across later changes",
       "description": "How kition-kdm's KdmState undoes and redoes a step after later changes from another undo scope, an imported state, a draft's merge or the system.",
-      "source": "kition-sdk docs/platform/undo-across-remote-edits.md",
+      "source": "kition-base docs/platform/undo-across-remote-edits.md",
       "group": "platform",
       "headings": [
         {

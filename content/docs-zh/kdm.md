@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/kdm.md.
-Translated from English revision sha256 66ac8f810353b619c670989da21bc70e316cb9c7dfb88fdca61bafdabccf9990
+Translated from English revision sha256 18ea27f124569629ab5a951885691dd8770a063fd47be9e1b172e7f340f50cf8
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 -->
 # KDM：文档怎样存储
@@ -13,7 +13,7 @@ When the English page changes, translate the change and update this hash (docs/i
 
 KDM 上面是 [KCA](kca.md)，即 agent 或人修改的东西：命令和对象。kit 的引擎运行一条命令，把它改了什么写成 KDM 的一个事务。KDM 下面，它的状态被保存进用户的文件和宿主的存储。agent 从不直接写文件的字节，人也一样。文档只能通过 kit 的命令和对象编辑来修改，而它们都会成为 KDM 的事务。
 
-KDM 属于 Kition 的 kit 平台，不属于 [KHP](khp.md)：其他厂商的 KHP kit 不需要数据模型。它唯一负责写入的实现是 kition-sdk 中的 Rust crate `kition-kdm`；`@kition/sdk/kdm` 在 TypeScript 中读取它的快照并跟随它的修改。完整的规则在[数据模型介绍](../platform/data-model.md)和[数据架构](../platform/data-architecture.md)中。
+KDM 属于 Kition 的 kit 平台，不属于 [KHP](khp.md)：其他厂商的 KHP kit 不需要数据模型。它唯一负责写入的实现是 kition-sdk 中的 Rust crate `kition-kdm`；`@kition/sdk/kdm` 在 TypeScript 中读取它的快照并跟随它的修改。完整的规则在[数据模型介绍](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/data-model.md)和[数据架构](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/data-architecture.md)中。
 
 ## 一张对象表
 
@@ -33,7 +33,7 @@ KDM 属于 Kition 的 kit 平台，不属于 [KHP](khp.md)：其他厂商的 KHP
 
 ## schema
 
-每个 kit 在它的包里带有 `model/schema.json`。它写明根类型、每种对象类型，以及每个字段的种类、所引用的类型和文字字段的标记。一个缩短的例子，取自[数据模型介绍](../platform/data-model.md#4-schema)：
+每个 kit 在它的包里带有 `model/schema.json`。它写明根类型、每种对象类型，以及每个字段的种类、所引用的类型和文字字段的标记。一个缩短的例子，取自[数据模型介绍](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/data-model.md#4-schema)：
 
 ```json
 {
@@ -55,13 +55,13 @@ KDM 属于 Kition 的 kit 平台，不属于 [KHP](khp.md)：其他厂商的 KHP
 }
 ```
 
-schema 是对象模型的唯一来源：`describe` 把它返回给 agent，`@kition/sdk/script` 的类型由它生成，每次写入都按它校验，kit 的一致性测试断言它描述了 kit 存储的每个值。在多个 kit 中意思相同的值，使用在 kition-sdk 中只定义一次的共用类型：`kdm.Color`、`kdm.Tick`（时间）、`kdm.AssetRef`、`kdm.Link`、`kdm.CommentAnchor`，以及 Doc、Sheet 和 Slide 的 `office.Fill`、`office.Frame`、`office.TextBody` 等（[共用类型](../platform/shared-types.md)）。
+schema 是对象模型的唯一来源：`describe` 把它返回给 agent，`@kition/sdk/script` 的类型由它生成，每次写入都按它校验，kit 的一致性测试断言它描述了 kit 存储的每个值。在多个 kit 中意思相同的值，使用在 kition-sdk 中只定义一次的共用类型：`kdm.Color`、`kdm.Tick`（时间）、`kdm.AssetRef`、`kdm.Link`、`kdm.CommentAnchor`，以及 Doc、Sheet 和 Slide 的 `office.Fill`、`office.Frame`、`office.TextBody` 等（[共用类型](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/shared-types.md)）。
 
 ## 每次修改都是一个事务
 
 打字、拖动、菜单、脚本、导入和 agent 都走同一条路径：一条命令或一次对象编辑生成一个**事务**。事务先对照文档检查每个操作，只有全部通过才应用；如果某个操作应用失败，已经应用的操作会被撤回，所以失败的事务让文档保持原样。
 
-应用后的事务成为一个**修改**（change）：它的编号、写它的会话、它的**来源**（`person`、`agent`、`extension`、`import` 或 `system`，以及是谁），和它的操作，每个操作都按对象 id 定位，并带有其逆操作需要的信息。一个修改，取自[数据模型介绍](../platform/data-model.md#62-changes)，只保留一个操作，id 做了缩短：一个人删除了一段文字的前五个字符，`was` 连同它们的标记一起保存下来，以便撤销。
+应用后的事务成为一个**修改**（change）：它的编号、写它的会话、它的**来源**（`person`、`agent`、`extension`、`import` 或 `system`，以及是谁），和它的操作，每个操作都按对象 id 定位，并带有其逆操作需要的信息。一个修改，取自[数据模型介绍](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/data-model.md#62-changes)，只保留一个操作，id 做了缩短：一个人删除了一段文字的前五个字符，`was` 连同它们的标记一起保存下来，以便撤销。
 
 ```json
 {"seq":42,"actor":"7f3a09c1e2b4d5a6","origin":["person","user:ann",null,1],
@@ -92,7 +92,7 @@ schema 是对象模型的唯一来源：`describe` 把它返回给 agent，`@kit
 | 交换格式 | `.docx`、`.xlsx`、`.pptx`、`.psd`、`.dxf`、`.pdf` | 格式自己的内容，每次保存时由模型写出；模型不持有的内容被保留并原样写回 |
 | 文本格式 | `.md`、`.html` | 文字本身；对象是它的一个视图 |
 
-`content.json` 是用一种规范 JSON 编码写出的对象表，每行一个对象，按 id 排序。一个缩短的例子，取自[数据架构](../platform/data-architecture.md#4-the-content-encoding)：
+`content.json` 是用一种规范 JSON 编码写出的对象表，每行一个对象，按 id 排序。一个缩短的例子，取自[数据架构](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/data-architecture.md#4-the-content-encoding)：
 
 ```text
 {"kdm":1,"kit":"kit.slide","docId":"0193a5c4-0000-7000-8000-000000000001","schemaVersion":1,"objects":{

@@ -4,8 +4,8 @@ import { KIT_VERSIONS } from './sdk-release'
 
 /**
  * The sites' kits whose packages are published, after kition-sdk `published-kits.json` (read by
- * kition-sdk tools/published-kits.mjs), each under its name here (next-release.mjs: Mockup is
- * published as `design`; Design and Music are not published yet). Every kit is open source
+ * kition-sdk tools/published-kits.mjs), each under its name here (next-release.mjs, empty while the
+ * sites and the release name the same kits). Every kit is open source
  * (Apache-2.0, KitionAI/kition-<kit> on GitHub), and a published one is on npm (@kition/<kit>, the
  * editor, and @kition/<kit>-<platform>, the headless executable; kition-sdk
  * docs/sdk/distribution.md). tests/next-release.test.mjs holds this list to the synced releases.

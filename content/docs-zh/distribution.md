@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/distribution.md.
-Translated from English revision sha256 f56f62215607ba77f4cf818f05e195645e74fdc0c90ae3fbafd0ef74dcfeb71d
+Translated from English revision sha256 c86dfe6ab155e5cf6686414b59f850be339ee5a90f65f58a0a0a69c06f049346
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 一次 Kition SDK 发布包含什么：npm 上的 kition（@kition/cli）、@kition/sdk 中的 TypeScript 库、以 @kition/<kit> 和 @kition/<kit>-<platform> 发布的每个 kit，以及 kit 索引 @kition/kits；如何校验和安装它们。
@@ -37,8 +37,9 @@ kition-sdk-<version>-<platform>/
   CHANGELOG.md  LICENSE
   npm/                 the @kition/sdk tarball (kition-sdk-<version>.tgz)
   kits/                each kit's editor package (kition-<kit>-<version>.tgz, as npm packs
-                       @kition/<kit>), as pinned in Kition's kits.lock.json, and
-                       kits/<kit>/kit.json, each package's manifest
+                       @kition/<kit>), as pinned in Kition's kits.lock.json,
+                       kits/<kit>/kit.json, each package's manifest, and kits/resources/,
+                       the fonts and other files the kits bring, once for all of them
   bin/<platform>/      kition-kits, kition-kits-mcp and kition-<kit> for each kit (.exe on Windows)
   docs/                this guide (docs/sdk), the platform documents, the schemas, and the Kit
                        Harness Protocol (KHP) under docs/khp/
@@ -60,30 +61,31 @@ curl -fsSL https://unpkg.com/@kition/cli/dist/install.sh | sh
 
 ## Linux：glibc 下限
 
-一次发布的 Linux 可执行文件（`kition`、`kition-kits`、`kition-kits-mcp` 和每个 kit 的）在 glibc 2.17 及以后的版本上运行：CentOS 7、RHEL 7、Debian 8、Ubuntu 14.04 以及每个更新的 glibc 发行版，x64 和 arm64 都可以。发布工作流用 [cargo-zigbuild](https://github.com/rust-cross/cargo-zigbuild)（`--target <triple>.2.17`）把它们链接到 glibc 2.17，而不是构建机器的 glibc，并且在其中任何一个需要更新的 `GLIBC_` 符号版本时让构建失败（`node tools/glibc-floor.mjs --max 2.17 <file>...`，它读取每个文件的 ELF 版本需求）。不支持使用 musl C 库的 Linux（Alpine）。
+一次发布的 Linux 可执行文件（`kition`、`kition-kits`、`kition-kits-mcp` 和每个 kit 的）在 glibc 2.17 及以后的版本上运行：CentOS 7、RHEL 7、Debian 8、Ubuntu 14.04 以及每个更新的 glibc 发行版，x64 和 arm64 都可以。发布工作流用 [cargo-zigbuild](https://github.com/rust-cross/cargo-zigbuild)（`--target <triple>.2.17`）把它们链接到 glibc 2.17，而不是构建机器的 glibc，并且在其中任何一个需要更新的 `GLIBC_` 符号版本时让构建失败（`node base/tools/glibc-floor.mjs --max 2.17 <file>...`，它读取每个文件的 ELF 版本需求）。不支持使用 musl C 库的 Linux（Alpine）。
 
 ## kit 包和 kit 索引
 
-每个 kit 仓库用它的 Package 工作流在 npm 上发布自己的包（Kition 的 `docs/kits.md` 第 4b 节，它用本仓库的 `tools/kit-npm-package.mjs` 写出并检查这些包）。对于一个 kit 版本 `<version>`（它的 `kit.json` 的 `version`）：
+每个 kit 仓库用它的 Package 工作流在 npm 上发布自己的包（Kition 的 `docs/kits.md` 第 4b 节，它用本仓库的 `base/tools/kit-npm-package.mjs` 写出并检查这些包）。对于一个 kit 版本 `<version>`（它的 `kit.json` 的 `version`）：
 
 | 包 | 内容 |
 | --- | --- |
-| `@kition/<kit>-<platform>@<version>` | 一个平台的 headless kit（`darwin-arm64`、`darwin-x64`、`linux-arm64`、`linux-x64`、`win32-x64`；npm 的 `os`、`cpu`，以及 Linux 上的 `libc`）：包顶层是 `kit.json` 和 `kition-<kit>`（Windows 上为 `.exe`），kit 有 `agent/guide.md` 和 `agent/checks.json`（KHP K17）时它们也在旁边（`tools/kit-npm-package.mjs headless --agent <kit repository>`） |
-| `@kition/<kit>@<version>` | 编辑器：文件夹 `<kit>-ui/`（`index.html`、引擎、字体、该 kit 的 `kit.json`） |
+| `@kition/<kit>-<platform>@<version>` | 一个平台的 headless kit（`darwin-arm64`、`darwin-x64`、`linux-arm64`、`linux-x64`、`win32-x64`；npm 的 `os`、`cpu`，以及 Linux 上的 `libc`）：包顶层是 `kit.json` 和 `kition-<kit>`（Windows 上为 `.exe`），kit 有 `agent/guide.md` 和 `agent/checks.json`（KHP K17）时它们也在旁边（`base/tools/kit-npm-package.mjs headless --agent <kit repository>`） |
+| `@kition/<kit>@<version>` | 编辑器：文件夹 `<kit>-ui/`（`index.html`、引擎、该 kit 的 `kit.json`，以及 `resources.lock.json`，它列出编辑器从单独的包中取用的字体和其他文件） |
+| `@kition/resource-<kind>-<name>@<version>` | kit 带来的一种字体或其他文件，连同它们的许可证，例如 `@kition/resource-fonts-inter`。`kition` 随 kit 一起获取它们，或者在文档第一次需要某一个时获取；`kition kit export` 把它们写在编辑器旁边 |
 
-kit 索引是 `@kition/kits`。工具、工作流和 `kition` 从 `KITION_NPM_SCOPE` 读取另一个 npm scope（用于在 `@kitionstage` 上的演练），其中的包以同样的方式命名：`<scope>/<kit>-<platform>`、`<scope>/<kit>`（编辑器）和 `<scope>/kits`（索引）。任何 kit 都不能与该 scope 的其他包同名（`cli`、`sdk`、`kits`、`tessera`……；`tools/kit-npm.mjs` 的 `NOT_KIT_NAMES`）。
+kit 索引是 `@kition/kits`。工具、工作流和 `kition` 从 `KITION_NPM_SCOPE` 读取另一个 npm scope（用于在 `@kitionstage` 上的演练），其中的包以同样的方式命名：`<scope>/<kit>-<platform>`、`<scope>/<kit>`（编辑器）和 `<scope>/kits`（索引）。任何 kit 都不能与该 scope 的其他包同名（`cli`、`sdk`、`kits`、`tessera`……；`base/tools/kit-npm.mjs` 的 `NOT_KIT_NAMES`）。
 
 <!-- site-cut -->
 发布由 `.github/workflows/release.yml` 自己在这样一个 scope 上用一个 stage scope 演练（[见下文](#releasing-and-rehearsing)）：它发布命令行各个包的副本，重命名为 `<scope>/cli-<platform>` 和 `<scope>/cli`，发布 SDK 的副本，重命名为 `<scope>/sdk`，以及 DeepSeek Harness 插件的副本，重命名为 `<scope>/dsh-kits`，版本为一个预发布版本。启动器启动与它自己同名的平台包（`<launcher>-<platform>`），并且在发布于 `@kition` 以外的地方时，如果 `KITION_NPM_SCOPE` 没有设置，就把它设为自己的 scope，所以 `npx -y @kitionstage/cli@<version> kit install note` 会安装演练用的 kit；它的 `install.sh` 和 `install.ps1` 在它们唯一的 scope 行中写明该 scope，所以它们安装 `<scope>/cli-<platform>`。插件的副本精确依赖该版本的 `<scope>/cli`，它的每个文件在原先写 `@kition` 的地方都写 `<scope>/dsh-kits` 和 `<scope>/cli`（它的补丁和它的浏览器模块 id——DeepSeek Harness 按这个 id 加载它——以及它在其中查找 kition 的启动器），并且它在 `KITION_NPM_SCOPE` 没有设置时，以设为自己 scope 的 `KITION_NPM_SCOPE` 启动那个 kition，与启动器的做法一样：`dsh plugin --profile web add @kitionstage/dsh-kits@<version>` 会安装演练用的插件、它的 kition 以及演练用的 kit。
 
 <!-- /site-cut -->
-这些文件就是 kit 在使用 npm 之前的归档中的文件（相同的名字和字节）；只有容器是 npm 的：一个 `.tgz`，所有内容都在 `package/` 下，旁边有一个 `package.json`。每个 `package.json` 都带有一个 `kition` 字段（`tools/kit-npm.mjs`）：`kit`、`id`、`name`、`version`、`role`（`headless` 或 `ui`）、`platform`（headless）、`protocol`（它使用的 Kit Process Protocol）、`extensions`（它编辑的文件类型）、`views`（它只查看的文件类型），以及 `build`，即构建它的提交。`package.json` 的其余部分在 npm 上介绍该 kit，来自 kition-sdk 的 `templates/community/repositories.json`（不在其中的 kit 会被拒绝）：`description` 是该 kit 的一句话描述（headless 包会加上 `(<platform> executable)`），`repository`、`homepage` 和 `bugs` 是它的 GitHub 仓库，以及 `keywords`。headless 包还附带一个简短的 `README.md`；编辑器包的 README（该 kit、包中有什么、`kition` 如何安装它以及如何嵌入它、它的格式、Kition 家族）是它的 `package.json` 的 `readme`，因为 `kition` 和 Kition 认为包的顶层只包含 `<kit>-ui/`。一个版本只发布一次：工作流只发布 npm 缺少的东西，把 npm 已有、字节相同（npm 的完整性）的版本算作完成，而当 npm 有不同的字节时停止。所以一个 kit 版本的包一出现在 npm 上就可以安装；不需要 SDK 发布。
+这些文件就是 kit 在使用 npm 之前的归档中的文件（相同的名字和字节）；只有容器是 npm 的：一个 `.tgz`，所有内容都在 `package/` 下，旁边有一个 `package.json`。每个 `package.json` 都带有一个 `kition` 字段（`base/tools/kit-npm.mjs`）：`kit`、`id`、`name`、`version`、`role`（`headless` 或 `ui`）、`platform`（headless）、`protocol`（它使用的 Kit Process Protocol）、`extensions`（它编辑的文件类型）、`views`（它只查看的文件类型），以及 `build`，即构建它的提交。`package.json` 的其余部分在 npm 上介绍该 kit，来自 Kition Base 的 `base/templates/community/repositories.json`（不在其中的 kit 会被拒绝）：`description` 是该 kit 的一句话描述（headless 包会加上 `(<platform> executable)`），`repository`、`homepage` 和 `bugs` 是它的 GitHub 仓库，以及 `keywords`。headless 包还附带一个简短的 `README.md`；编辑器包的 README（该 kit、包中有什么、`kition` 如何安装它以及如何嵌入它、它的格式、Kition 家族）是它的 `package.json` 的 `readme`，因为 `kition` 和 Kition 认为包的顶层只包含 `<kit>-ui/`。一个版本只发布一次：工作流只发布 npm 缺少的东西，把 npm 已有、字节相同（npm 的完整性）的版本算作完成，而当 npm 有不同的字节时停止。所以一个 kit 版本的包一出现在 npm 上就可以安装；不需要 SDK 发布。
 
-大小，以使用 npm 之前发布的 kit 归档为准：最大的 headless 包是 Layout 的 `darwin-x64` 包，压缩后 49.2 MB；Kition 的 kit 锁文件中最大的编辑器包是 Table 的，22.2 MB。npm 的仓库没有公开的包大小限制；实际上几百 MB 的上传会被拒绝，所以这些 kit 远低于这个限制。
+使用 npm 之前发布的最大的 headless 归档，压缩后为 49.2 MB；Kition 的 kit 锁文件中最大的编辑器归档是 Table 的，22.2 MB。npm 的仓库没有公开的包大小限制；实际上几百 MB 的上传会被拒绝，所以这些 kit 远低于这个限制。
 
 `kition` 从 npm 包 `@kition/kits` 读取 kit 索引，即其 `latest` 版本中的文件 `kits-index.json`。`.github/workflows/kits-index.yml` 在维护者启动它时（手动；它没有定时计划）用 `tools/kits-index.mjs` 发布它。它的 `scope` 输入（默认为 `@kition`，作为 `KITION_NPM_SCOPE` 传递下去）把另一个 npm scope 的 kit（`<scope>/<kit>-<platform>`、`<scope>/<kit>`）汇集到 `<scope>/kits` 中：
 
-- 对于 Kition 的 `kits/modules.json` 指明的每个 kit，它读取该 kit 各个包的仓库元数据：至少有一个 headless 包的每个版本、每个包的 tarball 大小和 npm 完整性，以及 `kition` 字段。不下载任何 tarball。仓库是唯一的来源：除了相同字节的大小之外，不从之前的索引沿用任何东西，并且每个 kit 都在其中，而不仅仅是 `published-kits.json` 中的那些（本 SDK 记载和捆绑的 kit）。
+- 对于 Kition 的 `kits/modules.json` 指明的每个 kit，它读取该 kit 各个包的仓库元数据：至少有一个 headless 包的每个版本、每个包的 tarball 大小和 npm 完整性，以及 `kition` 字段。不下载任何 tarball。仓库是唯一的来源：除了相同字节的大小之外，不从之前的索引沿用任何东西，并且每个 kit 都在其中，而不仅仅是 `base/published-kits.json` 中的那些（本 SDK 记载和捆绑的 kit）。
 - 被撤回的版本永远不会列出。npm 不允许替换任何版本，而取消发布并不实际，所以错误发布的版本会留在 npm 上，当它是最高版本时，`kition kit install` 会取用它。本仓库的 `kits-withdrawn.json` 按 kit 列出这样的版本（`{ "<kit>": ["<version>"] }`；目前没有），工具默认读取它（`--withdrawn <file>` 指定另一个）。被撤回的版本在其他任何事情之前就被跳过：不检查它的元数据，不询问它的大小，下面的规则不会拿后面的版本与它比较，报告在其 kit 下列出它（`withdrawn, left
   out: <version>`）；使用 `--previous` 时，它的包被移出。npm 没有列出的被撤回版本不会被提及。如果列表不是一个从 kit 名到非空、不重复版本列表的对象，或者列出了 `kits/modules.json` 中没有的 kit，运行会停止。
 - 仍在发布中的版本会被暂缓。kit 的 Package 工作流在几分钟内一个接一个地发布一个版本的各个包，npm 在稍后才逐个显示它们；在此期间汇集的索引会列出一个没有编辑器的版本，而 `kition kit install` 会取用它，而不是有编辑器的较低版本。所以，一个版本如果缺少该 kit 已列出的最高较低版本所拥有的某个包（某个平台，或编辑器），就不列出；下一个版本仍与那个已列出的版本比较。kit 的第一个版本，以及包相同或更多的版本，会被列出。报告列出每个被暂缓的版本（`held <kit> <version>: still being published (no ui package;
@@ -94,7 +96,8 @@ kit 索引是 `@kition/kits`。工具、工作流和 `kition` 从 `KITION_NPM_SC
 - 一个包的 `kition` 字段缺失，或与该版本的其他包不一致（id、协议、扩展名）时，运行停止；无法读取的仓库（除元数据、大小或 404 之外的任何应答）也会让运行停止。失败永远不会发布一个更小的索引。
 - 一个 kit 的 id、名字、扩展名和查看格式来自它最新版本的 `kition` 字段，这样 gateway 在该 kit 安装之前就能以只读方式打开那些查看格式。每个版本保留它的包所声明的 Kit Process Protocol。索引会对照它的 schema 进行检查，并以固定的顺序写出，所以相同的包产生相同的字节。
 - 没有任何 kit 的索引永远不会发布：已发布的那个保持不变。
-- 只有当索引的字节改变时，工作流才发布 `@kition/kits` 的一个新版本（`0.2.<n>`，比上一个多一），并把它标记为 `latest`。`@kition/kits` 的各个版本就是索引的历史。之后它等待，直到 npm 显示该版本及其字节（它的元数据、指向它的 `latest`、带有元数据所给完整性的 tarball），每 30 秒询问一次，最多 40 分钟（`node tools/kit-npm-package.mjs visible`），超过之后失败，并指明 npm 仍然缺少什么。
+- 新的 kit 版本不能与 npm 上的命令行和 SDK 一起工作时，什么都不会发布。kit 的发布不带 SDK，所以它的新版本遇到的是人们已经有的命令行和 SDK。对于最新版本不在已发布索引中的每个 kit，`tools/check-released-sdk.mjs` 用 `kition kit install` 安装它，通过 `kition mcp` 新建并读取一个文档，再用 `@kition/sdk/embed` 在 Linux 上的 Chromium 中，用该 kit 的编辑器打开这个文档。没有通过的 kit 要修好，或者等到带有它所需内容的 SDK 发布。使用工作流的 `check_only` 输入时，它打开索引中的每个 kit，什么都不发布。
+- 只有当索引的字节改变时，工作流才发布 `@kition/kits` 的一个新版本（`0.2.<n>`，比上一个多一），并把它标记为 `latest`。`@kition/kits` 的各个版本就是索引的历史。之后它等待，直到 npm 显示该版本及其字节（它的元数据、指向它的 `latest`、带有元数据所给完整性的 tarball），每 30 秒询问一次，最多 40 分钟（`node base/tools/kit-npm-package.mjs visible`），超过之后失败，并指明 npm 仍然缺少什么。
 - 永远不读取 npm 对首次发布的占位。一个包名首次发布之后的几分钟内（一个 30 MB 的包为 12 到 24 分钟），npm 只列出版本 `0.0.0-stage`，并把 `latest` 指向它。汇集器在每个 kit 包中都排除这个版本；如果一次工作流运行的已发布索引的 `latest` 仍然是这个占位，运行会在发布之前停止；`kition` 会说 `<index package> is being published on
   npm (it shows only npm's placeholder 0.0.0-stage yet); try again in a few minutes`，并显示已安装的 kit 或它之前读到的索引。
 
@@ -120,7 +123,7 @@ node tools/kits-index.mjs --modules <kition>/kits/modules.json --out kits-index.
 ## 获取一份
 
 ```sh
-v=0.2.2026122601 p=darwin-arm64
+v=0.2.2026122901 p=darwin-arm64
 base=https://github.com/KitionAI/kition-sdk/releases/download/sdk-v$v
 curl -fsSLO "$base/SHA256SUMS"
 curl -fsSLO "$base/kition-sdk-$v.json"
@@ -132,12 +135,13 @@ cd "kition-sdk-$v-$p" && shasum -a 256 -c SHA256SUMS
 
 要固定一个版本，从 `kition-sdk-<version>.json`（`platforms.<platform>.binaries`）中记录捆绑包的 SHA-256，或你使用的每个可执行文件的 SHA-256。
 
-解包捆绑包之后，安装 SDK 并解出 Note 编辑器。kit 有它自己的版本，所以它的归档名可能与 SDK 的不同。
+解包捆绑包之后，安装 SDK，解出 Note 编辑器，并把各个 kit 的字体放在它旁边。kit 有它自己的版本，所以它的归档名可能与 SDK 的不同。
 
 ```sh
 npm install "./npm/kition-sdk-$v.tgz"
 mkdir -p public/kits
 tar -xzf kits/kition-note-*.tgz -C public/kits --strip-components=1 package/note-ui
+cp -R kits/resources public/kits/
 ```
 
 对于通常的 CLI 设置，运行 [`kition mcp` 或 `kition serve`](cli.md#commands)。要直接运行捆绑包中的独立可执行文件，在捆绑包文件夹中从下面的命令中选择一个。
@@ -177,16 +181,20 @@ mkdir -p workspace
 # A rehearsal
 gh workflow run release.yml -R KitionAI/kition-sdk -f scope=@kitionstage -f tessera=@kitionstage/tessera@0.2.0-stage.2
 # The real release
-gh workflow run release.yml -R KitionAI/kition-sdk -f scope=@kition -f version=0.2.2026122601 \
+gh workflow run release.yml -R KitionAI/kition-sdk -f scope=@kition -f version=0.2.2026122901 \
   -f tessera=@kition/tessera@0.2.0 -f kition_commit=<KitionAI/kition commit>
 ```
 
-两者都在每个平台的运行器上构建 `kition`（以及 kit 的可执行文件和 SDK 捆绑包），构建 `@kition/sdk` 并对照给定的 Tessera 执行它的打包检查、冒烟检查以及它在 Chromium 中的编辑器 worker，并生成打包后各个包的副本（`tools/stage-package.mjs release`）：演练把它们重命名为它的 scope 和版本；真正发布保留它们的名字和版本，启动器依赖每个平台包。每个平台的副本与那里的启动器副本一起运行（`--version`，以及从该 scope 安装的 kit），在 macOS 和 Linux 上，插件的副本仅从这些副本按名字安装，就像 DeepSeek Harness 安装它那样（`tools/check-dsh-plugin-package.mjs`：它带来那个平台的 `kition`，逐字节相同，其中有 `gateway` 命令）。然后 `tools/stage-package.mjs order` 检查这些副本恰好是每个平台的 `<scope>/cli-<platform>`、`<scope>/cli`、`<scope>/sdk` 和 `<scope>/dsh-kits`，并向 npm 询问每一个（`tools/kit-npm-package.mjs state`）：npm 已有、字节相同的版本算作完成，字节不同的版本会在任何东西发布之前中止运行。它们按这个顺序发布，每个都带 `--tag latest` 和来源证明，运行会等到 npm 提供每一个及其字节为止。
+两者都在每个平台的运行器上构建 `kition`（以及 kit 的可执行文件和 SDK 捆绑包），构建 `@kition/sdk` 并对照给定的 Tessera 执行它的打包检查、冒烟检查以及它在 Chromium 中的编辑器 worker，并生成打包后各个包的副本（`tools/stage-package.mjs release`）：演练把它们重命名为它的 scope 和版本；真正发布保留它们的名字和版本，启动器依赖每个平台包。每个平台的副本与那里的启动器副本一起运行（`--version`，以及从该 scope 安装的 kit），在 macOS 和 Linux 上，插件的副本仅从这些副本按名字安装，就像 DeepSeek Harness 安装它那样（`tools/check-dsh-plugin-package.mjs`：它带来那个平台的 `kition`，逐字节相同，其中有 `gateway` 命令）。然后 `tools/stage-package.mjs order` 检查这些副本恰好是每个平台的 `<scope>/cli-<platform>`、`<scope>/cli`、`<scope>/sdk` 和 `<scope>/dsh-kits`，并向 npm 询问每一个（`base/tools/kit-npm-package.mjs state`）：npm 已有、字节相同的版本算作完成，字节不同的版本会在任何东西发布之前中止运行。它们按这个顺序发布，每个都带 `--tag latest` 和来源证明，运行会等到 npm 提供每一个及其字节为止。
 
 只有真正发布才会创建 GitHub Release（先是草稿，在 npm 有了每个包之后再发布），带有它的发布说明（`node tools/sdk-release.mjs --notes`，列出 `@kition/cli`、它的安装脚本、`@kition/sdk` 和该 scope 的 kit 索引）、它的来源证明，并请求 npmmirror 复制这些包。演练在 GitHub 上不创建标签、发布或发布说明：它的发布文件是这次运行的一个产物，它的步骤摘要给出 kit 写进 `web/package.json` 的那几行（`"@kition/sdk": "npm:<scope>/sdk@<version>"`、`"@kition/tessera":
 "npm:<tessera>"`）。
 
-不发布的：`packages/` 下的 SDK 库（`kdm`、`kit-editor`……），它们是 `@kition/sdk` 作为其子路径携带的私有工作区包；以及 kit 包和 kit 索引（见上文）。
+不发布的：`packages/` 下的 SDK 库（`kdm`、`kit-editor`……），它们是 `@kition/sdk` 作为其子路径携带的私有工作区包；`@kition/base`，它有自己的发布（见下文）；以及 kit 包和 kit 索引（见上文）。
+
+## Kition Base 自己的发布
+
+`@kition/base` 是 kit 的编辑器所依据的基础，不属于本仓库：[Kition Base](https://github.com/KitionPkg/kition-base) 用它自己的版本发布它（[它的发布](https://github.com/KitionPkg/kition-base/blob/main/docs/development.md#the-release)），两边的发布都不会启动对方。构建一个 SDK 所用的 Kition Base 提交，就是子模块 `base/` 的提交。
 
 <!-- /site-cut -->
 ## 发布中途停止时
@@ -211,7 +219,7 @@ gh workflow run release.yml -R KitionAI/kition-sdk -f scope=@kition -f version=0
 cargo build --release -p kition-cli
 node packages/kition/scripts/platform-package.mjs platform --platform darwin-arm64 --kition target/release/kition --out target/kition/npm
 mkdir -p target/kition/packed && npm pack target/kition/npm/darwin-arm64 --pack-destination target/kition/packed
-node tools/pack-public-packages.mjs kition         # target/npm-pack/kition.tgz
+node base/tools/pack-public-packages.mjs kition         # target/npm-pack/kition.tgz
 node packages/kition/scripts/platform-package.mjs link --local --launcher target/npm-pack/kition.tgz --out target/kition/packed
 npm install -g --prefix /tmp/kition-npm target/npm-pack/kition.tgz && /tmp/kition-npm/bin/kition --version
 ```
@@ -219,10 +227,10 @@ npm install -g --prefix /tmp/kition-npm target/npm-pack/kition.tgz && /tmp/kitio
 `node tools/sdk-bundle.mjs`（`pnpm sdk:bundle`）在开发者机器上用那里构建的可执行文件组装一个捆绑包；它不发布任何东西。`tools/release-archives.mjs` 从一个包含若干 `bin-<platform>/` 文件夹（每个都含有 `kition`）的文件夹制作 `kition` 归档；`--version` 指定一次演练自己的版本：
 
 ```sh
-node tools/release-archives.mjs --bin <folder> --out <release folder> --version 0.2.2026122601
+node tools/release-archives.mjs --bin <folder> --out <release folder> --version 0.2.2026122901
 ```
 
-`install.sh` 可以从用 `KITION_NPM_REGISTRY` 指定的任何仓库安装（一个本地仓库，例如发布了 `@kition/cli-<platform>` 的 Verdaccio，或者以仓库布局提供的 `npm pack` 的 tarball，就像 `tools/install-script.test.mjs` 所做的那样）。`kition` 以同样的方式从这些仓库安装 kit，也可以从用 `KITION_INDEX` 或 `--index` 指定的任何索引安装：由 `tools/kits-index.mjs --out` 写出、其包在这些仓库上的索引。用 `--standard <folder>`（或 `KIT_STANDARD_DIR`；[kitharness/kitharness](https://github.com/kitharness/kitharness) 的一个克隆）提供一份 KHP 规范，用 `--lock <file>`（或 `KITION_KITS_LOCK`；Kition 的 `kits/kits.lock.json`，每个 kit 一个 npm 固定版本，按 `tools/kit-lock.mjs` 的读法）提供一个 kit 锁文件。编辑器包从 npm 仓库（`KITION_NPM_REGISTRY`、`.npmrc` 中的、npmjs.org、npmmirror.com）下载，并对照锁文件固定的完整性和大小检查。
+`install.sh` 可以从用 `KITION_NPM_REGISTRY` 指定的任何仓库安装（一个本地仓库，例如发布了 `@kition/cli-<platform>` 的 Verdaccio，或者以仓库布局提供的 `npm pack` 的 tarball，就像 `tools/install-script.test.mjs` 所做的那样）。`kition` 以同样的方式从这些仓库安装 kit，也可以从用 `KITION_INDEX` 或 `--index` 指定的任何索引安装：由 `tools/kits-index.mjs --out` 写出、其包在这些仓库上的索引。用 `--standard <folder>`（或 `KIT_STANDARD_DIR`；[kitharness/kitharness](https://github.com/kitharness/kitharness) 的一个克隆）提供一份 KHP 规范，用 `--lock <file>`（或 `KITION_KITS_LOCK`；Kition 的 `kits/kits.lock.json`，每个 kit 一个 npm 固定版本，按 `base/tools/kit-lock.mjs` 的读法）提供一个 kit 锁文件。编辑器包从 npm 仓库（`KITION_NPM_REGISTRY`、`.npmrc` 中的、npmjs.org、npmmirror.com）下载，并对照锁文件固定的完整性和大小检查。
 
 ```sh
 pnpm sdk:bundle -- --archive                       # all kits in sdk.json, no executables

@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/url.md.
-Translated from English revision sha256 47f677e995d5d8c0cda73ee228bcd45806492311972b01739d442dc0e76252ec
+Translated from English revision sha256 ae25e46856d67b442aaa950708259ef977580bddeb3162caaca89c097abd9738
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 运行 @kition/sdk/embed/server，在你的服务器上为一个用户和一个文件生成一个带签名的 iframe URL，并应答以 HMAC 签名的回调，这些回调在你的存储中读取和保存文件。单用户，免费，不需要密钥。
@@ -41,6 +41,8 @@ await startEmbedServer({
 })
 ```
 
+kit 包就是 `npx -y @kition/cli kit export note --out kition` 写出的文件夹（[cli.md](cli.md#kits-for-a-web-server-of-your-own)）：`note-ui/`，以及在它旁边的 `resources/`，即各 kit 共用的字体，只有当 kit 带有字体时才有。`kitsUrl` 是你托管这个文件夹的地址；`kitsDir` 是这个文件夹本身，由服务器在 `kitsPort` 上提供。
+
 `createEmbedServer(config)` 以 Node `http` 处理函数的形式提供同样的功能，供你自己的服务器使用。编辑器页面的模块是已安装的 `@kition/sdk/embed` 的 `dist`；`embedDir` 可以指定另一个。
 
 或者不写任何自己的代码，从一个保存这些选项的文件运行它（`.json`，或者以这些选项为默认导出的模块，这样密钥可以来自 `process.env`）：
@@ -51,7 +53,7 @@ npx -p @kition/sdk kition-embed-server ./embed-server.config.mjs   # or kition-e
 
 ## 2. 生成 iframe URL
 
-在你的服务器上，为一个你已登录的用户和一个他可以打开的文件，用 `@kition/sdk/sync/openToken` 中的 `signOpenToken`（或 Rust crate `kition-open-token`）签发一个打开令牌（`ko1.`，与托管协同编辑的相同，[managed-collab.md](../platform/managed-collab.md) 第 1 节）：
+在你的服务器上，为一个你已登录的用户和一个他可以打开的文件，用 `@kition/sdk/sync/openToken` 中的 `signOpenToken`（或 Rust crate `kition-open-token`）签发一个打开令牌（`ko1.`，与托管协同编辑的相同，[managed-collab.md](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/managed-collab.md) 第 1 节）：
 
 ```ts
 const token = await signOpenToken({

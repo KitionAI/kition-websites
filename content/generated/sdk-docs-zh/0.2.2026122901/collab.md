@@ -4,7 +4,7 @@
 
 同步协议保持开放，供自己构建协同编辑的宿主使用：
 
-- [`kition-sync/1`](/docs/platform/reference/sync-protocol)，编辑器与同步服务器之间的协议，以及 [`KitCollab`](/docs/platform/sets/collab)，宿主及其服务器遵循的规则（打开令牌和保存见[托管协同编辑](/docs/platform/managed-collab)）；
+- [`kition-sync/1`](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/sync-protocol.md)，编辑器与同步服务器之间的协议，以及 [`KitCollab`](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/collab.md)，宿主及其服务器遵循的规则（打开令牌和保存见[托管协同编辑](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/managed-collab.md)）；
 - `@kition/sdk/sync`，该协议的客户端和类型（`SyncClient`、租约、保存状态机、打开令牌），以及 Rust crate `kition-sync-protocol` 和 `kition-open-token`。
 
-Kition 文档是一个普通模型，它的修改按单一顺序应用（[数据模型](/docs/platform/data-model)）；SDK 不把任何 kit 的 KDM 状态连接到房间。
+Kition 文档是一个普通模型，它的修改按单一顺序应用（[数据模型](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/data-model.md)）；SDK 不把任何 kit 的 KDM 状态连接到房间。

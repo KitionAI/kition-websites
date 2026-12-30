@@ -143,15 +143,21 @@ export function replayReport(summary) {
 }
 
 /**
+ * The checkout's folders whose samples the site does not show: Vector and Layout left the sites on
+ * 2026-12-28 (owner), and the checkout keeps their samples.
+ */
+const LEFT = ['vector', 'layout']
+
+/**
  * The checkout's kits (its tools/kits.mjs) that the site lists, each `{ id, folder, title, tagline }`
- * in the site's order. The samples of Mockup are in `design/` until the checkout has a `mockup`
- * (content/kits/next-release.mjs); the folder is only where they are read from.
+ * in the site's order. A kit the checkout has under another name (content/kits/next-release.mjs) is
+ * listed under the site's; the folder is only where its samples are read from.
  */
 export function checkoutKits(kits) {
-  const renamed = 'mockup' in kits
   return Object.entries(kits)
+    .filter(([folder]) => !LEFT.includes(folder))
     .map(([folder, kit]) => {
-      const id = renamed && folder === 'design' ? folder : siteKit(folder)
+      const id = siteKit(folder)
       return { id, folder, title: String(id === folder ? kit.title : NAMES[id]), tagline: String(kit.tagline) }
     })
     .filter((k) => k.id)

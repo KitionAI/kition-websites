@@ -238,13 +238,8 @@ hosts:
     redirects:
       # The agent skills' SKILL.md files, served byte for byte at /skills/<name>/SKILL.md, link a kit
       # command as /kits/<kit>/commands/<id>/ (the address the kits' own documentation gives it); on
-      # this site a command's page is under /docs/kits. The released skills name the kits as they were
-      # before 2026-12-28 (content/kits/next-release.mjs): Design is Mockup here, and Vector and Layout
-      # are gone. Remove the first three when the skills of the new Design are synced.
+      # this site a command's page is under /docs/kits.
       pattern:
-        /kits/design/commands/:id: /docs/kits/mockup/commands/:id
-        /kits/vector/commands/:id: /docs/kits
-        /kits/layout/commands/:id: /docs/kits
         /kits/:kit/commands/:id: /docs/kits/:kit/commands/:id
       # Vector and Layout left the sites on 2026-12-28 (owner).
       retired:

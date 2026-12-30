@@ -1,17 +1,17 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/README.md.
-Translated from English revision sha256 14a69fc3b2d0a629d0103aa2691999bfc6cc4cccf4fe89fd3156043614aacc71
+Translated from English revision sha256 ae503e05e5f1e654d9fda79df908577ab47070b71990eb43a8961241e32882e3
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: Kition SDK 把真正的 docx、xlsx、pptx、PDF、PSD 等编辑器放进你的产品：嵌入它们、用脚本操作它们、以 headless 方式运行它们，或者把它们交给 AI agent。
 -->
 # Kition SDK 开发者文档
 
-版本 **0.2.2026122601**（`sdk.json`；变更见 [CHANGELOG.md](../../CHANGELOG.md)）。
+版本 **0.2.2026122901**（`sdk.json`；变更见 [CHANGELOG.md](../../CHANGELOG.md)）。
 
 Kition 是 16 个专业编辑器，称为 kit。同一个 kit、同一个引擎同时服务于人（编辑器）、AI agent（命令）和程序（代码），所以你 Web 应用里的用户、你的 agent 和你的服务器，用同一个引擎处理同一个文件。
 
-16 个 Kition kit 全部已经发布：Note，用于 Markdown 笔记；Table，用于 `.ktable` 表格；Board，用于白板；Doc，用于文字处理文档（`.docx`）；Sheet，用于电子表格；Slide，用于演示文稿；PDF；HTML，用于 `.html` 页面；Photo，用于分层图像；Vector，用于矢量图；Layout，用于页面排版；Design，用于界面设计；Film，用于视频项目；Motion，用于动态图形；CAD，用于 `.dxf` 图纸；以及 Scene，用于 3D 场景（`published-kits.json`）。[平台文档](../platform/index.md)描述了本指南背后的各项契约。
+16 个 Kition kit 全部已经发布：Note，用于 Markdown 笔记；Table，用于 `.ktable` 表格；Board，用于白板；Doc，用于文字处理文档（`.docx`）；Sheet，用于电子表格；Slide，用于演示文稿；PDF；HTML，用于 `.html` 页面；Photo，用于分层图像；Design，用于海报、封面和社交媒体配图；Mockup，用于界面设计；Film，用于视频项目；Motion，用于动态图形；Music，用于歌曲和配乐；CAD，用于 `.dxf` 图纸；以及 Scene，用于 3D 场景（`published-kits.json`）。[平台文档](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/index.md)描述了本指南背后的各项契约。
 
 ## 两种可编程接口
 
@@ -36,7 +36,7 @@ SDK 的编辑器、URL 嵌入和脚本都是单用户的。Kition One 为团队�
 
 `kition` 的工作方式类似容器工具：kit 是镜像，kit 索引是镜像仓库，`kition kit install` 相当于 `docker pull`，`kition mcp|serve|gateway` 相当于在一个工作区文件夹上执行 `docker run`（[cli.md](cli.md)）。
 
-平台文档，按能力划分：[嵌入](../platform/sets/embed.md)、[Kit UI 协议](../platform/reference/ui-protocol.md)和 [kit 编辑器](../platform/kits/ui.md)；[对象模型](../platform/sets/object-model.md)和 [Kit Data Model](../platform/sets/model.md)；[引擎契约](../platform/kits/engine.md)、[宿主契约](../platform/kits/host.md)和 [Kit Process Protocol](../platform/reference/kit-process-protocol.md)；[agent 工具](../platform/sets/agent.md)；[协同编辑](../platform/sets/collab.md)和[同步协议](../platform/reference/sync-protocol.md)。
+平台文档，按能力划分：[嵌入](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/embed.md)、[Kit UI 协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)和 [kit 编辑器](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/ui.md)；[对象模型](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/object-model.md)和 [Kit Data Model](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/model.md)；[引擎契约](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/engine.md)、[宿主契约](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/host.md)和 [Kit Process Protocol](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/kit-process-protocol.md)；[agent 工具](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/agent.md)；[协同编辑](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/collab.md)和[同步协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/sync-protocol.md)。
 
 另见：[env.md](env.md)（把任何 kit 用作训练和评估环境：生成的编辑任务、奖励、经过验证的轨迹；`kit-env`）；[process-control.md](process-control.md)（kit 进程的时间和内存限制）；[distribution.md](distribution.md)（一次发布和 npm 上的 kit 包包含什么）。许可：每种接入方式都免费，不需要密钥（见[许可](#licence)）。
 

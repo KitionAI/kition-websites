@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/viewer.md.
-Translated from English revision sha256 1e40a18a31726342bfd658a70fb4b2f4ab9aab4d393422ea4542a4d6b87bc042
+Translated from English revision sha256 95044d061afe4f3f8c09c50662ed3c3bebfdbfde5a9bbee5d6e4d42ec7faf733
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 以只读方式、不带工具栏打开附件：文件名选择 kit，你的存储只做读取，你的助手可以回答关于打开的文档的问题，但无法修改它。
@@ -9,7 +9,7 @@ description: 以只读方式、不带工具栏打开附件：文件名选择 kit
 
 OA 或 CRM 系统中的大多数文件都是附件：`.docx` 格式的合同、`.xlsx` 格式的报价单、`.pptx` 格式的方案、`.pdf` 格式的收据。人们打开它们是为了阅读，而不是编辑。`KitionViewer` 用一次调用就能在你的页面中显示其中任何一种：它按文件名选择 kit，以只读方式打开文件，并省略 kit 的功能区选项卡。在它旁边，你自己的助手可以回答关于打开的文档的问题；它同样不能修改文档。
 
-查看器是[嵌入层](embed.md)的只读形式（`KitEmbed 1.9`，[嵌入集](../platform/sets/embed.md)中的 EM32）。要让用户编辑，见[两种模式](embed.md#two-modes-an-editor-or-a-read-only-viewer-with-your-assistant)。
+查看器是[嵌入层](embed.md)的只读形式（`KitEmbed 1.9`，[嵌入集](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/embed.md)中的 EM32）。要让用户编辑，见[两种模式](embed.md#two-modes-an-editor-or-a-read-only-viewer-with-your-assistant)。
 
 ## 显示一个文件
 
@@ -41,6 +41,7 @@ try {
 }
 ```
 
+- `npx -y @kition/cli kit export doc sheet slide pdf note --out kition` 写出上面的各个 kit 文件夹，以及它们共用的字体 `resources/`（其中有 kit 带字体时）：把它写出的内容原样托管在这些 kit 的源上（[embed.md](embed.md)）。
 - 存储只需要 `read` 和 `stamp`。查看器不写入任何东西：kit 的保存会被拒绝，它得不到任何创建新文件的途径，也不保存 KDM 状态。
 - 列出的 kit 都打不开的文件，会在任何东西加载之前以 `EmbedError` `unsupported-file` 拒绝：这时提供下载。`kitForFile(name, kits)` 不用挂载就能给出同样的回答，所以附件列表可以只在能预览的地方显示"预览"。
 - 当两个 kit 打开同一种扩展名时（`.html`：HTML 编辑它，Doc 只查看它），由 `kits` 中排在前面的那个打开。
@@ -83,15 +84,15 @@ await KitionViewer.mount(element, {
 | `kit.note` | `.md`、`.markdown` | — | 是：以只读方式打开，助手可以读取 |
 | `kit.board` | `.kboard` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
 | `kit.cad` | `.kcad`、`.dxf` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
-| `kit.design` | `.kdesign` | `.fig`、`.sketch` | 还没有：只读成立，它在查看器中的外观尚未审查 |
+| `kit.design` | `.kdesign`、`.svg` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
 | `kit.film` | `.kfilm` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
 | `kit.html` | `.html`、`.htm` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
-| `kit.layout` | `.klayout` | `.idml` | 还没有：只读成立，它在查看器中的外观尚未审查 |
+| `kit.mockup` | `.kmockup` | `.fig`、`.sketch` | 还没有：只读成立，它在查看器中的外观尚未审查 |
 | `kit.motion` | `.kmotion` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
+| `kit.music` | `.kmusic` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
 | `kit.photo` | `.kphoto`、`.psd`、`.psb` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
 | `kit.scene` | `.kscene` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
 | `kit.table` | `.ktable` | — | 还没有：只读成立，它在查看器中的外观尚未审查 |
-| `kit.vector` | `.kvector`、`.svg` | `.ai`、`.eps` | 还没有：只读成立，它在查看器中的外观尚未审查 |
 <!-- viewer-formats:end -->
 
 `.doc`、`.ppt`、图片（`.png`、`.jpg`）和纯文本（`.txt`）暂时还不能打开：它们得到 `unsupported-file`。
@@ -128,7 +129,7 @@ void relayAgentPort(viewer.agentPort({ label: 'Assistant' }), {
 
 ## 加载多少
 
-kit 包是 kit 的整个编辑器：它的引擎（WebAssembly）、它的字体和它的界面。上面测试过的那些 kit 的包，在磁盘上从 23 MB（Note）到 39 MB（Slide）不等；大部分是引擎和字体，引擎压缩后约为三分之一。浏览器在第一次打开该类文件时下载包，之后按你的 kit 源发送的缓存头把它保存在缓存中：名字带有内容哈希的文件（在 `assets/` 下）可以长期缓存，其余的应当重新验证。打开第二个同类文件时，除了文件本身不会再加载任何东西。
+kit 包是 kit 的编辑器：它的引擎（WebAssembly）和它的界面。上面那些 kit 的包，在磁盘上从 19 MB（Note）到 34 MB（Doc）不等；大部分是引擎，引擎压缩后约为 40%。字体是分开的，在各个 kit 共用的 `resources/` 文件夹中，浏览器只下载文档需要的那些。浏览器在第一次打开该类文件时下载包，之后按你的 kit 源发送的缓存头把它保存在缓存中：名字带有内容哈希的文件（在 `assets/` 和 `resources/` 下）可以长期缓存，其余的应当重新验证。打开第二个同类文件时，会下载这个文件，以及之前的文件都没有用到的字体；名字不带内容哈希的文件会检查是否有变化，变了就重新下载。浏览器此后从缓存中清掉的内容，也会重新下载。
 
 ## 页面中不写代码：URL 嵌入
 

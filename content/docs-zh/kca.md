@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/kca.md.
-Translated from English revision sha256 c66c84b3bbe3da7619336a2fe647cdc817336a79c8e147d37fcf626a18ad3490
+Translated from English revision sha256 deefe3ada88091db6579ab84a7229ace10df8af3387a09271103c8093fae0bac
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 -->
 # KCA：agent 能读、能改什么
@@ -28,7 +28,7 @@ KCA 对每个修改文档的人和程序都一样。编辑器的菜单和快捷�
 命令 id 的形式是 `namespace.action`：两段或三段，每段都是小驼峰（`page.insertBlank`、`layer.mask.add`）。16 个 kit 的命令目录里，每个命令 id 都是这个形式。
 
 - **命名空间是对象**，不是菜单、工具栏选项卡或 kit 的名字：`layer`、`page`、`clip`、`comment`。`file` 在每个 kit 里都指整个文件。
-- **共用的动作在每个 kit 里只有一个 id。** 能导出的 kit 响应 `file.export`；有批注的 kit 响应 `comment.add`、`comment.reply`、`comment.resolve`……，参数相同（`body`、`anchor`、`id`）。[`KitCommon`](../platform/sets/common.md#3-common-commands) 规范列出了它们；符合该规范的 kit 不会用别的 id 提供这些动作。
+- **共用的动作在每个 kit 里只有一个 id。** 能导出的 kit 响应 `file.export`；有批注的 kit 响应 `comment.add`、`comment.reply`、`comment.resolve`……，参数相同（`body`、`anchor`、`id`），应答也相同（[目前的偏离](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md#111-departures-today)）。[`KitCommon`](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md#3-common-commands) 规范列出了它们；符合该规范的 kit 不会用别的 id 提供这些动作。
 - **没有别名。** 一条命令只有一个 id。一个 id 改名后，旧的就不存在了。
 - **agent 可以运行的每条命令都有 schema。** 没有 schema 的命令不提供给 agent（KHP A6），`<prefix>_run` 在任何步骤运行之前，按 schema 检查每一步。
 
@@ -42,11 +42,11 @@ KCA 对每个修改文档的人和程序都一样。编辑器的菜单和快捷�
 
 `<prefix>_commands` 默认用一行列出一条命令：可选参数后面带 `?`，枚举的取值用 `|` 连接（`{text: string, align?: left|center|right}`）；传 `detail: true` 时列出完整形式。
 
-有些命令只给人用。kit 把它们列在清单的 `agent.editorOnly` 里，每条都写明 agent 应改用什么；`<prefix>_commands` 不列出它们，点名其中一条的步骤会带着那段说明被拒绝。在每个 kit 中，agent 都用 `<prefix>_inspect` 而不是 `file.inspect` 读取文档，也不能设置批注的作者或日期：agent 写的批注属于它的调用者。
+有些命令只给人用。kit 把它们列在清单的 `agent.editorOnly` 里，每条都写明 agent 应改用什么；`<prefix>_commands` 不列出它们，点名其中一条的步骤会带着那段说明被拒绝。在每个 kit 中，agent 都用 `<prefix>_inspect` 而不是 `file.inspect` 读取文档，也不能设置批注的作者、名字或日期：agent 写的批注属于它的调用者。
 
 ## 对象
 
-有对象模型的 kit 在它的 schema 里声明对象类型和字段（[kdm.md](kdm.md#the-schema)）。带 `describe` 的 `<prefix>_query` 返回它们，每个类型一行，或者是 JSON Schema：字段的种类、枚举的取值、存放另一个对象 id 的字段标为 `ref to <type>`、不能写的字段标为 `read-only`。`<prefix>_query` 按 id 读取对象，或者从根对象沿着字段读取（`follow: "slides.0.shapes"`）；`<prefix>_batch` 修改它们：`create`、`set`、`delete`、`text.insert`、`list.move`、`map.set` 等等，再加上 `command`，在同一个批次里运行一条命令（[`KitObjectModel`](../platform/sets/object-model.md)）。
+有对象模型的 kit 在它的 schema 里声明对象类型和字段（[kdm.md](kdm.md#the-schema)）。带 `describe` 的 `<prefix>_query` 返回它们，每个类型一行，或者是 JSON Schema：字段的种类、枚举的取值、存放另一个对象 id 的字段标为 `ref to <type>`、不能写的字段标为 `read-only`。`<prefix>_query` 按 id 读取对象，或者从根对象沿着字段读取（`follow: "slides.0.shapes"`）；`<prefix>_batch` 修改它们：`create`、`set`、`delete`、`text.insert`、`list.move`、`map.set` 等等，再加上 `command`，在同一个批次里运行一条命令（[`KitObjectModel`](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/object-model.md)）。
 
 **读出的就是写入的。** 一个值读回来时，就是写入时接受的形式。回执报告的修改前或修改后的文字，就是 `set` 接受的字符串，所以 agent 可以把它原样写回。Doc、Sheet 和 Slide 这几个 kit 存储形状的填充、线条、框和文字时，用的就是 `drawing.describe` 读出它们的形式，所以同一个值在描述中和在文件中读起来一样。每次被接受的写入都会返回它改了什么，用的是 `<prefix>_query` 使用的 id 和写入时接受的字段名。返回的 `changes` 中，一个被修改的对象是 `{ id, type, fields, edits: [{ field, before, after }] }`，map 字段的一个键的修改是 `{ field: "attrs.stretch", before: 100, after: 200 }`（[agent.md](agent.md#what-a-write-changed)）。
 
@@ -60,20 +60,20 @@ KCA 对每个修改文档的人和程序都一样。编辑器的菜单和快捷�
 | 由几部分组成的值是有具名成员的对象 | `frame` 是 `{x, y, width, height, rotation?, flipH?, flipV?}`，不是 `[x, y, w, h]` |
 | 成员名是完整的单词，小驼峰 | `width`，不是 `w`；`rotation`，不是 `rot` |
 | 枚举值是普通单词 | `shortDot`，不是 `sysDot`；`center`，不是 `ctr` |
-| 名字不带单位；单位单独声明 | `rotation` 以度为单位，`opacity` 是 0 到 1 的比例，长度用 kit 的标准格式的单位（Doc、Sheet、Slide、PDF 和 Layout 用点） |
+| 名字不带单位；单位单独声明 | `rotation` 以度为单位，`opacity` 是 0 到 1 的比例，长度用 kit 的标准格式的单位（Doc、Sheet、Slide、PDF 和 Design 用点） |
 | 每个 kit 用同一种颜色类型 | `{"rgb":"#2E6FD8"}`、`{"theme":"accent1","mods":[["lumMod",0.75]]}`，从不是单独的 `"#RRGGBB"` |
 | 没有设置的成员就不写 | `{"width":1.5}`，从不是 `"width": null` |
 
 **对 agent 来说，时间是秒。** Film 和 Motion 把时间存为整数个 tick，每秒 254,016,000,000 个，所以每种常见的帧率和采样率都落在整数 tick 上。kit 用 `"unit": "tick"` 声明这样的参数或字段，MCP 服务器在边界上做换算：agent 写和读的都是一个表示秒数的 JSON 数字（预览某一帧是 `{ "id": "comp:3", "time": 1.5 }`）。没有第二种形式：其他形式的时间会被拒绝，并指出是哪一步；kit 如果声明了 `{seconds}` 形式，词汇检查会把它列为问题。
 
-查一个概念的名字：在 kition-sdk 中运行 `node tools/vocabulary.mjs --find frame`，它会给出应该用的名字、不能用的名字，以及哪些 kit 在哪里用了它。
+查一个概念的名字：在 kition-sdk 中运行 `node base/tools/vocabulary.mjs --find frame`，它会给出应该用的名字、不能用的名字，以及哪些 kit 在哪里用了它。
 
 ## 是什么让名字保持稳定
 
 这些规则靠检查来维持，而不是靠记性。
 
-- **词汇检查。** `tools/vocabulary.mjs` 读取每个 kit 的存储模型和命令目录，对照词汇进行检查：每个概念一个名字，每种量一个单位，枚举值是普通单词，同一个概念读和写用同一个名字。检查开始时已经存在的差异列在 `tools/vocabulary-known.json` 里；这份清单只会变短，新出现的问题会让 kit 的 CI（`Vocabulary` 作业）和 SDK 的夜间运行失败（[development.md](https://github.com/KitionAI/kition-sdk/blob/main/docs/development.md#the-vocabulary-gate)）。
-- **共用命令。** `tools/check-common.mjs` 检查 kit 是否用唯一的 id 和参数名响应每个共用动作，并且不保留已被替换的 id。
+- **词汇检查。** `base/tools/vocabulary.mjs` 读取每个 kit 的存储模型和命令目录，对照词汇进行检查：每个概念一个名字，每种量一个单位，枚举值是普通单词，同一个概念读和写用同一个名字。检查开始时已经存在的差异列在 `base/tools/vocabulary-known.json` 里；这份清单只会变短，新出现的问题会让 kit 的 CI（`Vocabulary` 作业）和 SDK 的夜间运行失败（[development.md](https://github.com/KitionPkg/kition-base/blob/main/docs/development.md#the-vocabulary-gate)）。
+- **共用命令。** `base/tools/check-common.mjs` 检查 kit 是否用唯一的 id 和参数名响应每个共用动作，并且不保留已被替换的 id。它把每个 kit 提供给 agent 的七条批注命令与它们唯一的形式作比较，逐个参数、逐个应答地比较。
 - **schema。** `<prefix>_run` 拒绝参数和命令 schema 不符的步骤；agent 对模型的写入只能存入 kit 的 schema 声明了形状的值；kit 的一致性测试断言它的 schema 描述了它存储的每个值。
 - **教会正确写法的错误信息。** 命令不接受的参数会被拒绝，并给出唯一可用的写法：`` `task.set` has no parameter `done` (it takes `id`, `checked`); write it as task.set {id, checked} ``（[agent.md](agent.md#the-server)）。
 

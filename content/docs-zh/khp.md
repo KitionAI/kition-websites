@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/khp.md.
-Translated from English revision sha256 82acdd98363f2bb6a31f9a756e0ce2b2e19ac7eceb163069c97071c18ef3e05f
+Translated from English revision sha256 c8d631f151f2aeee5c0bc2dfc8cd3720012ab48ff0244952a7f22f31024098bc
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 -->
 # KHP：agent 怎样和 kit 通信
@@ -19,7 +19,7 @@ Kition 把三个问题分开，每个问题有自己的一层：
 
 ![Kition 的三层：agent 经由 KHP 进入 kit，人和程序经由 Kition 的宿主协议进入；他们都使用 kit 的命令和对象（KCA），引擎把它们写成 Kit Data Model（KDM）的事务，保存到文件和宿主的存储中](images/three-layers.svg)
 
-KHP 只是 agent 的入口。人在 kit 的编辑器里工作；你的页面或程序通过 Kition 自己的宿主协议和 kit 通信：iframe 中的编辑器用 [Kit UI 协议](../platform/reference/ui-protocol.md)，由 `kition` 启动的 kit 可执行文件用 [Kit Process Protocol](../platform/reference/kit-process-protocol.md)（[architecture.md](architecture.md#the-pieces)）。它们不属于 KHP。所有这些入口最后都到达同一组命令，所以 agent 做的事，人也能做。
+KHP 只是 agent 的入口。人在 kit 的编辑器里工作；你的页面或程序通过 Kition 自己的宿主协议和 kit 通信：iframe 中的编辑器用 [Kit UI 协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)，由 `kition` 启动的 kit 可执行文件用 [Kit Process Protocol](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/kit-process-protocol.md)（[architecture.md](architecture.md#the-pieces)）。它们不属于 KHP。所有这些入口最后都到达同一组命令，所以 agent 做的事，人也能做。
 
 ## KHP 是什么
 

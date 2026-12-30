@@ -1,31 +1,27 @@
-// The kits the sites name before a release has them (owner, 2026-12-28). The sites show the list of
-// kits as it will be: Mockup (published until then as `design`), a new Design for posters and covers,
-// and Music; Vector and Layout are no longer on them. The data synced from the released packages
-// (content/generated/) still has the old list, and this file is the only place that joins the two. The
-// pages mark no kit as one to come (owner, 2026-12-28).
+// The kits the sites name before a release has them. The sites can show the list of kits as it will be,
+// while the data synced from the released packages (content/generated/) still has the old one; this file
+// is the only place that joins the two. The pages mark no kit as one to come (owner, 2026-12-28).
 //
-// When @kition/kits lists `mockup`, `music` and the new `design`, run the sync tools and empty the
-// four constants: tests/next-release.test.mjs fails until that is done. A plain module, so the
-// build scripts read it in Node as it is.
+// Empty since @kition/kits 0.2.14 (2026-12-29), the first release with Mockup, the new Design and Music
+// and without Vector and Layout: the sites and the release name the same kits. When a line is added
+// here, tests/next-release.test.mjs fails as soon as a sync brings the release that has it. A plain
+// module, so the build scripts read it in Node as it is.
 
-/** A kit's id on the sites to the id the released packages have it under. */
-export const RELEASED_AS = { mockup: 'design' }
+/** A kit's id on the sites to the id the released packages have it under. @type {Record<string, string>} */
+export const RELEASED_AS = {}
 
-/** Kits on the sites that no release has: they have no package on npm and no command reference. */
-export const UNRELEASED = ['design', 'music']
+/** Kits on the sites that no release has: they have no package on npm and no command reference. @type {string[]} */
+export const UNRELEASED = []
 
-/** Kits the released packages have and the sites do not name. */
-export const RETIRED = ['vector', 'layout']
+/** Kits the released packages have and the sites do not name. @type {string[]} */
+export const RETIRED = []
 
 /**
  * What the `kit.json` of each kit above says about its files, read from its repository: the released
  * data (content/generated/viewer-formats/) has the old row, or none. The same fields as there.
+ * @type {Record<string, { edit: string[], view: string[], exports: string[], level: string, source: string }>}
  */
-export const MANIFESTS = {
-  mockup: { edit: ['kmockup'], view: ['fig', 'sketch'], exports: ['png', 'jpg', 'webp', 'svg', 'pdf', 'xml', 'fig', 'mp4'], level: 'agent-ready', source: 'kition-mockup@3a8880b' },
-  design: { edit: ['kdesign', 'svg'], view: [], exports: ['png', 'jpg', 'svg', 'pdf'], level: 'agent-ready', source: 'kition-design@3d785cd' },
-  music: { edit: ['kmusic'], view: [], exports: ['wav', 'mid'], level: 'agent-ready', source: 'kition-music@11a24f3' },
-}
+export const MANIFESTS = {}
 
 /** The id the released packages have a site's kit under, or null when no release has it. */
 export const releasedId = (kit) => (UNRELEASED.includes(kit) ? null : (RELEASED_AS[kit] ?? kit))

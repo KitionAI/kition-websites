@@ -47,7 +47,7 @@ await call('note_check', { path: 'Notes.md' })   // 0 diagnostics, 0 errors
 
 **Kition 的做法。** 一个概念无论出现在哪里，都只有一个名字、一种形状、一个单位：在命令参数里，在 `<prefix>_inspect`、`describe` 和 `<prefix>_query` 读到的内容里，在回执里，在存储的字段里，16 个 kit 都一样（[KCA](/docs/kca#one-vocabulary-in-16-kits)）。命令 id 是 `namespace.action`，namespace 是对象（`layer`、`page`、`comment`），而不是菜单或工具栏页签；共用的操作在每个 kit 里都是同一个 id（`file.export`、`comment.add`）。没有别名：一条命令只有一个 id，改名后旧 id 就不存在了。
 
-**机制。** 规则靠检查来维持，而不是靠记忆（[KCA](/docs/kca#what-keeps-the-names-stable)）：`tools/vocabulary.mjs` 对照词汇表检查每个 kit 的存储模型和命令目录，出现新问题时让 kit 的 CI 失败；`tools/check-common.mjs` 检查 kit 是否用唯一的 id 回应每个共用操作。存储形式不同的值在 agent 的边界上转换，而不是提供两种写法：以 tick 存储的时间，agent 读写时都是一个表示秒数的数字。
+**机制。** 规则靠检查来维持，而不是靠记忆（[KCA](/docs/kca#what-keeps-the-names-stable)）：`base/tools/vocabulary.mjs` 对照词汇表检查每个 kit 的存储模型和命令目录，出现新问题时让 kit 的 CI 失败；`base/tools/check-common.mjs` 检查 kit 是否用唯一的 id 回应每个共用操作。存储形式不同的值在 agent 的边界上转换，而不是提供两种写法：以 tick 存储的时间，agent 读写时都是一个表示秒数的数字。
 
 **例子。** 摘自 [KCA](/docs/kca#one-vocabulary-in-16-kits) 的词汇规则：位置和大小是 `frame`，`{x, y, width, height, rotation?, flipH?, flipV?}`，绝不是 `[x, y, w, h]`；颜色在每个 kit 里都是 `{"rgb":"#2E6FD8"}`，绝不是裸的 `"#RRGGBB"`；合成的某一帧的预览是 `{ "id": "comp:3", "time": 1.5 }`。
 
@@ -67,7 +67,7 @@ await call('note_check', { path: 'Notes.md' })   // 0 diagnostics, 0 errors
 
 **Kition 的做法。** 每个结果都由 kit 自己的引擎计算：它重算、排版和渲染，和 kit 编辑器里运行的是同一个引擎。然后 `<prefix>_check` 以诊断的形式返回 kit 发现的文件问题，`{ code, severity, target, message, fix? }`；每次被接受的写入也会报告它新产生或消除的诊断。
 
-**机制。** 诊断的 `code` 在 kit 的各个版本间保持稳定（`slide.text-overflow`、`sheet.formula-error`），所以 agent 和测试按代码匹配，从不按 message 匹配。`target` 指明它说的是哪个对象、页、幻灯片或单元格，用的是 agent 已经在用的 id。检查从不改动文档；`fix` 是 agent 可以运行的命令提示，从不替它运行（[平台：验证](/docs/platform/sets/agent#5-verify)）。每个 kit 发布自己的诊断代码目录（`agent/checks.json`），服务器把它列为资源（[Agents (MCP)](/docs/agent#instructions-and-kit-resources)）。
+**机制。** 诊断的 `code` 在 kit 的各个版本间保持稳定（`slide.text-overflow`、`sheet.formula-error`），所以 agent 和测试按代码匹配，从不按 message 匹配。`target` 指明它说的是哪个对象、页、幻灯片或单元格，用的是 agent 已经在用的 id。检查从不改动文档；`fix` 是 agent 可以运行的命令提示，从不替它运行（[平台：验证](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/agent.md#5-verify)）。每个 kit 发布自己的诊断代码目录（`agent/checks.json`），服务器把它列为资源（[Agents (MCP)](/docs/agent#instructions-and-kit-resources)）。
 
 **例子。** Note kit 检查目录中的一条（kition-note 的 `agent/checks.json`）：
 
@@ -96,7 +96,7 @@ editor.on('draft', async ({ state }) => {
   const { summary, before, after } = await editor.draft.compare({ maxSize: 640 })
   showReview(summary, before, after) // created / changed / deleted objects, and PNGs of both sides
 })
-mergeButton.onclick = () => editor.draft.merge()     // one undo step, recorded as the agent's
+mergeButton.onclick = () => editor.draft.merge()     // one undo step of the person's, with the agent as its author
 discardButton.onclick = () => editor.draft.discard() // the document stays as it is
 ```
 
@@ -107,6 +107,8 @@ discardButton.onclick = () => editor.draft.discard() // the document stays as it
 **Kition 的做法。** 文件在 kit 的编辑器里打开时，agent 的调用作用于打开的文档，作为 agent 的步骤加入它的撤销历史并立即显示，否则就被拒绝；它从不在有未保存修改时写文件（[KHP](/docs/khp#what-khp-guarantees)）。嵌入编辑器的页面可以用 `editor.agentPort()` 把同样的工具提供给它自己的 agent，作用于打开的文档，而且 agent 能做的不超过这个人被允许做的（[Embed: in your page](/docs/embed#agent-port)）。每次返回都告诉 agent 自它上次读取以来别人改了什么。
 
 **机制。** 每次读和写都返回 `revision`，一个代表文档状态的短标记。把它作为 `basis` 传回的写入会得到 `others`：人、其他 agent 和其他程序在此之后改了什么，合成一份修改集；如果他们改动或移动了这次写入要作用的对象，写入在任何东西运行之前就以 `conflict` 被拒绝，并给出对象现在的位置和下次要传的 revision（[Agents (MCP)](/docs/agent#what-others-changed)）。两次调用之间文件在外部被改动时，下一次读取会说明，下一次写入会被拒绝一次，所以 agent 会先重新读取，再按之前读到的 id 编辑（KHP A56）。
+
+**多个 agent 处理同一个文件。** 在一台机器上，Kition 不给文件加锁，也不合并文件的不同版本。一次写入要作用的东西在它的 `basis` 之后被改动过时，什么都不会运行，agent 重新读取；别处的改动会和它自己的改动一起保留。改动是谁做的并不重要，所以同一个连接上的主 agent 和它的子 agent 之间也这样检查。给每个 agent 分配各自的工作表、幻灯片或页，并按 id 指明对象。锁和实时协同编辑属于 Kition One（[Co-editing](/docs/collab)）。
 
 **例子。** 打开的编辑器中 agent 的页面一侧，摘自 [Embed: in your page](/docs/embed#agent-port)：
 
@@ -125,7 +127,7 @@ void relayAgentPort(port, {
 
 **Kition 的做法。** kit 在清单的 `agent.editorOnly` 中列出只给人用的命令，每条都写明 agent 该用什么代替。`<prefix>_commands` 不列出它们，点名其中一条的步骤会在任何东西运行之前被拒绝，并给出那段说明（[Agents (MCP)](/docs/agent#the-server)）。如果一次搜索只找到这样的命令，应答会说明它们归编辑器使用。
 
-**机制。** 这种关闭由服务器和 kit 自己的关卡强制执行，而不是靠 agent 的说明。有些读取在每个 kit 中都对 agent 关闭，因为已经有工具在做：`file.inspect`（用 `<prefix>_inspect`）、`file.render`（`<prefix>_inspect` 加 `preview: true`）和 `file.export`（`<prefix>_export`）。agent 写的批注属于调用它的人：`comment.add` 的 `author` 和 `created` 对 agent 关闭。
+**机制。** 这种关闭由服务器和 kit 自己的关卡强制执行，而不是靠 agent 的说明。有些读取在每个 kit 中都对 agent 关闭，因为已经有工具在做：`file.inspect`（用 `<prefix>_inspect`）、`file.render`（`<prefix>_inspect` 加 `preview: true`）和 `file.export`（`<prefix>_export`）。agent 写的批注属于调用它的人：`comment.add` 的 `author`、`name` 和 `created` 对 agent 关闭。
 
 **例子。** Slide kit 的 `agent.editorOnly` 中的一条（kition-slide 的 `kit.json`）：人用的 `shape.insert` 把 agent 引向那一种能新建所有绘图对象的写法。
 
@@ -139,7 +141,7 @@ void relayAgentPort(port, {
 
 **Kition 的做法。** 服务器的 `initialize` 说明包含每个 kit 自己写给模型的指南 `agent/guide.md` 中的开头部分，即 agent 在做计划之前必须知道的内容（[Agents (MCP)](/docs/agent#instructions-and-kit-resources)）。kit 的清单、指南和检查目录都是 MCP 资源。`<prefix>_commands` 读取正在运行的 kit 的命令目录，所以搜索从不返回 kit 没有的命令。
 
-**机制。** kit 的指南是唯一的来源：Kition 的 agent 插件里各个 kit 的技能，由 kition-sdk 的 `tools/agent-plugin-skills.mjs` 从每个 kit 的 `agent/guide.md` 和 `kit.json` 生成，它的 `--check` 在技能和指南不一致时失败。`tools/docs-gen/build.mjs` 从与 SDK 命令类型相同的已提交命令目录，写出一份给 agent 的全部命令参考 `llms.txt` 和 `commands.jsonl`（[integration-reference.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122601/docs/sdk/integration-reference.md)）。通用技能 [skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122601/docs/sdk/skill/SKILL.md) 讲的就是原理 1 中的那个循环。
+**机制。** kit 的指南是唯一的来源：Kition 的 agent 插件里各个 kit 的技能，由 kition-sdk 的 `tools/agent-plugin-skills.mjs` 从每个 kit 的 `agent/guide.md` 和 `kit.json` 生成，它的 `--check` 在技能和指南不一致时失败。`tools/docs-gen/build.mjs` 从与 SDK 命令类型相同的已提交命令目录，写出一份给 agent 的全部命令参考 `llms.txt` 和 `commands.jsonl`（[integration-reference.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/integration-reference.md)）。通用技能 [skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/skill/SKILL.md) 讲的就是原理 1 中的那个循环。
 
 **例子。** 在服务器的说明中，每个 kit 的开头部分放在一个写明 kit 及其工具的标题下：``## Slide kit (`slide_*` tools)``。内容是 kit 指南中 `<!-- agent-start -->` 和 `<!-- /agent-start -->` 之间的部分。
 

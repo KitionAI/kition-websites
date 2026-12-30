@@ -13,10 +13,10 @@
 | **你的应用** | 你的页面和你的服务器 | 你 | 你的界面、你的用户、你的文件、你的权限 |
 | **嵌入层**，`@kition/sdk/embed` | 你的页面 | SDK（npm） | `KitionEmbed.mount` 把一个 kit 的编辑器放进一个元素。它调用你实现的提供者（provider），并向你提供方法和事件（[Embed: in your page](/docs/embed)） |
 | **kit 的编辑器** | 一个来自该 kit 自己的源（origin）的 iframe | kit 的 npm 包 `@kition/<kit>`，由你的 CDN 提供 | 编辑器的界面和 kit 的引擎，编译为 WebAssembly。打开的文档在它手里 |
-| **Kit UI 协议** | 嵌入层与 iframe 之间（`postMessage`） | SDK | 编辑器向宿主发出的每个请求，以及宿主向编辑器发出的每个请求（[参考](/docs/platform/reference/ui-protocol)） |
+| **Kit UI 协议** | 嵌入层与 iframe 之间（`postMessage`） | SDK | 编辑器向宿主发出的每个请求，以及宿主向编辑器发出的每个请求（[参考](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)） |
 | **你的提供者和服务** | 你的页面 | 你 | `storage`（文件及其版本）、`identity`（这个用户是谁，其他人是谁，这个用户可以做什么），以及宿主服务，如 `people.mention` 和 `people.notify` |
 | **`kition`**，命令行 | 你的机器或你的服务器 | SDK（`@kition/cli`） | 安装 kit，并在没有页面的情况下运行它们：`kition serve` 面向程序（JSON 行），`kition mcp` 面向 agent（MCP），`kition gateway` 面向你自己的、会显示编辑器的应用（[kition CLI](/docs/cli)） |
-| **kit 的可执行文件**，`kition-<kit>` | 由 `kition` 启动 | kit 的 npm 包 `@kition/<kit>-<platform>` | 同一个引擎，原生构建。它使用 [Kit Process Protocol](/docs/platform/reference/kit-process-protocol)，只通过它的宿主读写文件 |
+| **kit 的可执行文件**，`kition-<kit>` | 由 `kition` 启动 | kit 的 npm 包 `@kition/<kit>-<platform>` | 同一个引擎，原生构建。它使用 [Kit Process Protocol](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/kit-process-protocol.md)，只通过它的宿主读写文件 |
 | **Script API**，`@kition/sdk/script` | 你的页面或 Node | SDK | 把文档作为带类型的对象来操作，可以作用于打开的编辑器，也可以作用于 headless 的 kit（[Script](/docs/script)） |
 
 ## 打开、编辑和保存一个文档
@@ -68,7 +68,7 @@
 - *标准格式保持标准。* 对于没有位置容纳文档 id、批注或隐藏块的格式，Kition 不会往里写这些东西：`.md`、`.html` 或 `.dxf` 文件只保留其格式规定的内容。这类文件的批注线程存放在它的批注部件里，批注部件就是它们的归属：kit 每次打开文件时，都会让 KDM 状态与它保持一致。
 - *以文件为准。* Kition 容器格式的文件不保存历史、视图状态、预览、保存时间或写入者名字，所以一个文档在没有改动的情况下再次保存，得到的是相同的字节。当文件在编辑器之外被修改时，kit 会采用这个文件。
 
-**对你而言。** 把文件当作正式记录。如果用户会在格式本身不支持批注的文件（`.md`、`.html`、`.dxf`）上批注，或者在 `comment` 模式下批注，就要保存文档数据：没有 `storage.documentData`，这些批注在编辑器关闭后就不复存在。文档数据中的批注部件是公开的 JSON（`kition-comments/1`），你的服务器可以读取它，用来做收件箱或搜索。[数据架构](/docs/platform/data-architecture)介绍了 Kition 文件的各个层次。
+**对你而言。** 把文件当作正式记录。如果用户会在格式本身不支持批注的文件（`.md`、`.html`、`.dxf`）上批注，或者在 `comment` 模式下批注，就要保存文档数据：没有 `storage.documentData`，这些批注在编辑器关闭后就不复存在。文档数据中的批注部件是公开的 JSON（`kition-comments/1`），你的服务器可以读取它，用来做收件箱或搜索。[数据架构](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/data-architecture.md)介绍了 Kition 文件的各个层次。
 
 ### 人、程序和 agent 使用同一套命令
 
@@ -78,9 +78,9 @@
 
 - *同一种行为。* 不论谁调用，一个命令做的事情都一样，所以 agent 做过的事就是人也能做的事，而且它是一个撤销步骤（agent 的步骤在 agent 自己的撤销范围内撤销，[KDM](/docs/kdm#undo-per-author)）。
 - *可测试。* 一个命令接收一个文档和参数，给出修改后的文档和一个回答，所以每个命令都可以在 headless 下测试，不需要浏览器。
-- *可学习。* 一个共有的操作在每个 kit 里都是同一个 id（`edit.delete`、`comment.add`），所以你为一个 kit 写的东西在下一个 kit 里也能用。批注命令的参数是例外：有九个 kit 有它们自己的批注命令（[批注](/docs/comments#commands)）。
+- *可学习。* 一个共有的操作在每个 kit 里都是同一个 id（`edit.delete`、`comment.add`），所以你为一个 kit 写的东西在下一个 kit 里也能用。批注命令在每个 kit 里也是同一种形式；包里还没有这种形式的 kit，和这些命令列在一起（[批注](/docs/comments#commands)）。
 
-**对你而言。** 从 kit 的命令目录（`editor.commands.list`、`command.list`、[生成的参考](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122601/docs/sdk/integration-reference.md)）读取命令，而不是从菜单里读取。
+**对你而言。** 从 kit 的命令目录（`editor.commands.list`、`command.list`、[生成的参考](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/integration-reference.md)）读取命令，而不是从菜单里读取。
 
 ### 同一个引擎，在浏览器里，也在 headless 下
 
@@ -130,6 +130,6 @@
 
 ## 没有页面时：headless 和 agent
 
-`kition serve --workspace <folder>` 为一个文件夹运行已安装的 kit：你的程序可以用任何语言，在它的标准输入上发送 JSON 行（`documents.open`、`command.execute`、`documents.save`）（[Hosts (kition serve)](/docs/hosts)）。`kition mcp` 把同样的命令作为 MCP 工具提供给 agent（[Agents (MCP)](/docs/agent)）。当你自己的应用也显示编辑器时，`kition gateway` 为它提供一个工作区，这样 agent 对一个已打开文件的编辑会立即出现在编辑器中（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122601/docs/sdk/gateway-page.md)）。在这几种方式中，kit 都看不到路径：它通过 `kition`、按句柄、在工作区内读写文件，而且只有当文件仍是 kit 读取时的那个版本时，保存才会提交。
+`kition serve --workspace <folder>` 为一个文件夹运行已安装的 kit：你的程序可以用任何语言，在它的标准输入上发送 JSON 行（`documents.open`、`command.execute`、`documents.save`）（[Hosts (kition serve)](/docs/hosts)）。`kition mcp` 把同样的命令作为 MCP 工具提供给 agent（[Agents (MCP)](/docs/agent)）。当你自己的应用也显示编辑器时，`kition gateway` 为它提供一个工作区，这样 agent 对一个已打开文件的编辑会立即出现在编辑器中（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/gateway-page.md)）。在这几种方式中，kit 都看不到路径：它通过 `kition`、按句柄、在工作区内读写文件，而且只有当文件仍是 kit 读取时的那个版本时，保存才会提交。
 
 agent 也可以通过 `editor.agentPort()` 在你页面中打开的编辑器里工作：它在打开的文档上得到同样的工具，所能编辑的不超过该用户被允许的范围，它的编辑会进入一个草稿，由用户审阅（[Embed: in your page](/docs/embed)）。

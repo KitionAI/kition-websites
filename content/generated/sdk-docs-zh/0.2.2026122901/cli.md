@@ -16,7 +16,7 @@
 | 挂载的卷 | 工作区文件夹（`--workspace`），kit 读写的唯一文件夹 |
 | 守护进程 | [`kition gateway`](#the-gateway)：持有一个工作区的 kit 和编辑器的唯一进程 |
 
-相似之处到此为止：Kition Desktop 自带它的 kit，不使用这个存储（[见下文](#the-store)）；kit 作为你系统的一个进程运行，而不是在容器中（`--sandbox` 把它放进操作系统的沙箱），一个 gateway 服务一个工作区，而不是整台机器。
+相似之处到此为止：Kition Desktop 把 kit 的编辑器带在自己里面，只有它下载的程序在这个存储中（[见下文](#the-store)）；kit 作为你系统的一个进程运行，而不是在容器中（`--sandbox` 把它放进操作系统的沙箱），一个 gateway 服务一个工作区，而不是整台机器。
 
 ## 安装它
 
@@ -35,7 +35,7 @@ npx -y @kition/cli mcp --workspace <folder>
 # without Node.js, macOS and Linux (glibc): the latest kition from npm, into ~/.kition/bin/kition
 curl -fsSL https://unpkg.com/@kition/cli/dist/install.sh | sh
 # To pin the installer and the command line to the same release, choose one source.
-v=0.2.2026122601
+v=0.2.2026122901
 curl -fsSL "https://unpkg.com/@kition/cli@$v/dist/install.sh" | sh -s -- "$v"
 # Or extract the installer from that release's npm tarball on a mirror.
 curl -fsSL "https://registry.npmmirror.com/@kition/cli/-/cli-$v.tgz" | tar -xzO package/dist/install.sh | sh -s -- "$v"
@@ -51,7 +51,7 @@ npm 包 `@kition/cli`（kition-sdk 中的 `packages/kition`）是一个小的 No
 安装脚本（kition-sdk 中的 `install/`，在 `@kition/cli` 中以 `dist/install.sh` 和 `dist/install.ps1` 发布）既不需要 Node.js 也不需要 npm，只需要 `curl`（或 `wget`）和 `tar`。它们按顺序依次尝试[各个仓库](#the-registries)：从第一个能提供的仓库中，读取本机对应的 `@kition/cli-<platform>` 的元数据（它的 `latest`，或给定的版本），下载它的 tarball，对照元数据给出的完整性（SHA-512）进行校验，检查它的 `bin/kition` 能够运行，再用一次重命名把它移到 `$KITION_HOME/bin`（`~/.kition/bin`）中。一个仓库如果 5 秒内没有应答、缺少该版本或提供了不同的字节，就转到下一个；当所有仓库都提供不了时，什么都不安装，消息会列出每个尝试过的仓库及原因。它们从不要求管理员权限，从不修改 shell 配置文件或 `PATH`：它们打印出需要添加的那一行。`install.sh` 拒绝使用 musl C 库的 Linux（Alpine）并说明这一点；`kition` 是为 glibc 2.17 或更高版本构建的。两者都读取 `KITION_HOME`、`KITION_VERSION`（作为参数）和 `KITION_NPM_REGISTRY`。手动安装：
 
 ```sh
-v=0.2.2026122601 p=darwin-arm64 r=https://registry.npmjs.org/      # or https://registry.npmmirror.com/
+v=0.2.2026122901 p=darwin-arm64 r=https://registry.npmjs.org/      # or https://registry.npmmirror.com/
 curl -fsSL "$r@kition%2fcli-$p/$v" | grep -o '"integrity":"[^"]*"'
 curl -fsSLO "$r@kition/cli-$p/-/cli-$p-$v.tgz"
 printf 'sha512-%s\n' "$(openssl dgst -sha512 -binary "cli-$p-$v.tgz" | openssl base64 -A)"   # the same
@@ -66,15 +66,22 @@ mkdir -p ~/.kition/bin && tar -xzf "cli-$p-$v.tgz" -O package/bin/kition > ~/.ki
 # kits
 kition kit list [--json]                  # the kits in the index and those installed
 kition kit install <kit>[@<version>]...   # install kits; --all: every kit the index has for here
-kition kit upgrade [<kit>]                # move a kit, or every kit, to its newest version
+kition kit upgrade [<kit>]                # move a kit (and unpin it), or every kit not pinned, to the newest version for here
 kition kit remove <kit>...                # remove every version of kits
 kition kit info <kit> [--json]            # a kit's versions, files, folder, protocol and tools
 kition kit add <path>                     # put a kit built or copied here into the store
 kition kit pack <kit> [--out <folder>]    # write the kit in use as an archive for kit add
+kition kit export <kit>... --out <folder> # write kits' editors for a web server of your own
+# the fonts and other files the kits bring
+kition resources list [--json]            # those the installed kits may use, and which are here
+kition resources fetch <kit>...           # get all of a kit's now; --all: of every installed kit
+kition resources clean                    # remove those no installed kit lists
 # agents
 kition agent add <claude|codex|cursor> [--workspace <folder>] [--scope user|project]
 kition agent remove <agent> [--workspace <folder>] [--scope user|project]
 kition agent list [--workspace <folder>]
+# templates
+kition template new <kit> <template> <file>   # a new document from a template, made by the kit
 # media
 kition media <operation> FILE             # inspect, encode or assemble local media
 # servers
@@ -105,11 +112,11 @@ table  Table  -          -          0.2.0   .ktable
 html   HTML   -          -          0.2.0   .html .htm
 ```
 
-它列出的是[这个存储](#the-store)中的 kit，不包括 Kition Desktop 里面的 kit。`INSTALLED` 下的 `-` 表示存储中还没有这个 kit；一个都没有安装时，`kit list` 会在 stderr 上说明。
+它列出[这个存储](#the-store)中的 kit；如果 Kition Desktop 也把它的 kit 的程序保存在那里，也列出它的 kit：`INSTALLED` 下是 `available` 或 `downloaded`，版本是应用使用的版本，`EDITOR` 下是 `in Kition Desktop`，因为编辑器就在应用里面。`INSTALLED` 下的 `-` 表示存储中还没有这个 kit，`unavailable` 表示它没有任何版本能在本机用这个 `kition` 运行；一个都没有安装时，`kit list` 会在 stderr 上说明。
 
-版本后面的 `(upgrade)` 表示索引中有更新的版本；`(pinned)` 表示该版本是按版本号指定的；`(newer than the index)` 表示索引只提供更旧的版本（见 [kit 索引](#the-kit-index)）。当索引无法读取时，`kit list` 会在 stderr 上说明，并仍然列出已安装的 kit。`--json` 以 JSON 打印同样的内容：`home`、`platform`、`index`（`location`、`read`、`stale` 或 `error`）和 `kits`，每个 kit 带有 `name`、`id`、`displayName`、`extensions`、`installed`（现有的每个版本）、`inUse`、`pinned`、`latest`、`upgrade`、`inIndex` 以及正在使用的 `executable`。
+版本后面的 `(upgrade)` 表示索引中有更新的版本；`(pinned)` 表示该版本是按版本号指定的；`(newer than the index)` 表示索引只提供更旧的版本（见 [kit 索引](#the-kit-index)）。当索引无法读取时，`kit list` 会在 stderr 上说明，并仍然列出已安装的 kit。`--json` 以 JSON 打印同样的内容：`home`、`platform`、`index`（`location`、`read`、`stale` 或 `error`）、`host` 和 `kits`，每个 kit 带有 `name`、`id`、`displayName`、`extensions`、`state`、`wanted`、`installed`（现有的每个版本）、`inUse`、`pinned`、`latest`、`upgrade`、`inIndex` 以及正在使用的 `executable`。`state` 是 `downloaded`（它有一个版本正在使用）、`available`（可以通过安装得到）或 `unavailable`（它没有任何版本能在本机运行）。`host` 是把 kit 保存在这个主目录中的桌面应用的 `name` 和 `version`，没有时为 `null`；`wanted` 是该应用使用的 kit 版本，没有时为 `null`。使用 `--index` 时不考虑应用：有哪些 kit 只由那个索引决定。`location` 中的地址在显示时去掉可能带有的密码和查询参数。
 
-`kit install <kit>` 安装这个 `kition` 能运行的最新版本，并从此使用它。`kit install <kit>@<version>` 安装该版本并固定它：安装了更新的版本时它仍然在用，不带 kit 的 `kit upgrade` 也不会动它。`kit install` 可以接收多个 kit（`kition kit install note table html`），`kit install --all` 安装索引中有本机构建的每个 kit，并在 stderr 上列出它跳过的 kit 及原因。一个 kit 失败不会中止其他 kit；只要有任何一个失败，退出状态就是 1。kit 下载期间，stderr 在一行上显示它的名字、已完成的字节数和总字节数以及百分比，并不断覆盖这一行；只有 stderr 是终端时才这样，所以脚本和 `kition mcp` 看不到这些内容。`--progress json`（用于 `kit install` 和 `kit upgrade`）改为把每次更新作为一行 JSON 写到 stderr，不论是否是终端，供自己显示下载的宿主使用：`{"kition":"progress","name":"note","done":4200000,"total":11000000}`（`name` 是 kit，或者对于它的编辑器包是 `<kit> editor`；一次下载的最后一行 `done` 等于 `total`）。`kit upgrade <kit>` 取消该 kit 的固定，安装它的最新版本，并删除旧版本。`kit remove` 和 `install` 一样可以接收多个 kit。`<kit>` 是短名称（`note`）或 kit id（`kit.note`）。
+`kit install <kit>` 安装这个 `kition` 能运行的最新版本，并从此使用它。`kit install <kit>@<version>` 安装该版本并固定它：安装了更新的版本时它仍然在用，不带 kit 的 `kit upgrade` 也不会动它，直到执行不带版本的 `kit install <kit>`。`kit install` 可以接收多个 kit（`kition kit install note table html`），`kit install --all` 安装索引中有本机构建的每个 kit，并在 stderr 上列出它跳过的 kit 及原因。一个 kit 失败不会中止其他 kit；只要有任何一个失败，退出状态就是 1。kit 下载期间，stderr 在一行上显示它的名字、已完成的字节数和总字节数以及百分比，并不断覆盖这一行；只有 stderr 是终端时才这样，所以脚本和 `kition mcp` 看不到这些内容。`--progress json`（用于 `kit install` 和 `kit upgrade`）改为把每次更新作为一行 JSON 写到 stderr，不论是否是终端，供自己显示下载的宿主使用：`{"kition":"progress","name":"note","done":4200000,"total":11000000}`（`name` 是 kit，或者对于它的编辑器包是 `<kit> editor`；一次下载的最后一行 `done` 等于 `total`）。`kit upgrade <kit>` 取消该 kit 的固定，安装它的最新版本，并删除旧版本；如果更新的程序或它的编辑器没有下载成功，或者索引没有为新版本列出编辑器、而本机有这个 kit 的编辑器，正在使用的版本就保持原样，程序和编辑器都保留。`kit remove` 和 `install` 一样可以接收多个 kit。它删除每个 kit 的所有版本、编辑器和版本固定。`<kit>` 是短名称（`note`）或 kit id（`kit.note`）。
 
 `kit info <kit>` 说明一个 kit 在本机和在索引中的情况：
 
@@ -140,6 +147,22 @@ tools:       note_inspect note_commands note_run note_query note_batch ...
 已经安装的版本保持原样：要替换它，先删除这个 kit。
 
 `kit pack <kit> [--out <folder>]` 把正在使用的 kit 版本写成 `kition-<kit>-<version>-<platform>.tar.gz`（默认在当前文件夹中）。把它复制到另一台相同平台的机器上，`kition kit add <that file>` 就能在那里安装它，不需要网络。
+
+### 供你自己的 Web 服务器使用的 kit
+
+`kit export <kit>[@<version>]... --out <folder>` 写出 kit 的编辑器，页面用 [`KitionEmbed`](/docs/embed)、[查看器](/docs/viewer)或[嵌入服务器](/docs/url)显示的就是这种形式，[`openKitPackage`](/docs/script) 在 Node 中读取的也是：
+
+```text
+$ npx -y @kition/cli kit export note --out kition
+wrote kition/note-ui (note 0.2.2026122601)
+
+kition/
+  note-ui/          the kit's editor and its engine, what the npm package @kition/note holds
+  resources/        the fonts and other files the kits bring, once for all of them
+    fonts/          each named by its content, <sha256>.ttf
+```
+
+把这个文件夹原样上传到 kit 自己的源，`resources/` 放在 `note-ui/` 旁边，并把 `note-ui/` 的地址交给嵌入层；应该用什么策略提供它，见[嵌入参考](/docs/platform/reference/embed#3-hosting-kit-packages)。多个 kit 可以放进同一个文件夹，用一条命令或多条命令都可以；它们共用其中的 `resources/`，没有这类文件的 kit（它的包中没有 `resources.lock.json`）不会写出它。不带版本（`note@<version>`）时，它写出 gateway 在本机会打开的那一个：开发构建，否则是正在使用的版本，否则是已安装的最新编辑器。本机一个都没有时，它写出索引中这个 `kition` 能运行、并且有编辑器的最新版本。[存储](#the-store)中没有的，它会下载到存储中。已经存在的 `<kit>-ui/` 保持原样，这个 kit 算作失败：先删除它，或者导出到一个新文件夹。只要有任何一个 kit 失败，退出状态就是 1。
 
 ## 本地媒体
 
@@ -212,7 +235,7 @@ kition agent list                 # where kition is registered
 kition agent remove cursor
 ```
 
-`agent add` 把这个 `kition` 注册为名为 `kition` 的 MCP 服务器，运行 `kition mcp`。它会打印它确切执行了什么或写了什么；再次运行会替换这次注册。它注册的命令，是以后仍能启动这个 `kition` 的那个命令：
+`agent add` 把这个 `kition` 注册为名为 `kition` 的 MCP 服务器，运行 `kition mcp`。它会打印它确切执行了什么或写了什么。再次运行会更新这次注册：启动 `kition` 的命令，以及 `--workspace` 和 `--app` 指定的文件夹和应用；不带这两个选项时，保留注册中原有的文件夹和应用。它注册的命令，是以后仍能启动这个 `kition` 的那个命令：
 
 | `kition` 的运行方式 | 注册中的 `<kition>` |
 | --- | --- |
@@ -229,7 +252,15 @@ npm 包的启动器在环境变量 `KITION_LAUNCHER` 中告诉 `kition` 它是�
 | Codex | 拒绝：Codex 只为用户保存 MCP 服务器 | `codex mcp add kition -- <kition> mcp`（默认） |
 | Cursor | `<folder>/.cursor/mcp.json` | `~/.cursor/mcp.json`，带有 `--workspace ${workspaceFolder}` |
 
-项目文件夹是 `--workspace`，否则是当前文件夹；它也是服务器编辑的文件夹。用户级的注册编辑 agent 所工作的文件夹，除非 `--workspace` 固定了一个。Claude Code 的 `local` 范围适用于只属于你自己的文件夹；它的 `project` 范围会写一个打算共享的 `.mcp.json`，而指向你的 `kition` 的绝对路径不适合放在那里。Claude Code 和 Codex 通过它们自己的命令来操作，这些命令在 PATH 上查找；某一个不在时，`agent add` 会说明。Cursor 的文件会被合并：其中其他所有服务器和设置都保持不变（键按排序后的顺序写回），并且它先写到旁边的一个临时文件，再重命名到位。不是 JSON 的文件保持原样，并报错。`agent remove <agent>` 删除名为 `kition` 的服务器（Claude Code：从包含它的那个范围中删除，除非指定了 `--scope`；Cursor：从项目文件和用户文件中删除，除非指定了 `--scope`）。
+项目文件夹是 `--workspace`，否则是当前文件夹；它也是服务器编辑的文件夹。用户级的注册编辑 agent 所工作的文件夹，除非 `--workspace` 固定了一个。Claude Code 的 `local` 范围适用于只属于你自己的文件夹；它的 `project` 范围会写一个打算共享的 `.mcp.json`，而指向你的 `kition` 的绝对路径不适合放在那里。
+
+已经注册了什么，从每个 agent 自己保存的文件中读取：`~/.claude.json` 和 `~/.codex/config.toml`，或者 `CLAUDE_CONFIG_DIR` 和 `CODEX_HOME` 指定的位置，以及 Cursor 的 `mcp.json`。无法读取的文件保持原样，并报错。
+
+- Claude Code 和 Codex 通过它们自己的命令整体写入一次注册，这些命令在 PATH 上查找；某一个不在时，`agent add` 会说明。如果你在注册中添加过内容（`env` 中的一个变量、一个时间限制、`kition mcp` 的另一个选项），整体写入会丢掉它们，所以这次注册保持原样，`agent add` 打印出需要手动设置进去的命令和参数。当 Claude Code 不接受新的注册时，旧的会恢复；当 `agent add` 在中途被停止时，对同一个文件夹和范围再运行一次：它会用原来的应用和文件夹继续（在此之前，它们保存在 Claude Code 的文件旁边的一个文件 `.claude.json.kition-…` 中）。
+- 在 Cursor 的文件中，`agent add` 只修改服务器 `kition` 的命令和参数：你在其中添加的内容保持不变，其他所有服务器和设置、键的顺序以及文件的权限也保持不变。它先写到旁边的一个临时文件，再重命名到位；如果这个文件是一个链接，修改的是它指向的文件。
+- 名为 `kition`、但启动的不是 `kition mcp` 的服务器，不属于 `agent add`：它保持原样，错误会说明它在哪里。
+
+`agent remove <agent>` 删除名为 `kition` 的服务器，连同你在其中添加的内容。不带 `--scope` 时，它在两处查找：Claude Code 的是该文件夹的 local 范围和 user 范围，Cursor 的是项目文件和用户文件。不属于 `agent add` 的服务器，或者属于另一个文件夹的服务器，会保留下来并被列出。`agent list` 和 `kition doctor` 给出你添加的内容的名称（`env TOKEN`），从不打印它的值。
 
 手动进行的同样的注册是：
 
@@ -271,7 +302,7 @@ names another)`）。
 
 ## gateway
 
-`kition gateway --workspace <folder>` 在 `http://127.0.0.1:<port>` 上服务一个工作区的 kit，作为持有它们的唯一进程：一个在工作区文件所属 kit 自己的编辑器中打开该文件的编辑器页面（`/page/?path=<file>`）、各 kit 的编辑器包（`/kits-ui/`）、连接到它的编辑器的 Kit AI 桥、供这些编辑器使用的工作区文件、文件授权、供用户审阅的 agent 草稿（`/page/review?path=<file>`），以及各 kit 的 MCP 服务器。为同一个工作区启动的 `kition mcp` 会转发给它（[Agents (MCP)](/docs/agent#editors-attached-to-a-gateway)），所以 agent 对页面中已打开文件的编辑会实时发生在它的编辑器中。页面、它的地址、浏览器如何进入，以及宿主如何在代理后面以框架嵌入它：[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122601/docs/sdk/gateway-page.md)。
+`kition gateway --workspace <folder>` 在 `http://127.0.0.1:<port>` 上服务一个工作区的 kit，作为持有它们的唯一进程：一个在工作区文件所属 kit 自己的编辑器中打开该文件的编辑器页面（`/page/?path=<file>`）、各 kit 的编辑器包（`/kits-ui/`）、连接到它的编辑器的 Kit AI 桥、供这些编辑器使用的工作区文件、文件授权、供用户审阅的 agent 草稿（`/page/review?path=<file>`），以及各 kit 的 MCP 服务器。为同一个工作区启动的 `kition mcp` 会转发给它（[Agents (MCP)](/docs/agent#editors-attached-to-a-gateway)），所以 agent 对页面中已打开文件的编辑会实时发生在它的编辑器中。页面、它的地址、浏览器如何进入，以及宿主如何在代理后面以框架嵌入它：[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/gateway-page.md)。
 
 ```sh
 kition gateway --workspace <folder> [--port <n>] [--stdin-lifetime] [--idle-timeout <seconds>]
@@ -307,18 +338,18 @@ $ kition gateway --workspace ~/notes
 | `GET /kits/editors` | 每个 kit 的编辑器包：页面加载的版本、是否已安装（`base`，来自哪里）、索引是否提供它、它的下载情况 |
 | `GET /kits/fonts`、`POST /kits/fonts/match`、`GET /kits/fonts/<font>` | gateway 所在机器上安装的字体，借给它的编辑器页面，和借给它运行的 kit 的一样：所有字体族、一个文档指定的那些字体族的字形，以及单个字体文件。使用 `--no-system-fonts` 时为空 |
 | `POST /kits/editors/install` | `{kit}`：安装该 kit 的编辑器包（`202`）；用 `GET /kits/editors` 跟踪下载 |
-| `PUT /kits/files?path=[&document=][&expected=]` | 编辑器保存它的文档（只覆盖 `expected` 指定的版本，否则为 `409 file_conflict`），或写入一个新文件；应答新的 `version` |
+| `PUT /kits/files?path=[&document=][&expected=][&protects=true]` | 编辑器保存它的文档（只覆盖 `expected` 指定的版本，否则为 `409 file_conflict`；`protects`：这些字节只有用密码才能打开，而原来的文件可能不需要密码，所以不保留它原来内容的拷贝），或写入一个新文件；应答新的 `version` |
 | `GET`/`PUT /kits/kdm-state?path=&kit=` | 编辑器为其文档保存的 KDM 状态，以及在同一次提交中与它一起写入的批注部件（放在请求体末尾，长度由 `Kition-Comments-Length` 给出；不带批注部件的写入会删除已保存的那一份，批注部件通不过检查时返回 `400 invalid`），存放在工作区的文档数据中（`.kition/data/<fileId>/state.bin` 和 `comments.json`）；这个 kit 没有保存任何东西时返回 `204`；保存的状态属于另一个 kit、或者只单独保存了批注部件时，返回 `200`，只带批注部件（快照为空）和 `Kition-Kdm-State: none`；保存的状态读不出来、而它的批注部件读得出来时，带 `Kition-Kdm-State: unreadable`；什么都读不出来时返回 `500 unreadable`；另一个 Kition（Kition Desktop）持有存储的锁时返回 `409 read-only`。读取在 `Kition-Data-Version` 中给出数据版本，即存储的提交代数（一个十进制字符串，任何写入者每次提交状态或批注部件都会产生新的值），什么都没保存时不带这个头。写入在 `Kition-Kdm-State-Version` 中给出它的快照的版本，在 `Kition-Expected-Data-Version` 中给出它读到的数据版本（之前什么都没保存时为 `none`；对其他调用者是可选的，页面总会发送）；存储在同一个临界区内比较并写入，当它不是已保存的版本时，写入被拒绝，返回 `409 conflict`，在 `data` 中带已保存的 `version`，什么都不写。写入应答 `200`，带 `data.version`，即新的代数（什么都没保存时为 `null`），当存储把这次写入视为已提交、而提交之后的某一步失败时还带 `warnings`；什么都没提交的写入是失败，它的 `data.version` 是仍然保存着的代数。gateway 启动时会删除被它取代的存储 `.kition/replicas/` 和 `.kition/drafts/`，并在 stderr 上说明 |
 | `POST /gateway/sign` | `{path}`：一个 `/kits-ui/`、`/kit-files/` 或 `/resources/` 下的签名 URL，供不发送头的框架或 worker 使用 |
-| `GET /gateway/page-session/<nonce>` | 只能通过一个签名的引导地址访问，并且只能一次：一个页面会话（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122601/docs/sdk/gateway-page.md)） |
+| `GET /gateway/page-session/<nonce>` | 只能通过一个签名的引导地址访问，并且只能一次：一个页面会话（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/gateway-page.md)） |
 | `/kits/grants/*` | 编辑器所属 kit 的文件授权（KitFiles）；用户在 `POST /kits/grants/choices` 中做选择 |
 | `GET /kits/bridge`、`POST /kits/bridge?session=` | 通往已连接编辑器的 Kit AI 桥 |
 | `GET /kits/drafts`、`GET /kits/drafts/compare`、`POST /kits/drafts/merge`、`POST /kits/drafts/discard` | 用户对 agent 草稿的审阅。列出的草稿和比较应答 `stale`、`changed`（`file`、`data` 中哪些变了）和 `versions: { file, data }`。合并的请求体是 `{ path, overwrite?, versions? }`：当文件或它的数据自分叉以来、或者自覆盖所指明的 `versions` 以来发生了变化时，返回 `409 stale`（`40905`，在 `data` 中带 `changed` 和 `versions`）；文件的 headless 文档还有未保存的修改或未保存下来的数据时，返回 `409 unsaved`（`40915`）；成功时应答 `sha256` 和 `versions: { file, data }`，即合并之后留下的版本（保留的草稿与它们的比较只包含合并自己的修改），并可能加上 `warnings` 和 `draftKept: true`；再次合并保留的草稿是一次普通的合并，会以 `stale` 被拒绝，然后要用一次指明所比较版本的覆盖来合并。文件 id 的清单读不出来时，`versions.data` 为 `null`。丢弃可能应答 `discarded: false` 并带 `warnings`（[草稿](/docs/agent#drafts)） |
 | `POST /mcp/kits` | 各 kit 的 MCP 服务器（Streamable HTTP，每条消息一个 JSON 应答）；请求头见下文 |
 | `GET /kit-files/<path>`（无前缀） | kit 读取到的工作区文件（`ETag` 是版本戳）：没有隐藏文件，不包含链接指向的外部内容 |
 | `GET /kits-ui/<kit>@<version>/<file>`（无前缀） | 编辑器包的文件，`immutable`（开发构建为 `no-cache`），带有 `ETag` 和单一范围请求 |
-| `GET /resources/<sha256>.<extension>`（无前缀） | 各 kit 共用的一个字体或其他文件，按内容取：从 `~/.kition/resources/` 读取，不在那里时先下载；没有 kit 列出它时返回 `404`，现在取不到时返回 `503` 并说明原因 |
-| `GET /page/`、`/page/review`（无前缀） | 编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122601/docs/sdk/gateway-page.md)） |
+| `GET /resources/<kind>/<sha256>.<extension>`（无前缀） | 各 kit 共用的一个字体或其他文件，按内容取：从 `~/.kition/resources/` 读取，否则从开发构建自己的 `resources/` 读取，否则先下载，在那里但已损坏的文件视为不在那里；本机没有、也没有 kit 列出它时返回 `404`，现在取不到时返回 `503` 并说明原因 |
+| `GET /page/`、`/page/review`（无前缀） | 编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/gateway-page.md)） |
 
 `/api/v1/gateway` 和 `POST /api/v1/mcp/kits` 需要令牌本身；其他路由也接受 `Kition-Token` 中的页面会话，`/kit-files/`、`/kits-ui/`、`/page/` 下的读取以及桥的数据流接受签名 URL。
 
@@ -327,14 +358,14 @@ $ kition gateway --workspace ~/notes
 | 请求头 | 内容 |
 | --- | --- |
 | `Kition-Mcp-Connection` | 客户端的连接：16 到 128 个字母、数字、`-` 或 `_`，每个连接随机生成一次，并随每条消息发送（其他任何值都是 `400`）。它正在进行的请求和取消都只属于它自己，它是一个独立的 agent，以它的 `initialize` 中的 `clientInfo.name` 命名。没有它时，每条消息都是一个单独的连接 |
-| `Kition-Mcp-Options` | 一个 JSON 对象：`draft`（`--drafts`）、`guard`（`premise`、`epoch` 或 `off`，与 `--guard` 相同）、`requireBasis`（`--require-basis`），以及仅供宿主使用的 `origin`（`system`）和 `originLabel`（1 到 64 个字母、数字、`-`、`_` 或 `.`；缺省时为 `host`）。任何其他键或值都是 `400` |
+| `Kition-Mcp-Options` | 一个 JSON 对象：`draft`（`--drafts`）、`guard`（`premise`、`epoch` 或 `off`，与 `--guard` 相同）、`requireBasis`（`--require-basis`），以及仅供宿主使用的 `origin`（`system`）和 `originLabel`（1 到 64 个字母、数字、`-`、`_` 或 `.`；缺省时为 `host`）。任何其他键或值都是 `400`。消息没有给出的选项，与启动 gateway 时的相同（`kition gateway --drafts`、`--guard`、`--require-basis`）；系统写入不采用 gateway 的任何选项 |
 | `Kition-Host-Token` | 宿主自己的令牌，`origin: "system"` 需要它（没有时为 `403`） |
 
 为自己启动 gateway 的宿主，可以在它的环境中设置 `KITION_GATEWAY_HOST_TOKEN`（32 到 256 个它随机生成的可见 ASCII 字符）。gateway 不把它写到任何地方，也不把它传给任何 kit；在 `Kition-Host-Token` 中出示它的消息可以在 `Kition-Mcp-Options` 中发送 `{"origin":"system"}`，这样它的 `<prefix>_run` 步骤就是应用自己的修改：不是任何撤销历史中的一步，在外部发生修改之后也绝不会被拒绝一次，打开的编辑器会说明是应用做出的（"Edited by the app (emailsync)"）。不论文件是打开还是关闭，步骤都按 `<prefix>_commands` 列出的写法来写。系统写入不使用草稿，没有撤销或重做步骤，也不能用 `<prefix>_batch`。每个转发的 `kition mcp` 读取的锁文件令牌不允许这样做。见 [Hosts (kition serve)](/docs/hosts#a-desktop-app-on-the-gateway)。
 
 ### 编辑器包
 
-一个 kit 的编辑器包是它自己的编辑器、引擎和字体，以页面通过 Kit UI 协议在框架中加载它的形式存在（该 kit 版本的 npm 包 `@kition/<kit>`，由 kit 仓库发布；索引把它列为该版本的 `ui`）。`kition kit install` 和 `kition kit upgrade` 从[各个仓库](#the-registries)把它随 kit 一起安装到 `kits/<kit>/ui/<version>/` 中，并对照索引给出的大小和完整性进行校验（任何不一致，或者它不是该 kit 版本的编辑器时，都会拒绝，并且什么都不安装）；升级会随旧版本一起删除旧的编辑器，`kition kit remove` 会把它们全部删除。gateway 在它的页面第一次打开某个 kit 的文件时安装该 kit 的编辑器（页面显示下载进度），版本为正在使用的 kit 版本，或者在没有安装时为索引提供的最新版本。`kition kit list` 会显示它（`EDITOR`：`installed`、`missing`，索引中没有时为 `none`，没有安装这个 kit 时为 `-`），`kition kit info` 和 `kition doctor`（`editor <kit>`，仅供参考）也会显示。
+一个 kit 的编辑器包是它自己的编辑器和引擎，以页面通过 Kit UI 协议在框架中加载它的形式存在；它使用的字体和其他文件来自[它们自己的包](/docs/distribution)（编辑器是该 kit 版本的 npm 包 `@kition/<kit>`，由 kit 仓库发布；索引把它列为该版本的 `ui`）。`kition kit install` 和 `kition kit upgrade` 从[各个仓库](#the-registries)把它随 kit 一起安装到 `kits/<kit>/ui/<version>/` 中，并对照索引给出的大小和完整性进行校验（任何不一致，或者它不是该 kit 版本的编辑器时，都会拒绝，并且什么都不安装）；升级会随旧版本一起删除旧的编辑器，`kition kit remove` 会把它们全部删除。gateway 在它的页面第一次打开某个 kit 的文件时安装该 kit 的编辑器（页面显示下载进度），版本为正在使用的 kit 版本，或者在没有安装时为索引提供的最新版本。`kition kit list` 会显示它（`EDITOR`：`installed`、`missing`，索引中没有时为 `none`，没有安装这个 kit 时为 `-`，只有应用里有它时为 `in Kition Desktop`），`kition kit info` 和 `kition doctor`（`editor <kit>`，仅供参考）也会显示。
 
 ## 出问题时
 
@@ -351,7 +382,7 @@ $ kition gateway --workspace ~/notes
 
 ```text
 $ kition doctor
-kition 0.2.2026122601 (kit protocol kition-kit/1, index format 1) on darwin-arm64
+kition 0.2.2026122901 (kit protocol kition-kit/1, index format 1) on darwin-arm64
 ok    home          /Users/me/.kition (writable)
 fail  PATH          /Users/me/.kition/bin (this kition's folder) is not on the PATH
                     fix: export PATH="/Users/me/.kition/bin:$PATH"   (add the line to your shell's profile, ~/.zshrc or ~/.bashrc)
@@ -376,23 +407,27 @@ Kition 主目录在每个系统上都是 `~/.kition`（Windows 上是 `%USERPROF
   kits/<kit>/<version>/       an installed kit version: kit.json and kition-<kit> (.exe on Windows),
                               and agent/guide.md and agent/checks.json when the kit has them
   kits/<kit>/pinned           optional: the version to use instead of the newest (one line)
+  resources/<kind>/           the fonts and other files the kits bring, once for all of them, each
+                              named by its content (fonts/<sha256>.ttf)
   cache/kits-index-<id>.json  the kit index as last read from each address
+  locks/<kit>.lock            held by the program that changes the kit; others wait
+  kept/                       what was in the place of a version that is installed; kition deletes none of it
   tmp/                        downloads and unpacking in progress; never read as kits
 ```
 
-- **已安装**是一个完整的文件夹：`kits/<kit>/<version>/`，其 `kit.json` 的 id 是 `kit.<kit>`、版本与文件夹名相同，并且旁边有它的 `headless.executable` 指明的可执行文件。其他任何东西都不是 kit，保持原样不动。
+- **已安装**是一个完整的文件夹：`kits/<kit>/<version>/`，其 `kit.json` 的 id 是 `kit.<kit>`、版本与文件夹名相同，并且旁边有它的 `headless.executable` 指明的可执行文件。其他任何东西都不是 kit，保持原样不动；安装该文件夹对应的版本时，原来在那里的东西会移到 `kept/`，`kition` 会说明这一点。
 - **正在使用**的是 `pinned` 指定的版本（如果该版本已安装）；否则是已安装的最新版本（semver）。
 - **安装**从[各个仓库](#the-registries)把该 kit 针对本平台的 npm 包下载到 `tmp/` 中，对照索引检查它的大小和完整性，在那里解包，对照索引检查它的 `package.json`（索引指明的包和版本）以及解包后的 `kit.json`（id、版本、协议、可执行文件），然后用一次重命名把完成的文件夹移到 `kits/<kit>/<version>/`。如果归档中某个条目不是普通文件或文件夹（链接、设备），或者其路径离开了该文件夹（`..`、绝对路径），整个归档都会被拒绝。失败或中断的安装不会在 `kits/` 中留下任何东西；它在 `tmp/` 中留下的东西会在一天后清除。两个程序同时安装同一个版本时，最后都会使用最先被重命名到位的那个文件夹。
 - **删除**用一次重命名把 kit 的文件夹（或某个版本的文件夹）移出 `kits/`，然后删除它。在 Windows 上，正在运行的程序使用的版本无法被移动：`kit remove` 会提示关闭它；`kit upgrade` 保留旧版本，下次再删除。
 - 没有链接，所以存储在每个系统上的工作方式都相同。
 
-**Kition Desktop 不使用这个存储。** 应用把它的 kit 的编辑器带在自己里面，不带 `kition` 运行的可执行文件，所以 `kit list` 不会列出它们，安装在这里的 kit 也不会出现在应用中。
+**Kition Desktop** 把它的 kit 的编辑器带在自己里面，不带 `kition` 运行的可执行文件。它把这些可执行文件下载到这个存储中（设置 › 套件），每个的版本都与应用中的编辑器相同。如果应用在 `kits/host.json` 中说明了它使用哪些版本，它的 kit 就会出现在 `kit list` 中，`kition` 也下载同样的版本；应用没有的 kit 不会出现在应用中。
 
 **另一个程序添加 kit** 时，做的事情与 `kition` 相同：它在同一个卷上的某处构建完整的版本文件夹（主目录的 `tmp/` 就是为此准备的），并把它重命名为 `kits/<kit>/<version>/`。`kition` 会立即看到它：`kit list`，以及下一次的 `kition mcp`。
 
 ## kit 索引
 
-索引是一个 JSON 文件，由 [`schemas/kits-index.schema.json`](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122601/schemas/kits-index.schema.json) 描述。这个示例使用示意性的大小，并省略了完整性哈希。
+索引是一个 JSON 文件，由 [`schemas/kits-index.schema.json`](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/schemas/kits-index.schema.json) 描述。这个示例使用示意性的大小，并省略了完整性哈希。
 
 ```json
 {
@@ -436,7 +471,7 @@ kit、它们的编辑器、kit 索引以及安装脚本所安装的 `kition`，�
 3. `https://registry.npmjs.org/`；
 4. `https://registry.npmmirror.com/`，npmjs.org 的镜像，可以从中国大陆访问。
 
-一个仓库如果 5 秒内连接不上、应答错误，或者缺少该包，就转到下一个。中途中断的下载会从中断处恢复一次（HTTP 范围请求），否则转到下一个仓库。无论是哪个仓库提供的字节，都始终对照索引（对于索引本身和安装脚本，则对照仓库的元数据）给出的大小和完整性进行校验；提供了不同字节的仓库会被拒绝，并尝试下一个。当没有任何仓库能提供时，消息会列出每个尝试过的仓库及原因。`kition doctor` 列出它使用的仓库。代理来自 `HTTPS_PROXY` 以及下面列出的其他变量；不发送任何令牌，因为每个 `@kition` 包都是公开的。
+一个仓库如果 5 秒内连接不上、应答错误，或者缺少该包，就转到下一个。中途中断的下载会从中断处恢复一次（HTTP 范围请求），否则转到下一个仓库。无论是哪个仓库提供的字节，都始终对照索引（对于索引本身和安装脚本，则对照仓库的元数据）给出的大小和完整性进行校验；提供了不同字节的仓库会被拒绝，并尝试下一个。当没有任何仓库能提供时，消息会列出每个尝试过的仓库及原因。安装哪些包由索引决定，而能证明索引可信的只有仓库自己的元数据：第一个应答索引的仓库会被信任，所以只指定你信任的仓库。`kition doctor` 列出它使用的仓库。代理来自 `HTTPS_PROXY` 以及下面列出的其他变量；不发送任何令牌，因为每个 `@kition` 包都是公开的。
 
 ## 环境变量
 
@@ -448,9 +483,10 @@ kit、它们的编辑器、kit 索引以及安装脚本所安装的 `kition`，�
 | `KITION_NPM_SCOPE` | kit 和 kit 索引的 npm scope，代替 `@kition`；它的包按 `@kition` 的方式命名，即 `<scope>/<kit>-<platform>`、`<scope>/<kit>` 和 `<scope>/kits`（索引），并且只接受它的包 |
 | `npm_config_registry`、`npm_config_userconfig` | npm 自己的设置，按 npm 的方式读取（[npm 仓库](#the-registries)） |
 | `KITION_KIT_<KIT>_BINARY` | 代替存储中那个的 kit 可执行文件（开发构建） |
-| `HTTPS_PROXY`、`HTTP_PROXY`、`ALL_PROXY`、`NO_PROXY` | 读取索引以及下载 kit 和编辑器时使用的代理（小写形式也可以） |
+| `KITION_DOCUMENT_PASSWORD` | `kition mcp` 和 `kition gateway` 用来打开加密文件的密码（[在 agent 中](/docs/agent)）：没有任何选项、调用或文件接收密码 |
+| `HTTPS_PROXY`、`HTTP_PROXY`、`ALL_PROXY`、`NO_PROXY` | 读取索引以及下载 kit 和编辑器时使用的代理（小写形式也可以）。`ALL_PROXY` 优先，并且可以指定一个 SOCKS 代理（`socks5://127.0.0.1:1080`；`socks5h://` 让代理来解析域名） |
 
-下载使用 HTTPS，并使用内置在 `kition` 中的 Mozilla 根证书（rustls）；不依赖系统的 TLS 库。
+下载使用 HTTPS（rustls），并信任系统信任的证书，包括公司自己的、它的代理用来签名的证书：macOS 上是钥匙串，Windows 上是证书存储，Linux 上是系统的证书文件，或者 `SSL_CERT_FILE` 和 `SSL_CERT_DIR` 指定的证书。完全没有证书存储的 Linux 系统，例如一个小的容器镜像，使用内置在 `kition` 中的 Mozilla 证书。如果证书存储存在，或者由变量指定，却无法加载，内置的证书不会代替它：下载会失败并说明这一点。
 
 ## 构建它
 
@@ -460,3 +496,16 @@ cargo build --profile dist -p kition-cli   # target/dist/kition, as released: LT
 ```
 
 `kition --version` 是该 crate 的版本，也就是 SDK 的版本（`sdk.json`）：两者一起提升。
+
+## 另一个程序中的 kit 存储
+
+有自己编辑器的程序，可以把 kit 的程序保存在同一个存储中，这样它下载的东西 `kition` 可以用，反过来也一样。`kition_cli::shelf` 就是给这种宿主用的存储，不带 `kition` 的其余部分（`default-features = false`）：
+
+```rust
+let shelf = Shelf::new(Home::from_env()?, registry::configured(), kits);
+let state = shelf.state();  // every kit of the host: absent, ready, outdated, downloading, failed
+shelf.install("doc")?;      // starts the download; the state says how far it is
+shelf.remove("doc")?;
+```
+
+`kits` 是宿主自带编辑器的那些 kit，每个都带有该编辑器的版本，以及它的程序在每个平台上的 npm 包、大小和完整性。一次下载只取得那个程序，不会是别的，所以不论一个文件的编辑器是否打开，得到的文件都相同，而且读取状态不需要网络。用户用 `kition kit install <kit>@<version>` 选择的版本，或者更新的版本，会保留下来。`Shelf::files` 列出各 kit 共用的文件，`Shelf::clean` 删除宿主和已安装的 kit 都没有列出的文件。

@@ -4,7 +4,9 @@ import DESIGN from '../generated/commands/design.json'
 import DOC from '../generated/commands/doc.json'
 import FILM from '../generated/commands/film.json'
 import HTML from '../generated/commands/html.json'
+import MOCKUP from '../generated/commands/mockup.json'
 import MOTION from '../generated/commands/motion.json'
+import MUSIC from '../generated/commands/music.json'
 import NOTE from '../generated/commands/note.json'
 import PDF from '../generated/commands/pdf.json'
 import PHOTO from '../generated/commands/photo.json'
@@ -16,7 +18,7 @@ import { releasedId, siteCommands } from './next-release.mjs'
 import { PUBLISHED_COMMAND_KITS, REFERENCE_HREF, commandHref, kitReferenceHref, type DevCommand, type EditorCommand } from './dev-commands'
 
 /** The synced files, by the id the released packages have each kit under. */
-const FILES: Record<string, object> = { board: BOARD, cad: CAD, design: DESIGN, doc: DOC, film: FILM, html: HTML, motion: MOTION, note: NOTE, pdf: PDF, photo: PHOTO, scene: SCENE, sheet: SHEET, slide: SLIDE, table: TABLE }
+const FILES: Record<string, object> = { board: BOARD, cad: CAD, design: DESIGN, doc: DOC, film: FILM, html: HTML, mockup: MOCKUP, motion: MOTION, music: MUSIC, note: NOTE, pdf: PDF, photo: PHOTO, scene: SCENE, sheet: SHEET, slide: SLIDE, table: TABLE }
 
 const listsOf = (kit: string, list: 'commands' | 'editor'): object[] => {
   const id = releasedId(kit)

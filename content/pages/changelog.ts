@@ -11,6 +11,37 @@ export interface ChangelogEntry {
 /** One entry per published release of Kition Desktop, newest first (the release notes on GitHub). */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.2.2026122908',
+    date: '2026-12-29',
+    highlights: [
+      'All workspace windows are one Kition: macOS shows a single icon in the Dock, whose menu lists the open windows and the recent workspaces.',
+      'Opening a workspace that is open already brings its window to the front. Quit closes Kition as a whole: each window with unsaved documents asks first.',
+      'Mockup is the new name of Design, for websites and app screens. Design is now an editor for posters and other graphics, and Music is new.',
+      'A .kdesign file made by the earlier Design becomes a .kmockup file when you open it, and the old file goes to the Trash.',
+      'AI works with your own provider and API key without a Kition account.',
+      'AI Chat opens on your last chat, and an agent reads a closed file without opening it in front of you.',
+      'Kition brings its own kition command, and a terminal can find it once you allow it.',
+      'One button opens or closes every folder of the file tree, and a right-click opens its menu at the pointer.',
+      'Pictures in text pasted from a word processor come along, on macOS and Windows.',
+      'Undo, Redo and Select All in the macOS Edit menu act on the document, and shortcuts follow the letters of your keyboard layout.',
+      'Chats with DeepSeek go on after the model calls two tools at once.',
+      'Every kit at its newest release, on the Kition SDK 0.2.2026122901.',
+    ],
+    notes: 'If you install this version by hand, quit every Kition window first: in earlier versions each window has to be quit separately.',
+  },
+  {
+    version: '0.2.2026122801',
+    date: '2026-12-27',
+    highlights: [
+      'A save replaces only the file its editor opened, and Kition keeps a copy of a file before it writes over it.',
+      'An open document whose file was moved or deleted asks what to do instead of trying to save.',
+      'Quit from the Dock, a system logout and a workspace switch ask about documents that are not saved, and Kition quits once its saves are on the disk.',
+      'The chats of a workspace stay with it when its folder moves or several computers share it.',
+      'The agent does not overwrite a text file it has not read, and Always allow names the command it allows.',
+      'An unpacked file package writes nowhere without asking.',
+    ],
+  },
+  {
     version: '0.2.2026122611',
     date: '2026-12-26',
     highlights: [

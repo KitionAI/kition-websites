@@ -1,12 +1,12 @@
 {
-  "latest": "0.2.2026122601",
+  "latest": "0.2.2026122901",
   "versions": [
     {
-      "id": "0.2.2026122601",
-      "label": "0.2.2026122601",
+      "id": "0.2.2026122901",
+      "label": "0.2.2026122901",
       "released": true,
       "latest": true,
-      "source": "kition-sdk@sdk-v0.2.2026122601 (b6981ae)"
+      "source": "kition-sdk@sdk-v0.2.2026122901 (f86d5fa)"
     }
   ]
 }

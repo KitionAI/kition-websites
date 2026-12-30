@@ -1,6 +1,6 @@
 ---
 name: sheet-editing
-description: "Create, inspect, edit and check a spreadsheet (.xlsx, .xlsm, .xltx, and .ksheet) with the Kition Sheet kit's tools: cells, formulas, formatting, sorting, filtering, tables, charts, pivot tables, and more; `range.setValues` writes values and formulas, `format.set` formats cells. Use when the user asks to make, read, change, review or fix .xlsx, .xlsm, .xltx, and .ksheet files in this project. Export or convert .xlsx to PDF, CSV, HTML, PNG, or XLTX."
+description: "Create, inspect, edit and check a spreadsheet (.xlsx, .xlsm, .xltx, and .ksheet) with the Kition Sheet kit's tools: cells, formulas, formatting, sorting, filtering, tables, charts, pivot tables, and more; `range.setValues` writes values and formulas, `format.set` formats cells. Use when the user asks to make, read, change, review or fix .xlsx, .xlsm, .xltx, and .ksheet files in this project. Export or convert .xlsx to PDF, CSV, HTML, PNG, XLSX, or XLTX."
 ---
 
 <!-- Generated from kition-sheet agent/guide.md by kition-sdk tools/agent-plugin-skills.mjs; edit the guide, not this file. -->
@@ -15,7 +15,7 @@ written. Paths are relative to the project folder.
 The Sheet kit opens, edits and checks Excel workbooks (`.xlsx`) with a spreadsheet's commands and its own formula
 engine. An agent can read and write cells and formulas, format, sort and filter ranges, work with
 tables, charts and pivot tables, check the workbook for formula errors and broken names, and export
-it to PDF, PNG, CSV or HTML.
+it to PDF, PNG, CSV or HTML, or as an Excel workbook.
 
 <!-- agent-start -->
 ## Start here
@@ -31,7 +31,7 @@ command or a value? Ask: `sheet_commands {"path": …, "query": "format.set"}` l
 
 1. `sheet_create {"path": "Sales.xlsx"}`, or `sheet_inspect` an existing workbook (its sheets' ids).
 2. `sheet_run`: write values and formulas, then format; pass the last `revision` as `basis`.
-3. Read back: `sheet.read {"range": "A1:D4", "formulas": true}`, or `sheet_inspect {"preview": true}`.
+3. Look: `sheet_inspect {"path": …, "preview": true}`.
 4. `sheet_check`; fix what it reports with the same commands.
 5. `sheet_export {"path": …, "to": "north.csv", "options": {"sheet": "sheet:2"}}`: a CSV, HTML or
    PNG file holds one sheet, the shown one unless `sheet` names another.
@@ -53,6 +53,13 @@ sheet_run {"path": "Sales.xlsx", "steps": [
 The chart step answers `{"id": "drawing:1"}`; `drawing.chart {"ids": ["drawing:1"], …}` changes it
 with the members `drawing.describe` reads (`grouping`, `labels`, `axes` by id).
 
+### A template
+
+`sheet_create {"path", "from"}`, one `sheet_inspect`, then the whole workbook in one `sheet_run`:
+`content` has the first sheet's values, `formulas` and formats, `otherSheets`, and the cells a
+protected sheet takes (`unlocked`). Write the inputs with `range.setValues`, a date as
+`"2027-04-18"`: a cell keeps its format, a formula calculates again. Look for sample text left.
+
 ### When something is wrong
 
 | You see | Do |
@@ -60,7 +67,6 @@ with the members `drawing.describe` reads (`grouping`, `labels`, `axes` by id).
 | `no command X; did you mean Y?` | X is the editor's; use Y |
 | `` `id` holds 5 ``, `` `ids` holds "5" `` | name the object `"drawing:5"`, as answers and `sheet_inspect` list it |
 | `` `sheet` holds the position 0 `` | `"sheet:1"` or the sheet's name |
-| `has no parameter X (it takes …)` | use a listed parameter |
 | a colour refused | `{"rgb": "#1F4E78"}` or `{"theme": "accent1"}` |
 | `an address means something only on its sheet` | `"Data!B2"`, or the run's `target: {"id": "sheet:2"}` |
 | `chart type X` unsupported | column, bar, line, pie, area, scatter, doughnut or radar |
@@ -81,13 +87,13 @@ The kit's prefix is `sheet`. Its tools are:
 
 | Tool | Does |
 |---|---|
-| `sheet_inspect` | The workbook as JSON (its sheets, the used range and the values), with a preview |
+| `sheet_inspect` | The workbook as JSON (each sheet's values, formulas, formats and rules), with a preview |
 | `sheet_query` | Reads objects of the workbook's object model by id, or by following fields from the root |
 | `sheet_commands` | Finds commands by keywords, each with its parameter schema |
 | `sheet_run` | Runs a list of command steps; every change is a command |
 | `sheet_check` | What is wrong with the workbook, as diagnostics |
 | `sheet_create` | Makes a new `.xlsx` workbook |
-| `sheet_export` | Writes the workbook to a new PDF, PNG, CSV or HTML file |
+| `sheet_export` | Writes the workbook to a new PDF, PNG, CSV or HTML file, or a `.ksheet` as an `.xlsx` |
 | `sheet_draft_ready`, `sheet_draft_reopen` | Asks the person to review your draft, or takes it back to edit |
 
 Every tool takes `path`, the workbook's path in the workspace. With `draft: true` your edits go to
@@ -100,13 +106,17 @@ refused): `drawing.insert {"kind": "picture", "picture": {"path": "logo.png", "d
 `data.fromTextCsv {"path": "sales.csv"}` imports CSV into a new sheet (`{"text": …}` imports CSV
 text you give). Spelling (`spelling.check`) is not available.
 
-### Export one sheet
+### Export one sheet, or the whole workbook
 
 A CSV, HTML or PNG file holds one sheet: the one the workbook opens on, unless you name another by
 the id `sheet_inspect` lists, as in `sheet_export {"path": "Sales.xlsx", "to": "north.csv",
 "options": {"sheet": "sheet:2"}}`. `sheet.activate` does not choose it: after every call the
 workbook shows the sheet it showed before. A PDF takes `sheet` too, or several sheets by position (`"options": {"pages":
 "1-3"}`), and `cells` for a part of the sheet; PNG takes `cells` and `scale` (1 to 4), CSV `bom`.
+
+A `.ksheet` for someone with another spreadsheet: `sheet_export {"path": "Plan.ksheet", "to": "Plan.xlsx"}`
+writes the whole workbook, and `"to": "Plan.xltx"` a template of it. The answer's `note` names what
+the file does not hold; without one it holds everything.
 
 ### Export a workbook in DeepSeek Harness
 
@@ -130,7 +140,7 @@ of them answers `no command X; did you mean Y?`, naming the command to use:
 | move or copy a block on its sheet with everything on it | `edit.moveCells {from, to}`, `edit.moveCells {from, to, copy: true}` |
 | paste only values, formulas or formats, or turn rows into columns | `range.setValues {range, values}` with what `sheet.read` answers, `format.set {range, style}` with the style `cell.get` reads |
 | paste cells, also on another sheet | `edit.copy {range}` (or `edit.cut {range}` to move them), then `edit.paste {at}` in the same `sheet_run`: the clipboard is the call's own, empty when it starts and gone when it ends |
-| copy a cell down or across | `edit.autoFill {source, target, mode: "copy"}` |
+| copy a cell down or across | `edit.autoFill {source: "D3", target: "D3:D9", mode: "copy"}`, on the sheet the step's `at` names |
 | make, change, move, order, group, delete shapes, text boxes, pictures and charts | `drawing.insert`, `drawing.format`, `drawing.text`, `drawing.chart`, `drawing.transform`, `drawing.arrange`, `drawing.group`, `drawing.delete` |
 | a waterfall, histogram, funnel, treemap, sunburst, box and whisker, stock or bubble chart | `chart.insert {range, kind}` (the other types: `drawing.insert`) |
 | ink | `drawing.ink {strokes}`, `drawing.erase` |
@@ -159,7 +169,9 @@ A command acts on what its parameters name, never on the person's selection or a
   answers its id (`drawing.insert` answers `{"id": "drawing:1"}`); commands' `id`, `ids` and
   `chart` take that id, never the bare number, and the id names its sheet.
 - **Cells are addressed in A1 notation** on a sheet: `B2`, `A1:D10`, a cell of another sheet
-  `Data!B2` (`'My Sheet'!B2` when the name has spaces), whole rows `"2:5"` and columns `"B:D"`.
+  `Data!B2` (`'My Sheet'!B2` when the name has spaces), whole rows `"2:5"` and columns `"B:D"`,
+  which name their sheet alike (`"Data!2:5"`). A call acts on the sheet its place names; one whose
+  `sheet` names another is refused.
   Rows count from **1** and columns from **A**. An address is a position: inserting or deleting
   rows or columns moves the cells after them, and their addresses with them. A receipt names the
   rows or columns created or deleted, on which sheet, at which index; read the range again after
@@ -177,14 +189,15 @@ A command acts on what its parameters name, never on the person's selection or a
   and its filter in `autoFilter`; their ranges name rows and columns by their objects.
 - **Comments** are `CommentThread` objects: `anchor`, `kind` (`note` or `thread`), `resolved`,
   `hidden`, `range` (a thread about a range of cells) and `comments` (each with `author`, `name`,
-  `body`, `created` and `mentions`). Add one with `comment.add {cell, body}`; anchored on a range
-  (`anchor: {label: "Sheet1!B3:D7"}`), a thread is on the active cell and about the range, and a
-  comment added on any cell of the range is that thread's reply; `comment.goto {id}` selects the
-  range, the thread's cell active. A thread's id is `thread:…` and a comment's `comment:…`, as
-  `comment.list` gives them; `cell` names a thread by its cell instead. `comment.add` answers the
-  new thread's id, and `comment.reply`, or `comment.add` on a cell that has a thread, the reply's
-  own. `comment.edit {id, body}` takes a comment's own id, not a thread's and no `cell`: change your
-  own comment, not the one you answer. To
+  `body`, `created` and `mentions`). `comment.list` gives them, `{threads}`: a thread's id is
+  `thread:…` and a comment's `comment:…`, and the other comment commands take nothing else to name
+  them. Start one with `comment.add {anchor: {label: "Sheet1!B4"}, body}`, the cell with its sheet or
+  a range (`"Sheet1!B3:D7"`); the selection is not used. A cell holds one thread: answer in the one it
+  has with `comment.reply {id, body}`. `comment.add` answers the new thread's id and `comment.reply`
+  the reply's own. A comment is written as you: change the text of your own comments only
+  (`comment.edit {id, body}`), and answer those of others. `comment.delete {id}` takes a comment, the
+  others staying, or a whole thread. A thread whose cells were deleted stays, `orphaned: true`, its
+  anchor what they were: `comment.move {id, anchor}` puts it on another cell. To
   mention someone, write `@Name` in `body` and give `mentions: [{person, name, start, length}]`
   (`start`, `length` in UTF-16 units over `@Name`); `comment.edit` replaces them, so give them
   again to keep them. A cell holds a note or a thread; a note takes no
@@ -224,10 +237,24 @@ A command acts on what its parameters name, never on the person's selection or a
   "description": "Logo"}}`; `drawing.insert` takes that back (`picture: {media}` copies a picture
   the workbook holds) or a new image file, `picture: {path, description}`. It moves and resizes
   with `drawing.transform`; `drawing.format {picture: {description}}` changes its text.
-- `sheet_inspect` answers a sheet's values as `content.rows`: each row starts with its row number,
-  counted from 1, then the cell **values**. A formula cell shows its computed value, not its
-  formula. `target: {"id": "sheet:2", "range": "A1:F40"}` shows that sheet and range without
-  making the sheet active.
+- `sheet_inspect` answers the whole workbook in `content`, each value in the form the command that
+  writes it takes: the sheet the workbook opens on, and the others in `otherSheets`. A sheet has its
+  `id`, `name` and `range`, and:
+  - `rows`: each starts with its row number, counted from 1, then the cells' **values**, up to the
+    last one there is (all of them in a range you name). A formula cell shows its computed value; a
+    date is its text (`"2027-04-18"`).
+  - `formulas`: by the cells that hold them. A formula filled over cells is listed once, as the
+    first of them has it: `{"D3:D9": "=C3*1.1"}`. To write that, set D3 and `edit.autoFill` the rest.
+  - `ranges`: which cells have which `format`; `formats` lists each once, as the `style` of
+    `format.set`. Cells in no range have the workbook's default.
+  - `merges`, `validations` (as `data.validation` takes them), `tables`, `pivots`, `drawings`, and of
+    a protected sheet `unlocked`, the cells that take a value.
+
+  A long sheet or a range with many formulas, merges or validation rules is cut between
+  rows or columns. The `more` hint says how to read the rest: `target: {"id":
+  "sheet:2", "range": "A101:F180"}` shows that sheet and range without making the sheet active. A
+  text past 200 characters ends in `…` and `lengths` has its length by cell: read its `range` for
+  all of it before you write it back.
 - Diagnostics name their `sheet` and `cell` (or range) in `target`.
 
 ## Where a step acts: `target`, `at` and `on`
@@ -322,8 +349,8 @@ Each step lands on its own sheet; nothing else moves.
 
 ## Pitfalls
 
-- **Values or formulas:** `sheet_inspect` and a plain `sheet.read` show computed values. Read with
-  `"formulas": true` before you change a formula.
+- **Values or formulas:** `content.rows` and a plain `sheet.read` show computed values. Look in the
+  sheet's `formulas` before you write over a cell: a value typed there ends its formula.
 - **Name the sheet:** a step with no `target`, `at.part`, `sheet` or `Sheet!` range acts on the
   sheet the file opens on (or one the run inserted). Name the sheet when the workbook has more than
   one; `sheet.activate` is never needed to edit another sheet.

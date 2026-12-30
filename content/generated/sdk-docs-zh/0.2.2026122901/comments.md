@@ -2,7 +2,7 @@
 
 人们在批注线程里讨论文档：一个线程位于文档中的某个位置（一段文字、一个单元格、一个形状、页面上的一个点），按顺序容纳批注，并且可以被解决。16 个 kit 每一个都有批注面板，它的线程属于文档：它们随文档一起保存，并跟着所在的文字移动。编辑器和它的面板读取它们，你的页面收到它们，agent 在 kit 的目录向它提供批注命令的地方读取它们，headless 的 `kition` 从文件和已保存的批注部件中读取它们。人由你的产品提供：谁在写，其他人是谁，一个人可以提及谁，以及被提及的人怎样得知。
 
-这一页先分三个层次说明其中多少由你来接，然后讲关于人、权限、锚点和存储数据的规则，命令，错误，以及所涉及的每个成员的参考。[架构](/docs/architecture)介绍了这一页所依据的各个部分；[嵌入](/docs/embed)介绍嵌入本身。在文档中，线程和批注是每个 kit 共有的两种类型的对象，`CommentThread` 和 `Comment`（[KDM](/docs/kdm#one-table-of-objects)）；批注命令在每个 kit 中都是同一个 id（[KCA](/docs/kca#commands)），其中七个 kit 的参数也相同（[命令](#commands)）。
+这一页先分三个层次说明其中多少由你来接，然后讲关于人、权限、锚点和存储数据的规则，命令，错误，以及所涉及的每个成员的参考。[架构](/docs/architecture)介绍了这一页所依据的各个部分；[嵌入](/docs/embed)介绍嵌入本身。在文档中，线程和批注是每个 kit 共有的两种类型的对象，`CommentThread` 和 `Comment`（[KDM](/docs/kdm#one-table-of-objects)）；批注命令在每个 kit 中都是同一个 id、同一组参数和同一种应答（[命令](#commands)；还没有做到的 kit 在那里指明）。
 
 **版本。** 示例需要 SDK 0.2.9 或更高版本：`storage.documentData`、批注部件，以及事件中的 `thread:…` 和 `comment:…` id，都是 0.2.9 加入的。0.2.0 到 0.2.8 的存储是 `storage.replica`，事件给出的是不带前缀的对象 id。参考中为每个成员给出拥有它的第一个 SDK 版本。按引用文字指定的锚点（[锚点](#anchors)）是实验性的：它的名字和规则可能改变，且不保留别名。
 
@@ -198,7 +198,7 @@ await editor.ready()
 - 对于 `created`、`replied` 和 `edited`，`by` 是批注的 `author`；批注没有作者时省略。谁解决、重新打开或删除了线程不会被记录，所以这些条目没有 `by`。
 - `mentions` 是批注的提及，`[{ person, name, start, length }]`：`people.mention` 给出的这个人的 id，显示的名字，以及 `@Name` 在 `body` 中的位置（以 UTF-16 码元计）。`Comment` 类型声明了字段 `mentions` 的 kit 会保留提及（KitCommon CM-C13）；没有声明它的 kit 会拒绝带提及的批注并说明原因，它的事件也没有 `mentions`。
 - 只有带 `storage.documentData` 的编辑器才会发出这些事件：嵌入层从 kit 的 KDM 状态中读取线程。每个 kit 都保存一份 KDM 状态。
-- id 是 `thread:<id>` 和 `comment:<id>`，由 KDM 状态中对象的 id 构成。使用共享批注命令的 kit（Board、CAD、HTML、Note、Scene、Table、Vector）原样接受这些字符串，并在 `comment.list` 和批注部件中给出同样的字符串，所以你用收到的 id 回复即可。其他 kit 在它们的命令和批注部件中用自己的方式指称线程和批注（Sheet 按线程所在的单元格，`Sheet1!B4`；PDF 按注释的名字）：它们的命令所用的 id 要从它们的 `comment.list` 中取（[命令](#commands)）。
+- id 是 `thread:<id>` 和 `comment:<id>`，由 KDM 状态中对象的 id 构成。使用共享批注命令的 kit（Board、CAD、HTML、Note、Scene、Table）原样接受这些字符串，并在 `comment.list` 和批注部件中给出同样的字符串，所以你用收到的 id 回复即可。其他 kit 在它们的命令和批注部件中用自己的方式指称线程和批注（Sheet 按线程所在的单元格，`Sheet1!B4`；PDF 按注释的名字）：它们的命令所用的 id 要从它们的 `comment.list` 中取（[命令](#commands)）。
 - 事件和 `people.notify` 相互独立。不要等其中一个来处理另一个。通过 `editor.commands.run` 或由 agent 写下的批注，一进入文档就会发出事件（agent 的草稿：在这个人合并它时），但不发送通知：只有批注面板会请求 `people.notify`。
 
 ## L2：由你的页面保存的线程
@@ -246,8 +246,8 @@ const found = await editor.comments.locate([...threads.values()].map((t) => t.an
 
 Kition 没有账号，也不保存用户表。批注中的人就是你的用户，用你的 id 指称。
 
-- **id 进去和出来都不变。** `identity.user()` 给出的 id 就是这个人所写内容的 `author`，`people.mention` 给出的 id 就是每个提及的 `person`。同样的字符串会在 `comment.list`、事件和批注部件中原样回来，所以你可以在自己的用户表里查到它们。`editor.commands.run` 以这个人的 agent 的身份执行：它写下的批注带有这个人的名字，当 id 没有 `person:` 前缀时（`u_42`），以这个人的 id 作为 `author`；`person:<p>` 形式的 id 会写为 `agent:<p>`。headless 工作的 agent 以一个 agent 主体的身份写入（`kition mcp` 所服务的人对应 `agent:local`）。
-- **名字是一份快照。** 每条批注保留 `name`，即这个人写它时的名字。kit 的面板显示这个名字（没有时显示 `author` id）。`comments` 事件加上 `user`，即来自 `identity.users` 的、你那边当前的名字和头像；优先使用它，这样改了名的人在你的界面上显示新名字。一条批注是谁的，按 id 判断。只有作者是名字而没有 id 的批注（从保存名字的文件中读到的，见下文）才按名字判断：当这个名字就是某人 `identity.user()` 的名字时，它就是这个人自己的，所以两个同名的人都拥有它。
+- **id 进去和出来都不变。** `identity.user()` 给出的 id 就是这个人所写内容的 `author`，`people.mention` 给出的 id 就是每个提及的 `person`。同样的字符串会在 `comment.list`、事件和批注部件中原样回来，所以你可以在自己的用户表里查到它们。agent 和它所代表的人是两个作者：`editor.commands.run` 以这个人的 agent 的身份执行，它写下的批注带有这个人的名字，而 `author` 对于 `u_42` 这个人是 `agent:u_42`（`person:<p>` 形式的 id 则为 `agent:<p>`）。所以两者都不能修改对方批注的文字，只能批注的人也不能删除自己的 agent 写下的批注。headless 工作的 agent 也以 agent 的身份写入（`kition mcp` 所服务的人对应 `agent:local`）。
+- **名字是一份快照。** 每条批注保留 `name`，即这个人写它时的名字。kit 的面板显示这个名字（没有时显示 `author` id）。`comments` 事件加上 `user`，即来自 `identity.users` 的、你那边当前的名字和头像；优先使用它，这样改了名的人在你的界面上显示新名字。一条批注是谁的，按 id 判断。只有作者是名字而没有 id 的批注（从保存名字的文件中读到的，见下文）才按名字判断：当这个名字就是某人 `identity.user()` 的名字时，它就是这个人自己的，所以两个同名的人都拥有它。agent 不会因为名字而拥有任何批注。
 - **Office 文件保存名字，不保存 id。** `.docx`、`.xlsx` 或 `.pptx` 按格式的方式、以名字保存每条批注的作者：你的用户 id 不会写进文件。kit 把 id 保存在文档的数据中（它的 KDM 状态，以及批注部件，文件再次被读取时由批注部件把 id 补回来）。从在 Kition 之外被修改过的文件、或者别人发来的文件中读到的线程，以文件中的作者名字作为 `author`，所以 `author` 可能是一个名字，而不是你的某个 id，`identity.users` 也会被问到它。你知道的就应答，其余的省略。
 - **提及把你的 id 保存在文档的数据中。** `comment.add`、`comment.reply` 和 `comment.edit` 接受批注的 `mentions`（编辑会替换它们）。文件格式只得到名字（`@Name`，或格式自己不带 id 的提及标记）；批注部件为每个提及保存 `person`，即 `people.mention` 给出的 id，并在带批注的文件再次打开、而批注的文字仍然相同时，把它补回来。
 
@@ -274,7 +274,7 @@ Kition 没有账号，也不保存用户表。批注中的人就是你的用户�
 | `comment` | 只读；不向文件保存任何东西 | 可写、可回复、可解决；保存在文档的数据中（`storage.documentData`）；提供与人相关的服务 |
 | `view` | 只读 | 只能读；不提供 `people.mention`、`people.notify` 和 `comment.create` |
 
-谁可以修改哪条批注，按这个人的模式遵循同一条规则，由 KitCommon CM-C12 为每个 kit 规定（见 [kit 标准](/docs/platform/sets/common)）。共享的批注命令和编辑器的批注面板应用这条规则；有自己批注命令的 kit 在这些命令中应用它。嵌入层没有任何选项能改变它；要更严格，就给这个人一个更窄的模式。
+谁可以修改哪条批注，按这个人的模式遵循同一条规则，由 KitCommon CM-C12 为每个 kit 规定（见 [kit 标准](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md)）。共享的批注命令和编辑器的批注面板应用这条规则；有自己批注命令的 kit 在这些命令中应用它。嵌入层没有任何选项能改变它；要更严格，就给这个人一个更窄的模式。
 
 | 操作 | `edit` | `comment` | `view` |
 | --- | --- | --- | --- |
@@ -297,8 +297,8 @@ Kition 没有账号，也不保存用户表。批注中的人就是你的用户�
 锚点是线程所在的位置：在每个 kit 中都是同一个结构，`{ ids?, field?, range?, point?, area?, page?, quote?, label?, time?, node? }`。它指明 `ids`（文档中的对象）、一个 `page`，或者两者都有。
 
 - **把它当作令牌。** 保存你得到的锚点，原样传回。它的 id 和范围指向 kit 自己的模型：一个范围计算的是一个你的页面永远看不到的字段中的字符，而且当周围的文字变化时，kit 会移动锚点。不要自己构造锚点，也不要修改它的成员。
-- **把 `label` 和 `quote` 展示给人看。** `label` 指明位置（"B4"、"Slide 3"）；`quote` 是线程所在的文字。它们是纯文本，各自最多 500 个 UTF-16 码元。
-- `area`、`time` 和 `node` 是 `since 0.2.6`：分别是以 `point` 的单位表示的一个矩形（图像中的一个选区）、合成或序列上以 tick 表示的一个时间（每秒 254,016,000,000 个），以及 kit 自己的树中按编号指定的一个节点（设计中的一个图层）。kit 使用它的文档所具有的成员。
+- **把 `label` 和 `quote` 展示给人看。** `label` 指明位置（"B4"、"Slide 3"）；`quote` 是线程所在的文字，线程所在的文字更长时是它的开头。它们是纯文本，各自最多 500 个 UTF-16 码元。
+- `area`、`time` 和 `node` 是 `since 0.2.6`：分别是以 `point` 的单位表示的一个矩形（图像中的一个选区）、合成或序列上的一个时间，以及 kit 自己的树中按编号指定的一个节点（设计中的一个图层）。kit 使用它的文档所具有的成员。时间以 tick 存储（每秒 254,016,000,000 个），你的页面在 `comment.list`、事件和批注部件中读到的也是 tick。agent 的工具以秒读写它（`1.5`），由这些工具换算。
 - 锚点所在的位置可能消失（它所在的文字被删除了）。线程会保留；有些 kit 的 `comment.list` 把它标记为 `orphaned: true`，`comment.goto` 会拒绝它（`not-found`）。在事件中，什么都没指到的锚点是 `null`。
 - 给为 `null` 的成员（`"range": null`）就是没有给出的成员：编辑器和工作区存储都把它读作不存在。
 - 实验性，从 0.2.5 起：在有文字的 kit 中，`comment.add` 和 `comment.move` 还接受按它所引用的文字指定的锚点（`quote` 加上 `prefix`、`suffix` 或 `occurrence`，不带 `range`）。kit 把它解析为一个选区所形成的锚点。在哪里都找不到的引用文字会被拒绝；在几处都找到的引用文字也会被拒绝，除非 `prefix`、`suffix` 或 `occurrence`（从 1 开始计数）选定了其中一处。
@@ -311,7 +311,7 @@ Kition 没有账号，也不保存用户表。批注中的人就是你的用户�
 | --- | --- | --- |
 | 有批注的格式：`.docx`、`.xlsx`、`.pptx`、`.pdf`、`.psd` | 在文件里，作为格式自己的批注（PSD 的注释）；文档保存时写入 | 文件，以及 `storage.documentData`：批注部件是这些线程的镜像（`role: 'mirror'`），带有你的用户 id 和格式没有位置容纳的内容（PSD 的注释只在一个点上保存一段文字：线程的图层、已解决状态和分开的回复都在部件里） |
 | Kition 自己的格式（`.kboard`、`.ktable`……） | 在文件里 | 文件 |
-| 没有批注的格式，由 kit 的清单指明（`collaboration.comments.home`）：Note 的 `.md` 和 `.markdown`，HTML 的 `.html` 和 `.htm`，CAD 的 `.dxf`，Vector 的 `.svg` | 只在文档的数据中：批注部件是它们的归属（`role: 'home'`），KDM 状态里也有它们。Kition 不往这些文件里写任何批注、id 或隐藏块 | 文件和 `storage.documentData`；没有后者，线程只在编辑器打开期间存在 |
+| 没有批注的格式，由 kit 的清单指明（`collaboration.comments.home`）：Note 的 `.md` 和 `.markdown`，HTML 的 `.html` 和 `.htm`，以及 CAD 的 `.dxf` | 只在文档的数据中：批注部件是它们的归属（`role: 'home'`），KDM 状态里也有它们。Kition 不往这些文件里写任何批注、id 或隐藏块 | 文件和 `storage.documentData`；没有后者，线程只在编辑器打开期间存在 |
 
 - 编辑器打开时，kit 读取文件和保存的 KDM 状态，以文件为准：如果文件在编辑器之外被修改过，文档就以文件为准，包括它的批注。
 - `since 0.2.6`，批注是例外：当文件的格式没有位置容纳批注，或者文件自保存 KDM 状态以来没有变过时，保存的 KDM 状态中的线程会保留（所以评论者的线程在重新打开后仍然存在）。
@@ -320,32 +320,35 @@ Kition 没有账号，也不保存用户表。批注中的人就是你的用户�
 
 ## 命令
 
-每个 kit 都通过 id 相同的命名命令（`comment.list`、`comment.add`……）处理批注，供批注面板、你的页面、agent 和 headless 的 `kition` 使用。七个 kit 运行共享的批注命令，它们的参数和应答见下表：Board、CAD、HTML、Note、Scene、Table 和 Vector。另外九个 kit 有自己的批注命令，带有它们自己的参数和应答：Design、Doc、Film、Layout、Motion、PDF、Photo、Sheet 和 Slide。
+每个 kit 都通过 id 相同的命名命令处理批注，供批注面板、你的页面、agent 和 headless 的 `kition` 使用。你的页面和 agent 以同一种形式执行它们，在每个 kit 中都一样（[KitCommon，CM-C2a](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md#11-one-form-of-the-comment-commands-cm-c2a)）：
 
-| 命令 | 做什么 | 应答 |
-| --- | --- | --- |
-| `comment.list` | 列出线程；`resolved` 和 `author` 用于筛选 | `{ threads: [{ id, anchor, resolved, comments: [{ id, author, name?, body, created?, mentions? }] }] }` |
-| `comment.add` | 在 `anchor` 处以 `body` 开始一个线程 | `{ id }`，新线程的 id |
-| `comment.reply` | 把 `body` 加到线程 `id` 中 | `{ id }`，新批注的 id |
-| `comment.edit` | 替换批注 `id` 的文字和提及（只限它的作者） | `{}` |
-| `comment.resolve` | 解决线程 `id`（`resolved: false` 重新打开它） | `{}` |
-| `comment.move` | 把线程 `id` 移到 `anchor` | `{}` |
-| `comment.delete` | 删除批注 `id`，或删除线程 `id` 及其批注 | `{}` |
-| `comment.goto`、`comment.next`、`comment.previous` | 在编辑器中显示一个线程（Table 以外的所有 kit） | `{ id, anchor }`；"下一个"或"上一个"找不到未解决的线程时为 `{}` |
+| 命令 | 做什么 | 参数 | 应答 |
+| --- | --- | --- | --- |
+| `comment.list` | 列出线程 | `resolved`、`author`（其中有这个主体所写批注的线程），以及 kit 自己的一个按位置的筛选 | `{ threads: [{ id, anchor, resolved, orphaned?, comments: [{ id, author, name?, body, created?, mentions? }] }] }` |
+| `comment.add` | 在 `anchor` 处开始一个线程 | `anchor`、`body`、`mentions?` | `{ id }`，新线程的 id |
+| `comment.reply` | 在线程 `id` 中加一条批注 | `id`、`body`、`mentions?` | `{ id }`，新批注的 id |
+| `comment.edit` | 替换批注 `id` 的文字和提及（只限它的作者） | `id`、`body`、`mentions?` | `{}` |
+| `comment.resolve` | 解决线程 `id`；`resolved: false` 重新打开它 | `id`、`resolved?` | `{}` |
+| `comment.move` | 把线程 `id` 移到 `anchor` | `id`、`anchor` | `{}` |
+| `comment.delete` | 删除批注 `id`，或删除线程 `id` 及其批注 | `id` | `{}` |
+| `comment.goto`、`comment.next`、`comment.previous` | 在编辑器中显示一个线程（Table 以外的所有 kit） | `id`（`comment.goto`） | `{ id, anchor }`；"下一个"或"上一个"找不到未解决的线程时为 `{}` |
 
-- id 也是令牌：完全按照 kit 的 `comment.list` 给出的样子使用。在共享命令中，它们是 `thread:…` 和 `comment:…`，与 `comments` 和 `commentChanged` 事件以及批注部件中的字符串相同。
-- 在共享命令中，`comment.edit`、`comment.move` 和 `comment.delete` 遵循[权限规则](#permissions)，并同样接受 `author`。
-- 在有自己命令的 kit 中，编辑或删除之前要查看 kit 的目录（`editor.commands.list`，下面列出的 kit 页面）。它们的 `comment.edit` 和 `comment.delete` 以 `id` 指称线程、以 `comment` 指称批注，不带 `comment` 的 `comment.delete` 会删除整个线程（Sheet 的在 `comment: "0"` 时也是如此）。Sheet 的 `comment.list` 应答一个裸的线程列表，线程按所在单元格命名（`Sheet1!B4`）；Layout 的不接受筛选；PDF 的多一个 `count`；它们的"转到"、"下一个"和"上一个"应答各自的形式（Doc 是一个选区，PDF 是线程，Sheet 是它的 id）。
-- 批注以它的调用者的身份写下，并以写下的时间为日期。`author` 和 `created` 供编辑器自己的那个人使用；agent 不能给出它们。
-- 有些 kit 把其中一些命令留给人使用：agent 的工具不提供它们，每个 kit 的页面会标出它们。Table 和 Vector 保留了全部命令，包括 `comment.list`，所以在那里 agent 没有批注命令。其他所有 kit 都保留 `comment.goto`、`comment.next` 和 `comment.previous`；Board、CAD、Design、Film、HTML、Layout、Note、Photo 和 Scene 还保留 `comment.move` 和 `comment.delete`。
+- id 也是令牌：完全按照 kit 的 `comment.list` 给出的样子使用。它们是 `thread:…` 和 `comment:…`，与 `comments` 和 `commentChanged` 事件以及批注部件中的字符串相同。
+- `comment.add` 总是要带 `anchor`：不带它的调用会被拒绝，绝不会用这个人当前的选区来代替。
+- 给 `comment.delete` 一条批注的 id，它删除那条批注，保留其余的，删除线程的第一条批注时也是如此；最后一条批注删除后，线程也随之删除。给它一个线程的 id，它删除这个线程和其中的每条批注。
+- `comment.edit`、`comment.move` 和 `comment.delete` 遵循[权限规则](#permissions)。
+- 批注以它的调用者的身份写下，带有调用者自己的名字，并以写下的时间为日期。写入中的 `author`、`name` 和 `created` 供编辑器自己的那个人使用；agent 不能给出它们。
+- 各个 kit 的包正在改为这种形式。在一个 kit 的包改好之前，它接受什么、应答什么，见这个 kit 自己的页面；[差异列表](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md#111-departures-today)说明每个 kit 有什么不同：Doc、Sheet 和 Slide 的 `comment.list` 应答裸的线程列表，有些 kit 在线程的 `id` 之外以 `comment` 指称批注，有些 kit 对写入应答它所涉及的 id，Table 不向 agent 提供任何批注命令。Design 和 Music 还没有批注。编辑或删除之前，要查看 kit 的目录（`editor.commands.list`）。
+- `comment.goto`、`comment.next` 和 `comment.previous` 会移动这个人的视图，每个 kit 都把它们留给人使用：agent 的工具不提供它们。
 - 有些 kit 加上了自己的命令：Doc 的 `comment.accept` 和 `comment.reject`（修订建议），Sheet 的备注（`comment.addNote`、`comment.showNote`、`comment.convertNotes`），PDF 的标记种类和审阅状态。每个 kit 的页面列出它的命令及其参数：[Note](https://developer.kition.ai/docs/kits/note)、[Doc](https://developer.kition.ai/docs/kits/doc)、[Sheet](https://developer.kition.ai/docs/kits/sheet)、[Slide](https://developer.kition.ai/docs/kits/slide)、[PDF](https://developer.kition.ai/docs/kits/pdf)，以及[其他 kit](https://developer.kition.ai/docs/kits)；例如 [Note 的 `comment.list`](https://developer.kition.ai/docs/kits/note/commands/comment.list) 和 [`comment.add`](https://developer.kition.ai/docs/kits/note/commands/comment.add)。
 
 在打开的编辑器中用 `editor.commands.run` 执行它们，作为这个人的 agent 的一个步骤：它是 agent 的一个撤销步骤，这个人的"撤销"不会把它撤回（[KDM](/docs/kdm#undo-per-author)）。带 `origin: 'system'` 时，它根本不是撤销步骤。
 
 ```ts
 const { result } = await editor.commands.run('comment.list', { resolved: false })
-// The shared commands answer { threads }; some kits answer the bare list.
-const threads = (Array.isArray(result) ? result : ((result as { threads?: unknown[] } | null)?.threads ?? [])) as Array<{ id: string }>
+// The one form is { threads }; the packages of Doc, Sheet and Slide still answer the bare list.
+const threads = (Array.isArray(result) ? result : (result as { threads?: unknown } | null)?.threads) as Array<{ id: string }> | undefined
+if (!Array.isArray(threads)) throw new Error(`comment.list answered no threads: ${JSON.stringify(result)}`)
 if (threads.length) await editor.commands.run('comment.reply', { id: threads[0].id, body: 'Approved by legal.' })
 ```
 
@@ -353,15 +356,15 @@ if (threads.length) await editor.commands.run('comment.reply', { id: threads[0].
 
 ## 错误
 
-共享的批注命令拒绝时会说明原因：它的消息以一个代码开头（`invalid-params: …`）。通过 `editor.commands.run` 时，消息先指明步骤（``step 0 (`comment.edit`) failed: invalid-params: …``）；agent 工具以 `code` 给出代码。下表是共享命令的：有自己批注命令的 kit 用它们自己的方式表述拒绝。
+六个 kit 运行 Kition Base 的共享批注命令：Board、CAD、HTML、Note、Scene 和 Table。共享的命令拒绝时会说明原因：它的消息以一个代码开头（`invalid-params: …`）。通过 `editor.commands.run` 时，消息先指明步骤（``step 0 (`comment.edit`) failed: invalid-params: …``）；agent 工具以 `code` 给出代码。下表是共享命令的：有自己批注命令的 kit 用它们自己的方式表述拒绝。
 
 | 代码 | 什么时候 |
 | --- | --- |
-| `invalid-params` | 缺少 `id`，或者在需要线程 id（`thread:…`）或批注 id（`comment:…`）的地方给的不是；命令不接受的参数；`body` 为空或超过 10,000 个字符；`name` 超过 200 个字符；agent 或 `editor.commands.run` 给出了不是调用者自己的 `author`（编辑器自己的那个人可以指定），或者 agent 给出了 `created`，或 `created` 不是 ISO 8601 UTC；锚点不符合 kit 的形式（消息会给出该形式）；修改别人的批注而[权限规则](#permissions)不允许（`… only its author …`）；`mentions` 超出正文、落在一个字符内部、相互重叠、没有覆盖 `@` 和名字，或者给了一个 `Comment` 没有声明它的 kit |
+| `invalid-params` | 缺少 `id`，或者在需要线程 id（`thread:…`）或批注 id（`comment:…`）的地方给的不是；缺少 `anchor`；命令不接受的参数（消息会指明它接受哪些）；`body` 为空或超过 10,000 个字符；`name` 超过 200 个字符；agent、宿主的步骤或 `editor.commands.run` 给出了 `author`、`name` 或 `created`，不论它的值是什么，调用者自己的名字也包括在内（只有编辑器自己的那个人可以给出），或者 `created` 不是 ISO 8601 UTC；锚点不符合 kit 的形式（消息会给出该形式）；修改别人的批注而[权限规则](#permissions)不允许（`… only its author …`）；`mentions` 超出正文、落在一个字符内部、相互重叠、没有覆盖 `@` 和名字，或者给了一个 `Comment` 没有声明它的 kit |
 | `not-found` | 没有这个 id 的线程或批注（"`comment.list` gives the ids"）；锚点指向文档中没有的对象或页面；`comment.goto` 的线程所在的位置已经不在；（实验性）文档中没有的引用文字，有附近的文档文字时会一并给出 |
 | `invalid-value` | （实验性）在几处都找到、又没有区分开的引用文字，最多给出其中十处；`occurrence` 超过了最后一处 |
 | `read-only` | `comment` 模式的人执行了一个改动不止批注的命令；`view` 模式的人改动了任何东西；你在打开的编辑器中的 agent 在 `comment` 或 `view` 模式下写入了任何东西 |
-| `conflict` | （agent 工具，带 `basis`）自 agent 读取以来，另一个写入者修改了命令所依赖的东西（线程的解决状态或锚点、批注的文字），例如回复一个别人已经解决了的线程；什么都没有执行 |
+| `conflict` | （agent 工具，带 `basis`）自 agent 读取以来，另一个写入者修改了命令所依赖的东西（线程的解决状态或锚点、批注的文字；删除整个线程时，是其中的每条批注），例如回复一个别人已经解决了的线程，或者删除一个别人回复过的线程；什么都没有执行 |
 
 你的服务在你的 `services` 中以抛出一个带 `reason` 的错误来拒绝：
 
@@ -419,10 +422,10 @@ threads`，并且不发出任何事件。
 | `range` | `{ start, end }` | `field` 中的一段文字或一组单元格 | 0.2.0 |
 | `point` | `{ x, y }` | 对象或页面上的一个点，以文档单位表示 | 0.2.0 |
 | `page` | `string` | 页面、幻灯片、工作表或画板，按 id | 0.2.0 |
-| `quote` | `string` | 它所在的文字，最多 500 个 UTF-16 码元 | 0.2.0 |
+| `quote` | `string` | 它所在的文字，或这段文字的开头：最多 500 个 UTF-16 码元 | 0.2.0 |
 | `label` | `string` | 位置的简短名字，最多 500 个 UTF-16 码元 | 0.2.0 |
 | `area` | `{ x, y, width, height }` | 以 `point` 的单位表示的一个矩形 | 0.2.6 |
-| `time` | 整数 | 以 tick 表示的一个时间 | 0.2.6 |
+| `time` | 整数 | 以 tick 表示的一个时间（agent 的工具给出秒） | 0.2.6 |
 | `node` | 整数 | kit 自己的树中的一个节点 | 0.2.6 |
 
 ### 你实现的（`identity`、`services`）
@@ -450,4 +453,4 @@ threads`，并且不发出任何事件。
 | `editor.comments.show` | `(threads: EmbedShownThread[]) => void` | L2：交给 kit 标记的你的线程，`[{ id, anchor, resolved, count }]`，每次都给出完整的列表 | 0.2.0 | `editor.comments.show(shown())` |
 | `editor.comments.locate` | `(anchors: EmbedCommentAnchor[]) => Promise<boolean[]>` | L2：kit 现在能否找到每个锚点；没有 `comment-anchors` 的 kit 全部为 `false` | 0.2.0 | `await editor.comments.locate([thread.anchor])` |
 
-完整的嵌入参考，包括其他所有选项和成员，见[嵌入参考](/docs/platform/reference/embed)；这些服务的传输格式见 [Kit UI 协议](/docs/platform/reference/ui-protocol)第 7k 节。
+完整的嵌入参考，包括其他所有选项和成员，见[嵌入参考](/docs/platform/reference/embed)；这些服务的传输格式见 [Kit UI 协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)第 7k 节。
