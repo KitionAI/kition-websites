@@ -49,11 +49,11 @@ export interface LiveKitPackage {
  * note), else the kit's first featured sample in the kition-showcase index (doc, photo).
  */
 export const LIVE_KITS: Record<LiveKitId, LiveKitPackage> = {
-  sheet: { id: 'kit.sheet', name: 'Sheet', path: '/sheet-ui/', sample: { kit: 'sheet', slug: 'household-budget', file: 'household-budget.xlsx', title: 'Household Budget', bytes: 11204 }, mime: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', sizeMb: 9 },
-  slide: { id: 'kit.slide', name: 'Slide', path: '/slide-ui/', sample: { kit: 'slide', slug: 'quarterly-review', file: 'quarterly-review.pptx', title: 'Quarterly Business Review', bytes: 31490 }, mime: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', sizeMb: 12 },
-  doc: { id: 'kit.doc', name: 'Doc', path: '/doc-ui/', sample: { kit: 'doc', slug: 'project-proposal', file: 'project-proposal.docx', title: 'Community Solar Proposal', bytes: 12238 }, mime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', sizeMb: 11 },
+  sheet: { id: 'kit.sheet', name: 'Sheet', path: '/sheet-ui/', sample: { kit: 'sheet', slug: 'household-budget', file: 'household-budget.xlsx', title: 'Household Budget', bytes: 11204 }, mime: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', sizeMb: 11 },
+  slide: { id: 'kit.slide', name: 'Slide', path: '/slide-ui/', sample: { kit: 'slide', slug: 'quarterly-review', file: 'quarterly-review.pptx', title: 'Quarterly Business Review', bytes: 31490 }, mime: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', sizeMb: 13 },
+  doc: { id: 'kit.doc', name: 'Doc', path: '/doc-ui/', sample: { kit: 'doc', slug: 'project-proposal', file: 'project-proposal.docx', title: 'Community Solar Proposal', bytes: 12238 }, mime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', sizeMb: 13 },
   photo: { id: 'kit.photo', name: 'Photo', path: '/photo-ui/', sample: { kit: 'photo', slug: 'autumn-sale-poster', file: 'autumn-sale-poster.psd', title: 'Autumn Sale Poster', bytes: 579987 }, mime: 'image/vnd.adobe.photoshop', sizeMb: 13 },
-  note: { id: 'kit.note', name: 'Note', path: '/note-ui/', sample: { kit: 'note', slug: 'weekly-team-sync', file: 'weekly-team-sync.md', title: 'Weekly Team Sync', bytes: 1055 }, mime: 'text/markdown', sizeMb: 6 },
+  note: { id: 'kit.note', name: 'Note', path: '/note-ui/', sample: { kit: 'note', slug: 'weekly-team-sync', file: 'weekly-team-sync.md', title: 'Weekly Team Sync', bytes: 1055 }, mime: 'text/markdown', sizeMb: 7 },
 }
 
 export const LIVE_KIT_IDS = Object.keys(LIVE_KITS) as LiveKitId[]

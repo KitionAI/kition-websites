@@ -12,7 +12,7 @@ npm i @kition/sdk
 
 ## 2. 在你的 CDN 上托管 kit 包
 
-编辑器就是一组静态文件：它的页面、WebAssembly 引擎和它用到的字体。把它们托管在你的 CDN、对象存储或任何静态托管服务上。有人打开文件时，浏览器从这个地址下载编辑器、`.wasm` 和文档需要的字体：Note 第一次大约下载 6 MB，之后从缓存读取。这个过程不涉及任何 Kition 服务器，Kition 也不为你的产品托管 kit 包。
+编辑器就是一组静态文件：它的页面、WebAssembly 引擎和它用到的字体。把它们托管在你的 CDN、对象存储或任何静态托管服务上。有人打开文件时，浏览器从这个地址下载编辑器、`.wasm` 和文档需要的字体：Note 第一次大约下载 7 MB，之后从缓存读取。这个过程不涉及任何 Kition 服务器，Kition 也不为你的产品托管 kit 包。
 
 一条命令从 npm 取得 Note（[@kition/note](https://www.npmjs.com/package/@kition/note) 和它的字体所在的包），并写出两个文件夹：`note-ui/` 是编辑器，`resources/` 是字体，由你托管的所有 kit 共用。
 

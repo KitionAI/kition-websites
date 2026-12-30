@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of content/pages/dev/sdk-quick-start.md (the docs' Quick start page, written for the site).
-Translated from English revision sha256 eebe6151eab1f7467554d842229b00204201235e6f179adb67d1cdf0d2599bc4
+Translated from English revision sha256 d14d6cfc02da3248593c27766eba27cdead96243fefc39dcd131a77a25f73758
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 安装 @kition/sdk，把 kit 包（静态文件：编辑器及其 WebAssembly 引擎）放到你自己的 CDN 上，把编辑器挂载到一个元素上，并通过你自己的存储保存：四步得到一个可用的文档编辑器。
@@ -19,7 +19,7 @@ npm i @kition/sdk
 
 ## 2. 在你的 CDN 上托管 kit 包
 
-编辑器就是一组静态文件：它的页面、WebAssembly 引擎和它用到的字体。把它们托管在你的 CDN、对象存储或任何静态托管服务上。有人打开文件时，浏览器从这个地址下载编辑器、`.wasm` 和文档需要的字体：Note 第一次大约下载 6 MB，之后从缓存读取。这个过程不涉及任何 Kition 服务器，Kition 也不为你的产品托管 kit 包。
+编辑器就是一组静态文件：它的页面、WebAssembly 引擎和它用到的字体。把它们托管在你的 CDN、对象存储或任何静态托管服务上。有人打开文件时，浏览器从这个地址下载编辑器、`.wasm` 和文档需要的字体：Note 第一次大约下载 7 MB，之后从缓存读取。这个过程不涉及任何 Kition 服务器，Kition 也不为你的产品托管 kit 包。
 
 一条命令从 npm 取得 Note（[@kition/note](https://www.npmjs.com/package/@kition/note) 和它的字体所在的包），并写出两个文件夹：`note-ui/` 是编辑器，`resources/` 是字体，由你托管的所有 kit 共用。
 

@@ -9,7 +9,7 @@
  * One line a kit: `ok`, `FAIL` (the editor broke, with what went wrong) or `SLOW` (the connection
  * from this computer dropped, or was still downloading when the time was up, which says nothing about
  * the editor: run it again). It exits 1 unless every kit is ok. One kit at a time, since each downloads
- * 6 to 13 MB and the page gives up on an editor after 90 seconds.
+ * 7 to 13 MB and the page gives up on an editor after 90 seconds.
  */
 import { pathToFileURL } from 'node:url'
 import { LIVE_KITS } from './check-fresh.mjs'

@@ -17,7 +17,7 @@ of it ([distribution](/docs/distribution)).
 
 An editor is static files: its pages, its WebAssembly engine, and the fonts it uses. Host them on
 your CDN, object storage or any static host. When someone opens a file, the browser downloads the
-editor, the `.wasm` and the fonts the document needs from that address, about 6 MB for Note the first time
+editor, the `.wasm` and the fonts the document needs from that address, about 7 MB for Note the first time
 and then from its cache. No Kition server is involved, and Kition does not host kit packages for your product.
 
 One command gets Note from npm ([@kition/note](https://www.npmjs.com/package/@kition/note), and the

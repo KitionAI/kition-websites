@@ -12,7 +12,7 @@ import { thumbSize } from '../../lib/sample-thumb'
 export type LiveLinkStatus = 'poster' | 'loading' | 'ready' | 'error'
 type Failure = DemoLinkFailure | 'timeout'
 
-/** How long the framed editor may take to say it is ready (the browser downloads the Note editor, about 6 MB). */
+/** How long the framed editor may take to say it is ready (the browser downloads the Note editor, about 7 MB). */
 export const READY_TIMEOUT_MS = 90_000
 
 const MESSAGES: Record<Failure, string> = {
