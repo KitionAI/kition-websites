@@ -68,7 +68,7 @@ describe('skill Markdown', () => {
   it('keeps a table row whole when its code has a |, and shows the |', async () => {
     const md = '| Field | Value |\n| --- | --- |\n| `shape` | `{shape: linear|radial}` and ``a|b`` |\n\nOutside `a|b` stays.\n```\n| `x|y` |\n```\n'
     expect(tableCodePipes(md)).toBe('| Field | Value |\n| --- | --- |\n| `shape` | `{shape: linear\\|radial}` and ``a\\|b`` |\n\nOutside `a|b` stays.\n```\n| `x|y` |\n```\n')
-    await at('/skills/design-editing')
+    await at('/skills/mockup-editing')
     const table = screen.getAllByRole('table').find((t) => within(t).queryByText(/linear\|radial/))
     expect(table).toBeDefined()
     expect(document.body.textContent).not.toMatch(/`\{kind: "gradient"/)

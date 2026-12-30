@@ -112,7 +112,7 @@ describe('tools/sync-commands.mjs', () => {
     expect(editorOnly(entries, 'file.properties')).toBe(false)
     expect(withheldParams(entries, 'text.mark')).toEqual(['units'])
     expect(withheldParams(entries, 'page.add')).toEqual([])
-    expect(withheldParams(entries, 'comment.add').sort()).toEqual(['author', 'created'])
+    expect(withheldParams(entries, 'comment.add').sort()).toEqual(['author', 'created', 'name'])
     expect(withheldParams(entries, 'edit.undo')).toEqual(['scope'])
     expect(AGENT_CLOSED).toContain('comment.edit#author')
     // `false` opens one of Kition's defaults, an exact key wins over its family, and nothing else may be `false`.
@@ -121,6 +121,8 @@ describe('tools/sync-commands.mjs', () => {
     expect(editorOnly(opened, 'file.inspect')).toBe(true)
     expect(editorOnly(opened, 'file.save')).toBe(true)
     expect(withheldParams(opened, 'edit.undo')).toEqual([])
+    // Who a comment is by is the caller: no manifest opens it.
+    expect(withheldParams(editorOnlyEntries({ editorOnly: { 'comment.add#name': false, 'comment.add#created': false } }), 'comment.add').sort()).toEqual(['author', 'name'])
     expect(() => editorOnlyEntries({ editorOnly: { 'shape.insert': false } })).toThrow(/only opens/)
     expect(() => editorOnlyEntries({ editorOnly: { 'shape.insert': '' } })).toThrow(/uses instead/)
     expect(() => editorOnlyEntries({ exclude: ['a'] })).toThrow(/agent.exclude/)
