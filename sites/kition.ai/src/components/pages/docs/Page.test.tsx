@@ -36,7 +36,7 @@ describe('docs pages render their inline Markdown', () => {
     expect(install).toMatch(/<li>Start Kition\. [^<]*<code[^>]*>workspace<\/code>/)
     const provider = render('/docs/configure-provider')
     expect(provider).toMatch(/<li>Open Settings › <strong[^>]*>Models &amp; providers<\/strong> and select OpenAI or DeepSeek, or click <strong[^>]*>Add custom<\/strong> for another endpoint, such as Kimi \(see <a [^>]*href="\/docs\/providers\/common-models-setup"[^>]*>DeepSeek and Kimi<\/a>\)\./)
-    expect(provider).toMatch(/<li>Click <strong[^>]*>Sync now<\/strong>\. Kition asks the provider for its models/)
+    expect(provider).toMatch(/<li>Paste the key into <strong[^>]*>API key<\/strong> and click <strong[^>]*>Save<\/strong> beside it\. Kition then asks the provider for its models/)
     expect(provider).toMatch(/<th scope="row"[^>]*>OpenAI<\/th><td[^>]*>An OpenAI API key<\/td><td[^>]*><code[^>]*>https:\/\/api\.openai\.com\/v1<\/code><\/td>/)
   })
 

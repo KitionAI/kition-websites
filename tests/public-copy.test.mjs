@@ -181,13 +181,13 @@ test('launch-fix-1228: the PDF page gives the marks the editor has no tool for t
   for (const line of lines) expect(line).toMatch(/^Your AI also adds what the editor has no tool for/)
 })
 
-// Kition Desktop since 0.2.2026122908 (src-tauri/src/workspace/earlier_design.rs): opening such a file writes the .kmockup beside it.
+// Kition Desktop since 0.2.2026122908 (crates/kition-workspace/src/earlier_design.rs): opening such a file writes the .kmockup beside it.
 test('launch-fix-1228: the Mockup pages say what Kition Desktop does with a .kdesign file of the earlier Design', () => {
   const guide = guideText(publicDocPages().find((page) => page.path === 'kits/mockup/get-started'))
   const [limit, ...others] = KIT_INFO.mockup.limits.filter((line) => line.includes('.kdesign'))
   expect(others).toEqual([])
   for (const text of [guide, limit]) {
-    expect(text).toMatch(/Kition Desktop makes a `?\.kmockup`? file with the same content beside it when you open it, and moves the old file to the Trash/)
+    expect(text).toMatch(/Kition Desktop makes a `?\.kmockup`? file with the same content beside it when you open it, and leaves the old file unchanged/)
     expect(text).not.toMatch(/Export what you want to keep|save what you want to keep/)
   }
 })
