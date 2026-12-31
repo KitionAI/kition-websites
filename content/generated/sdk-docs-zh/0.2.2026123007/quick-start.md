@@ -38,7 +38,7 @@ curl -fsSI "${kit_url%/}/engine/kition_note_kit_bg.wasm" | grep -i '^content-typ
 - CORS：框架本身不需要；如果你的页面要审阅 agent 的草稿，就允许它读取 `model/schema.json`；
 - 把 `assets/` 和 `resources/` 下带哈希的文件缓存一年（`immutable`），其余文件缓存较短时间，这样新版本才能到达用户。
 
-完整清单以及确切的策略，见[嵌入参考](https://github.com/KitionAI/kition-sdk/blob/main/docs/platform/reference/embed.md#3-hosting-kit-packages)（"Hosting kit packages"）；[Embed](/embed#host-the-kit) 有同样的步骤。
+完整清单以及确切的策略，见[嵌入参考](/docs/platform/reference/embed#3-hosting-kit-packages)（"Hosting kit packages"）；[Embed](/embed#host-the-kit) 有同样的步骤。
 
 ## 3. 挂载
 

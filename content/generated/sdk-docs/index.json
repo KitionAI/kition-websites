@@ -1,5 +1,6 @@
 {
-  "source": "kition-sdk@sdk-v0.2.2026122901 (f86d5fa)",
+  "source": "kition-sdk@sdk-v0.2.2026123007 (fdc8382)",
+  "text": "kition-sdk@2b0ed6e (0.2.2026123007, after sdk-v0.2.2026123007)",
   "pages": [
     {
       "slug": "overview",
@@ -139,8 +140,90 @@
       ]
     },
     {
-      "slug": "agents-why",
+      "slug": "one-way",
       "order": 2,
+      "title": "One way for each thing: the ideas behind Kition’s architecture",
+      "nav": "The ideas behind it",
+      "description": "Why 16 editors share one engine for browser and server, one set of commands, one kind of change, one name for each concept and one list of errors: for each idea what goes wrong without it, what it costs, and what keeps it true.",
+      "source": "kition-sdk docs/sdk/one-way.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "The problem: 16 editors, three kinds of user",
+          "id": "the-problem-16-editors-three-kinds-of-user"
+        },
+        {
+          "depth": 2,
+          "text": "The ideas at a glance",
+          "id": "the-ideas-at-a-glance"
+        },
+        {
+          "depth": 2,
+          "text": "One engine everywhere",
+          "id": "one-engine-everywhere"
+        },
+        {
+          "depth": 2,
+          "text": "One set of commands for every user",
+          "id": "one-set-of-commands-for-every-user"
+        },
+        {
+          "depth": 2,
+          "text": "One kind of change",
+          "id": "one-kind-of-change"
+        },
+        {
+          "depth": 2,
+          "text": "One name for each concept",
+          "id": "one-name-for-each-concept"
+        },
+        {
+          "depth": 2,
+          "text": "One list of errors",
+          "id": "one-list-of-errors"
+        },
+        {
+          "depth": 2,
+          "text": "One way to say what changed",
+          "id": "one-way-to-say-what-changed"
+        },
+        {
+          "depth": 2,
+          "text": "One writer, and versions instead of merges",
+          "id": "one-writer-and-versions-instead-of-merges"
+        },
+        {
+          "depth": 2,
+          "text": "One owner for files and people: the host",
+          "id": "one-owner-for-files-and-people-the-host"
+        },
+        {
+          "depth": 2,
+          "text": "One place for what kits share",
+          "id": "one-place-for-what-kits-share"
+        },
+        {
+          "depth": 2,
+          "text": "An idea holds only when something checks it",
+          "id": "an-idea-holds-only-when-something-checks-it"
+        },
+        {
+          "depth": 2,
+          "text": "What this means when you build on it",
+          "id": "what-this-means-when-you-build-on-it"
+        }
+      ],
+      "images": [
+        {
+          "src": "/docs/images/three-layers.svg",
+          "width": 960,
+          "height": 660
+        }
+      ]
+    },
+    {
+      "slug": "agents-why",
+      "order": 3,
       "title": "Why agents work well with Kition: the principles",
       "nav": "Why agents work well",
       "description": "Why an AI agent creates, edits and checks documents through Kition’s kits more reliably than by clicking through an editor or rewriting a file’s bytes: each principle with the problem it solves, what Kition does instead, the mechanism behind it and a real example.",
@@ -212,7 +295,7 @@
     },
     {
       "slug": "khp",
-      "order": 3,
+      "order": 4,
       "title": "KHP: how an agent talks to a kit",
       "nav": "KHP",
       "description": "The Kit Harness Protocol, the top of Kition’s three layers: the open protocol by which an AI agent uses a kit, what it promises the agent and the person who started it, how Kition implements it, and why it is built so.",
@@ -299,7 +382,7 @@
     },
     {
       "slug": "kca",
-      "order": 4,
+      "order": 5,
       "title": "KCA: what an agent can read and change",
       "nav": "KCA",
       "description": "The Kit Control API, the middle of Kition’s three layers: each kit’s commands, object types and fields, the one vocabulary for their values across the 16 kits, the checks that keep its names stable, and why each rule is what it is.",
@@ -391,7 +474,7 @@
     },
     {
       "slug": "kdm",
-      "order": 5,
+      "order": 6,
       "title": "KDM: how a document is stored",
       "nav": "KDM",
       "description": "The Kit Data Model, the bottom of Kition’s three layers: a document as objects, every change a transaction with an author, undo and drafts on those changes, what goes into the person’s file and what the host keeps beside it, and why.",
@@ -508,7 +591,7 @@
     },
     {
       "slug": "quick-start",
-      "order": 6,
+      "order": 7,
       "title": "Quick start: a real editor in your page",
       "nav": "Quick start",
       "description": "Install @kition/sdk, put the kit package (static files: the editor and its WebAssembly engine) on your own CDN, mount the editor on an element and save through your own storage: a working document editor in four steps.",
@@ -543,7 +626,7 @@
     },
     {
       "slug": "embed",
-      "order": 7,
+      "order": 8,
       "title": "Embed in your page: kit editors with @kition/sdk/embed",
       "nav": "Embed: in your page",
       "description": "Mount a kit’s editor with KitionEmbed.mount over your storage and your users (the editor and its WebAssembly engine load from your CDN), check the document, and review an agent’s draft or let your agent work in the open editor.",
@@ -578,7 +661,7 @@
     },
     {
       "slug": "url",
-      "order": 8,
+      "order": 9,
       "title": "Embed by link: a kit editor in a signed iframe (@kition/sdk/embed/server)",
       "nav": "Embed: by link",
       "description": "Run @kition/sdk/embed/server, mint a signed iframe URL on your server for one person and one file, and answer the HMAC-signed callbacks that read and save the file in your storage. Single-user, free, no key.",
@@ -618,7 +701,7 @@
     },
     {
       "slug": "viewer",
-      "order": 9,
+      "order": 10,
       "title": "Viewer: preview files read-only, and ask your assistant about them",
       "nav": "Viewer",
       "description": "Open an attachment read-only with no toolbar: the file name picks the kit, your storage only reads, and your assistant answers questions about the open document without being able to change it.",
@@ -658,7 +741,7 @@
     },
     {
       "slug": "comments",
-      "order": 10,
+      "order": 11,
       "title": "Comments: threads in the document, people from your product",
       "nav": "Comments",
       "description": "Comment threads in every kit wired to your product's people at three levels, with permissions, anchors, stored data, commands, errors and a reference.",
@@ -755,7 +838,7 @@
     },
     {
       "slug": "document-data",
-      "order": 11,
+      "order": 12,
       "title": "Document data: what a document keeps beside its file",
       "nav": "Document data",
       "description": "What a document keeps beside its file: the file id you give, its parts (KDM state, comments), one commit per version, unreadable data, workspaces.",
@@ -827,7 +910,7 @@
     },
     {
       "slug": "script",
-      "order": 12,
+      "order": 13,
       "title": "Script documents with the object model",
       "nav": "Script",
       "description": "Read and edit a document as typed objects with @kition/sdk/script: the same script runs in a page, in Node or against a headless kit.",
@@ -836,7 +919,7 @@
     },
     {
       "slug": "headless",
-      "order": 13,
+      "order": 14,
       "title": "Headless kits: no page, no window",
       "nav": "Headless",
       "description": "Run a kit’s native engine with no window to open, edit, render and save files on servers, in batch jobs and in tests, from code or from an agent. Free, no key.",
@@ -845,7 +928,7 @@
     },
     {
       "slug": "cli",
-      "order": 14,
+      "order": 15,
       "title": "The kition command line: kits on demand",
       "nav": "kition CLI",
       "description": "kition installs kits from the kit index into a local store and runs them on a workspace folder, as Docker pulls and runs images: kit install, upgrade, add and pack, agent add, mcp, serve, gateway and doctor. Free, no key.",
@@ -940,7 +1023,7 @@
     },
     {
       "slug": "hosts",
-      "order": 15,
+      "order": 16,
       "title": "Hosts in any language: kition serve",
       "nav": "Hosts (kition serve)",
       "description": "Start kition serve on a workspace folder and open, edit, check and save files in any kit by sending JSON lines on its standard input, from Python, Node, Go or any language.",
@@ -980,7 +1063,7 @@
     },
     {
       "slug": "agent",
-      "order": 16,
+      "order": 17,
       "title": "Agents: kit tools over MCP",
       "nav": "Agents (MCP)",
       "description": "kition mcp (npm install -g @kition/cli) gives Claude, Cursor or any MCP client each kit’s tools on a workspace: inspect, run, query, batch and check, with drafts a person reviews and merges.",
@@ -1059,8 +1142,113 @@
       ]
     },
     {
+      "slug": "errors",
+      "order": 18,
+      "title": "Errors: one list of codes for every kit",
+      "nav": "Errors",
+      "description": "Every error code of the Kition SDK with what to do next: the nineteen codes of an agent’s call, the reasons of kition serve, the codes an embedded editor rejects with and the ones your services answer, and why all 16 kits share one list.",
+      "source": "kition-sdk docs/sdk/errors.md",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "The rules",
+          "id": "the-rules"
+        },
+        {
+          "depth": 2,
+          "text": "The shape of an error",
+          "id": "the-shape-of-an-error"
+        },
+        {
+          "depth": 2,
+          "text": "The codes of an agent's call",
+          "id": "the-codes-of-an-agents-call"
+        },
+        {
+          "depth": 3,
+          "text": "The call is wrong: change it",
+          "id": "the-call-is-wrong-change-it"
+        },
+        {
+          "depth": 3,
+          "text": "The document is not ready for it",
+          "id": "the-document-is-not-ready-for-it"
+        },
+        {
+          "depth": 3,
+          "text": "Conflicts and process failures",
+          "id": "conflicts-and-process-failures"
+        },
+        {
+          "depth": 3,
+          "text": "Handling them in code",
+          "id": "handling-them-in-code"
+        },
+        {
+          "depth": 2,
+          "text": "What a check finds is not an error",
+          "id": "what-a-check-finds-is-not-an-error"
+        },
+        {
+          "depth": 2,
+          "text": "The codes of kition serve",
+          "id": "the-codes-of-kition-serve"
+        },
+        {
+          "depth": 3,
+          "text": "Why the word and not the number",
+          "id": "why-the-word-and-not-the-number"
+        },
+        {
+          "depth": 2,
+          "text": "The codes in your page",
+          "id": "the-codes-in-your-page"
+        },
+        {
+          "depth": 2,
+          "text": "The codes your services answer",
+          "id": "the-codes-your-services-answer"
+        },
+        {
+          "depth": 2,
+          "text": "Why it is built this way",
+          "id": "why-it-is-built-this-way"
+        },
+        {
+          "depth": 3,
+          "text": "One list, not one per kit",
+          "id": "one-list-not-one-per-kit"
+        },
+        {
+          "depth": 3,
+          "text": "Few codes, one for each thing to do next",
+          "id": "few-codes-one-for-each-thing-to-do-next"
+        },
+        {
+          "depth": 3,
+          "text": "The message teaches the form",
+          "id": "the-message-teaches-the-form"
+        },
+        {
+          "depth": 3,
+          "text": "Refused before, or taken back after",
+          "id": "refused-before-or-taken-back-after"
+        },
+        {
+          "depth": 3,
+          "text": "Existence is not told",
+          "id": "existence-is-not-told"
+        },
+        {
+          "depth": 2,
+          "text": "Departures today",
+          "id": "departures-today"
+        }
+      ]
+    },
+    {
       "slug": "collab",
-      "order": 17,
+      "order": 19,
       "title": "Co-editing: part of Kition One",
       "nav": "Co-editing",
       "description": "The Kition SDK is single-user; co-editing is provided by Kition One. The sync protocol kition-sync/1 and its client and types stay open for hosts that build co-editing themselves.",
@@ -1069,7 +1257,7 @@
     },
     {
       "slug": "distribution",
-      "order": 18,
+      "order": 20,
       "title": "Distribution: the SDK release and the kit packages",
       "nav": "Distribution",
       "description": "What a Kition SDK release holds: kition on npm (@kition/cli), the TypeScript libraries in @kition/sdk, every kit as @kition/<kit> and @kition/<kit>-<platform>, and the kit index @kition/kits; how to verify and install them.",
@@ -1129,7 +1317,7 @@
     },
     {
       "slug": "architecture/map",
-      "order": 19,
+      "order": 21,
       "title": "Kition architecture: the map",
       "nav": "Kition architecture",
       "description": "The map of Kition's architecture: the layers, what each one owns, the rules that hold everywhere, and which page to read next.",
@@ -1170,7 +1358,7 @@
     },
     {
       "slug": "architecture/hosts",
-      "order": 20,
+      "order": 22,
       "title": "The hosts and what each provides",
       "nav": "The hosts and what each provides",
       "description": "The hosts of a kit: who runs the engine, who stores the file and its document data, which services each offers a kit, and which guide covers it.",
@@ -1231,7 +1419,7 @@
     },
     {
       "slug": "architecture/layers",
-      "order": 21,
+      "order": 23,
       "title": "The layers and where the code is",
       "nav": "The layers and where the code is",
       "description": "The six runtime layers one by one: what each owns, what crosses its boundary in which protocol, every crate and package placed in one, and their dependencies.",
@@ -1292,7 +1480,7 @@
     },
     {
       "slug": "architecture/kit-anatomy",
-      "order": 22,
+      "order": 24,
       "title": "What a kit is made of",
       "nav": "What a kit is made of",
       "description": "The parts of one kit (engine, KDM bridge and schema, command catalogue, agent settings, editor, manifest, cases) and what builds, binds and checks each.",
@@ -1353,7 +1541,7 @@
     },
     {
       "slug": "architecture/document-lifecycle",
-      "order": 23,
+      "order": 25,
       "title": "A document from open to save",
       "nav": "A document from open to save",
       "description": "One document through the layers: open, a person's edit, save, an agent's draft, close; the message of each step and what a failure tells whom.",
@@ -1394,7 +1582,7 @@
     },
     {
       "slug": "architecture/agent-path",
-      "order": 24,
+      "order": 26,
       "title": "One agent call, end to end",
       "nav": "One agent call, end to end",
       "description": "One agent tool call from an MCP client to its receipt: kition mcp, checks before anything runs, premises, headless or live steps, rollback, drafts, save.",
@@ -1465,7 +1653,7 @@
     },
     {
       "slug": "standards",
-      "order": 25,
+      "order": 27,
       "title": "Standards",
       "nav": "Standards",
       "description": "The index of Kition's standards: the rules every kit follows, each stated once with the check that enforces it.",
@@ -1481,7 +1669,7 @@
     },
     {
       "slug": "standards/commands",
-      "order": 26,
+      "order": 28,
       "title": "Command naming",
       "nav": "Command naming",
       "description": "How kits name commands and parameters: namespace.action ids, shared namespaces and verbs, catalogue entries, run steps, and the steps for a new kit.",
@@ -1562,7 +1750,7 @@
     },
     {
       "slug": "standards/agent-interface",
-      "order": 27,
+      "order": 29,
       "title": "Agent interface: one way per thing",
       "nav": "Agent interface",
       "description": "One way to do each thing in what an agent sees of a kit: ids, closed commands, value forms, reads, refusals, the start guide and the tests a kit needs.",
@@ -1603,7 +1791,7 @@
     },
     {
       "slug": "standards/vocabulary",
-      "order": 28,
+      "order": 30,
       "title": "Vocabulary: one name per concept",
       "nav": "Vocabulary",
       "description": "One name, shape and unit per concept in the 16 kits, for stored fields, command parameters, read outputs, enum values and units.",
@@ -1644,7 +1832,7 @@
     },
     {
       "slug": "standards/vocabulary-lock",
-      "order": 29,
+      "order": 31,
       "title": "Vocabulary lock: the check that keeps the kits on one vocabulary",
       "nav": "Vocabulary lock",
       "description": "The vocabulary check and its lock file: the rules S1-S7, C1-C4, X1-X2 that tools/vocabulary.mjs applies to every kit, and who may change its lists.",
@@ -1685,7 +1873,7 @@
     },
     {
       "slug": "standards/document-data",
-      "order": 30,
+      "order": 32,
       "title": "Document data: where a document's data lives",
       "nav": "Document data",
       "description": "Where a document's data lives: its file, its document data kept by the host's fileId, and the workspace's attachment store. Rules D1-D21.",
@@ -1736,7 +1924,7 @@
     },
     {
       "slug": "standards/kit-assets",
-      "order": 31,
+      "order": 33,
       "title": "Kit attachments",
       "nav": "Kit attachments",
       "description": "A kit's attachments: documents hold only kition-asset references, the host keeps the bytes, and a copy sent away is one package.",
@@ -1797,7 +1985,7 @@
     },
     {
       "slug": "standards/kit-resources",
-      "order": 32,
+      "order": 34,
       "title": "Kit resources",
       "nav": "Kit resources",
       "description": "The files a kit brings for its engine (fonts, recordings): listed in its package, in one folder for all kits, and read when a document needs them.",
@@ -1853,7 +2041,7 @@
     },
     {
       "slug": "standards/kit-repository",
-      "order": 33,
+      "order": 35,
       "title": "Kit repository",
       "nav": "Kit repository",
       "description": "What every kit repository has in common: the same top level and docs, shared files from kition-base templates, its rules in its docs, tests as the spec.",
@@ -1889,7 +2077,7 @@
     },
     {
       "slug": "standards/quality-terms",
-      "order": 34,
+      "order": 36,
       "title": "Quality terms",
       "nav": "Quality terms",
       "description": "The words of Kition's quality system (case, layer, gating test, eval, dimension, expected result, maintainer) and the words not to use.",
@@ -1930,7 +2118,7 @@
     },
     {
       "slug": "platform",
-      "order": 35,
+      "order": 37,
       "title": "Kition kit platform",
       "nav": "Kition kit platform",
       "description": "The directory of the Kition kit platform: how it differs from KHP, the roles, the capability sets and their versions, and where each requirement lives.",
@@ -1988,7 +2176,7 @@
     },
     {
       "slug": "platform/data-architecture",
-      "order": 36,
+      "order": 38,
       "title": "Data architecture",
       "nav": "Data architecture",
       "description": "How a Kition document's data is organized: five layers, the container, content encoding, value rules, shared types, each kit's files and where the code is.",
@@ -2079,7 +2267,7 @@
     },
     {
       "slug": "platform/data-model",
-      "order": 37,
+      "order": 39,
       "title": "The Kit Data Model: an introduction",
       "nav": "The Kit Data Model",
       "description": "The Kit Data Model explained: objects and field kinds, schema, transactions and changes, undo per author, drafts, live history, storage, performance rules.",
@@ -2277,7 +2465,7 @@
     },
     {
       "slug": "platform/sets/agent",
-      "order": 38,
+      "order": 40,
       "title": "KitAgent 1.4: AI on real files",
       "nav": "KitAgent 1.4",
       "description": "How Kition's kits serve the KHP tools: observe, act, verify, recover, the Kit Process Protocol binding, the embed's agent port, the MCP server and drafts.",
@@ -2433,7 +2621,7 @@
     },
     {
       "slug": "platform/kits/levels",
-      "order": 39,
+      "order": 41,
       "title": "Kit conformance levels",
       "nav": "Kit conformance levels",
       "description": "Kition's kit conformance levels L1 to L5 and how its tools test them, the levels for the Kit Data Model, and the Agent-ready stages and release tiers.",
@@ -2459,7 +2647,7 @@
     },
     {
       "slug": "platform/sets/model",
-      "order": 40,
+      "order": 42,
       "title": "KitModel 1.2: the Kit Data Model",
       "nav": "KitModel 1.2",
       "description": "The Kit Data Model's M and C rules: three kinds of change, schema, stored values, identity, transactions and undo, exchange, content encoding, files.",
@@ -2510,7 +2698,7 @@
     },
     {
       "slug": "platform/sets/files",
-      "order": 41,
+      "order": 43,
       "title": "KitFiles 1.2: files beyond the open document",
       "nav": "KitFiles 1.2",
       "description": "KitFiles: how a kit reads, creates and replaces files beyond its open document through host file handles and grants, prints, and opens new documents.",
@@ -2621,7 +2809,7 @@
     },
     {
       "slug": "platform/sets/host-actions",
-      "order": 42,
+      "order": 44,
       "title": "KitHostActions 1.0: Kition Desktop's host actions",
       "nav": "KitHostActions 1.0",
       "description": "The host actions Kition Desktop serves a kit editor: printing, commands before a document closes, signing, mail, scanning, conversion, policy, fallbacks.",
@@ -2682,7 +2870,7 @@
     },
     {
       "slug": "platform/sets/links",
-      "order": 43,
+      "order": 45,
       "title": "KitLinks 1.0: links between files, previews, and opening",
       "nav": "KitLinks 1.0",
       "description": "KitLinks: links between files, linked reads, previews of other kits' files, opening files and addresses, the host's link index, and degradation.",
@@ -2788,7 +2976,7 @@
     },
     {
       "slug": "platform/sets/pointer",
-      "order": 44,
+      "order": 46,
       "title": "KitPointer 1.0: pointer tools and selection",
       "nav": "KitPointer 1.0",
       "description": "KitPointer: what each pointer tool role does with the same gesture, what a kit reports as selected, engine and editor tools, hit testing for agents.",
@@ -2899,7 +3087,7 @@
     },
     {
       "slug": "platform/sets/embed",
-      "order": 45,
+      "order": 47,
       "title": "KitEmbed 1.10: a kit editor in any web page",
       "nav": "KitEmbed 1.10",
       "description": "KitEmbed rules EM1 to EM34 for a kit editor in another product's page: the page's storage and identity, files, links, shortcuts, and what is implemented.",
@@ -2909,7 +3097,7 @@
     },
     {
       "slug": "platform/sets/object-model",
-      "order": 46,
+      "order": 48,
       "title": "KitObjectModel 1.0: scripting a document",
       "nav": "KitObjectModel 1.0",
       "description": "KitObjectModel rules OM1 to OM10: model describe and model batch, targets, transactions and origins, read-only content, tool ids and agent names.",
@@ -2919,7 +3107,7 @@
     },
     {
       "slug": "platform/sets/collab",
-      "order": 47,
+      "order": 49,
       "title": "KitCollab 1.3: co-editing",
       "nav": "KitCollab 1.3",
       "description": "KitCollab, not in force until Kition One's co-editing is redesigned: versions, rules, agents in co-edited documents, managed co-editing with open tokens.",
@@ -2960,7 +3148,7 @@
     },
     {
       "slug": "platform/sets/extensions",
-      "order": 48,
+      "order": 50,
       "title": "KitExtensions 1.0: extending kit editors",
       "nav": "KitExtensions 1.0",
       "description": "KitExtensions rules EX1 to EX7 for extensions that add commands and panels to kit editors: the manifest, activation, permissions and the host sandbox.",
@@ -2970,7 +3158,7 @@
     },
     {
       "slug": "platform/sets/text",
-      "order": 49,
+      "order": 51,
       "title": "KitText 1.0: a document's words for search",
       "nav": "KitText 1.0",
       "description": "KitText: how a host reads a document's words for search, from the object model or file.text, and what a kit implements with TextBuilder.",
@@ -3011,7 +3199,7 @@
     },
     {
       "slug": "platform/sets/drawing",
-      "order": 50,
+      "order": 52,
       "title": "KitDrawing 1.0: drawing objects",
       "nav": "KitDrawing 1.0",
       "description": "How every kit describes and edits drawing objects (DR rules): description, commands, gestures and undo, charts, ink, text warp, stored values and members.",
@@ -3157,7 +3345,7 @@
     },
     {
       "slug": "platform/sets/common",
-      "order": 51,
+      "order": 53,
       "title": "KitCommon 1.0: what is the same in every kit",
       "nav": "KitCommon 1.0",
       "description": "The CM rules every kit shares: common commands, file output, comments, shell habits, words, icons and keys, document properties.",
@@ -3258,7 +3446,7 @@
     },
     {
       "slug": "platform/kits/manifest",
-      "order": 52,
+      "order": 54,
       "title": "Kit package and manifest",
       "nav": "Kit package and manifest",
       "description": "The full kit.json of Kition's kits: product names, and rules K1 to K26 for engine, editor, headless, files, links and data model fields.",
@@ -3279,7 +3467,7 @@
     },
     {
       "slug": "platform/shared-types",
-      "order": 53,
+      "order": 55,
       "title": "Shared types",
       "nav": "Shared types",
       "description": "Every shared type a Kition document stores, with its members, in the description language of KitModel: generated from kition-sdk schemas/shared-types.json.",
@@ -3735,7 +3923,7 @@
     },
     {
       "slug": "platform/kit-format-page",
-      "order": 54,
+      "order": 56,
       "title": "A kit's format page",
       "nav": "A kit's format page",
       "description": "The sections every kit's docs/format.md has, which are generated from the kit's model schema and which are written by hand, and when a page is complete.",
@@ -3761,7 +3949,7 @@
     },
     {
       "slug": "platform/office-types",
-      "order": 55,
+      "order": 57,
       "title": "Office stored types",
       "nav": "Office stored types",
       "description": "The stored types Kition Doc, Sheet and Slide share in kition-office-core: their N rules, the grid, descriptions, text marks and what stays a kit's own.",
@@ -3807,7 +3995,7 @@
     },
     {
       "slug": "platform/kits/call-context",
-      "order": 56,
+      "order": 58,
       "title": "Adopting call context in a kit",
       "nav": "Adopting call context in a kit",
       "description": "How a kit adopts call context: editor state, premises and receipts, guarded writes, carried consequences, ids in receipts, the editor path, a checklist.",
@@ -3973,7 +4161,7 @@
     },
     {
       "slug": "platform/licence-format",
-      "order": 57,
+      "order": 59,
       "title": "Licence format (KITION1)",
       "nav": "Licence format (KITION1)",
       "description": "The KITION1 licence token of Kition One: its encoding, claims, verification in the kition-license crate, status values, key rotation and known limits.",
@@ -4014,7 +4202,7 @@
     },
     {
       "slug": "platform/conformance",
-      "order": 58,
+      "order": 60,
       "title": "Conformance",
       "nav": "Conformance",
       "description": "When a kit, host, server or agent harness conforms to each capability set: the per-set tests, the Agent-ready suite, khp check on a Kition kit, the report.",
@@ -4070,7 +4258,7 @@
     },
     {
       "slug": "platform/kits/engine",
-      "order": 59,
+      "order": 61,
       "title": "Engine contract",
       "nav": "Engine contract",
       "description": "The E rules a kit engine guarantees its host: the exported KitDocument, errors instead of panics, engine contract 2, performance rules, command schemas.",
@@ -4116,7 +4304,7 @@
     },
     {
       "slug": "platform/kits/host",
-      "order": 60,
+      "order": 62,
       "title": "Host contract",
       "nav": "Host contract",
       "description": "The H rules a host that runs kit engines follows: a worker per document, file IO in its workspace, saves, Agent-ready hosts, linked documents, read scope.",
@@ -4152,7 +4340,7 @@
     },
     {
       "slug": "platform/kits/ui",
-      "order": 61,
+      "order": 63,
       "title": "Kit editors",
       "nav": "Kit editors",
       "description": "The U rules for a kit's own editor in a host iframe: the UI contract, co-editing on the canvas, engine tools, editor tools and the KitCommon actions.",
@@ -4198,7 +4386,7 @@
     },
     {
       "slug": "platform/reference/ui-protocol",
-      "order": 62,
+      "order": 64,
       "title": "Kit UI protocol",
       "nav": "Kit UI protocol",
       "description": "The Kit UI protocol kition-kit-ui/1 between a host and a kit editor iframe: every message both ways, theme, obligations and each capability's messages.",
@@ -4449,7 +4637,7 @@
     },
     {
       "slug": "platform/getting-the-sdk",
-      "order": 63,
+      "order": 65,
       "title": "Getting the SDK",
       "nav": "Getting the SDK",
       "description": "What the versioned Kition SDK bundle holds, how to install its npm package and kit packages, how its versions work, and which kits each SDK ships.",
@@ -4480,7 +4668,7 @@
     },
     {
       "slug": "platform/kits/implementations",
-      "order": 64,
+      "order": 66,
       "title": "Implementations",
       "nav": "Implementations",
       "description": "Non-normative: the file or crate in Kition Desktop, the SDK and Kition Console that implements each platform requirement (E, H, U, K and others).",
@@ -4511,7 +4699,7 @@
     },
     {
       "slug": "platform/managed-collab",
-      "order": 65,
+      "order": 67,
       "title": "Managed co-editing: open tokens, rooms per file, saves, host services",
       "nav": "Managed co-editing",
       "description": "A co-editing design for Kition One, not in force today: open tokens, one room per file, the save state machine, host services and comment anchors.",
@@ -4612,7 +4800,7 @@
     },
     {
       "slug": "platform/reference/contract",
-      "order": 66,
+      "order": 68,
       "title": "Kition SDK Contract",
       "nav": "Kition SDK Contract",
       "description": "The kition-kit engine contract member by member: the KitDocument trait and its exported JavaScript class, lent files, links and engine tools.",
@@ -4643,7 +4831,7 @@
     },
     {
       "slug": "platform/reference/embed",
-      "order": 67,
+      "order": 69,
       "title": "Embedding kit editors (@kition/sdk/embed)",
       "nav": "Embedding kit editors (@kition/sdk/embed)",
       "description": "The embed package in full: quick start, every option, storage provider member, editor member and event, hosting kit packages, security model, limits.",
@@ -4729,7 +4917,7 @@
     },
     {
       "slug": "platform/reference/extensions",
-      "order": 68,
+      "order": 70,
       "title": "Extensions: @kition/sdk/extensions",
       "nav": "Extensions",
       "description": "The extensions package: the extension.json manifest, panels, permissions, how a host runs an extension in its sandbox, and an example.",
@@ -4770,7 +4958,7 @@
     },
     {
       "slug": "platform/reference/kit-process-protocol",
-      "order": 69,
+      "order": 71,
       "title": "Kit Process Protocol, Version 1",
       "nav": "Kit Process Protocol, Version 1",
       "description": "The Kit Process Protocol, JSON-RPC between a host and a kit process: launch, lifecycle, documents and files, commands, view, editor context, errors.",
@@ -4971,7 +5159,7 @@
     },
     {
       "slug": "platform/reference/object-model",
-      "order": 70,
+      "order": 72,
       "title": "The object model: @kition/sdk/script",
       "nav": "The object model",
       "description": "The script package: opening a document as typed objects, proxies and sync(), how it works, headless kits, generated typings and the sets it serves.",
@@ -5017,7 +5205,7 @@
     },
     {
       "slug": "platform/reference/sync-protocol",
-      "order": 71,
+      "order": 73,
       "title": "Open sync protocol",
       "nav": "Open sync protocol",
       "description": "The kition-sync/1 protocol, not in force until Kition One's co-editing is redesigned: framing, rooms, members, saves, changes, presence, blobs, leases.",
@@ -5303,7 +5491,7 @@
     },
     {
       "slug": "platform/undo-across-remote-edits",
-      "order": 72,
+      "order": 74,
       "title": "Undo across later changes",
       "nav": "Undo across later changes",
       "description": "How kition-kdm's KdmState undoes and redoes a step after later changes from another undo scope, an imported state, a draft's merge or the system.",
@@ -5329,7 +5517,7 @@
     },
     {
       "slug": "platform/url-embedding",
-      "order": 73,
+      "order": 75,
       "title": "URL embedding: the embed server",
       "nav": "URL embedding",
       "description": "The embed server: it serves a kit editor in an iframe from a URL the integrator's server minted and reads and writes the document through HTTP callbacks.",

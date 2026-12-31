@@ -13,7 +13,7 @@
  */
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync } from 'node:fs'
+import { existsSync, mkdirSync } from 'node:fs'
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { dirname, join, posix, relative, resolve } from 'node:path'
@@ -130,25 +130,41 @@ export async function withBase(dir, paths) {
 
 /**
  * kition-sdk at one commit (its full sha), as sdkAt gives a tag: a sparse, shallow checkout of
- * `paths` in the cache, read with `read(rel)` and listed with `list(folder)`; `descends(tag)` tells whether it is after that tag.
+ * `paths` in the cache, read with `read(rel)` and listed with `list(folder)`.
  */
 export async function sdkAtCommit(commit, paths) {
   if (!/^[0-9a-f]{40}$/.test(commit)) throw new Error(`sdkAtCommit: not a full commit sha: ${commit}`)
   const dir = await checkoutAt(SDK_REPOSITORY, 'kition-sdk', commit, paths)
   const head = execFileSync(GIT, ['-C', dir, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim()
   if (head !== commit) throw new Error(`sdkAtCommit: checkout is at ${head}, not ${commit}`)
-  /** Whether the commit descends from the tag (fetches their commits, no file contents). */
-  const descends = (tag) => {
-    const git = (args) => execFileSync(GIT, ['-C', dir, ...args], { stdio: ['ignore', 'ignore', 'inherit'] })
-    git(['fetch', '--quiet', ...(existsSync(join(dir, '.git', 'shallow')) ? ['--unshallow'] : []), '--filter=tree:0', 'origin', commit, `refs/tags/${tag}:refs/tags/${tag}`])
-    try {
-      git(['merge-base', '--is-ancestor', `refs/tags/${tag}`, commit])
-      return true
-    } catch {
-      return false
-    }
+  return { dir, commit, ...(await withBase(dir, paths)) }
+}
+
+/**
+ * How a commit of a public repository stands to a tag of it: `release`, the commit the tag names now;
+ * `descends`, whether the commit is after it; and `changed`, the files that differ between the two, a moved
+ * submodule among them whatever this computer's git is set to ignore. Read from a bare clone in the cache that
+ * has the commits and trees and no file contents (a sparse, shallow checkout cannot be deepened reliably).
+ */
+export function sinceTag(tag, commit, repository = SDK_REPOSITORY, dir = join(CACHE, 'history', `${repository.split('/').at(-1)}.git`)) {
+  const git = (...args) => execFileSync(GIT, ['-C', dir, ...args], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] })
+  if (!existsSync(join(dir, 'HEAD'))) {
+    mkdirSync(dir, { recursive: true })
+    git('init', '--quiet', '--bare')
   }
-  return { dir, commit, ...(await withBase(dir, paths)), descends }
+  git('fetch', '--quiet', '--no-tags', '--force', '--filter=blob:none', repository, commit, `refs/tags/${tag}:refs/tags/${tag}`)
+  let descends = true
+  try {
+    git('merge-base', '--is-ancestor', `refs/tags/${tag}`, commit)
+  } catch (error) {
+    if (error.status !== 1) throw error
+    descends = false
+  }
+  return {
+    release: git('rev-parse', `refs/tags/${tag}^{commit}`).trim(),
+    descends,
+    changed: git('diff-tree', '-r', '-z', '--name-only', '--no-renames', '--ignore-submodules=none', `refs/tags/${tag}^{commit}`, commit).split('\0').filter(Boolean),
+  }
 }
 
 /** The files under a folder of a checkout (`rel`), as paths relative to it ('/'-separated, sorted); none when it has no such folder. */

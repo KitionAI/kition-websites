@@ -195,7 +195,15 @@ that commit. The sync fails unless the commit descends from the release's tag an
 newer than the release. The release's own guides are then an older version at
 `/docs/<released>/<slug>` (`content/generated/sdk-docs-versions`), with the version picker in the
 docs sidebar; a page of an older version names the latest one as its canonical. When the pinned
-version is released, set `DOCS_LATEST` to `null`: `/docs` is the release's tag again. A guide's SVG
+version is released, set `DOCS_LATEST` to `null`: `/docs` is the release's tag again.
+
+The docs of the release itself can also be corrected or added to without a release: `DOCS_LATEST` with
+the released version and a later kition-sdk commit. `/docs` then shows the guides at that commit as the
+release's own, with no second version. The sync fails when the commit changed anything of the release
+but what describes or tests it (`DOCS_ONLY`: `docs/`, `cases/`, `features.yaml`, the tools' tests), so a page
+cannot describe what is not released. After the next release the sync fails until the pin is `null` again.
+
+A guide's SVG
 figures (`images/<name>.svg`) are copied into the group's `images/` and served at
 `/docs/images/<name>.svg`, each with the width and height the sync records in `index.json`.
 

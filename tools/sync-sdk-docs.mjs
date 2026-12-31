@@ -26,7 +26,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { readFile } from 'node:fs/promises'
 import { join, posix } from 'node:path'
-import { BASE_REPOSITORY, ROOT, SCOPE, SDK_REPOSITORY, isMain, latestVersion, runSync, sdkAt, sdkAtCommit, sdkTag, sha256 } from './lib/sync.mjs'
+import { BASE_REPOSITORY, ROOT, SCOPE, SDK_REPOSITORY, isMain, latestVersion, runSync, sdkAt, sdkAtCommit, sdkTag, sha256, sinceTag } from './lib/sync.mjs'
 
 /**
  * The docs version /docs shows (owner 2026-12-17: the docs ahead of the release are the default): the
@@ -35,8 +35,30 @@ import { BASE_REPOSITORY, ROOT, SCOPE, SDK_REPOSITORY, isMain, latestVersion, ru
  * descends from the release's tag and the version is newer than the release; once that version is
  * released, set the pin to null and the release's tag is /docs again. The released version's guides
  * stay at /docs/<released>/<slug> (content/generated/sdk-docs-versions).
+ *
+ * With the released version itself (its number, a later commit) the pin is a later text of that
+ * release's own docs: /docs keeps the release's number and there is no second version (in the group's
+ * index.json `source` names the release the docs describe, and `text` the commit they were read at). The sync then
+ * fails unless the commit changed nothing of the release but what describes or tests it (DOCS_ONLY).
  */
-export const DOCS_LATEST = null
+export const DOCS_LATEST = { version: '0.2.2026123007', commit: '2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076' }
+
+/** What a commit may have changed since a release and still describe that release: its docs, its cases and its tools' tests. */
+export const DOCS_ONLY = [/^docs\//, /^cases\//, /^features\.yaml$/, /^tools\/[^/]+\.test\.mjs$/]
+
+/**
+ * How `/docs` stands to the release: `released`, the release's tag (no pin); `ahead`, the docs of a
+ * version after it; `same`, a later text of the release's own docs, for which `changed` lists the
+ * files that differ from the tag. Fails on a pin that is none of them.
+ */
+export function pinKind(pin, released, changed = []) {
+  if (!pin) return 'released'
+  if (newer(pin.version, released)) return 'ahead'
+  if (pin.version !== released) throw new Error(`DOCS_LATEST ${pin.version} is older than the released ${released}: set DOCS_LATEST to null`)
+  const more = changed.filter((file) => !DOCS_ONLY.some((re) => re.test(file)))
+  if (more.length) throw new Error(`DOCS_LATEST ${pin.commit} is not only the docs of ${released}; it also changes:\n${more.join('\n')}`)
+  return 'same'
+}
 
 /** The Chinese translations of the guides (written in this repository; see docs/i18n.md). */
 export const ZH_DIR = 'content/docs-zh'
@@ -100,6 +122,14 @@ export const PAGES = [
     nav: 'Architecture',
     description:
       'The pieces of a Kition SDK integration (the embed, the kit editor in an iframe, the Kit UI protocol, your providers, the kition command line and the kits’ executables), how they talk when a document is opened, edited and saved, and why each is built so.',
+  },
+  {
+    slug: 'one-way',
+    source: 'one-way.md',
+    title: 'One way for each thing: the ideas behind Kition’s architecture',
+    nav: 'The ideas behind it',
+    description:
+      'Why 16 editors share one engine for browser and server, one set of commands, one kind of change, one name for each concept and one list of errors: for each idea what goes wrong without it, what it costs, and what keeps it true.',
   },
   // Kition's three layers, one page each.
   {
@@ -244,6 +274,15 @@ export const PAGES = [
       { from: 'Receipts and `others` expose public model changes.', to: 'Kit authors should follow the' },
     ],
   },
+  // What a failed call says, for every way in: an agent's call, kition serve, the embed, the host's services.
+  {
+    slug: 'errors',
+    source: 'errors.md',
+    title: 'Errors: one list of codes for every kit',
+    nav: 'Errors',
+    description:
+      'Every error code of the Kition SDK with what to do next: the nineteen codes of an agent’s call, the reasons of kition serve, the codes an embedded editor rejects with and the ones your services answer, and why all 16 kits share one list.',
+  },
   {
     slug: 'collab',
     source: 'collab.md',
@@ -260,6 +299,10 @@ export const PAGES = [
     description:
       'What a Kition SDK release holds: kition on npm (@kition/cli), the TypeScript libraries in @kition/sdk, every kit as @kition/<kit> and @kition/<kit>-<platform>, and the kit index @kition/kits; how to verify and install them.',
     cut: [
+      // The npm package `kition`, a short name of @kition/cli, is not on npm: until it is, nobody can
+      // install it, and the workflow that publishes it is the maintainers'.
+      { from: 'The npm package `kition` (`install/npm`) is the short name of `@kition/cli`', to: 'Without Node.js, `install.sh` and `install.ps1` install the same `kition`' },
+      { from: '`.github/workflows/npm-name.yml`, run with a released version', to: '`.github/workflows/npm-deprecate.yml`, run by hand' },
       // The maintainers' own release procedure (workflow inputs, npm token secrets, the rehearsal
       // on another npm scope): nothing a reader of the site runs, and that scope is not for
       // installing from.
@@ -701,7 +744,8 @@ const zhTwin = (index, name) => index.find((p) => p.source === `kition-sdk docs/
  * version whose English is the text it was translated from (the sha256 in its top comment); a
  * translation of no version's English goes to the latest, marked stale. Its headings keep the
  * English page's ids (paired in order); its figures are content/docs-zh/images/<name>.svg, served at
- * /docs/images/zh-CN/<name>.svg. `versions`: [{ id, prefix, index, read(name) }], the latest first.
+ * /docs/images/zh-CN/<name>.svg. `versions`: [{ id, prefix, index, split, read(name) }], the latest first
+ * (`split`: a link to `main` of kition-sdk or kition-base that names a page of the version goes to that page).
  */
 async function buildZh(versions) {
   const files = {}
@@ -755,7 +799,7 @@ async function buildZh(versions) {
                 }
                 if (href.startsWith('/')) return `[${label}](${href})`
                 // Its links resolve as the English page's do: a synced page of the version stays on the site (in English where it has no Chinese).
-                const { href: to, target } = resolveLink(href, en.slug, v.ref, { file: en.source ? `docs/sdk/${name}` : guideFile(en.slug), site: v.site })
+                const { href: to, target } = resolveLink(href, en.slug, v.ref, { file: en.source ? `docs/sdk/${name}` : guideFile(en.slug), site: v.site, split: v.split })
                 return `[${target && target === `docs/sdk/${label}` ? linkLabel(label) : label}](${to})`
               }),
         )
@@ -788,28 +832,30 @@ async function build() {
   const short = sdk.commit.slice(0, 7)
   const releasedSource = `kition-sdk@${tag} (${short})`
   const pin = DOCS_LATEST
-  if (pin && !newer(pin.version, released)) throw new Error(`DOCS_LATEST ${pin.version} is not newer than the released ${released}: set DOCS_LATEST to null`)
+  const since = pin ? sinceTag(tag, pin.commit) : null
+  if (pin && since.release !== sdk.commit) throw new Error(`${tag} is at ${since.release} now, and the cache has it at ${sdk.commit}: delete ${sdk.dir} and run this again`)
+  if (pin && !since.descends) throw new Error(`DOCS_LATEST ${pin.commit} does not descend from ${tag}`)
+  const ahead = pinKind(pin, released, since?.changed) === 'ahead'
   const latestSdk = pin ? await sdkAtCommit(pin.commit, DOCS_PATHS) : sdk
-  if (pin && !latestSdk.descends(tag)) throw new Error(`DOCS_LATEST ${pin.commit} does not descend from ${tag}`)
   const latestId = pin ? pin.version : released
   const latestLabel = pin ? `${pin.version}, ${pin.commit.slice(0, 7)}, after ${tag}` : `${tag}, ${short}`
   const latest = await buildVersion({ sdk: latestSdk, label: latestLabel, ref: pin ? pin.commit : tag, prefix: '/docs', images: true, groups: true })
   const latestSource = pin ? `kition-sdk@${pin.commit.slice(0, 7)} (${pin.version}, after ${tag})` : releasedSource
-  const files = { ...latest.files, 'index.json': JSON.stringify({ source: latestSource, ...(pin ? { released: releasedSource } : {}), pages: latest.index }, null, 2) + '\n' }
+  const files = { ...latest.files, 'index.json': JSON.stringify({ ...(pin && !ahead ? { source: releasedSource, text: latestSource } : { source: latestSource }), ...(ahead ? { released: releasedSource } : {}), pages: latest.index }, null, 2) + '\n' }
   const sharedFrom = latestSdk.base ? [`github.com/KitionPkg/kition-base at ${latestSdk.base.commit}: ${DOCS_PATHS.join(', ')}`] : []
   const upstream = pin
     ? [`github.com/KitionAI/kition-sdk at ${tag} (${sdk.commit}) and its descendant ${pin.commit} (docs ${pin.version}): ${DOCS_PATHS.join(', ')}`, ...sharedFrom, `this repository: ${QUICK_START} (as quick-start.md)`]
     : [`github.com/KitionAI/kition-sdk at ${tag} (${sdk.commit}): ${DOCS_PATHS.join(', ')}`, ...sharedFrom, `this repository: ${QUICK_START} (as quick-start.md)`]
   // The older versions: the release, when /docs shows a later commit.
-  const versions = [{ id: latestId, label: latestId, released: !pin, latest: true, source: latestSource, ...(latestSdk.base ? { base: latestSdk.base.commit } : {}) }]
+  const versions = [{ id: latestId, label: latestId, released: !ahead, latest: true, source: latestSource, ...(latestSdk.base ? { base: latestSdk.base.commit } : {}) }]
   const vfiles = {}
-  const zhVersions = [{ id: latestId, prefix: '', ref: pin ? pin.commit : tag, index: latest.index, site: latest.site, read: (name) => latestSdk.read(`docs/sdk/${name}`) }]
-  if (pin) {
+  const zhVersions = [{ id: latestId, prefix: '', ref: pin ? pin.commit : tag, index: latest.index, site: latest.site, split: !!latestSdk.base, read: (name) => latestSdk.read(`docs/sdk/${name}`) }]
+  if (ahead) {
     const prefix = `/docs/${released}`
     const old = await buildVersion({ sdk, label: `${tag}, ${short}`, ref: tag, prefix, images: false })
     for (const [name, text] of Object.entries(old.files)) vfiles[`${released}/${name}`] = text
     versions.push({ id: released, label: released, released: true, latest: false, source: releasedSource, pages: old.index })
-    zhVersions.push({ id: released, prefix, ref: tag, index: old.index, site: old.site, read: (name) => sdk.read(`docs/sdk/${name}`) })
+    zhVersions.push({ id: released, prefix, ref: tag, index: old.index, site: old.site, split: !!sdk.base, read: (name) => sdk.read(`docs/sdk/${name}`) })
   }
   vfiles['index.json'] = JSON.stringify({ latest: latestId, versions }, null, 2) + '\n'
   return [

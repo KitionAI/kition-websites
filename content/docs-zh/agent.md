@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/agent.md.
-Translated from English revision sha256 6939cf6c106d940144e527d75131d184e103e0435b5ad6f1058b4d14469a2b80
+Translated from English revision sha256 d6ac1d17162d0c00ce27c7cd105eac499daeb264f601f90601e20284e22eed6a
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: kition mcp（npm install -g @kition/cli）在一个工作区上为 Claude、Cursor 或任何 MCP 客户端提供每个 kit 的工具：inspect、run、query、batch 和 check，以及由用户审阅并合并的草稿。
@@ -112,7 +112,7 @@ kition mcp                               # the same, on the folder it starts in
 | `<prefix>_create` | 在 `path` 处创建一个新文件（可选：`kind`，kit 的 `creates` 中某一项的 `id`，必须是与该路径扩展名对应的那一项；`from`，作为起点的工作区模板文件，通过 kit 的 `template.instantiate` 创建；`size`，不能与 `from` 同时使用，新文档没有尺寸的 kit 不提供它，`agent.createSize: false`） |
 | `<prefix>_export` | 以 kit 可以导出的另一种格式写出文件，作为一个新文件 `to`（`format`，以及 kit 导出命令的 `options`） |
 
-每个工具都用 `path`（相对于工作区）指定它的文件；`<prefix>_query` 用 `follow`（`slides.0.shapes`）沿着对象前进，绝不用 `path`。`draft` 是 `_inspect`、`_query`、`_run`、`_batch` 和 `_check` 的参数。工具会在执行任何操作之前拒绝它的 `inputSchema` 没有列出的参数（`invalid-params`，并说明它接受哪些参数）。失败的调用应答 `isError`，带有 `structuredContent.error.code`（`not-found`、`read-only`、`unknown-command`……），以及表示失败步骤的 `error.index`。对象也是 `kit://` 资源。告诉模型在编辑之后调用 `<prefix>_check`，并修复它报告的问题。
+每个工具都用 `path`（相对于工作区）指定它的文件；`<prefix>_query` 用 `follow`（`slides.0.shapes`）沿着对象前进，绝不用 `path`。`draft` 是 `_inspect`、`_query`、`_run`、`_batch` 和 `_check` 的参数。工具会在执行任何操作之前拒绝它的 `inputSchema` 没有列出的参数（`invalid-params`，并说明它接受哪些参数）。失败的调用应答 `isError`，带有 `structuredContent.error.code`（`not-found`、`read-only`、`unknown-command`……；[errors.md](errors.md) 列出每个错误码和接下来该做什么），以及表示失败步骤的 `error.index`。对象也是 `kit://` 资源。告诉模型在编辑之后调用 `<prefix>_check`，并修复它报告的问题。
 
 **检查结果中文档的位置。** 对没有编辑器打开的文件，`<prefix>_inspect` 把文档的成员放在顶层：`summary`、`dirty`、`canUndo`、`canRedo`、`details`。由打开该文件的编辑器应答时（`live: true`），同样的成员在 `document` 之下（`document.details`）。`canUndo` 和 `canRedo`，在这里和在写入的应答中，说的都是调用者自己：这个 agent 现在执行 `edit.undo` 或 `edit.redo` 步骤，是否会撤回一步或重做一步。在另一个 agent 的步骤之后它们为 false；对宿主的系统调用始终为 false，因为它没有撤销。用户在编辑器中能撤销什么，这里不会说明。
 
@@ -153,7 +153,7 @@ end}}, body}"`。kit 自己的关卡（kition-headless）用同样的措辞回�
 | `changesUnavailable` | `changes` 为 `null` 的原因：kit 没有对象模型、调用期间文档被替换（重新加载）了，或者文件在一个不报告变化的编辑器中打开（列出 Kit UI 能力 `changes` 的编辑器会从它的 KDM 状态报告）。绝不会用一个空的变化集来代替 |
 | `diagnostics` | `{ new, resolved }`：第一步之前和最后一步之后 kit 的检查结果，按 `code` 和 `target` 匹配 |
 
-失败的调用不应答其中任何一个，只有保存已经完成、之后的读取失败了的执行（`saved: true`）例外：它应答 `changes: null` 并带 `changesUnavailable`。参数：`changes`，三个词之一（默认为 `"summary"`：各列表合计最多 50 个对象，`truncated` 计算每个列表省略了多少，创建的对象只给出命名它的值；`"all"` 取消上限并给出每个值；`"none"` 省略 `changes`）以及 `check`（默认为 `true`；`false` 跳过两次检查）。在 mock kit 上，一次调试构建的执行裸跑用时 1.4 ms，带变化集 5.4 ms，再加上检查 5.8 ms。
+失败的调用不应答其中任何一个，只有保存已经完成、之后的读取失败了的执行（`saved: true`）例外：它应答 `changes: null` 并带 `changesUnavailable`。参数：`changes`，三个词之一（默认为 `"summary"`：各列表合计最多 50 个对象，总共最多 8,000 字节，一个对象约 2,000 字节；`truncated` 计算每个列表省略了多少，以及所有列出的对象合计省略了多少条 `edits`、多少个 `fields` 和多少个过长的 `values`；创建的对象只给出命名它的值；`"all"` 取消这两个上限并给出每个值；`"none"` 省略 `changes`）以及 `check`（默认为 `true`；`false` 跳过两次检查）。在 mock kit 上，一次调试构建的执行裸跑用时 1.4 ms，带变化集 5.4 ms，再加上检查 5.8 ms。
 
 许多对象的平移只说明一次（`footprint`）：当一个列表中至少 4 个连续的对象都有同一个数值字段改变了相同的量，而它们没有其他变化时（一次波纹编辑移动了后面的每个片段），它们的条目被替换为 `{ parent, field, from, count, shift: { field, by } }`（`from` 和 `count` 按调用之后的列表索引；`by` 是一个数，或者对于以字符串保存的整数——视频 kit 的 tick——是一个字符串）。一个列表自己的条目如果只说明了该列表变了（`{ id: "V1", fields: ["clips"], edits: [] }`），当 footprint 或该列表中创建、删除或移动的对象已经说明了这一点时，就会被省略。至少 4 个对象，其每个变化都是相同的平移，而它们不在这样的连续段中（分散在一个列表中，或不在变化集提到的任何列表中：一个场景的 200 个节点移动了同一个偏移量），作为一个按 id 列出的条目，`{ ids: [...], edits: [{ field: "location.2", by: 1 }] }`。一个对象的变化可以说明它连带了哪些不是存储层面的变化，`carries: { count, what }`（父对象的一次移动：`{ count: 200, what: "world location" }`），由它的 kit 回答（`model.carried`）；当 kit 说这次变化让它留在了对象模型中、但不再单独显示时，为 `gone: true`（并入前一个段落的段落保留它的记录）。在一个对象内部，被持有列表各项的同一个叶子上、移动了相同量的至少 4 次编辑（200 个关键帧移动了半秒：`keys.0.time`、`keys.1.time`……）作为一次编辑 `{ field:
 "keys.*.time", named?, count, shift: { by } }`，`fields` 指明这个模式。一个列表中被创建、删除或移动的对象所导致的索引平移也只说明一次：对于索引移动了相同量的、至少 4 项保留项的每个连续段，在 `footprint` 中给出 `{ parent, field, from,

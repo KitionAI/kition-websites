@@ -2,7 +2,7 @@
 
 宿主是一个在 Kition 的 kit 中打开用户文件的程序：桌面应用、服务器、脚本。它用什么语言编写都无所谓。每个宿主都以同样的方式使用 kit：它启动一个程序 `kition serve`，在这个程序的标准输入和标准输出上，用 JSON、一次一行地与它通信。文件按它们在工作区文件夹中的路径命名。
 
-`kition serve` 完成 [Kit Process Protocol](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/kit-process-protocol.md) 对宿主要求的其余事情，所以没有哪个宿主需要自己实现它：
+`kition serve` 完成 [Kit Process Protocol](/docs/platform/reference/kit-process-protocol) 对宿主要求的其余事情，所以没有哪个宿主需要自己实现它：
 
 - 当某类文件第一次被打开时，它启动对应 kit 的 headless 可执行文件，并在宿主离开时停止它；
 - 它为每个文件给 kit 一个文件句柄而不是路径，并从工作区应答 kit 的 `storage.*` 请求，绝不超出工作区，绝不涉及隐藏文件（`.git/`、`.kition/`）；
@@ -23,7 +23,7 @@ kition serve --workspace <folder>
 
 标准输入关闭时，进程先等正在执行的调用结束，再关闭它的各个 kit（它们会保存自己持有的内容），然后结束。它不会等待一个不再读取应答的宿主。
 
-这个程序和 `kition mcp` 都提供 `--sandbox`、`--no-system-fonts`、`--call-timeout-secs`（120）、`--idle-timeout-secs`（600）以及可选的 `--memory-limit-mib`。对同一个文档的调用按先进先出（FIFO）处理；不同文档有各自独立的工作进程。空闲回收会先保存未保存的状态。平台层面的强制执行、恢复以及 MCP 控制方面的缺口，见[进程控制](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/process-control.md)。
+这个程序和 `kition mcp` 都提供 `--sandbox`、`--no-system-fonts`、`--call-timeout-secs`（120）、`--idle-timeout-secs`（600）以及可选的 `--memory-limit-mib`。对同一个文档的调用按先进先出（FIFO）处理；不同文档有各自独立的工作进程。空闲回收会先保存未保存的状态。平台层面的强制执行、恢复以及 MCP 控制方面的缺口，见[进程控制](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/process-control.md)。
 
 ## 与它通信
 
@@ -57,14 +57,14 @@ kition serve --workspace <folder>
 | `documents.check` | `kit`、`documentId` | `{ diagnostics }`，kit 发现的每一条 |
 | `command.list` | `kit`，可选的 `documentId`，可选的 `query` | `{ commands }` |
 | `command.execute` | `kit`、`documentId`、`command`、`params`、`origin`（`user`、`agent` 或 `system`），可选的 `originLabel` | `{ changed, result, document }` |
-| `model.describe`、`model.batch` | `kit`、`documentId` 以及批处理内容 | 与[对象模型](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/object-model.md)中相同 |
+| `model.describe`、`model.batch` | `kit`、`documentId` 以及批处理内容 | 与[对象模型](/docs/platform/reference/object-model)中相同 |
 | `tools.list`、`tools.call` | 与 MCP 的 `tools/list` 和 `tools/call` 相同 | 各 kit 的 agent 工具，供宿主自己的 agent 使用 |
 
 `origin` 表示是谁做出的修改：`user` 是用户本人，`agent` 是代表用户行事的 agent（与 kit 的一个单独连接，带有 agent 的限制），`system` 是宿主自己代表用户行事，例如把邮件导入一个表格。`system` 修改不是一个撤销步骤：用户的撤销和 agent 的撤销都不会把它撤回。`originLabel` 在文档的历史中命名宿主的功能（`emailsync`）。无法把某个修改排除在撤销之外的 kit 会以 `command_disabled` 拒绝 `system`。
 
 ## 错误
 
-错误有一个 `code` 和一个稳定的 `data.reason`；`data.detail` 是供日志使用的消息。
+错误有一个 `code` 和一个稳定的 `data.reason`；`data.detail` 是供日志使用的消息。请按 `data.reason` 匹配：[Errors](/docs/errors) 说明为什么，以及 kit 的原因在 agent 的调用中叫什么。
 
 | 原因 | 代码 | 含义 |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ kition serve --workspace <folder>
 
 ## 自己提供文件的宿主
 
-把文件存放在本地文件夹以外地方（云存储、数据库、页面的存储）的宿主，可以改为直接对每个 kit 使用 Kit Process Protocol，并从它自己的存储提供 `storage.*`：[协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/kit-process-protocol.md)、它的 [schema](https://github.com/KitionPkg/kition-base/blob/main/schemas/kit-process-protocol.schema.json) 以及[打开的文档之外的文件](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/files.md)说明了它必须做的一切。已发布的 kit 就是它的测试：SDK 中的 `regressions/issue-2` 用例就是以这种方式驱动一个 kit 的，只用一个 socket 和 JSON。
+把文件存放在本地文件夹以外地方（云存储、数据库、页面的存储）的宿主，可以改为直接对每个 kit 使用 Kit Process Protocol，并从它自己的存储提供 `storage.*`：[协议](/docs/platform/reference/kit-process-protocol)、它的 [schema](https://github.com/KitionPkg/kition-base/blob/main/schemas/kit-process-protocol.schema.json) 以及[打开的文档之外的文件](/docs/platform/sets/files)说明了它必须做的一切。已发布的 kit 就是它的测试：SDK 中的 `regressions/issue-2` 用例就是以这种方式驱动一个 kit 的，只用一个 socket 和 JSON。
 
 ## 基于 gateway 的桌面应用
 
@@ -102,7 +102,7 @@ kition serve --workspace <folder>
    ```
 
    在 stdout 上读取就绪行，并从它指明的锁文件中读取启动令牌（[kition CLI](/docs/cli#the-gateway)）。gateway 在它的 stdin 关闭时停止、保存并删除它的锁文件，所以它绝不会比应用活得更久。
-3. 在应用的 Web 视图中，通过一个同源代理显示编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/gateway-page.md)），该代理添加 `Kition-Token`，并去掉 `Origin`、`Cookie` 和 `Referer`。
+3. 在应用的 Web 视图中，通过一个同源代理显示编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)），该代理添加 `Kition-Token`，并去掉 `Origin`、`Cookie` 和 `Referer`。
 4. 在你自己的一个连接（`Kition-Mcp-Connection`）上，通过 `POST /api/v1/mcp/kits` 写入，使用的工具与 agent 拥有的相同。对于应用自己的写入，把它们标记为应用的：
 
    ```sh

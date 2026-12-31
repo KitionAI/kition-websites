@@ -11,6 +11,26 @@ export interface ChangelogEntry {
 /** One entry per published release of Kition Desktop, newest first (the release notes on GitHub). */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.2.2026123007',
+    date: '2026-12-30',
+    highlights: [
+      'Notes, workbooks and presentations show their text as soon as the editor is there, drawn with your system’s fonts until Kition’s own are downloaded. So does a PDF that names a Chinese or Japanese font without holding it.',
+      'A .kdesign file made by the earlier Design still opens as a .kmockup copy, and the old file now stays where it is, unchanged.',
+      'Design has no AI of its own any more: the AI tab, the box on the start page, Rewrite and pictures from a sentence are gone. Ask the agent, which makes and changes the page with the same commands.',
+      'In Note, a right-click on a picture opens a menu for it: copy, delete, change or save it, and open one that is a file of the workspace.',
+      'In Doc, comments stay when a tracked move of their text is rejected or a tracked deletion is accepted, and Word Count with text boxes and notes ticked counts those in the selection too.',
+      'In Sheet, a move or a paste that would hide a value under a merged cell already there is refused, sorting keeps array formulas whole, and Total Row no longer writes over the cells below the table.',
+      'Word, RTF and HTML exports of a PDF keep a line whole when its fonts change, find more of the tables and leave watermarks out; in Word and RTF, headers and footers stay headers and footers.',
+      'Text and pictures you added to a PDF keep their place when the page is turned or cropped.',
+      'Kition says so when a draft of an AI agent could not be discarded. If you choose Discard in the chat and the agent has changed the draft of a closed file since Kition last listed it, the draft stays and opens for you to review. An open comparison of a draft stays open when a refresh fails.',
+      'On Windows, when only an administrator can change the chosen folder, Setup asks for permission if your account is an administrator’s. Otherwise it asks you to choose another folder.',
+      'Music brings in a MIDI file, from File › Import… or dropped on the editor.',
+      'Scene draws fast renders and MP4 frames with the GPU where it can, and an MP4 export can be cancelled. Opening a .blend file brings in shape keys and the nodes of materials.',
+      'Shift+F10 opens the menu of the file tree.',
+      'Every kit at 0.2.2026123007, on the Kition SDK 0.2.2026123007.',
+    ],
+  },
+  {
     version: '0.2.2026122908',
     date: '2026-12-29',
     highlights: [

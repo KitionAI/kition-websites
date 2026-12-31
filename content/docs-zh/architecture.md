@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/architecture.md.
-Translated from English revision sha256 02bc7cc72424763d7c2944817336e97c0f5e0b6b644b9453cfa00126bb739730
+Translated from English revision sha256 cdda6b496c8daf95891b32042ea6c5e4dba883fd537d9f84c3490bf1453ba7e3
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 -->
 # 架构：一个集成由哪些部分组成，以及为什么这样设计
@@ -11,7 +11,7 @@ When the English page changes, translate the change and update this hash (docs/i
 
 ![Kition 集成的组成部分：你的页面（含嵌入层，以及在 iframe 里的 kit 编辑器）、你的服务器、你的 kit CDN，以及经由 kition 命令行的 headless 路径](images/architecture.svg)
 
-每个 kit 内部分三层，各有一页：[KHP](khp.md)，agent 怎样和 kit 通信；[KCA](kca.md)，agent 能读、能改什么；[KDM](kdm.md)，文档怎样存储。
+每个 kit 内部分三层，各有一页：[KHP](khp.md)，agent 怎样和 kit 通信；[KCA](kca.md)，agent 能读、能改什么；[KDM](kdm.md)，文档怎样存储。贯穿这三层的想法写在[每件事只有一种做法](one-way.md)中。
 
 ## 组成部分
 

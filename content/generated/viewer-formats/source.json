@@ -1,25 +1,25 @@
 {
   "upstream": [
-    "@kition/kits@0.2.14 (npm, tarball sha256 3f15e163eb679a3200ac82b2fde94f71226579058ded1e58db49be0832df92cb)",
-    "@kition/board-darwin-arm64@0.2.2026122913 (npm, tarball sha256 604c105460e97f97d70ae416b54a9aac55026fc5e21e9cf857c640a8c272a51e)",
-    "@kition/cad-darwin-arm64@0.2.2026122913 (npm, tarball sha256 f944d154d614a76142ef0ff3fa91451f04da515753dccca19f5d9febb38900f2)",
-    "@kition/design-darwin-arm64@0.2.2026122914 (npm, tarball sha256 6918b29aff45306c895a53a16a6df238b2284152244f29f373eca67d0aae061e)",
-    "@kition/doc-darwin-arm64@0.2.2026122913 (npm, tarball sha256 3afd47c0718134da2489dc509df6bf07dae51a906773f3b2317513470441e529)",
-    "@kition/film-darwin-arm64@0.2.2026122913 (npm, tarball sha256 1ea00aad03d23f6399c5fdc05e13278260dec9ba1cd1ef5964bf6a2d1bd0683f)",
-    "@kition/html-darwin-arm64@0.2.2026122913 (npm, tarball sha256 395c4ae855e58b0164a111fbb23bc3e0f9215f17f32d759a4f224057180f136e)",
-    "@kition/mockup-darwin-arm64@0.2.2026122914 (npm, tarball sha256 95825944cf76477780f1cab12fc481947035106ef8989f1418527077bb5c6867)",
-    "@kition/motion-darwin-arm64@0.2.2026122913 (npm, tarball sha256 4d56f60625d8b269ceddb595942e17ddf14df369cd3c15ff1115b32ce3d62342)",
-    "@kition/music-darwin-arm64@0.2.2026122913 (npm, tarball sha256 4751ee2d3e1ce1f092468e2394181927ae4e5718b3c4b2ca0604214ec9c61202)",
-    "@kition/note-darwin-arm64@0.2.2026122913 (npm, tarball sha256 7e442d3dec851310ef473f12fca22dd1257c3de11f3b53031868abddf180e9d4)",
-    "@kition/pdf-darwin-arm64@0.2.2026122913 (npm, tarball sha256 4f29c3b82d32d01cb6f7e73d20e542ab4b2c55f9d689c7cbb097cba771b91107)",
-    "@kition/photo-darwin-arm64@0.2.2026122913 (npm, tarball sha256 cb65148bfb4bcaa2a4c68e0badc1c184993b99886f2f6c51105634d90dab6128)",
-    "@kition/scene-darwin-arm64@0.2.2026122913 (npm, tarball sha256 990f26faf2d257bdd2ebe6acc2975c35b5986a6e46ad5c11757bcc93bc17457a)",
-    "@kition/sheet-darwin-arm64@0.2.2026122913 (npm, tarball sha256 5ecbc3acaafbddcd98aaa4c90ce8a4aeb342f84d76778860c40b647fd3809061)",
-    "@kition/slide-darwin-arm64@0.2.2026122913 (npm, tarball sha256 ace970b14642808d2ef14d765db9468cab3296a18ecd44d2c12cc34646f9af3e)",
-    "@kition/table-darwin-arm64@0.2.2026122913 (npm, tarball sha256 c4d1298b88aad1d75cd7cc40ccb33f8af6c99ac2c2ff19b90aee57685f67fc00)"
+    "@kition/kits@0.2.16 (npm, tarball sha256 715ae2fe976c77af035aacca1430f6180e61dda303781fbc3afa2487ba53319e)",
+    "@kition/board-darwin-arm64@0.2.2026123007 (npm, tarball sha256 d0d88eb91bef662ed681a4d1bb5f53761e2a19e2d630d3262cd9f2c392883482)",
+    "@kition/cad-darwin-arm64@0.2.2026123007 (npm, tarball sha256 c9ddaa9f37bf0bcc5604088c47e12525d583dba8b79f728e22ad99dae07b7118)",
+    "@kition/design-darwin-arm64@0.2.2026123007 (npm, tarball sha256 47e4fb18dae58c71ee01f9de6a99ef5b7f8c4c3483769761c04f9fbebf15efe7)",
+    "@kition/doc-darwin-arm64@0.2.2026123020 (npm, tarball sha256 d721f26aaae5dc719287a33a7af3c77c9db16a5d094180389895b831b4c9abcf)",
+    "@kition/film-darwin-arm64@0.2.2026123007 (npm, tarball sha256 914d543806d6b6d44565dcfbdbb8d96573e8b969422e0e6ab2c698c50bb0eb8c)",
+    "@kition/html-darwin-arm64@0.2.2026123007 (npm, tarball sha256 189a88b901a63d3e1ff0801798b2252ae160df418ea6abf67e75a3774cd05a81)",
+    "@kition/mockup-darwin-arm64@0.2.2026123007 (npm, tarball sha256 bbaefd51330287d1101856b59ec2ea62756c1f9d844b69c4edb410239128af59)",
+    "@kition/motion-darwin-arm64@0.2.2026123007 (npm, tarball sha256 0b887ba9f32d7daa9472ff95d8a5b9e11039ec9fade5adde84eeb20bb27fcee0)",
+    "@kition/music-darwin-arm64@0.2.2026123007 (npm, tarball sha256 e3598bf85256e7e810227675a8f059a8cf69ce4c68737a72f7f1d1a236470fff)",
+    "@kition/note-darwin-arm64@0.2.2026123007 (npm, tarball sha256 182f47ff43cd772f7d251e17081c0a8a55515ce958d577649b815fb4debfcbf8)",
+    "@kition/pdf-darwin-arm64@0.2.2026123021 (npm, tarball sha256 f92ce9b46ba2ea0c0cd14470646805fe1388398166854a3d2d402d3566a5f07a)",
+    "@kition/photo-darwin-arm64@0.2.2026123007 (npm, tarball sha256 f84669032cdd55b25ab2c187a6ecca2e2d3ccd0a2f3f363416e9e1adbc40c2a1)",
+    "@kition/scene-darwin-arm64@0.2.2026123007 (npm, tarball sha256 249356236973e7e14c240c827b84f66071a1aacb3d80d8d38eec74fb56406d5b)",
+    "@kition/sheet-darwin-arm64@0.2.2026123020 (npm, tarball sha256 5f9c160d4417d4b2d9ecf0a1fea562f6fee8d7f096ce1101f9af5db377e933f6)",
+    "@kition/slide-darwin-arm64@0.2.2026123020 (npm, tarball sha256 8f0b17ff8b8028bbb2d5ca4b06bcb5a40a182acdd2f87d1a9f064a2167a41318)",
+    "@kition/table-darwin-arm64@0.2.2026123007 (npm, tarball sha256 3f7275461afdccbf302a144ff5adff03ac58d87eb79614b502280f3cfb4931ce)"
   ],
   "tool": "tools/sync-viewer-formats.mjs",
   "files": {
-    "viewer-formats.json": "dcb63792f9560044111e9beb838e62392dfccf4b97e4b4518c25e5cf3504e1cb"
+    "viewer-formats.json": "36637d8c83b02149b46d55c0581a8b1101dd131025aaac02b47dcedc0907774f"
   }
 }

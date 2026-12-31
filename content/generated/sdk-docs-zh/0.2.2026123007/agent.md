@@ -77,7 +77,7 @@ args = ["mcp", "--workspace", "/absolute/path/to/folder"]
 - **DeepSeek Harness**：npm 上的插件 `@kition/dsh-kits`（源码在 kition-sdk 的 `plugins/deepseek-harness/kition-kits` 中，附有 README）。用 `dsh plugin --profile <profile> add @kition/dsh-kits` 安装它，或者从 kition-sdk 的检出中打包它（`npm pack ./plugins/deepseek-harness/kition-kits`）并添加该归档。它运行自己的 kition（与它版本相同的 `@kition/cli`）：每个 kit 文件在右侧边栏中以其 kit 的编辑器打开，工具通过每个会话自己的 `kition gateway` 作用于该会话自己的文件夹（在打开的编辑器中实时进行），每个 kit 一个编辑技能，以及用户的草稿审阅。
 - **Kition Desktop**：它在 AI Chat 中运行的 agent 从应用本身得到这些工具（它的回环端点 `POST /api/v1/mcp/kits`），并实时编辑在 kit 编辑器中打开的文件。这个端点需要应用每次启动时生成的令牌，`kition mcp` 不会连接到它：应用之外的 agent 编辑的是磁盘上的文件。
 - **该工作区的一个 `kition gateway`**：`kition mcp` 会转发给它（[见下文](#editors-attached-to-a-gateway)）。
-- **Agent 技能**：[skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/skill/SKILL.md) 告诉编码 agent 如何使用这些工具。
+- **Agent 技能**：[skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/skill/SKILL.md) 告诉编码 agent 如何使用这些工具。
 
 ## 服务器
 
@@ -105,7 +105,7 @@ kition mcp                               # the same, on the folder it starts in
 | `<prefix>_create` | 在 `path` 处创建一个新文件（可选：`kind`，kit 的 `creates` 中某一项的 `id`，必须是与该路径扩展名对应的那一项；`from`，作为起点的工作区模板文件，通过 kit 的 `template.instantiate` 创建；`size`，不能与 `from` 同时使用，新文档没有尺寸的 kit 不提供它，`agent.createSize: false`） |
 | `<prefix>_export` | 以 kit 可以导出的另一种格式写出文件，作为一个新文件 `to`（`format`，以及 kit 导出命令的 `options`） |
 
-每个工具都用 `path`（相对于工作区）指定它的文件；`<prefix>_query` 用 `follow`（`slides.0.shapes`）沿着对象前进，绝不用 `path`。`draft` 是 `_inspect`、`_query`、`_run`、`_batch` 和 `_check` 的参数。工具会在执行任何操作之前拒绝它的 `inputSchema` 没有列出的参数（`invalid-params`，并说明它接受哪些参数）。失败的调用应答 `isError`，带有 `structuredContent.error.code`（`not-found`、`read-only`、`unknown-command`……），以及表示失败步骤的 `error.index`。对象也是 `kit://` 资源。告诉模型在编辑之后调用 `<prefix>_check`，并修复它报告的问题。
+每个工具都用 `path`（相对于工作区）指定它的文件；`<prefix>_query` 用 `follow`（`slides.0.shapes`）沿着对象前进，绝不用 `path`。`draft` 是 `_inspect`、`_query`、`_run`、`_batch` 和 `_check` 的参数。工具会在执行任何操作之前拒绝它的 `inputSchema` 没有列出的参数（`invalid-params`，并说明它接受哪些参数）。失败的调用应答 `isError`，带有 `structuredContent.error.code`（`not-found`、`read-only`、`unknown-command`……；[Errors](/docs/errors) 列出每个错误码和接下来该做什么），以及表示失败步骤的 `error.index`。对象也是 `kit://` 资源。告诉模型在编辑之后调用 `<prefix>_check`，并修复它报告的问题。
 
 **检查结果中文档的位置。** 对没有编辑器打开的文件，`<prefix>_inspect` 把文档的成员放在顶层：`summary`、`dirty`、`canUndo`、`canRedo`、`details`。由打开该文件的编辑器应答时（`live: true`），同样的成员在 `document` 之下（`document.details`）。`canUndo` 和 `canRedo`，在这里和在写入的应答中，说的都是调用者自己：这个 agent 现在执行 `edit.undo` 或 `edit.redo` 步骤，是否会撤回一步或重做一步。在另一个 agent 的步骤之后它们为 false；对宿主的系统调用始终为 false，因为它没有撤销。用户在编辑器中能撤销什么，这里不会说明。
 
@@ -121,9 +121,9 @@ kition mcp                               # the same, on the folder it starts in
 
 **长应答。** 一个步骤的 `result` 超过 8,000 个字符时会被截短：最长的列表保留开头的若干项，该步骤的条目在 `truncated` 中说明这一点（`path`、`shown`、`total`、`hint`）。被截短的一页不会带有说明这一页在哪里结束的成员（`next`、`nextOffset`、`to`、`returned`），因为从那里继续会跳过被截掉的项；`hint` 给出放得下的 `limit`。
 
-**执行失败时。** 第一个失败的步骤会让执行停下，它之前的步骤会被撤回（[`KitAgent` Recover](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/agent.md#6-recover)）。`alsoWrong` 列出后面同样有错的步骤（`index`、`message`；最多 8 个），这样再调用一次就能把它们全部改正；如果一个步骤作用的对象本来要由某个失败的步骤创建或修改，就不对它作判断。错误的输出只说明核实过的情况：当文档回到了调用之前的样子（它自那以后的修改是一个有效的空变化集，或者一个干净的文档回到了它未改变的文件之上），或者文档未保存就被关闭了（`closed: true`）时，`rolledBack` 列出这些步骤；当已知这些步骤仍然留着、但未保存时，`completed` 列出它们；当不确定哪些步骤还留着时，两个列表都没有（对于丢失了的文档，没有任何步骤是 `completed`）：继续之前先检查。撤销一旦让文档回到原样就停下，所以一次撤回了两个步骤的撤销，不会撤回更早一次调用的任何编辑。`saved: true` 表示文件已经带着 `completed` 的步骤保存，只是之后读取文档失败了：错误保留那次读取自己的代码，并且不可重试。`saved: null` 加上 `savedUnknown: true` 表示保存在文件被改动之后失败了，所以文件可能含有这些步骤：什么都不回滚，这次执行也不能重复。在任何东西执行之前就发现的拒绝，针对最早的那一步应答：一个步骤的 `params` 不是对象（包括 `null`；只有省略的 `params` 才算 `{}`）、一个导出步骤、一个名字、一个关闭的命令；被拒绝的 `at.time` 会给出所给的值。
+**执行失败时。** 第一个失败的步骤会让执行停下，它之前的步骤会被撤回（[`KitAgent` Recover](/docs/platform/sets/agent#6-recover)）。`alsoWrong` 列出后面同样有错的步骤（`index`、`message`；最多 8 个），这样再调用一次就能把它们全部改正；如果一个步骤作用的对象本来要由某个失败的步骤创建或修改，就不对它作判断。错误的输出只说明核实过的情况：当文档回到了调用之前的样子（它自那以后的修改是一个有效的空变化集，或者一个干净的文档回到了它未改变的文件之上），或者文档未保存就被关闭了（`closed: true`）时，`rolledBack` 列出这些步骤；当已知这些步骤仍然留着、但未保存时，`completed` 列出它们；当不确定哪些步骤还留着时，两个列表都没有（对于丢失了的文档，没有任何步骤是 `completed`）：继续之前先检查。撤销一旦让文档回到原样就停下，所以一次撤回了两个步骤的撤销，不会撤回更早一次调用的任何编辑。`saved: true` 表示文件已经带着 `completed` 的步骤保存，只是之后读取文档失败了：错误保留那次读取自己的代码，并且不可重试。`saved: null` 加上 `savedUnknown: true` 表示保存在文件被改动之后失败了，所以文件可能含有这些步骤：什么都不回滚，这次执行也不能重复。在任何东西执行之前就发现的拒绝，针对最早的那一步应答：一个步骤的 `params` 不是对象（包括 `null`；只有省略的 `params` 才算 `{}`）、一个导出步骤、一个名字、一个关闭的命令；被拒绝的 `at.time` 会给出所给的值。
 
-**agent 不执行的东西。** kit 在其 `kit.json` 的 `agent.editorOnly` 中把一些命令留给人使用，每个都注明 agent 应改用什么（键 `<command>#<parameter>` 保留一个参数）：`<prefix>_commands` 不列出它们，指定了其中之一的 `<prefix>_run` 步骤或 `<prefix>_batch` 命令操作会在任何东西执行之前，以那段文字被拒绝（`unknown-command`，参数则为 `invalid-params`）。如果一次搜索只找到这样的命令（搜的是其中一个的 id，或者没有任何提供给 agent 的命令包含全部搜索词），应答会说明它们归编辑器使用，并在 `editorOnly` 中列出它们，每个都带有那段文字（`{id, title?, instead}`），这样 agent 就不会以为 kit 做不到这件事。以 `nothing` 开头的文字表示没有这样的调用。在每个 kit 中，无需声明，有三个工具已经会做的读取对 agent 关闭：`file.inspect`（用 `<prefix>_inspect`）、`file.render`（带 `preview: true` 的 `<prefix>_inspect`）和 `file.export`（`<prefix>_export`）。工具仍然会替 agent 执行它们。`file.properties` 保持开放：它也会写入文档的标题和元数据。agent 的批注以其调用者的身份、用调用者自己的名字、在写入的那一刻写入：`comment.add` 和 `comment.reply` 的 `author`、`name` 和 `created`，以及 `comment.edit`、`comment.move` 和 `comment.delete` 的 `author`，在每个 kit 中也都对 agent 关闭（agent 以它的调用者的身份移动和删除批注）。agent 的撤销只撤销 agent 自己的步骤：Kition 的工具在 agent 的撤销范围内执行 agent 的每一次 `edit.undo` 和 `edit.redo`，两者的 `scope` 在每个 kit 中都对 agent 关闭（给出它的步骤会被拒绝：`edit.undo` 不带它）。kit 为这些之一写的自己的条目，会改写拒绝的措辞；`false`（`"file.render": false`）则为该 kit 的 agent 打开它（[manifest K21](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/manifest.md)）。
+**agent 不执行的东西。** kit 在其 `kit.json` 的 `agent.editorOnly` 中把一些命令留给人使用，每个都注明 agent 应改用什么（键 `<command>#<parameter>` 保留一个参数）：`<prefix>_commands` 不列出它们，指定了其中之一的 `<prefix>_run` 步骤或 `<prefix>_batch` 命令操作会在任何东西执行之前，以那段文字被拒绝（`unknown-command`，参数则为 `invalid-params`）。如果一次搜索只找到这样的命令（搜的是其中一个的 id，或者没有任何提供给 agent 的命令包含全部搜索词），应答会说明它们归编辑器使用，并在 `editorOnly` 中列出它们，每个都带有那段文字（`{id, title?, instead}`），这样 agent 就不会以为 kit 做不到这件事。以 `nothing` 开头的文字表示没有这样的调用。在每个 kit 中，无需声明，有三个工具已经会做的读取对 agent 关闭：`file.inspect`（用 `<prefix>_inspect`）、`file.render`（带 `preview: true` 的 `<prefix>_inspect`）和 `file.export`（`<prefix>_export`）。工具仍然会替 agent 执行它们。`file.properties` 保持开放：它也会写入文档的标题和元数据。agent 的批注以其调用者的身份、用调用者自己的名字、在写入的那一刻写入：`comment.add` 和 `comment.reply` 的 `author`、`name` 和 `created`，以及 `comment.edit`、`comment.move` 和 `comment.delete` 的 `author`，在每个 kit 中也都对 agent 关闭（agent 以它的调用者的身份移动和删除批注）。agent 的撤销只撤销 agent 自己的步骤：Kition 的工具在 agent 的撤销范围内执行 agent 的每一次 `edit.undo` 和 `edit.redo`，两者的 `scope` 在每个 kit 中都对 agent 关闭（给出它的步骤会被拒绝：`edit.undo` 不带它）。kit 为这些之一写的自己的条目，会改写拒绝的措辞；`false`（`"file.render": false`）则为该 kit 的 agent 打开它（[manifest K21](/docs/platform/kits/manifest)）。
 
 **命令不接受的成员。** 给出这样一个成员的步骤会被拒绝（`invalid-params`），只列出提供给 agent 的成员（不包括上面那些）、与之相似的那个已提供成员，以及唯一的写法：`` `task.set` has no parameter `done` (it takes `id`, `checked`); write it as
 task.set {id, checked} ``。这种写法是命令加上它提供的成员（可选成员后面加 `?`），除非 kit 在 `agent.editorOnly` 中以 `<command>#*` 声明了它，用于列表无法显示其形状的成员：`"comment.add#*": "comment.add {anchor: {range: {start,
@@ -146,7 +146,7 @@ end}}, body}"`。kit 自己的关卡（kition-headless）用同样的措辞回�
 | `changesUnavailable` | `changes` 为 `null` 的原因：kit 没有对象模型、调用期间文档被替换（重新加载）了，或者文件在一个不报告变化的编辑器中打开（列出 Kit UI 能力 `changes` 的编辑器会从它的 KDM 状态报告）。绝不会用一个空的变化集来代替 |
 | `diagnostics` | `{ new, resolved }`：第一步之前和最后一步之后 kit 的检查结果，按 `code` 和 `target` 匹配 |
 
-失败的调用不应答其中任何一个，只有保存已经完成、之后的读取失败了的执行（`saved: true`）例外：它应答 `changes: null` 并带 `changesUnavailable`。参数：`changes`，三个词之一（默认为 `"summary"`：各列表合计最多 50 个对象，`truncated` 计算每个列表省略了多少，创建的对象只给出命名它的值；`"all"` 取消上限并给出每个值；`"none"` 省略 `changes`）以及 `check`（默认为 `true`；`false` 跳过两次检查）。在 mock kit 上，一次调试构建的执行裸跑用时 1.4 ms，带变化集 5.4 ms，再加上检查 5.8 ms。
+失败的调用不应答其中任何一个，只有保存已经完成、之后的读取失败了的执行（`saved: true`）例外：它应答 `changes: null` 并带 `changesUnavailable`。参数：`changes`，三个词之一（默认为 `"summary"`：各列表合计最多 50 个对象，总共最多 8,000 字节，一个对象约 2,000 字节；`truncated` 计算每个列表省略了多少，以及所有列出的对象合计省略了多少条 `edits`、多少个 `fields` 和多少个过长的 `values`；创建的对象只给出命名它的值；`"all"` 取消这两个上限并给出每个值；`"none"` 省略 `changes`）以及 `check`（默认为 `true`；`false` 跳过两次检查）。在 mock kit 上，一次调试构建的执行裸跑用时 1.4 ms，带变化集 5.4 ms，再加上检查 5.8 ms。
 
 许多对象的平移只说明一次（`footprint`）：当一个列表中至少 4 个连续的对象都有同一个数值字段改变了相同的量，而它们没有其他变化时（一次波纹编辑移动了后面的每个片段），它们的条目被替换为 `{ parent, field, from, count, shift: { field, by } }`（`from` 和 `count` 按调用之后的列表索引；`by` 是一个数，或者对于以字符串保存的整数——视频 kit 的 tick——是一个字符串）。一个列表自己的条目如果只说明了该列表变了（`{ id: "V1", fields: ["clips"], edits: [] }`），当 footprint 或该列表中创建、删除或移动的对象已经说明了这一点时，就会被省略。至少 4 个对象，其每个变化都是相同的平移，而它们不在这样的连续段中（分散在一个列表中，或不在变化集提到的任何列表中：一个场景的 200 个节点移动了同一个偏移量），作为一个按 id 列出的条目，`{ ids: [...], edits: [{ field: "location.2", by: 1 }] }`。一个对象的变化可以说明它连带了哪些不是存储层面的变化，`carries: { count, what }`（父对象的一次移动：`{ count: 200, what: "world location" }`），由它的 kit 回答（`model.carried`）；当 kit 说这次变化让它留在了对象模型中、但不再单独显示时，为 `gone: true`（并入前一个段落的段落保留它的记录）。在一个对象内部，被持有列表各项的同一个叶子上、移动了相同量的至少 4 次编辑（200 个关键帧移动了半秒：`keys.0.time`、`keys.1.time`……）作为一次编辑 `{ field:
 "keys.*.time", named?, count, shift: { by } }`，`fields` 指明这个模式。一个列表中被创建、删除或移动的对象所导致的索引平移也只说明一次：对于索引移动了相同量的、至少 4 项保留项的每个连续段，在 `footprint` 中给出 `{ parent, field, from,
@@ -181,7 +181,7 @@ count, shift: { index } }`（200 个图层中最底层的移到了最顶层：`{
 
 #### 文件中发生的修改
 
-当文件在 agent 对它的上一次调用结束之后发生了变化（另一个程序保存了它）时，下一次调用会让 kit 重新读取它一次，并把服务器上次提供的文档与现在读到的文档进行比较。前者是在任何东西要求 kit 打开文件之前（kit 在打开一个文件、而该文件已变化时，可能会重新读取一个干净的文档），从 kit 仍然持有的文档中读取的，并且只有当 kit 持有的文档处于服务器上次提供的对象模型版本时才这样做；否则（kit 自己读取了文件，或被重新启动了），这次变化是 `unknown`。两次读取逐个对象配对，而不是按对象 id 比较：从文件构建 KDM 状态的 kit 每次读取都会生成新的对象 id，只有工具 id 能保留下来（配对方式：[数据模型](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/data-model.md)，"Two reads of one file compared"）。所以 `others` 像回执一样说明同事的编辑（`shape:9/2` 在 `body.paragraphs.0.text` 处，修改前和修改后），一张共享媒体获得了新 id 的图片没有变化，而对没有 agent 能够命名的对象（版式、母版、媒体）的修改，在 `unnamed` 中按类型计数。再次保存而未修改的文件（换了一种形式：包的部件被重新排序或重新存储）不算变化：什么都不报告，也不拒绝。按编号指定的部件会像其他变化一样跟踪这次变化（在步骤编号的那张幻灯片之前插入一张幻灯片是 `relocated`，删除它是 `deleted`）。
+当文件在 agent 对它的上一次调用结束之后发生了变化（另一个程序保存了它）时，下一次调用会让 kit 重新读取它一次，并把服务器上次提供的文档与现在读到的文档进行比较。前者是在任何东西要求 kit 打开文件之前（kit 在打开一个文件、而该文件已变化时，可能会重新读取一个干净的文档），从 kit 仍然持有的文档中读取的，并且只有当 kit 持有的文档处于服务器上次提供的对象模型版本时才这样做；否则（kit 自己读取了文件，或被重新启动了），这次变化是 `unknown`。两次读取逐个对象配对，而不是按对象 id 比较：从文件构建 KDM 状态的 kit 每次读取都会生成新的对象 id，只有工具 id 能保留下来（配对方式：[数据模型](/docs/platform/data-model)，"Two reads of one file compared"）。所以 `others` 像回执一样说明同事的编辑（`shape:9/2` 在 `body.paragraphs.0.text` 处，修改前和修改后），一张共享媒体获得了新 id 的图片没有变化，而对没有 agent 能够命名的对象（版式、母版、媒体）的修改，在 `unnamed` 中按类型计数。再次保存而未修改的文件（换了一种形式：包的部件被重新排序或重新存储）不算变化：什么都不报告，也不拒绝。按编号指定的部件会像其他变化一样跟踪这次变化（在步骤编号的那张幻灯片之前插入一张幻灯片是 `relocated`，删除它是 `deleted`）。
 
 当另一个程序对对象重新编号时（两个形状交换了编号，内容不变），`others` 用一行（`renumbered`）说明这一点，而不是把每个形状的文本说成变成了另一个的文本，指定其中之一的写入会以 `unknown` 被拒绝，并带有它的 id，提示重新 inspect。这次拒绝给出的 `revision` 是 agent 自己的 `basis`，而不是当前的：一个修订版本的意思是"你已经看到了文档到此为止的样子"，用更新的修订版本重试会让过期的 id 变成当前的，从而写进另一个形状。所以在一次读取（`_inspect`、`_query`）给出 agent 现在的 id 之前，重试会再次被拒绝。
 
@@ -205,9 +205,9 @@ count, shift: { index } }`（200 个图层中最底层的移到了最顶层：`{
 
 ### 回执、替换和声明
 
-kit 作者应遵循[调用上下文指南](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/call-context.md)来处理声明、隔离的 batch 规划、投影对象、回调和历史限制。[环境任务](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/env.md)使用同样受防护的调用进行重放。
+kit 作者应遵循[调用上下文指南](/docs/platform/kits/call-context)来处理声明、隔离的 batch 规划、投影对象、回调和历史限制。[环境任务](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/env.md)使用同样受防护的调用进行重放。
 
-示例：[examples/agent-mcp](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2026122901/examples/agent-mcp) 在一个笔记中追加一节，然后让 Note kit 检查它。
+示例：[examples/agent-mcp](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/agent-mcp) 在一个笔记中追加一节，然后让 Note kit 检查它。
 
 ## 连接到 gateway 的编辑器
 
@@ -220,7 +220,7 @@ kition mcp: workspace /Users/me/notes: relaying to the Kition gateway (pid 32783
 
 之后每条消息都带着 gateway 的令牌（从它的锁文件读取）发往 gateway 的 `POST /api/v1/mcp/kits`，应答回到 stdout 上。对一个在连接到 gateway 的编辑器中打开的文件的调用，在那个编辑器中执行，作为编辑器历史中的一步（属于 agent 的撤销范围：agent 的 `edit.undo` 在那里撤回它，用户自己的撤销不动它），并应答 `live: true`；对任何其他文件的调用在 gateway 的 headless kit 中执行。Claude Code、Codex、Cursor 和 DeepSeek Harness 不需要其他任何东西：它们的 `kition mcp` 会自行转发。
 
-gateway 的编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/gateway-page.md)）就是这样一个编辑器：它用 kit 的能力（`context`、`changes`、`model`……）应答桥的 `kit/documents`，所以 gateway 能规划一次执行的调用上下文，为回执和修订链跟踪编辑器的 KDM 状态（`version`、`changes {since}`），并像在 headless 路径上一样防护前提（`premise`）。
+gateway 的编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)）就是这样一个编辑器：它用 kit 的能力（`context`、`changes`、`model`……）应答桥的 `kit/documents`，所以 gateway 能规划一次执行的调用上下文，为回执和修订链跟踪编辑器的 KDM 状态（`version`、`changes {since}`），并像在 headless 路径上一样防护前提（`premise`）。
 
 - 每个转发的 `kition mcp` 都是与 gateway 的一个独立连接（`Kition-Mcp-Connection` 头，16 到 128 个字母、数字、`-` 或 `_`）：它的请求 id 和取消都只属于它自己，它是一个独立的 agent，以客户端的 `clientInfo.name` 命名，gateway 重启后仍是同一个。`POST /api/v1/mcp/kits` 的任何其他客户端也可以用同样的方式命名它的连接（[kition CLI](/docs/cli#the-gateway) 列出了这些请求头）。
 - 宿主自己的写入（邮件同步、导入）不是 agent 的：使用宿主的令牌，一条消息可以请求 `origin: "system"`，它的执行就是应用的修改，不属于任何撤销历史，它的步骤和 agent 的写法相同（[Hosts (kition serve)](/docs/hosts#a-desktop-app-on-the-gateway)）。转发的 `kition mcp` 永远做不到。
@@ -256,7 +256,7 @@ await drafts.merge(draft.path) // the person approved: the draft becomes the fil
 | `drafts merge <path> [--overwrite [--file-version <sha256> --data-version <version>]]` | `{ path, merged, sha256, versions, warnings?, draftKept? }`；KDM 状态的草稿会像保存那样，在文件旁边、在分叉时读到的数据之上保存它的批注部件；做不到时（或者分叉时没有读取数据，或者草稿无法删除），文件照样合并，草稿被保留（`draftKept: true`），`warnings` 说明原因。`versions` 是合并之后留下的 `{ file, data }`：保留的草稿与这些版本的比较只包含合并自己的修改。当文件或它的批注在草稿分出之后发生了变化时，以 `stale` 拒绝；当文件的 headless 文档还有未保存的修改或未保存下来的数据时，以 `unsaved` 拒绝 |
 | `drafts discard <path>` | `{ path, discarded }`；草稿无法删除时为 `discarded: false` 并带 `warnings` |
 
-比较最多保留 50 个对象、每个嵌套列表 50 个条目、每个值 80 个 Unicode 字符，`diff.truncated` 计算省略了多少，长值用 `{ excerpt, length }` 表示。文件拷贝会导出并配对它们的状态。见[比较的形状和限制](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/implementations.md#manifests-and-headless-drafts)。
+比较最多保留 50 个对象、每个嵌套列表 50 个条目、每个值 80 个 Unicode 字符，`diff.truncated` 计算省略了多少，长值用 `{ excerpt, length }` 表示。文件拷贝会导出并配对它们的状态。见[比较的形状和限制](/docs/platform/kits/implementations#manifests-and-headless-drafts)。
 
 自分叉以来改了什么，对文件和它的文档数据分开说明：`changed` 列出 `file`、`data` 或两者，列出任何一项时 `stale` 为 true；`versions` 是 `{ file, data }`，即文件的 SHA-256（文件读不出来时为 `null`）和数据版本，只从文件 id 的清单中读取（什么都没保存时为 `none`，清单读不出来时为 `null`）。`draft.json` 中的 `dataRead` 说明分叉时读到了什么数据：`read`（在 `dataGeneration` 处）、`none`（什么都没保存）或 `unknown`（没有读出来、kit 无法把它带进来，或者草稿是文件的一份拷贝）；没有读到数据的分叉，无论是否覆盖，都绝不会把批注写在它上面。只用 `--overwrite` 时只替换变化了的文件；只有当覆盖指明了比较所应答的 `versions`（`--file-version`、`--data-version`，数据读不出来时为 `null`）时，变化了的批注才会被替换，如果其中任何一个自那以后又变了，合并会再次以 `stale` 被拒绝。在保留了草稿的合并之后，再次合并是一次普通的合并，会以 `stale` 被拒绝（文件现在已经是合并后的那个）；这时用户要用覆盖来合并，指明一次读得出数据的比较所给的版本。
 
@@ -276,7 +276,7 @@ kit 像处理其他文件一样读取和保存该文件，加密保持原样。�
 - `path` 是打开的文档的名字；只列出 kit 的编辑器支持的工具（有对象模型时的 `<prefix>_query`/`_batch`，有检查时的 `_check`，有草稿时的草稿工具）；
 - 应答和错误代码与 `kition mcp` 的相同。
 
-没有转发时，agent 像上面那样以 headless 方式处理文件，文件的版本改变时页面会重新加载。[examples/agent-mcp/live.mjs](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/examples/agent-mcp/live.mjs) 通过示例页面在一个打开的笔记中起草。
+没有转发时，agent 像上面那样以 headless 方式处理文件，文件的版本改变时页面会重新加载。[examples/agent-mcp/live.mjs](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/agent-mcp/live.mjs) 通过示例页面在一个打开的笔记中起草。
 
 ## 存储之外的 kit
 
@@ -289,4 +289,4 @@ kition mcp --workspace <folder> --kit <path>          # one kit executable (repe
 
 使用 `--kits-dir` 或 `--kit` 时，不使用存储，也不安装任何 kit（[kition CLI](/docs/cli#your-agent)）。`--kits-dir` 指定一个文件夹，其中每个 kit 一个文件夹，各自含有它的 `kit.json`；服务器在它旁边、通过 `KITION_KIT_<KIT>_BINARY` 或在 PATH 上找到每个 kit 的可执行文件，并在标准错误上说明它没有为哪个 kit 找到可执行文件（`--list-kits` 给出同样的原因）。`drafts` 命令接受同样的选项（`kition mcp drafts list --workspace <folder> --kits-dir <folder>`）。当一个 `kition gateway` 服务该工作区时，`kition mcp` 会转发给它，kit 是 gateway 的（[见上文](#editors-attached-to-a-gateway)）；`--no-relay` 让它们留在它自己的进程中。在 `mcpServers` 文件中，命令是 `kition`，参数是 `["mcp", "--workspace", "<folder>", "--kits-dir", "<folder>"]`。
 
-Kition kit 平台：[agent 工具](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/agent.md)：工具、对象模型工具、错误代码、资源、验证，以及 DeepSeek Harness。
+Kition kit 平台：[agent 工具](/docs/platform/sets/agent)：工具、对象模型工具、错误代码、资源、验证，以及 DeepSeek Harness。

@@ -274,7 +274,7 @@ Kition 没有账号，也不保存用户表。批注中的人就是你的用户�
 | `comment` | 只读；不向文件保存任何东西 | 可写、可回复、可解决；保存在文档的数据中（`storage.documentData`）；提供与人相关的服务 |
 | `view` | 只读 | 只能读；不提供 `people.mention`、`people.notify` 和 `comment.create` |
 
-谁可以修改哪条批注，按这个人的模式遵循同一条规则，由 KitCommon CM-C12 为每个 kit 规定（见 [kit 标准](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md)）。共享的批注命令和编辑器的批注面板应用这条规则；有自己批注命令的 kit 在这些命令中应用它。嵌入层没有任何选项能改变它；要更严格，就给这个人一个更窄的模式。
+谁可以修改哪条批注，按这个人的模式遵循同一条规则，由 KitCommon CM-C12 为每个 kit 规定（见 [kit 标准](/docs/platform/sets/common)）。共享的批注命令和编辑器的批注面板应用这条规则；有自己批注命令的 kit 在这些命令中应用它。嵌入层没有任何选项能改变它；要更严格，就给这个人一个更窄的模式。
 
 | 操作 | `edit` | `comment` | `view` |
 | --- | --- | --- | --- |
@@ -320,7 +320,7 @@ Kition 没有账号，也不保存用户表。批注中的人就是你的用户�
 
 ## 命令
 
-每个 kit 都通过 id 相同的命名命令处理批注，供批注面板、你的页面、agent 和 headless 的 `kition` 使用。你的页面和 agent 以同一种形式执行它们，在每个 kit 中都一样（[KitCommon，CM-C2a](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md#11-one-form-of-the-comment-commands-cm-c2a)）：
+每个 kit 都通过 id 相同的命名命令处理批注，供批注面板、你的页面、agent 和 headless 的 `kition` 使用。你的页面和 agent 以同一种形式执行它们，在每个 kit 中都一样（[KitCommon，CM-C2a](/docs/platform/sets/common#11-one-form-of-the-comment-commands-cm-c2a)）：
 
 | 命令 | 做什么 | 参数 | 应答 |
 | --- | --- | --- | --- |
@@ -338,7 +338,7 @@ Kition 没有账号，也不保存用户表。批注中的人就是你的用户�
 - 给 `comment.delete` 一条批注的 id，它删除那条批注，保留其余的，删除线程的第一条批注时也是如此；最后一条批注删除后，线程也随之删除。给它一个线程的 id，它删除这个线程和其中的每条批注。
 - `comment.edit`、`comment.move` 和 `comment.delete` 遵循[权限规则](#permissions)。
 - 批注以它的调用者的身份写下，带有调用者自己的名字，并以写下的时间为日期。写入中的 `author`、`name` 和 `created` 供编辑器自己的那个人使用；agent 不能给出它们。
-- 各个 kit 的包正在改为这种形式。在一个 kit 的包改好之前，它接受什么、应答什么，见这个 kit 自己的页面；[差异列表](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md#111-departures-today)说明每个 kit 有什么不同：Doc、Sheet 和 Slide 的 `comment.list` 应答裸的线程列表，有些 kit 在线程的 `id` 之外以 `comment` 指称批注，有些 kit 对写入应答它所涉及的 id，Table 不向 agent 提供任何批注命令。Design 和 Music 还没有批注。编辑或删除之前，要查看 kit 的目录（`editor.commands.list`）。
+- 各个 kit 的包正在改为这种形式。在一个 kit 的包改好之前，它接受什么、应答什么，见这个 kit 自己的页面；[差异列表](/docs/platform/sets/common#11-1-departures-today)说明每个 kit 有什么不同：Doc、Sheet 和 Slide 的 `comment.list` 应答裸的线程列表，有些 kit 在线程的 `id` 之外以 `comment` 指称批注，有些 kit 对写入应答它所涉及的 id，Table 不向 agent 提供任何批注命令。Design 和 Music 还没有批注。编辑或删除之前，要查看 kit 的目录（`editor.commands.list`）。
 - `comment.goto`、`comment.next` 和 `comment.previous` 会移动这个人的视图，每个 kit 都把它们留给人使用：agent 的工具不提供它们。
 - 有些 kit 加上了自己的命令：Doc 的 `comment.accept` 和 `comment.reject`（修订建议），Sheet 的备注（`comment.addNote`、`comment.showNote`、`comment.convertNotes`），PDF 的标记种类和审阅状态。每个 kit 的页面列出它的命令及其参数：[Note](https://developer.kition.ai/docs/kits/note)、[Doc](https://developer.kition.ai/docs/kits/doc)、[Sheet](https://developer.kition.ai/docs/kits/sheet)、[Slide](https://developer.kition.ai/docs/kits/slide)、[PDF](https://developer.kition.ai/docs/kits/pdf)，以及[其他 kit](https://developer.kition.ai/docs/kits)；例如 [Note 的 `comment.list`](https://developer.kition.ai/docs/kits/note/commands/comment.list) 和 [`comment.add`](https://developer.kition.ai/docs/kits/note/commands/comment.add)。
 
@@ -449,8 +449,8 @@ threads`，并且不发出任何事件。
 | 名称 | 类型 | 说明 | Since | 示例 |
 | --- | --- | --- | --- | --- |
 | `editor.mode` | `'edit' \| 'comment' \| 'view'` | 这个人的模式，即编辑器打开时决定的那个 | 0.2.0 | `if (editor.mode === 'view') hideCommentButton()` |
-| `editor.commands.run` | `(id, params?, options?) => Promise<{ command, changed, result }>` | 执行一个命令（包括 `comment.*`），作为这个人的 agent 的一个步骤 | 0.2.0 | `editor.commands.run('comment.list', {})` |
+| `editor.commands.run` | `(id, params?, options?) => Promise<{ command, changed, result, saved? }>` | 执行一个命令（包括 `comment.*`），作为这个人的 agent 的一个步骤 | 0.2.0 | `editor.commands.run('comment.list', {})` |
 | `editor.comments.show` | `(threads: EmbedShownThread[]) => void` | L2：交给 kit 标记的你的线程，`[{ id, anchor, resolved, count }]`，每次都给出完整的列表 | 0.2.0 | `editor.comments.show(shown())` |
 | `editor.comments.locate` | `(anchors: EmbedCommentAnchor[]) => Promise<boolean[]>` | L2：kit 现在能否找到每个锚点；没有 `comment-anchors` 的 kit 全部为 `false` | 0.2.0 | `await editor.comments.locate([thread.anchor])` |
 
-完整的嵌入参考，包括其他所有选项和成员，见[嵌入参考](/docs/platform/reference/embed)；这些服务的传输格式见 [Kit UI 协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)第 7k 节。
+完整的嵌入参考，包括其他所有选项和成员，见[嵌入参考](/docs/platform/reference/embed)；这些服务的传输格式见 [Kit UI 协议](/docs/platform/reference/ui-protocol)第 7k 节。

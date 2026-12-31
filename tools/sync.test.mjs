@@ -1,12 +1,13 @@
-import { existsSync, mkdtempSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, relative } from 'node:path'
-import { describe, expect, it } from 'vitest'
-import { ROOT, compareVersions, newestVersion, outRoot, platformOf, sha256, sourceRecord, submoduleCommit, writeGroup } from './lib/sync.mjs'
+import { describe, expect, it, vi } from 'vitest'
+import { GIT, ROOT, compareVersions, newestVersion, outRoot, platformOf, sha256, sinceTag, sourceRecord, submoduleCommit, writeGroup } from './lib/sync.mjs'
 import { AGENT_CLOSED, agentSurface, callShape, checkAgreement, commandChanges, commandHref, commandRecord, editorCommandRecord, editorOnly, editorOnlyEntries, editorOnlyInstead, typeOf, withheldParams } from './sync-commands.mjs'
 import { formatsRow, releaseFacts } from './sync-viewer-formats.mjs'
 import { settingsPages } from './sync-desktop.mjs'
-import { DOCS_LATEST, DOC_GROUPS, HEADERLESS, PAGES, buildVersion, deadLinks, frontMatter, githubSlug, groupSlug, orderGroup, rewriteLink, svgSize, transform, versionLinks } from './sync-sdk-docs.mjs'
+import { DOCS_LATEST, DOC_GROUPS, HEADERLESS, PAGES, buildVersion, deadLinks, frontMatter, githubSlug, groupSlug, orderGroup, rewriteLink, svgSize, transform, versionLinks, pinKind } from './sync-sdk-docs.mjs'
 import { pluginInstall, skillGroup, skillMeta } from './sync-skills.mjs'
 import { installLine, platformRecord } from './sync-sdk-release.mjs'
 import { cliMissingText, cliRunsOn, cliSystemsText } from '../content/kits/sdk-release-text.mjs'
@@ -248,6 +249,63 @@ describe('tools/sync-sdk-docs.mjs', () => {
     const md = '[Embed](/docs/embed#drafts), [Docs](/docs), [Note](/docs/kits/note), [fig](/docs/images/a.svg)\n```\n[x](/docs/embed)\n```\n'
     expect(versionLinks(md, '/docs/0.2.6')).toBe('[Embed](/docs/0.2.6/embed#drafts), [Docs](/docs/0.2.6), [Note](/docs/kits/note), [fig](/docs/images/a.svg)\n```\n[x](/docs/embed)\n```\n')
     expect(versionLinks(md, '/docs')).toBe(md)
+  })
+
+  it('docs-sites-1231: a pin of the released version shows a later text of its docs, and nothing that is not released', () => {
+    const pin = { version: '0.2.8', commit: 'a'.repeat(40) }
+    expect(pinKind(null, '0.2.8')).toBe('released')
+    expect(pinKind(pin, '0.2.7')).toBe('ahead')
+    expect(pinKind(pin, '0.2.8', ['docs/sdk/errors.md', 'cases/regressions/x/case.yaml', 'features.yaml', 'tools/errors-page.test.mjs'])).toBe('same')
+    // Code, a package, the submodule and a tool are the next release's.
+    for (const file of ['packages/embed/src/errors.ts', 'base', 'sdk.json', 'tools/sdk-bundle.mjs', 'crates/x/tests/docs/a.rs']) expect(() => pinKind(pin, '0.2.8', ['docs/sdk/errors.md', file]), file).toThrow(new RegExp(`not only the docs of 0\\.2\\.8[\\s\\S]*\n${file}$`))
+    expect(() => pinKind(pin, '0.2.9')).toThrow(/older than the released 0\.2\.9/)
+    // What is in the repository: a pin names the text's commit, and that is where the pages' links to GitHub go.
+    const docs = JSON.parse(readFileSync(join(ROOT, 'content/generated/sdk-docs/index.json'), 'utf8'))
+    const { latest, versions } = JSON.parse(readFileSync(join(ROOT, 'content/generated/sdk-docs-versions/index.json'), 'utf8'))
+    const shown = versions.find((v) => v.latest)
+    expect(shown).toMatchObject({ id: latest, source: docs.text ?? docs.source })
+    if (DOCS_LATEST) expect(shown).toMatchObject({ id: DOCS_LATEST.version, source: expect.stringContaining(`kition-sdk@${DOCS_LATEST.commit.slice(0, 7)} `) })
+    if (docs.text) expect(versions).toEqual([expect.objectContaining({ released: true })])
+    // A Chinese page's link to a page of the docs stays on the site at its heading, as the English one's does.
+    const zh = readFileSync(join(ROOT, `content/generated/sdk-docs-zh/${latest}/agent.md`), 'utf8')
+    expect(zh).toContain('](/docs/platform/sets/agent#6-recover)')
+    expect(zh).not.toMatch(/kition-(?:base|sdk)\/blob\/main\/docs\/(?:sdk|platform|standards|architecture)\//)
+  })
+
+  it('docs-sites-1231: what a commit changed since a tag includes a moved submodule, and a moved tag is seen', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'since-tag-'))
+    try {
+      const work = join(dir, 'work')
+      const env = { ...process.env, GIT_CONFIG_GLOBAL: join(dir, 'config'), GIT_CONFIG_NOSYSTEM: '1', GIT_AUTHOR_NAME: 't', GIT_AUTHOR_EMAIL: 't@example.com', GIT_COMMITTER_NAME: 't', GIT_COMMITTER_EMAIL: 't@example.com' }
+      // A computer whose git is told not to show submodules.
+      writeFileSync(join(dir, 'config'), '[diff]\n\tignoreSubmodules = all\n[uploadpack]\n\tallowFilter = true\n\tallowAnySHA1InWant = true\n')
+      vi.stubEnv('GIT_CONFIG_GLOBAL', env.GIT_CONFIG_GLOBAL)
+      const git = (...args) => execFileSync(GIT, ['-C', work, ...args], { encoding: 'utf8', env }).trim()
+      mkdirSync(join(work, 'docs'), { recursive: true })
+      git('init', '--quiet')
+      const commit = (page, base) => {
+        writeFileSync(join(work, 'docs', 'a.md'), page)
+        git('add', 'docs/a.md')
+        git('update-index', '--add', '--cacheinfo', `160000,${base.repeat(40)},base`)
+        git('commit', '--quiet', '-m', page)
+        return git('rev-parse', 'HEAD')
+      }
+      const first = commit('one', '1')
+      git('tag', '-a', 'v1', '-m', 'v1')
+      const docs = commit('two', '1')
+      const moved = commit('three', '2')
+      const history = join(dir, 'history.git')
+      const since = (at) => sinceTag('v1', at, `file://${work}`, history)
+      expect(since(docs)).toEqual({ release: first, descends: true, changed: ['docs/a.md'] })
+      expect(since(moved)).toEqual({ release: first, descends: true, changed: ['base', 'docs/a.md'] })
+      git('tag', '-f', '-a', 'v1', '-m', 'v1 later', docs)
+      expect(since(moved)).toEqual({ release: docs, descends: true, changed: ['base', 'docs/a.md'] })
+      git('tag', '-f', '-a', 'v1', '-m', 'v1 again', moved)
+      expect(since(docs)).toEqual({ release: moved, descends: false, changed: ['base', 'docs/a.md'] })
+    } finally {
+      vi.unstubAllEnvs()
+      rmSync(dir, { recursive: true, force: true })
+    }
   })
 
   it('fails when a cut no longer matches, and finds links to no docs heading', () => {

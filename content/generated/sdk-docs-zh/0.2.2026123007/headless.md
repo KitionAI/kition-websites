@@ -10,14 +10,14 @@ kition serve --workspace <folder>   # the installed kits, for your host
 
 它们也可以从每个 kit 的仓库构建（`cargo build --release -p kition-<kit>`），再用 `kition kit add <path>` 添加到 kit 存储中。
 
-它们在 `headless` 通道上（一个私有 socket 或命名管道，每次启动一个新令牌）使用 [Kit Process Protocol](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/kit-process-protocol.md) 第 1 版：kit 永远看不到路径，只通过它的宿主、按句柄读写文件。你很少需要自己驱动它：
+它们在 `headless` 通道上（一个私有 socket 或命名管道，每次启动一个新令牌）使用 [Kit Process Protocol](/docs/platform/reference/kit-process-protocol) 第 1 版：kit 永远看不到路径，只通过它的宿主、按句柄读写文件。你很少需要自己驱动它：
 
 - **从任何语言**：`kition serve` 为一个工作区文件夹运行各个 kit，在它的标准输入和标准输出上以 JSON 行接收按路径的请求（[Hosts (kition serve)](/docs/hosts)，含 Python、Node 和 Go 的示例）。
 - **从 Node**：`@kition/sdk/script/node` 中的 `openHeadless(binary, file, options)`（[Script](/docs/script)），基于 Kits Service：对象模型、`commands()`、`execute()`、`save()`、`saveAs()`。
 - **从 agent**：`kition mcp`（`npm install -g @kition/cli`）替你启动这些可执行文件（[Agents (MCP)](/docs/agent)）。
 - **作为你自己的宿主**：把文件存放在文件夹以外地方的宿主，对每个 kit 使用该协议，并提供它的 `storage.*`（[Hosts (kition serve)](/docs/hosts#hosts-that-serve-files-themselves)）。
 
-宿主要遵守的规则（[宿主契约](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/host.md)、[引擎契约](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/engine.md)）：
+宿主要遵守的规则（[宿主契约](/docs/platform/kits/host)、[引擎契约](/docs/platform/kits/engine)）：
 
 - 文件限制在工作区内：工作区之外的一律不行，隐藏的一律不行，不能有指向工作区之外的链接。
 - kit 只在被要求保存时才写文件，并且只有当文件仍是 kit 读取时的那个版本时，保存才会提交（否则为 `file_conflict`）；以只读方式打开时拒绝写入。
@@ -27,4 +27,4 @@ kition serve --workspace <folder>   # the installed kits, for your host
 
 没有编辑器时的草稿：agent 的 `draft: true` 编辑会留在工作区中该文件的文档数据里（`.kition/data/<fileId>/drafts/`），直到有人合并它们（[Agents (MCP)](/docs/agent#drafts)）。可执行文件能打开 KDM 状态（`model.open`）的 kit 在那里保存一个 KDM 状态分支，它的比较会列出草稿创建、修改和删除的对象；其他 kit 保存文件的一份拷贝。
 
-Kition kit 平台：[引擎契约](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/engine.md)、[宿主契约](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/host.md)、[agent 工具](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/agent.md)（headless 的 Kit Process Protocol）。
+Kition kit 平台：[引擎契约](/docs/platform/kits/engine)、[宿主契约](/docs/platform/kits/host)、[agent 工具](/docs/platform/sets/agent)（headless 的 Kit Process Protocol）。

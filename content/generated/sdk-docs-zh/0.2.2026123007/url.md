@@ -46,7 +46,7 @@ npx -p @kition/sdk kition-embed-server ./embed-server.config.mjs   # or kition-e
 
 ## 2. 生成 iframe URL
 
-在你的服务器上，为一个你已登录的用户和一个他可以打开的文件，用 `@kition/sdk/sync/openToken` 中的 `signOpenToken`（或 Rust crate `kition-open-token`）签发一个打开令牌（`ko1.`，与托管协同编辑的相同，[managed-collab.md](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/managed-collab.md) 第 1 节）：
+在你的服务器上，为一个你已登录的用户和一个他可以打开的文件，用 `@kition/sdk/sync/openToken` 中的 `signOpenToken`（或 Rust crate `kition-open-token`）签发一个打开令牌（`ko1.`，与托管协同编辑的相同，[managed-collab.md](/docs/platform/managed-collab) 第 1 节）：
 
 ```ts
 const token = await signOpenToken({

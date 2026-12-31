@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/agents-why.md.
-Translated from English revision sha256 028ed6ca2ce14e8d1fa0851e4cb2ea292589e3dcc09067e5e00c30865af0af95
+Translated from English revision sha256 a1be1d962f0d04230ab33a9bbe9d6e25a3db34f3ed26486f46c170aafc1aebbb
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 -->
 # 为什么 agent 用 Kition 更顺手：原理
@@ -62,7 +62,7 @@ await call('note_check', { path: 'Notes.md' })   // 0 diagnostics, 0 errors
 
 **问题。** 参数错了却做成了一半的调用，比直接失败更糟：文档以谁也没要求的方式变了。写给开发者看的散文式错误，留给模型去猜怎么修。
 
-**Kition 的做法。** agent 可以运行的每条命令都有 JSON schema，`<prefix>_run` 在任何东西运行之前，按 schema 检查每一步。失败的调用返回结构化错误 `{ code, message, index?, retryable? }`：`code` 取自一张固定的表（`invalid-params`、`not-found`、`read-only`、`unknown-command`、`conflict`……），`index` 是失败的那一步，message 写出正确的写法。
+**Kition 的做法。** agent 可以运行的每条命令都有 JSON schema，`<prefix>_run` 在任何东西运行之前，按 schema 检查每一步。失败的调用返回结构化错误 `{ code, message, index?, retryable? }`：`code` 取自[所有 kit 共用的一张表](errors.md)（`invalid-params`、`not-found`、`read-only`、`unknown-command`、`conflict`……），`index` 是失败的那一步，message 写出正确的写法。
 
 **机制。** 没有 schema 的命令根本不提供给 agent（KHP A6）。命令不接受的参数会被拒绝，并列出命令接受的成员和唯一的写法（[agent.md](agent.md#the-server)）。什么都匹配不到的命令搜索，返回最接近的命令并标为 `closest`，而不是空列表（KHP A49）。`<prefix>_commands` 用一行显示每条命令的参数，可选参数后面加 `?`，枚举的取值用 `|` 连接，所以 agent 照着看到的东西写调用，而不是靠猜。
 

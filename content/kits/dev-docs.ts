@@ -37,8 +37,8 @@ export interface DevDocImage {
   height: number
 }
 
-/** The kition-sdk commit the guides were synced from. */
-export const DEV_DOCS_SOURCE: string = DOCS_INDEX.source
+/** The kition-sdk commit the guides were synced from: the release's, or a later text of its docs (`text`). */
+export const DEV_DOCS_SOURCE: string = (DOCS_INDEX as { text?: string }).text ?? DOCS_INDEX.source
 
 /** Every docs page in reading order; the first is the overview at `/docs`. */
 export const DEV_DOCS: DevDocPage[] = (DOCS_INDEX.pages as DevDocPage[]).slice().sort((a, b) => a.order - b.order)

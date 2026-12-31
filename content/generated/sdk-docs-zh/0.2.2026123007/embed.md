@@ -77,7 +77,7 @@ watermark: { text: 'Reader · Confidential' } }`。导出包括打印。复制�
 
 在嵌入上使用 `ui: { panels: [] }` 可以收回两侧面板栏的空间。
 
-示例：[examples/viewer-chat](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2026122901/examples/viewer-chat) 是一个带有附件、查看器和对话面板的页面；它的服务器把助手转发给打开的查看器。
+示例：[examples/viewer-chat](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/viewer-chat) 是一个带有附件、查看器和对话面板的页面；它的服务器把助手转发给打开的查看器。
 
 ## 链接、网址和你的快捷键
 
@@ -142,6 +142,6 @@ const relay = createAgentRelay()
 - 两端的认证由你自己负责：只转发给请求了 agent 的那个用户的页面。
 - 没有转发时，agent 以 **headless** 方式处理文件（`kition mcp`，[Agents (MCP)](/docs/agent)），页面把它的保存看作一个新版本（`storage.stamp` 变化；编辑器提示重新加载），而绝不是草稿。
 
-示例：[examples/embed-app](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2026122901/examples/embed-app)。设置 `EMBED_WORKSPACE=<folder>` 时，它的服务器把文件保存在一个文件夹中（`workspace.mjs`、`src/workspace-storage.ts`），agent 示例就是这样与它共享文件的；它的服务器还把一个 agent 转发给打开的编辑器（`agent-relay.mjs`、`/api/agent/<name>/mcp`），页面为 agent 的草稿显示一个审阅栏。[examples/agent-mcp/live.mjs](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/examples/agent-mcp/live.mjs) 就是这样一个 agent。
+示例：[examples/embed-app](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/embed-app)。设置 `EMBED_WORKSPACE=<folder>` 时，它的服务器把文件保存在一个文件夹中（`workspace.mjs`、`src/workspace-storage.ts`），agent 示例就是这样与它共享文件的；它的服务器还把一个 agent 转发给打开的编辑器（`agent-relay.mjs`、`/api/agent/<name>/mcp`），页面为 agent 的草稿显示一个审阅栏。[examples/agent-mcp/live.mjs](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/agent-mcp/live.mjs) 就是这样一个 agent。
 
-Kition kit 平台：[嵌入](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/embed.md)、Kit UI 协议（[参考](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)）、[kit 编辑器](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/ui.md)。
+Kition kit 平台：[嵌入](/docs/platform/sets/embed)、Kit UI 协议（[参考](/docs/platform/reference/ui-protocol)）、[kit 编辑器](/docs/platform/kits/ui)。

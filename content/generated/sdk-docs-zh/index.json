@@ -1,7 +1,7 @@
 {
   "locale": "zh-CN",
   "versions": {
-    "0.2.2026122901": [
+    "0.2.2026123007": [
       {
         "slug": "overview",
         "order": 0,
@@ -55,7 +55,7 @@
       },
       {
         "slug": "agent",
-        "order": 16,
+        "order": 17,
         "title": "Agent：通过 MCP 使用 kit 工具",
         "nav": "Agent",
         "description": "kition mcp（npm install -g @kition/cli）在一个工作区上为 Claude、Cursor 或任何 MCP 客户端提供每个 kit 的工具：inspect、run、query、batch 和 check，以及由用户审阅并合并的草稿。",
@@ -126,7 +126,7 @@
       },
       {
         "slug": "agents-why",
-        "order": 2,
+        "order": 3,
         "title": "为什么 agent 用 Kition 更顺手：原理",
         "nav": "为什么 agent 用 Kition 更顺手",
         "description": "这一页说明，为什么 AI agent 通过 Kition 的 kit 来新建、编辑和检查文档，比在编辑器里点来点去或直接改写文件字节更可靠。每条原理都讲清它解决什么问题、Kition 怎样做、背后的机制，并给出一个真实的例子。",
@@ -287,7 +287,7 @@
       },
       {
         "slug": "cli",
-        "order": 14,
+        "order": 15,
         "title": "kition 命令行：按需获取 kit",
         "nav": "kition 命令行",
         "description": "kition 从 kit 索引把 kit 安装到本地存储，并在一个工作区文件夹上运行它们，就像 Docker 拉取并运行镜像：kit install、upgrade、add 和 pack，agent add，mcp，serve，gateway 和 doctor。免费，不需要密钥。",
@@ -383,7 +383,7 @@
       },
       {
         "slug": "collab",
-        "order": 17,
+        "order": 19,
         "title": "协同编辑：Kition One 的一部分",
         "nav": "协同编辑",
         "description": "Kition SDK 是单用户的；协同编辑由 Kition One 提供。同步协议 kition-sync/1 及其客户端和类型保持开放，供自己构建协同编辑的宿主使用。",
@@ -393,7 +393,7 @@
       },
       {
         "slug": "comments",
-        "order": 10,
+        "order": 11,
         "title": "批注：批注线程在文档里，人来自你的产品",
         "nav": "批注",
         "description": "每个 kit 中的批注线程，分三个层次接到你产品中的人，并说明权限、锚点、存储的数据、命令和错误，附参考。",
@@ -491,7 +491,7 @@
       },
       {
         "slug": "distribution",
-        "order": 18,
+        "order": 20,
         "title": "分发：SDK 发布和 kit 包",
         "nav": "分发",
         "description": "一次 Kition SDK 发布包含什么：npm 上的 kition（@kition/cli）、@kition/sdk 中的 TypeScript 库、以 @kition/<kit> 和 @kition/<kit>-<platform> 发布的每个 kit，以及 kit 索引 @kition/kits；如何校验和安装它们。",
@@ -552,7 +552,7 @@
       },
       {
         "slug": "document-data",
-        "order": 11,
+        "order": 12,
         "title": "文档数据：文档在文件之外保存什么",
         "nav": "文档数据",
         "description": "这一页讲每个 Kition 编辑器底下的存储：什么写进用户的文件，什么保存在文件旁边，文件的身份由谁给，两者怎样写入才不会丢掉人写下的东西。每个决定都说明理由，并说明嵌入编辑器时你要实现什么、在工作区文件夹上 kition 替你做了什么。",
@@ -625,7 +625,7 @@
       },
       {
         "slug": "embed",
-        "order": 7,
+        "order": 8,
         "title": "在你的页面中嵌入：用 @kition/sdk/embed 使用 kit 编辑器",
         "nav": "在你的页面中嵌入",
         "description": "用 KitionEmbed.mount 基于你的存储和你的用户挂载一个 kit 的编辑器（编辑器及其 WebAssembly 引擎从你的 CDN 加载），检查文档，并审阅 agent 的草稿，或者让你的 agent 在打开的编辑器中工作。",
@@ -660,8 +660,114 @@
         ]
       },
       {
+        "slug": "errors",
+        "order": 18,
+        "title": "错误：每个 kit 共用一张错误码表",
+        "nav": "错误",
+        "description": "Kition SDK 的每个错误码，以及接下来该做什么：agent 调用的十九个错误码、kition serve 的原因、嵌入式编辑器抛出的错误码、由你的服务返回的错误码，以及为什么 16 个 kit 共用一张表。",
+        "source": "content/docs-zh/errors.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "规则",
+            "id": "the-rules"
+          },
+          {
+            "depth": 2,
+            "text": "错误的样子",
+            "id": "the-shape-of-an-error"
+          },
+          {
+            "depth": 2,
+            "text": "agent 调用的错误码",
+            "id": "the-codes-of-an-agents-call"
+          },
+          {
+            "depth": 3,
+            "text": "调用写错了：改正它",
+            "id": "the-call-is-wrong-change-it"
+          },
+          {
+            "depth": 3,
+            "text": "文档还没有准备好",
+            "id": "the-document-is-not-ready-for-it"
+          },
+          {
+            "depth": 3,
+            "text": "冲突和进程的失败",
+            "id": "conflicts-and-process-failures"
+          },
+          {
+            "depth": 3,
+            "text": "在代码中处理",
+            "id": "handling-them-in-code"
+          },
+          {
+            "depth": 2,
+            "text": "检查发现的问题不是错误",
+            "id": "what-a-check-finds-is-not-an-error"
+          },
+          {
+            "depth": 2,
+            "text": "kition serve 的错误码",
+            "id": "the-codes-of-kition-serve"
+          },
+          {
+            "depth": 3,
+            "text": "为什么看词，不看数字",
+            "id": "why-the-word-and-not-the-number"
+          },
+          {
+            "depth": 2,
+            "text": "你的页面中的错误码",
+            "id": "the-codes-in-your-page"
+          },
+          {
+            "depth": 2,
+            "text": "由你的服务返回的错误码",
+            "id": "the-codes-your-services-answer"
+          },
+          {
+            "depth": 2,
+            "text": "为什么这样设计",
+            "id": "why-it-is-built-this-way"
+          },
+          {
+            "depth": 3,
+            "text": "一张表，而不是每个 kit 一张",
+            "id": "one-list-not-one-per-kit"
+          },
+          {
+            "depth": 3,
+            "text": "错误码少，每个对应接下来要做的一件事",
+            "id": "few-codes-one-for-each-thing-to-do-next"
+          },
+          {
+            "depth": 3,
+            "text": "message 教会正确的写法",
+            "id": "the-message-teaches-the-form"
+          },
+          {
+            "depth": 3,
+            "text": "要么事先拒绝，要么事后撤回",
+            "id": "refused-before-or-taken-back-after"
+          },
+          {
+            "depth": 3,
+            "text": "不透露文件是否存在",
+            "id": "existence-is-not-told"
+          },
+          {
+            "depth": 2,
+            "text": "目前的偏离",
+            "id": "departures-today"
+          }
+        ]
+      },
+      {
         "slug": "headless",
-        "order": 13,
+        "order": 14,
         "title": "Headless kit：没有页面，没有窗口",
         "nav": "Headless kit",
         "description": "在没有窗口的情况下运行 kit 的原生引擎，在服务器上、批处理作业中和测试中打开、编辑、渲染和保存文件，可以从代码调用，也可以由 agent 调用。免费，不需要密钥。",
@@ -671,7 +777,7 @@
       },
       {
         "slug": "hosts",
-        "order": 15,
+        "order": 16,
         "title": "任何语言的宿主：kition serve",
         "nav": "任何语言的宿主",
         "description": "在一个工作区文件夹上启动 kition serve，通过向它的标准输入发送 JSON 行，在任何 kit 中打开、编辑、检查和保存文件，可以用 Python、Node、Go 或任何语言。",
@@ -712,7 +818,7 @@
       },
       {
         "slug": "kca",
-        "order": 4,
+        "order": 5,
         "title": "KCA：agent 能读、能改什么",
         "nav": "KCA",
         "description": "这一页讲 Kit Control API（KCA），即 Kition 三层中的中间层：agent、脚本和编辑器用来读取和修改文档的 API。它说明这个 API 由什么组成（每个 kit 的命令、它的对象类型和字段，以及描述它们的值的一套词汇），让它的名字在 16 个 kit 中保持稳定的规则，执行这些规则的检查，它怎样处在 [KHP](khp.md) 和 [KDM](kdm.md) 之间，以及每条规则为什么是这样。",
@@ -805,7 +911,7 @@
       },
       {
         "slug": "kdm",
-        "order": 5,
+        "order": 6,
         "title": "KDM：文档怎样存储",
         "nav": "KDM",
         "description": "这一页讲 Kit Data Model（KDM），即 Kition 三层中的最底层：每个 Kition kit 都用来存储文档的那一个数据模型。它说明文档怎样组织成对象，每次修改怎样成为一个带作者的事务，撤销和草稿怎样在这些修改上工作，什么写进用户的文件、什么由宿主保存在文件旁边，它怎样处在 [KHP](khp.md) 和 [KCA](kca.md) 之下，以及每个部分为什么这样设计。",
@@ -923,7 +1029,7 @@
       },
       {
         "slug": "khp",
-        "order": 3,
+        "order": 4,
         "title": "KHP：agent 怎样和 kit 通信",
         "nav": "KHP",
         "description": "这一页讲 Kit Harness Protocol（KHP），即 Kition 三层中的最上层：AI agent 使用 kit 的开放协议。它说明这个协议定义了什么，向 agent 和启动 agent 的人承诺了什么，Kition 的 kit 和 kition 命令行怎样实现它，它和另外两层（[KCA](kca.md) 和 [KDM](kdm.md)）怎样衔接，以及每个主要部分为什么这样设计。",
@@ -1010,8 +1116,91 @@
         ]
       },
       {
+        "slug": "one-way",
+        "order": 2,
+        "title": "每件事只有一种做法：Kition 架构背后的想法",
+        "nav": "每件事只有一种做法",
+        "description": "为什么 16 个编辑器在浏览器和服务器上共用一个引擎、一套命令、一种修改、每个概念一个名字、一张错误码表：每个想法都讲清没有它会出什么问题、Kition 怎样做，以及代价是什么。",
+        "source": "content/docs-zh/one-way.md",
+        "stale": false,
+        "headings": [
+          {
+            "depth": 2,
+            "text": "问题：16 个编辑器，三种使用者",
+            "id": "the-problem-16-editors-three-kinds-of-user"
+          },
+          {
+            "depth": 2,
+            "text": "这些想法一览",
+            "id": "the-ideas-at-a-glance"
+          },
+          {
+            "depth": 2,
+            "text": "处处是同一个引擎",
+            "id": "one-engine-everywhere"
+          },
+          {
+            "depth": 2,
+            "text": "所有使用者共用一套命令",
+            "id": "one-set-of-commands-for-every-user"
+          },
+          {
+            "depth": 2,
+            "text": "一种修改",
+            "id": "one-kind-of-change"
+          },
+          {
+            "depth": 2,
+            "text": "每个概念一个名字",
+            "id": "one-name-for-each-concept"
+          },
+          {
+            "depth": 2,
+            "text": "一张错误表",
+            "id": "one-list-of-errors"
+          },
+          {
+            "depth": 2,
+            "text": "一种说明改了什么的方式",
+            "id": "one-way-to-say-what-changed"
+          },
+          {
+            "depth": 2,
+            "text": "一个写入者，用版本代替合并",
+            "id": "one-writer-and-versions-instead-of-merges"
+          },
+          {
+            "depth": 2,
+            "text": "文件和人只有一个主人：宿主",
+            "id": "one-owner-for-files-and-people-the-host"
+          },
+          {
+            "depth": 2,
+            "text": "各个 kit 共用的东西只放一处",
+            "id": "one-place-for-what-kits-share"
+          },
+          {
+            "depth": 2,
+            "text": "有东西检查，想法才算数",
+            "id": "an-idea-holds-only-when-something-checks-it"
+          },
+          {
+            "depth": 2,
+            "text": "对使用它的你意味着什么",
+            "id": "what-this-means-when-you-build-on-it"
+          }
+        ],
+        "images": [
+          {
+            "src": "/docs/images/zh-CN/three-layers.svg",
+            "width": 960,
+            "height": 660
+          }
+        ]
+      },
+      {
         "slug": "quick-start",
-        "order": 6,
+        "order": 7,
         "title": "快速开始：在你的页面中放一个真正的编辑器",
         "nav": "快速开始",
         "description": "安装 @kition/sdk，把 kit 包（静态文件：编辑器及其 WebAssembly 引擎）放到你自己的 CDN 上，把编辑器挂载到一个元素上，并通过你自己的存储保存：四步得到一个可用的文档编辑器。",
@@ -1047,7 +1236,7 @@
       },
       {
         "slug": "script",
-        "order": 12,
+        "order": 13,
         "title": "用对象模型以脚本操作文档",
         "nav": "用对象模型以脚本操作文档",
         "description": "用 @kition/sdk/script 把文档作为带类型的对象来读取和编辑：同一个脚本可以在页面中、在 Node 中，或针对 headless kit 运行。",
@@ -1057,7 +1246,7 @@
       },
       {
         "slug": "url",
-        "order": 8,
+        "order": 9,
         "title": "通过链接嵌入：带签名 iframe 中的 kit 编辑器（@kition/sdk/embed/server）",
         "nav": "通过链接嵌入",
         "description": "运行 @kition/sdk/embed/server，在你的服务器上为一个用户和一个文件生成一个带签名的 iframe URL，并应答以 HMAC 签名的回调，这些回调在你的存储中读取和保存文件。单用户，免费，不需要密钥。",
@@ -1098,7 +1287,7 @@
       },
       {
         "slug": "viewer",
-        "order": 9,
+        "order": 10,
         "title": "查看器：以只读方式预览文件，并向你的助手询问它们",
         "nav": "查看器",
         "description": "以只读方式、不带工具栏打开附件：文件名选择 kit，你的存储只做读取，你的助手可以回答关于打开的文档的问题，但无法修改它。",

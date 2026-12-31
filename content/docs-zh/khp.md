@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/khp.md.
-Translated from English revision sha256 c8d631f151f2aeee5c0bc2dfc8cd3720012ab48ff0244952a7f22f31024098bc
+Translated from English revision sha256 e15299f5ac65776a4fdaace9f579297b651d0cb20ac21aab5ffa0794a267dcf4
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 -->
 # KHP：agent 怎样和 kit 通信
@@ -52,7 +52,7 @@ await call('note_check', { path: 'Notes.md' })   // 0 diagnostics, 0 errors
 
 `note_inspect` 读取文档，`note_run` 通过 Note kit 的引擎运行这一步并保存文件，`note_check` 返回 `{ diagnostics }`，每条是 `{ code, severity, target, message, fix? }`。`kition mcp` 在每次被接受的写入的结果里附上它改了什么（`changes`）以及它新产生或消除了哪些诊断（[agent.md](agent.md#what-a-write-changed)），所以 agent 不必为了看自己的修改而重新读取文档。
 
-失败的调用返回 `isError`，错误在 `structuredContent.error` 中：`{ code, message, index?, retryable? }`。`code` 取自一张固定的表（`invalid-params`、`not-found`、`read-only`、`unknown-command`、`not-allowed`、`unavailable`……），`index` 是失败的那一步，message 说明哪里错了、接下来该调用什么。一次运行如果第二步失败，文件保持原样：第一步被回滚。
+失败的调用返回 `isError`，错误在 `structuredContent.error` 中：`{ code, message, index?, retryable? }`。`code` 取自一张固定的表（`invalid-params`、`not-found`、`read-only`、`unknown-command`、`not-allowed`、`unavailable`……；[errors.md](errors.md) 列出全部，以及每个该怎么处理），`index` 是失败的那一步，message 说明哪里错了、接下来该调用什么。一次运行中某一步失败时，它前面的步骤会被回滚；如果回滚不成功，应答会说明，agent 要先查看文档再继续。
 
 ## KHP 保证什么
 

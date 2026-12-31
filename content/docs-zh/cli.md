@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/cli.md.
-Translated from English revision sha256 6080483b2b60d02b90d08ad500c668a9a06da2dad81d7ae255bb14f8d59db261
+Translated from English revision sha256 a093814d96e1c1a87549d869a618e095e2eae64500b18afabb6baba9d04aba00
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: kition 从 kit 索引把 kit 安装到本地存储，并在一个工作区文件夹上运行它们，就像 Docker 拉取并运行镜像：kit install、upgrade、add 和 pack，agent add，mcp，serve，gateway 和 doctor。免费，不需要密钥。
@@ -42,7 +42,7 @@ npx -y @kition/cli mcp --workspace <folder>
 # without Node.js, macOS and Linux (glibc): the latest kition from npm, into ~/.kition/bin/kition
 curl -fsSL https://unpkg.com/@kition/cli/dist/install.sh | sh
 # To pin the installer and the command line to the same release, choose one source.
-v=0.2.2026122901
+v=0.2.2026123007
 curl -fsSL "https://unpkg.com/@kition/cli@$v/dist/install.sh" | sh -s -- "$v"
 # Or extract the installer from that release's npm tarball on a mirror.
 curl -fsSL "https://registry.npmmirror.com/@kition/cli/-/cli-$v.tgz" | tar -xzO package/dist/install.sh | sh -s -- "$v"
@@ -58,7 +58,7 @@ npm 包 `@kition/cli`（kition-sdk 中的 `packages/kition`）是一个小的 No
 安装脚本（kition-sdk 中的 `install/`，在 `@kition/cli` 中以 `dist/install.sh` 和 `dist/install.ps1` 发布）既不需要 Node.js 也不需要 npm，只需要 `curl`（或 `wget`）和 `tar`。它们按顺序依次尝试[各个仓库](#the-registries)：从第一个能提供的仓库中，读取本机对应的 `@kition/cli-<platform>` 的元数据（它的 `latest`，或给定的版本），下载它的 tarball，对照元数据给出的完整性（SHA-512）进行校验，检查它的 `bin/kition` 能够运行，再用一次重命名把它移到 `$KITION_HOME/bin`（`~/.kition/bin`）中。一个仓库如果 5 秒内没有应答、缺少该版本或提供了不同的字节，就转到下一个；当所有仓库都提供不了时，什么都不安装，消息会列出每个尝试过的仓库及原因。它们从不要求管理员权限，从不修改 shell 配置文件或 `PATH`：它们打印出需要添加的那一行。`install.sh` 拒绝使用 musl C 库的 Linux（Alpine）并说明这一点；`kition` 是为 glibc 2.17 或更高版本构建的。两者都读取 `KITION_HOME`、`KITION_VERSION`（作为参数）和 `KITION_NPM_REGISTRY`。手动安装：
 
 ```sh
-v=0.2.2026122901 p=darwin-arm64 r=https://registry.npmjs.org/      # or https://registry.npmmirror.com/
+v=0.2.2026123007 p=darwin-arm64 r=https://registry.npmjs.org/      # or https://registry.npmmirror.com/
 curl -fsSL "$r@kition%2fcli-$p/$v" | grep -o '"integrity":"[^"]*"'
 curl -fsSLO "$r@kition/cli-$p/-/cli-$p-$v.tgz"
 printf 'sha512-%s\n' "$(openssl dgst -sha512 -binary "cli-$p-$v.tgz" | openssl base64 -A)"   # the same
@@ -389,7 +389,7 @@ $ kition gateway --workspace ~/notes
 
 ```text
 $ kition doctor
-kition 0.2.2026122901 (kit protocol kition-kit/1, index format 1) on darwin-arm64
+kition 0.2.2026123007 (kit protocol kition-kit/1, index format 1) on darwin-arm64
 ok    home          /Users/me/.kition (writable)
 fail  PATH          /Users/me/.kition/bin (this kition's folder) is not on the PATH
                     fix: export PATH="/Users/me/.kition/bin:$PATH"   (add the line to your shell's profile, ~/.zshrc or ~/.bashrc)
@@ -418,15 +418,16 @@ Kition 主目录在每个系统上都是 `~/.kition`（Windows 上是 `%USERPROF
                               named by its content (fonts/<sha256>.ttf)
   cache/kits-index-<id>.json  the kit index as last read from each address
   locks/<kit>.lock            held by the program that changes the kit; others wait
-  kept/                       what was in the place of a version that is installed; kition deletes none of it
+  kept/                       what was in the place of a version that is installed or removed; kition deletes
+                              none of it
   tmp/                        downloads and unpacking in progress; never read as kits
 ```
 
-- **已安装**是一个完整的文件夹：`kits/<kit>/<version>/`，其 `kit.json` 的 id 是 `kit.<kit>`、版本与文件夹名相同，并且旁边有它的 `headless.executable` 指明的可执行文件。其他任何东西都不是 kit，保持原样不动；安装该文件夹对应的版本时，原来在那里的东西会移到 `kept/`，`kition` 会说明这一点。
+- **已安装**是一个完整的文件夹：`kits/<kit>/<version>/`，其 `kit.json` 的 id 是 `kit.<kit>`、版本与文件夹名相同，并且旁边有它的 `headless.executable` 指明的可执行文件。其他任何东西都不是 kit，保持原样不动；安装该文件夹对应的版本，或者删除这个 kit 时，原来在那里的东西会移到 `kept/`，`kition` 会说明这一点。
 - **正在使用**的是 `pinned` 指定的版本（如果该版本已安装）；否则是已安装的最新版本（semver）。
-- **安装**从[各个仓库](#the-registries)把该 kit 针对本平台的 npm 包下载到 `tmp/` 中，对照索引检查它的大小和完整性，在那里解包，对照索引检查它的 `package.json`（索引指明的包和版本）以及解包后的 `kit.json`（id、版本、协议、可执行文件），然后用一次重命名把完成的文件夹移到 `kits/<kit>/<version>/`。如果归档中某个条目不是普通文件或文件夹（链接、设备），或者其路径离开了该文件夹（`..`、绝对路径），整个归档都会被拒绝。失败或中断的安装不会在 `kits/` 中留下任何东西；它在 `tmp/` 中留下的东西会在一天后清除。两个程序同时安装同一个版本时，最后都会使用最先被重命名到位的那个文件夹。
-- **删除**用一次重命名把 kit 的文件夹（或某个版本的文件夹）移出 `kits/`，然后删除它。在 Windows 上，正在运行的程序使用的版本无法被移动：`kit remove` 会提示关闭它；`kit upgrade` 保留旧版本，下次再删除。
-- 没有链接，所以存储在每个系统上的工作方式都相同。
+- **安装**从[各个仓库](#the-registries)把该 kit 针对本平台的 npm 包下载到 `tmp/` 中，对照索引检查它的大小和完整性，在那里解包，对照索引检查它的 `package.json`（索引指明的包和版本）以及解包后的 `kit.json`（id、版本、协议、可执行文件），然后用一次重命名把完成的文件夹移到 `kits/<kit>/<version>/`。如果归档中某个条目不是普通文件或文件夹（链接、设备），或者其路径离开了该文件夹（`..`、绝对路径），整个归档都会被拒绝。失败或中断的安装不会在 `kits/` 中留下任何东西；它在 `tmp/` 中留下的文件夹，由一天以后的某次安装删除。这样的文件夹里有一个 `.kition-work` 文件；那里的其他东西不会因为放得久而被删除。`tmp/` 如果是一个链接，就会被拒绝：安装 kit、它的编辑器、索引和各个 kit 共用的文件都一样，安装脚本也一样。两个程序同时安装同一个版本时，最后都会使用最先被重命名到位的那个文件夹。
+- **删除**用一次重命名把 kit 的文件夹（或某个版本的文件夹）移出 `kits/`，然后删除它。那里如果有不属于这个存储的文件，它就是某个人的：`kit remove` 会指出它的名字，在它被移到别处之前什么都不删除。在 Windows 上，正在运行的程序使用的版本无法被移动：`kit remove` 会提示关闭它；`kit upgrade` 保留旧版本，下次再删除。
+- 没有链接，所以存储在每个系统上的工作方式都相同。kit 的文件夹如果本身是一个链接，会照常读取，但它指向的文件夹里什么都不会改变：安装、固定版本、升级和删除都会被拒绝。
 
 **Kition Desktop** 把它的 kit 的编辑器带在自己里面，不带 `kition` 运行的可执行文件。它把这些可执行文件下载到这个存储中（设置 › 套件），每个的版本都与应用中的编辑器相同。如果应用在 `kits/host.json` 中说明了它使用哪些版本，它的 kit 就会出现在 `kit list` 中，`kition` 也下载同样的版本；应用没有的 kit 不会出现在应用中。
 

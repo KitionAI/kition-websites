@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/comments.md.
-Translated from English revision sha256 025614711a825bef8b3c134aedb2521bc97c36642b59962ec79ac5e4d47e153e
+Translated from English revision sha256 45ca29d5873ad0cdba633ca4ba3c62a8c87055365180c7007fd72ed8acf682a7
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 每个 kit 中的批注线程，分三个层次接到你产品中的人，并说明权限、锚点、存储的数据、命令和错误，附参考。
@@ -456,7 +456,7 @@ threads`，并且不发出任何事件。
 | 名称 | 类型 | 说明 | Since | 示例 |
 | --- | --- | --- | --- | --- |
 | `editor.mode` | `'edit' \| 'comment' \| 'view'` | 这个人的模式，即编辑器打开时决定的那个 | 0.2.0 | `if (editor.mode === 'view') hideCommentButton()` |
-| `editor.commands.run` | `(id, params?, options?) => Promise<{ command, changed, result }>` | 执行一个命令（包括 `comment.*`），作为这个人的 agent 的一个步骤 | 0.2.0 | `editor.commands.run('comment.list', {})` |
+| `editor.commands.run` | `(id, params?, options?) => Promise<{ command, changed, result, saved? }>` | 执行一个命令（包括 `comment.*`），作为这个人的 agent 的一个步骤 | 0.2.0 | `editor.commands.run('comment.list', {})` |
 | `editor.comments.show` | `(threads: EmbedShownThread[]) => void` | L2：交给 kit 标记的你的线程，`[{ id, anchor, resolved, count }]`，每次都给出完整的列表 | 0.2.0 | `editor.comments.show(shown())` |
 | `editor.comments.locate` | `(anchors: EmbedCommentAnchor[]) => Promise<boolean[]>` | L2：kit 现在能否找到每个锚点；没有 `comment-anchors` 的 kit 全部为 `false` | 0.2.0 | `await editor.comments.locate([thread.anchor])` |
 

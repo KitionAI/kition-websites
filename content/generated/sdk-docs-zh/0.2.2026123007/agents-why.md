@@ -55,7 +55,7 @@ await call('note_check', { path: 'Notes.md' })   // 0 diagnostics, 0 errors
 
 **问题。** 参数错了却做成了一半的调用，比直接失败更糟：文档以谁也没要求的方式变了。写给开发者看的散文式错误，留给模型去猜怎么修。
 
-**Kition 的做法。** agent 可以运行的每条命令都有 JSON schema，`<prefix>_run` 在任何东西运行之前，按 schema 检查每一步。失败的调用返回结构化错误 `{ code, message, index?, retryable? }`：`code` 取自一张固定的表（`invalid-params`、`not-found`、`read-only`、`unknown-command`、`conflict`……），`index` 是失败的那一步，message 写出正确的写法。
+**Kition 的做法。** agent 可以运行的每条命令都有 JSON schema，`<prefix>_run` 在任何东西运行之前，按 schema 检查每一步。失败的调用返回结构化错误 `{ code, message, index?, retryable? }`：`code` 取自[所有 kit 共用的一张表](/docs/errors)（`invalid-params`、`not-found`、`read-only`、`unknown-command`、`conflict`……），`index` 是失败的那一步，message 写出正确的写法。
 
 **机制。** 没有 schema 的命令根本不提供给 agent（KHP A6）。命令不接受的参数会被拒绝，并列出命令接受的成员和唯一的写法（[Agents (MCP)](/docs/agent#the-server)）。什么都匹配不到的命令搜索，返回最接近的命令并标为 `closest`，而不是空列表（KHP A49）。`<prefix>_commands` 用一行显示每条命令的参数，可选参数后面加 `?`，枚举的取值用 `|` 连接，所以 agent 照着看到的东西写调用，而不是靠猜。
 
@@ -67,7 +67,7 @@ await call('note_check', { path: 'Notes.md' })   // 0 diagnostics, 0 errors
 
 **Kition 的做法。** 每个结果都由 kit 自己的引擎计算：它重算、排版和渲染，和 kit 编辑器里运行的是同一个引擎。然后 `<prefix>_check` 以诊断的形式返回 kit 发现的文件问题，`{ code, severity, target, message, fix? }`；每次被接受的写入也会报告它新产生或消除的诊断。
 
-**机制。** 诊断的 `code` 在 kit 的各个版本间保持稳定（`slide.text-overflow`、`sheet.formula-error`），所以 agent 和测试按代码匹配，从不按 message 匹配。`target` 指明它说的是哪个对象、页、幻灯片或单元格，用的是 agent 已经在用的 id。检查从不改动文档；`fix` 是 agent 可以运行的命令提示，从不替它运行（[平台：验证](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/agent.md#5-verify)）。每个 kit 发布自己的诊断代码目录（`agent/checks.json`），服务器把它列为资源（[Agents (MCP)](/docs/agent#instructions-and-kit-resources)）。
+**机制。** 诊断的 `code` 在 kit 的各个版本间保持稳定（`slide.text-overflow`、`sheet.formula-error`），所以 agent 和测试按代码匹配，从不按 message 匹配。`target` 指明它说的是哪个对象、页、幻灯片或单元格，用的是 agent 已经在用的 id。检查从不改动文档；`fix` 是 agent 可以运行的命令提示，从不替它运行（[平台：验证](/docs/platform/sets/agent#5-verify)）。每个 kit 发布自己的诊断代码目录（`agent/checks.json`），服务器把它列为资源（[Agents (MCP)](/docs/agent#instructions-and-kit-resources)）。
 
 **例子。** Note kit 检查目录中的一条（kition-note 的 `agent/checks.json`）：
 
@@ -141,7 +141,7 @@ void relayAgentPort(port, {
 
 **Kition 的做法。** 服务器的 `initialize` 说明包含每个 kit 自己写给模型的指南 `agent/guide.md` 中的开头部分，即 agent 在做计划之前必须知道的内容（[Agents (MCP)](/docs/agent#instructions-and-kit-resources)）。kit 的清单、指南和检查目录都是 MCP 资源。`<prefix>_commands` 读取正在运行的 kit 的命令目录，所以搜索从不返回 kit 没有的命令。
 
-**机制。** kit 的指南是唯一的来源：Kition 的 agent 插件里各个 kit 的技能，由 kition-sdk 的 `tools/agent-plugin-skills.mjs` 从每个 kit 的 `agent/guide.md` 和 `kit.json` 生成，它的 `--check` 在技能和指南不一致时失败。`tools/docs-gen/build.mjs` 从与 SDK 命令类型相同的已提交命令目录，写出一份给 agent 的全部命令参考 `llms.txt` 和 `commands.jsonl`（[integration-reference.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/integration-reference.md)）。通用技能 [skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2026122901/docs/sdk/skill/SKILL.md) 讲的就是原理 1 中的那个循环。
+**机制。** kit 的指南是唯一的来源：Kition 的 agent 插件里各个 kit 的技能，由 kition-sdk 的 `tools/agent-plugin-skills.mjs` 从每个 kit 的 `agent/guide.md` 和 `kit.json` 生成，它的 `--check` 在技能和指南不一致时失败。`tools/docs-gen/build.mjs` 从与 SDK 命令类型相同的已提交命令目录，写出一份给 agent 的全部命令参考 `llms.txt` 和 `commands.jsonl`（[integration-reference.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/integration-reference.md)）。通用技能 [skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/skill/SKILL.md) 讲的就是原理 1 中的那个循环。
 
 **例子。** 在服务器的说明中，每个 kit 的开头部分放在一个写明 kit 及其工具的标题下：``## Slide kit (`slide_*` tools)``。内容是 kit 指南中 `<!-- agent-start -->` 和 `<!-- /agent-start -->` 之间的部分。
 

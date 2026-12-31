@@ -21,7 +21,7 @@ KCA 对每个修改文档的人和程序都一样。编辑器的菜单和快捷�
 命令 id 的形式是 `namespace.action`：两段或三段，每段都是小驼峰（`page.insertBlank`、`layer.mask.add`）。16 个 kit 的命令目录里，每个命令 id 都是这个形式。
 
 - **命名空间是对象**，不是菜单、工具栏选项卡或 kit 的名字：`layer`、`page`、`clip`、`comment`。`file` 在每个 kit 里都指整个文件。
-- **共用的动作在每个 kit 里只有一个 id。** 能导出的 kit 响应 `file.export`；有批注的 kit 响应 `comment.add`、`comment.reply`、`comment.resolve`……，参数相同（`body`、`anchor`、`id`），应答也相同（[目前的偏离](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md#111-departures-today)）。[`KitCommon`](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/common.md#3-common-commands) 规范列出了它们；符合该规范的 kit 不会用别的 id 提供这些动作。
+- **共用的动作在每个 kit 里只有一个 id。** 能导出的 kit 响应 `file.export`；有批注的 kit 响应 `comment.add`、`comment.reply`、`comment.resolve`……，参数相同（`body`、`anchor`、`id`），应答也相同（[目前的偏离](/docs/platform/sets/common#11-1-departures-today)）。[`KitCommon`](/docs/platform/sets/common#3-common-commands) 规范列出了它们；符合该规范的 kit 不会用别的 id 提供这些动作。
 - **没有别名。** 一条命令只有一个 id。一个 id 改名后，旧的就不存在了。
 - **agent 可以运行的每条命令都有 schema。** 没有 schema 的命令不提供给 agent（KHP A6），`<prefix>_run` 在任何步骤运行之前，按 schema 检查每一步。
 
@@ -39,7 +39,7 @@ KCA 对每个修改文档的人和程序都一样。编辑器的菜单和快捷�
 
 ## 对象
 
-有对象模型的 kit 在它的 schema 里声明对象类型和字段（[KDM](/docs/kdm#the-schema)）。带 `describe` 的 `<prefix>_query` 返回它们，每个类型一行，或者是 JSON Schema：字段的种类、枚举的取值、存放另一个对象 id 的字段标为 `ref to <type>`、不能写的字段标为 `read-only`。`<prefix>_query` 按 id 读取对象，或者从根对象沿着字段读取（`follow: "slides.0.shapes"`）；`<prefix>_batch` 修改它们：`create`、`set`、`delete`、`text.insert`、`list.move`、`map.set` 等等，再加上 `command`，在同一个批次里运行一条命令（[`KitObjectModel`](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/object-model.md)）。
+有对象模型的 kit 在它的 schema 里声明对象类型和字段（[KDM](/docs/kdm#the-schema)）。带 `describe` 的 `<prefix>_query` 返回它们，每个类型一行，或者是 JSON Schema：字段的种类、枚举的取值、存放另一个对象 id 的字段标为 `ref to <type>`、不能写的字段标为 `read-only`。`<prefix>_query` 按 id 读取对象，或者从根对象沿着字段读取（`follow: "slides.0.shapes"`）；`<prefix>_batch` 修改它们：`create`、`set`、`delete`、`text.insert`、`list.move`、`map.set` 等等，再加上 `command`，在同一个批次里运行一条命令（[`KitObjectModel`](/docs/platform/sets/object-model)）。
 
 **读出的就是写入的。** 一个值读回来时，就是写入时接受的形式。回执报告的修改前或修改后的文字，就是 `set` 接受的字符串，所以 agent 可以把它原样写回。Doc、Sheet 和 Slide 这几个 kit 存储形状的填充、线条、框和文字时，用的就是 `drawing.describe` 读出它们的形式，所以同一个值在描述中和在文件中读起来一样。每次被接受的写入都会返回它改了什么，用的是 `<prefix>_query` 使用的 id 和写入时接受的字段名。返回的 `changes` 中，一个被修改的对象是 `{ id, type, fields, edits: [{ field, before, after }] }`，map 字段的一个键的修改是 `{ field: "attrs.stretch", before: 100, after: 200 }`（[Agents (MCP)](/docs/agent#what-a-write-changed)）。
 

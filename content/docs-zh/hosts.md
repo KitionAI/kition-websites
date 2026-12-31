@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/hosts.md.
-Translated from English revision sha256 7d8186899a8bdebca244dd90f22afd60621ebc30fe111b81abdb3af511e31c3f
+Translated from English revision sha256 594b64a0fd24f149a9b05080dbf075868590fa63237ce708501c5518175b4e75
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 在一个工作区文件夹上启动 kition serve，通过向它的标准输入发送 JSON 行，在任何 kit 中打开、编辑、检查和保存文件，可以用 Python、Node、Go 或任何语言。
@@ -71,7 +71,7 @@ kition serve --workspace <folder>
 
 ## 错误
 
-错误有一个 `code` 和一个稳定的 `data.reason`；`data.detail` 是供日志使用的消息。
+错误有一个 `code` 和一个稳定的 `data.reason`；`data.detail` 是供日志使用的消息。请按 `data.reason` 匹配：[errors.md](errors.md) 说明为什么，以及 kit 的原因在 agent 的调用中叫什么。
 
 | 原因 | 代码 | 含义 |
 | --- | --- | --- |

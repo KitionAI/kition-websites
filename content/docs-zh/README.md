@@ -1,13 +1,13 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/README.md.
-Translated from English revision sha256 ae503e05e5f1e654d9fda79df908577ab47070b71990eb43a8961241e32882e3
+Translated from English revision sha256 bd19d8f42a328fcc083d4288efda0e4a3f306fa938136d2f50982e1b2005c96c
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: Kition SDK 把真正的 docx、xlsx、pptx、PDF、PSD 等编辑器放进你的产品：嵌入它们、用脚本操作它们、以 headless 方式运行它们，或者把它们交给 AI agent。
 -->
 # Kition SDK 开发者文档
 
-版本 **0.2.2026122901**（`sdk.json`；变更见 [CHANGELOG.md](../../CHANGELOG.md)）。
+版本 **0.2.2026123007**（`sdk.json`；变更见 [CHANGELOG.md](../../CHANGELOG.md)）。
 
 Kition 是 16 个专业编辑器，称为 kit。同一个 kit、同一个引擎同时服务于人（编辑器）、AI agent（命令）和程序（代码），所以你 Web 应用里的用户、你的 agent 和你的服务器，用同一个引擎处理同一个文件。
 
@@ -37,6 +37,8 @@ SDK 的编辑器、URL 嵌入和脚本都是单用户的。Kition One 为团队�
 `kition` 的工作方式类似容器工具：kit 是镜像，kit 索引是镜像仓库，`kition kit install` 相当于 `docker pull`，`kition mcp|serve|gateway` 相当于在一个工作区文件夹上执行 `docker run`（[cli.md](cli.md)）。
 
 平台文档，按能力划分：[嵌入](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/embed.md)、[Kit UI 协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)和 [kit 编辑器](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/ui.md)；[对象模型](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/object-model.md)和 [Kit Data Model](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/model.md)；[引擎契约](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/engine.md)、[宿主契约](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/kits/host.md)和 [Kit Process Protocol](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/kit-process-protocol.md)；[agent 工具](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/agent.md)；[协同编辑](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/sets/collab.md)和[同步协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/sync-protocol.md)。
+
+Kition 为什么这样设计：[one-way.md](one-way.md)（一个引擎、一套命令、每个概念一个名字、一张错误码表）。调用失败了怎么办：[errors.md](errors.md)。
 
 另见：[env.md](env.md)（把任何 kit 用作训练和评估环境：生成的编辑任务、奖励、经过验证的轨迹；`kit-env`）；[process-control.md](process-control.md)（kit 进程的时间和内存限制）；[distribution.md](distribution.md)（一次发布和 npm 上的 kit 包包含什么）。许可：每种接入方式都免费，不需要密钥（见[许可](#licence)）。
 

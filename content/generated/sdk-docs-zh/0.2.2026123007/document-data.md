@@ -202,7 +202,7 @@ kit 总是先打开文件。文件是文档内容的依据。
 - **无界面保存会说明什么没存下。** `kition mcp` 或 `kition serve` 保存文档时，如果存不下它的批注部件（已存的部件读不出或带不进来、文档读取之后另一个写入者提交过、列不出批注、存储出错，或者另一个应用如 Kition Desktop 拿着存储的写锁），保存的答复里带 `warnings`，已存的数据保持原样。"另存为"到一个已经有已存数据的文件上时，只写一次目标，目标数据上的冲突作为这次保存的警告。合并 agent 的 KDM 状态草稿时，像保存那样、在草稿分叉时读到的数据之上保存部件；那份数据此后变过时，合并以 `stale` 被拒绝；批注没能保存时，文件照样合并，草稿被保留，答复里会说明（`draftKept`、`warnings`）。没有读取数据的草稿，以及作为文件拷贝做出的草稿，让已存的部件保持原样。没有 `comment.list` 的 kit 不保存部件。
 - **不进 Git。** `.kition/data/` 自己写 `.gitignore`：里面有人的批注和草稿，不该随仓库历史被意外公开。
 
-kit 看不到这些路径。编辑器向宿主要部件（[Kit UI 协议](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)里的 `host/kdmStateRead`、`host/kdmStateWrite`）。无界面时，由 `kition` 自己读写它们，围绕 kit 的 `model.reconcileComments`、`comment.list` 和 `model.state` 进行。
+kit 看不到这些路径。编辑器向宿主要部件（[Kit UI 协议](/docs/platform/reference/ui-protocol)里的 `host/kdmStateRead`、`host/kdmStateWrite`）。无界面时，由 `kition` 自己读写它们，围绕 kit 的 `model.reconcileComments`、`comment.list` 和 `model.state` 进行。
 
 ## 把文档发给别人
 
