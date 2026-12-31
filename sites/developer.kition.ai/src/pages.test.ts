@@ -70,7 +70,7 @@ describe('developer.kition.ai docs groups (architecture, standards, platform ref
   const built = new Set(builtPaths())
 
   it('keeps every guide at the address it had', () => {
-    const guides = ['/docs', '/docs/architecture', '/docs/agents-why', '/docs/khp', '/docs/kca', '/docs/kdm', '/docs/quick-start', '/docs/embed', '/docs/url', '/docs/viewer', '/docs/comments', '/docs/document-data', '/docs/script', '/docs/headless', '/docs/cli', '/docs/hosts', '/docs/agent', '/docs/collab', '/docs/distribution']
+    const guides = ['/docs', '/docs/architecture', '/docs/one-way', '/docs/agents-why', '/docs/khp', '/docs/kca', '/docs/kdm', '/docs/quick-start', '/docs/embed', '/docs/url', '/docs/viewer', '/docs/comments', '/docs/document-data', '/docs/script', '/docs/headless', '/docs/cli', '/docs/hosts', '/docs/agent', '/docs/errors', '/docs/collab', '/docs/distribution']
     expect(DEV_DOCS.filter((p) => !p.group).map((p) => devDocHref(p.slug))).toEqual(guides)
     for (const path of guides) expect(built.has(path), path).toBe(true)
     // An older version's guides stay at /docs/<version>/<slug>, and it has no group pages.

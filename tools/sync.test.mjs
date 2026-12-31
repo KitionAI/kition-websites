@@ -316,7 +316,7 @@ describe('tools/sync-sdk-docs.mjs', () => {
   })
 
   it('keeps the guides at their addresses, in their order', () => {
-    expect(PAGES.map((p) => p.slug)).toEqual(['overview', 'architecture', 'agents-why', 'khp', 'kca', 'kdm', 'quick-start', 'embed', 'url', 'viewer', 'comments', 'document-data', 'script', 'headless', 'cli', 'hosts', 'agent', 'collab', 'distribution'])
+    expect(PAGES.map((p) => p.slug)).toEqual(['overview', 'architecture', 'one-way', 'agents-why', 'khp', 'kca', 'kdm', 'quick-start', 'embed', 'url', 'viewer', 'comments', 'document-data', 'script', 'headless', 'cli', 'hosts', 'agent', 'errors', 'collab', 'distribution'])
     // No group's root is a guide's address (the group's other pages are under /docs/<group>/).
     const guides = new Set(PAGES.map((p) => p.slug))
     for (const g of DOC_GROUPS) expect(guides.has(g.root), g.root).toBe(false)
