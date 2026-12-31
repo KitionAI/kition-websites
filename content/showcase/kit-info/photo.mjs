@@ -82,7 +82,7 @@ export default {
       ext: 'psd',
       open: true,
       save: true,
-      note: 'Pixel, type, shape, smart object, adjustment and fill layers open as editable layers, with masks, styles and groups. Data it does not model is written back as it was. Indexed, Duotone and Bitmap files open flattened. New images are .psd files.',
+      note: 'Pixel, type, shape, smart object, adjustment and fill layers open as editable layers, with masks, styles and groups. Data it does not model is written back as it was. Indexed, Duotone and Bitmap files open flattened and are not saved over. New images are .psd files.',
     },
     {
       ext: 'psb',
@@ -138,15 +138,15 @@ export default {
   ],
   limits: [
     'The kit opens PSD, PSB and .kphoto files. JPEG, PNG and other flat images can be placed as layers and exported, but do not open as documents.',
-    'Raw Develop and the artistic effects run through your AI only: the editor has no window for them yet. Edit › Transform › Warp sets a style and a bend in a dialog, not by dragging a grid on the image. Liquify, layer comps and a video timeline are not in the editor either.',
+    'Raw Develop and the artistic effects run through your AI only: the editor has no window for them yet. Edit › Transform › Warp works on pixel layers; type and shape layers have to be rasterized first. Liquify, layer comps and a video timeline are not in the editor either.',
     'Your AI does not paint or retouch: brushes, healing, cloning and Smart Fill are yours, as are selections, paths and channels. It works on whole layers, on areas and on masks.',
     'Select Subject, Select Sky and Remove Background use classical image analysis, not a trained model. Busy photos may need a manual touch-up.',
-    'Indexed, Duotone and Bitmap PSDs open flattened, and Duotone inks show as grayscale. Multichannel files open without layers. Fonts that are not installed are drawn with a substitute, and the file keeps the original font name.',
+    'Indexed, Duotone and Bitmap PSDs open flattened and are not saved over: keep your work with File › Save as Kition Image… or File › Save As…. Duotone inks show as grayscale. Multichannel files open without layers. Fonts that are not installed are drawn with a substitute, and the file keeps the original font name.',
   ],
   faq: [
     {
       q: 'Can I open and edit PSD files without Photoshop?',
-      a: 'Yes. Kition photo opens PSD and PSB files with their layers, masks, adjustment layers, type, smart objects and layer styles, and saves them back in the same format. It is free in the Kition desktop app.',
+      a: 'Yes. Kition photo opens PSD and PSB files with their layers, masks, adjustment layers, type, smart objects and layer styles, and saves them back in the same format. A file it opens flattened or cannot read whole is not saved over. It is free in the Kition desktop app.',
     },
     {
       q: 'Will my layers survive saving back to PSD?',
@@ -166,7 +166,7 @@ export default {
     },
   ],
   sources: [
-    'kition-photo fb0c15523 kit.json, README.md, features.yaml, docs/gaps.md, docs/format.md, docs/parity/target-app-parity.md',
+    'kition-photo 5451853b kit.json, README.md, features.yaml, docs/gaps.md, docs/format.md, docs/parity/target-app-parity.md',
     'kition-photo web/src/menus/hidden.ts (what the menus leave out), web/src/tools/catalog.ts, web/src/panels/AdjustmentsPanel.tsx, web/src/io/exportOptions.tsx',
     'kition-photo crates/formats/io/src/lib.rs, psd_import.rs, psd_export.rs, multichannel_map.rs, adjust_map.rs; crates/formats/io/tests/roundtrip.rs',
     'kition-photo crates/engine/algo/src/segment/subject.rs; crates/engine/engine/src/select_extra_cmds.rs, cutout_cmds.rs, filters.rs; crates/support/color/src/blend.rs',

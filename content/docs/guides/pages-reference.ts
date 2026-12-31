@@ -1,4 +1,4 @@
-import { DOCS_DESKTOP_VERSION, guide } from './guide'
+import { guide } from './guide'
 
 const settingsStrings = { label: 'Settings strings', path: 'src/i18n/locales/en-US/settings.json' }
 const workspaceStrings = { label: 'Workspace and kit editor strings', path: 'src/i18n/locales/en-US/workspace.json' }
@@ -6,8 +6,8 @@ const agentStrings = { label: 'Agent strings', path: 'src/i18n/locales/en-US/age
 const kitFrame = { label: 'Kit frame', path: 'src/features/kits/kition/KitFrame.tsx' }
 const kitFailures = { label: 'Open and save failure messages', path: 'src/features/kits/kition/kitFailures.ts' }
 const common = { label: 'Shared kit frame rules (KitCommon)', path: 'docs/kits.md' }
-const NOTE = 'kition-note@38e80935'
-const TABLE = 'kition-table@241cbafa'
+const NOTE = 'kition-note@1386bb40'
+const TABLE = 'kition-table@b62b35b2'
 
 export const DOCS_REFERENCE = [
   guide({
@@ -17,7 +17,7 @@ export const DOCS_REFERENCE = [
       {
         heading: 'Open Settings and find a control',
         paragraphs: [
-          'Settings fills the window. Its sidebar lists **General** and **Appearance**; **Models & providers** and **Local agents** under AI; **Account & credits**; **Files & data**, **Notifications**, **Keyboard shortcuts**, **Updates** and **Privacy** under App; **Network**, **Extensions** and **Developer** under **Advanced**; then **Help & feedback** and **About**.',
+          'Settings fills the window. Its sidebar lists **General** and **Appearance**; **Models & providers**, **Local agents** and **AI apps** under AI; **Account & credits**; **Files & data**, **Notifications**, **Keyboard shortcuts**, **Updates** and **Privacy** under App; **Network**, **Kits**, **Extensions** and **Developer** under **Advanced**; then **Help & feedback** and **About**.',
           'A change applies and is saved as you make it. Only an API key and the proxy password have their own **Save** button; if you leave a page with one unsaved, Kition asks before it drops it. A control you changed shows its default and a button that puts it back.',
         ],
         steps: [
@@ -45,7 +45,6 @@ export const DOCS_REFERENCE = [
             ['**UI zoom**', 'Scales Kition’s interface, from 0.85 to 1.50 in steps of 0.05', '1.00'],
             ['**UI density**', 'Comfortable or Compact: how much room the sidebar, the tabs and AI Chat give each item', 'Comfortable'],
             ['**Reduce motion**', 'Turns off transitions and animations', 'Off'],
-            ['**Show document toolbar**', `Has no effect on the kits in Kition Desktop ${DOCS_DESKTOP_VERSION}`, 'Off'],
             ['**Code font**, **Code font size**', 'The font and size (12 to 18 px) of code and terminal output in Kition’s own interface, such as in AI Chat', 'JetBrains Mono, 13 px'],
           ],
         },
@@ -57,8 +56,9 @@ export const DOCS_REFERENCE = [
           'The providers are Kition Cloud, OpenAI, Anthropic, DeepSeek, Kimi and Custom (**Add custom**). **Search AI providers** finds one in the list.',
           '**Kition Cloud** has **Sign in**, its models, and **Web search version**.',
           'The others have an **API key** with its own **Save**. Custom also has a **Base URL**. **Advanced** holds the **Models endpoint**, and for some providers **Auth scheme**, **Wire API** and **Reasoning effort**.',
-          '**Sync now** asks the provider for its models; the provider is on once that works. **Disconnect** deletes the saved key; while the provider is off, **Clear** beside the key does. See [Set up AI](/docs/configure-provider).',
-          'There is no default model here: you pick the model in the AI Chat message box, and every chat uses it.',
+          'Saving the key asks the provider for its models; the first time that works, the provider is turned on and put in use. For Custom, enter the **Base URL** and check the **Models endpoint** first: the key is sent there too. **Sync now** asks for the models again. **Disconnect** deletes the saved key; while the provider is off, **Clear** beside the key does. See [Set up AI](/docs/configure-provider).',
+          '**Provider for AI** says **In use** at the provider AI uses now. **Use this provider** at another one makes AI Chat start with that one, and text actions in documents use it too.',
+          'There is no default model here: you pick the model in the AI Chat message box, and every chat with Kition Agent uses it.',
         ],
       },
       {
@@ -67,6 +67,14 @@ export const DOCS_REFERENCE = [
           '**Default agent**: who answers in a new chat. It starts as Kition Agent, which uses the providers above.',
           '**How the agent writes**: **Edit directly** (the default) changes the open document; **Draft first** lets you review the edits, then merge or discard them. The same choice is in the message box under **More options**.',
           '**Agents**: the agents Kition looks for on this computer. For each one it shows where it is, a button that copies its sign-in command, and **Test connection**; for one that is missing, **Install** opens its web page. They bring their own model and sign-in. See [Use an agent installed on this computer](/docs/agent/local-agents).',
+        ],
+      },
+      {
+        heading: 'AI apps',
+        bullets: [
+          '**Kition command on this computer** (on): Kition brings the `kition` command, which AI apps start to edit your documents. On macOS and Linux, turn it off before you delete Kition, or the command stays on the computer.',
+          '**AI apps on this computer**: for each of Claude Code, Codex and Cursor that Kition finds, a line that connects it. Run the line once in a terminal, then restart that app. See [Use Kition’s files from Claude Code, Codex or Cursor](/docs/agent/external-agents).',
+          '**Use kition in a terminal**: with it on, you can type `kition` in the terminals you open from then on.',
         ],
       },
       {
@@ -118,6 +126,10 @@ export const DOCS_REFERENCE = [
         note: { kind: 'warn', body: 'The proxy password is saved unencrypted in Kition’s data folder. **Clear stored password** deletes it.' },
       },
       {
+        heading: 'Kits',
+        paragraphs: ['Every kit’s editor is built in. A font or an instrument that is not on this computer yet is downloaded when a document needs it. A kit’s **background program** is for other AI apps and commands, which use it to edit files that are not open in Kition; Kition can need it too, to compare a draft. Download, update or remove it here. Click a kit to see its file types and commands. **Shared files** lists the fonts and instruments that several kits use, and **Disk space** says how much room they and the programs take.'],
+      },
+      {
         heading: 'Extensions',
         paragraphs: ['**Install from the workspace** takes the workspace path of an extension folder, its `extension.json` or a `.zip` of it. Each installed extension has a switch, **Remove**, and a list of its commands and permissions: Read the document, Change the document, Run kit commands, or Connect to a named site. See [Extensions and scripts](/docs/kits/extensions-and-scripts).'],
       },
@@ -154,7 +166,7 @@ export const DOCS_REFERENCE = [
       },
     ],
     related: ['configure-provider', 'desktop/log-and-config-locations', 'desktop/app-update', 'privacy', 'keybindings'],
-    sources: [{ label: 'Settings pages and their order', path: 'src/features/settings/sections/sectionRegistry.ts' }, settingsStrings, { label: 'General', path: 'src/features/settings/sections/GeneralSettings.tsx' }, { label: 'Appearance', path: 'src/features/settings/sections/DisplaySettings.tsx' }, { label: 'Models & providers', path: 'src/features/settings/AiModelsPane.tsx' }, { label: 'Local agents', path: 'src/features/settings/LocalAgentsSection.tsx' }, { label: 'Files & data', path: 'src/features/settings/sections/FilesSettings.tsx' }, { label: 'Notifications', path: 'src/features/settings/sections/NotificationsSettings.tsx' }, { label: 'Keyboard shortcuts', path: 'src/features/settings/sections/ShortcutsSettings.tsx' }, { label: 'Updates', path: 'src/features/settings/sections/UpdatesSettings.tsx' }, { label: 'Privacy', path: 'src/features/settings/sections/PrivacySettings.tsx' }, { label: 'Network', path: 'src/features/settings/NetworkSettings.tsx' }, { label: 'Extensions', path: 'src/features/settings/sections/ExtensionsSettings.tsx' }, { label: 'Developer', path: 'src/features/settings/sections/DeveloperSettings.tsx' }, { label: 'Help & feedback', path: 'src/features/settings/sections/HelpSettings.tsx' }, { label: 'About', path: 'src/features/settings/sections/AboutSettings.tsx' }, { label: 'Defaults', path: 'src/services/desktopSettings.ts' }],
+    sources: [{ label: 'Settings pages and their order', path: 'src/features/settings/sections/sectionRegistry.ts' }, settingsStrings, { label: 'General', path: 'src/features/settings/sections/GeneralSettings.tsx' }, { label: 'Appearance', path: 'src/features/settings/sections/DisplaySettings.tsx' }, { label: 'Models & providers', path: 'src/features/settings/AiModelsPane.tsx' }, { label: 'Local agents', path: 'src/features/settings/LocalAgentsSection.tsx' }, { label: 'AI apps', path: 'src/features/settings/sections/AiAppsSettings.tsx' }, { label: 'Files & data', path: 'src/features/settings/sections/FilesSettings.tsx' }, { label: 'Notifications', path: 'src/features/settings/sections/NotificationsSettings.tsx' }, { label: 'Keyboard shortcuts', path: 'src/features/settings/sections/ShortcutsSettings.tsx' }, { label: 'Updates', path: 'src/features/settings/sections/UpdatesSettings.tsx' }, { label: 'Privacy', path: 'src/features/settings/sections/PrivacySettings.tsx' }, { label: 'Network', path: 'src/features/settings/NetworkSettings.tsx' }, { label: 'Kits', path: 'src/features/settings/sections/kits/KitsSettings.tsx' }, { label: 'Extensions', path: 'src/features/settings/sections/ExtensionsSettings.tsx' }, { label: 'Developer', path: 'src/features/settings/sections/DeveloperSettings.tsx' }, { label: 'Help & feedback', path: 'src/features/settings/sections/HelpSettings.tsx' }, { label: 'About', path: 'src/features/settings/sections/AboutSettings.tsx' }, { label: 'Defaults', path: 'src/services/desktopSettings.ts' }],
   }, 1),
 
   guide({
@@ -198,7 +210,7 @@ export const DOCS_REFERENCE = [
         heading: 'Inside a kit editor',
         paragraphs: [
           'A key acts on what has focus. While you work in a document, the kit’s own shortcuts come first, and they differ from kit to kit: Mod+K inserts a link in Doc, for example. The kit’s menus show the key next to each command that has one. Mod+S saves the document in every kit.',
-          'Kition’s own shortcuts work inside a document too, with the keys you chose for them, unless a command of the kit has the same keys. The command palette’s Mod+K always stays with the kit; press Mod+. there instead.',
+          'Kition’s own shortcuts work inside a document too, with the keys you chose for them, unless a command of the kit has the same keys. The kit keeps such a key also while its command cannot run: in Slide and Sheet, for example, Mod+R never reloads the window. The command palette’s Mod+K always stays with the kit; press Mod+. there instead.',
         ],
         table: {
           caption: 'Keys that kits share, when the kit has the command',
@@ -247,7 +259,7 @@ export const DOCS_REFERENCE = [
       },
     ],
     related: ['kits/command-palette', 'settings', 'kits/find-zoom-comments', 'agent/review-changes'],
-    sources: [{ label: 'Shortcuts and their defaults', path: 'src/services/appShortcuts.ts' }, { label: 'Settings › Keyboard shortcuts', path: 'src/features/settings/sections/ShortcutsSettings.tsx' }, { label: 'Native menu', path: 'src-tauri/src/menu.rs' }, { label: 'Keys a kit passes on to Kition', path: 'src/features/kits/kition/KitFrame.tsx' }, { label: 'Kition’s shortcuts inside a document', path: 'src/features/kits/kition/kitAppShortcuts.ts' }, { label: 'Keys the kits share', path: 'kition-sdk@0a76ab86:packages/kit-editor/src/sharedKeys.ts' }, { label: 'Message box keys', path: 'src/i18n/locales/en-US/agent.json' }, common],
+    sources: [{ label: 'Shortcuts and their defaults', path: 'src/services/appShortcuts.ts' }, { label: 'Settings › Keyboard shortcuts', path: 'src/features/settings/sections/ShortcutsSettings.tsx' }, { label: 'Native menu', path: 'src-tauri/src/menu.rs' }, { label: 'Keys a kit passes on to Kition', path: 'src/features/kits/kition/KitFrame.tsx' }, { label: 'Kition’s shortcuts inside a document', path: 'src/features/kits/kition/kitAppShortcuts.ts' }, { label: 'Keys the kits share', path: 'kition-base@9bf253dc:packages/kit-editor/src/sharedKeys.ts' }, { label: 'Message box keys', path: 'src/i18n/locales/en-US/agent.json' }, common],
   }, 2),
 
   guide({
@@ -277,10 +289,12 @@ export const DOCS_REFERENCE = [
             ['Update checks, at launch and every 6 hours while **Auto-check** is on', 'kition.ai first, GitHub if that fails', 'To learn whether there is a newer version for your system, and to download it when you say so. The install ID goes to kition.ai only, never to GitHub'],
             ['Kition Account: sign-in, credits and plan', 'kition.ai', 'To sign you in and show your credits, with the install ID'],
             ['AI Chat, AI features of kits, AI fields in tables', 'The model provider you chose: Kition Cloud or your own', 'Sends your message, the context you added, and what the agent reads to answer'],
+            ['You save a provider’s key, or choose **Sync now**', 'The address the provider lists its models at', 'Sends the key, to ask which models it can use'],
             ['AI Chat with an agent installed on this computer', 'That agent’s own service', 'The agent connects with its own sign-in and under its own terms'],
             ['The agent fetches a web page, saves an article or downloads a picture', 'The site named', 'Loads that page or file. The agent asks first unless you named the site yourself'],
-            ['A reply in AI Chat shows a picture from the web', 'The site in the picture’s address', 'Loads the picture'],
-            ['A document needs a font of the kits that is not on this computer yet', 'The npm registry, or a mirror of it', 'Downloads the font once and keeps it for all kits'],
+            ['You click **Show “…” from …** on a picture from the web in a reply of AI Chat', 'The site in the picture’s address', 'Loads the picture. Until you click, nothing is loaded'],
+            ['A document needs a font or an instrument of the kits that is not on this computer yet', 'The npm registry, or a mirror of it', 'Downloads the file once and keeps it for all kits'],
+            ['You download a kit’s background program in Settings › Kits, or an AI app’s `kition` command first needs one', 'The npm registry, or a mirror of it', 'Downloads the program, which edits files that are not open in Kition'],
             ['A picture you paste into a kit by its web address', 'That address, public addresses only', 'Downloads the picture into your workspace'],
             ['**Send feedback**', 'kition.ai', 'Sends your message and the email address you give; when you are signed in, it goes with your account'],
             ['MCP servers you added', 'Those servers', 'The agent calls their tools'],
@@ -311,11 +325,11 @@ export const DOCS_REFERENCE = [
         heading: 'What is stored on your computer',
         bullets: [
           'Settings, API keys, the account sign-in and the proxy password: plain text files in Kition’s data folder, protected by your user account. See [How your API keys are stored](/docs/secure-api-key).',
-          'Chats: in Kition’s data folder and in each workspace’s `.kition/agents/` folder.',
-          'Version history, comments a file cannot hold, and agents’ drafts: in each workspace’s `.kition/data/` folder.',
+          'Chats, with the names and pins you gave them: in Kition’s data folder and in each workspace’s `.kition/agents/` folder.',
+          'Version history, comments a file cannot hold, agents’ drafts, and normally a file made by another program as it was before Kition first wrote over it: in each workspace’s `.kition/data/` folder. For a file outside the workspace, that earlier copy is in Kition’s data folder.',
           'Pictures and attachments of your documents: in each workspace’s `.kition/objects/` folder.',
           'Files you dropped into a chat: in the workspace’s `attachments` folder.',
-          'Your recent files, the names and pins you gave chats, and a feedback message you have not sent: in the app window’s browser storage.',
+          'Your recent files, and what you typed but have not sent, in a chat or as feedback: in the app window’s browser storage.',
           'How much you have used Kition, the Getting Started checklist and the tips shown: in `kition.desktop.state.v1.json` in the data folder. Kition sends it nowhere.',
         ],
         paragraphs: ['A copy you make with **Send a Copy…** holds the document, its pictures and its comments, but never its version history or your chats.'],
@@ -343,12 +357,13 @@ export const DOCS_REFERENCE = [
           headers: ['You see', 'Cause', 'Fix'],
           rows: [
             ['**Choose how to use AI**', 'No AI is set up yet.', 'Choose a Kition account, your own API key, or an agent on this computer.'],
-            ['**Configure a model**, or “No text model is set up for the agent.”', 'No model is set.', 'Open Settings › Models & providers, connect a provider with **Sync now**, then pick a model in the message box.'],
+            ['**Configure a model**, or “No text model is set up for the agent.”', 'No model is set.', 'Open Settings › Models & providers and save the API key of a provider, or sign in to Kition Cloud. Then pick a model in the message box.'],
             ['**Sign in to use Kition Cloud** / **Sign in again**', 'The chat uses a Kition Cloud model and you are signed out, or the sign-in expired.', 'Sign in; the browser opens.'],
             ['Kition credits are used up', 'Your Kition Cloud credits ran out.', '**Top up**, or **Use your own API key** and pick a model of that provider.'],
             ['Kition credits are running low', 'Your Kition Cloud credits are low, not empty.', 'Nothing is wrong yet. Top up before they run out.'],
             ['Retrying in … (1/5)', 'A network error or a busy provider.', 'Wait: Kition tries again by itself, up to five times.'],
             ['The connection to the AI service failed.', 'The retries did not help.', 'Check your connection, and Settings › Network if you use a proxy. Then **Retry**.'],
+            ['Your account at the AI provider has no balance left.', 'The provider of your own API key does not answer until it is paid.', 'Top up at that provider, or choose another model.'],
             ['The model refused this request.', 'The provider answered, but declined.', 'Change the request, or pick another model.'],
             ['Completion not confirmed', 'The connection ended before the turn finished.', 'Check the files the agent was changing before you ask again.'],
             ['Stopped after the most model steps a turn may take', 'A turn may take at most 40 model steps.', 'Ask for a smaller part of the task, or say what to do next.'],
@@ -395,7 +410,7 @@ export const DOCS_REFERENCE = [
         heading: 'Your file has not been changed',
         paragraphs: [
           'When a kit cannot open a file, Kition shows “Could not open” with the file’s name, one sentence on the cause, and **Try again**. Every one of these messages ends with the same promise: the file has not been changed. Kition does not repair, convert or overwrite a file it could not open.',
-          'A file that no kit edits does not fail: it opens read only in the Viewer, with **Open in system** to view it in another app.',
+          'A file that no kit edits does not fail: it opens read only in the Viewer, with **Open in system** to view it in another app. Files that an earlier Kition opened and no kit opens now (`.kvector`, `.klayout`, `.ai`, `.eps` and `.idml`) stay as they are: Kition says so and shows you where the file is. A `.kdesign` file made with the earlier Design opens as a Mockup copy beside it, and the file itself does not change.',
         ],
       },
       {
@@ -424,7 +439,7 @@ export const DOCS_REFERENCE = [
       {
         heading: 'When a save fails',
         paragraphs: [
-          'If Kition cannot write a file, it says why and keeps your changes in the open editor. “There is no space left on this disk” means you should free some space and save again. “Kition is not allowed to write this file” means the file or its folder is read-only or protected: check its permissions. “Kition can’t reach its file service right now” asks you to save again in a moment. In every case, do not close the tab until a save succeeds. On macOS you can also use **Save As…** (Cmd+Shift+S) to save a copy elsewhere in the workspace. In Doc, File › **Save a Copy…** does that on every system.',
+          'If Kition cannot write a file, it says why and keeps your changes in the open editor. “There is no space left on this disk” means you should free some space and save again. “Kition is not allowed to write this file” means the file or its folder is read-only or protected: check its permissions. “Kition can’t reach its file service right now” asks you to save again in a moment. If another program changed the file in the meantime, Kition does not write over that change and keeps yours in the open editor. In every case, do not close the tab until a save succeeds. On macOS you can also use **Save As…** (Cmd+Shift+S) to save a copy elsewhere in the workspace. In Doc, **File › Save a Copy…** writes a `.docx` beside the document on every system, if Kition may write in that folder.',
           '“Your comments on this document were not saved” means that its comments or history were changed in another editor since you opened it. **Reload** shows them, but your unsaved comments, and edits not saved to the file, are lost: copy what you need first.',
           'Kition also refuses to rename or move a file that is open with unsaved changes. Save it first, then rename or move it.',
         ],
@@ -566,9 +581,11 @@ export const DOCS_REFERENCE = [
           caption: 'Import errors',
           headers: ['Error', 'Fix'],
           rows: [
-            ['CSV and TSV imports must use UTF-8 encoding', 'Save the file again as CSV UTF-8 in the app that made it, then import it.'],
-            ['Only CSV, TSV, and XLSX files can be imported', 'The file’s extension is none the import reads. Save the file as `.csv` or `.xlsx`, or check that its extension is right.'],
+            ['The file is not UTF-8. It was read as … (a warning)', 'Look at the **Sample values**. If the text looks wrong, save the file as CSV UTF-8 in the app that made it, then import it again.'],
+            ['CSV and TSV imports must use UTF-8 encoding', 'Kition could not tell how the text is written. Save the file again as CSV UTF-8 in the app that made it, then import it.'],
+            ['Only CSV, TSV, XLSX, XLSM, XLS, and ODS files can be imported', 'The file’s extension is none the import reads. Save the file as `.csv` or `.xlsx`, or check that its extension is right.'],
             ['import file exceeds 100 MB', 'Split the file into smaller parts and import them one at a time.'],
+            ['The sheet “…” is too large to import', 'Its cells reach too many rows and columns, often because of a cell far from the data. Delete the cells far from the data and import the file again, or choose another sheet.'],
             ['Import source does not contain a header row', 'Add a first row with a name for each column.'],
             ['invalid XLSX workbook (or XLSM, XLS, ODS) / workbook does not contain any sheets', 'Open the workbook in a spreadsheet app, check that it has a sheet with data, and save it again.'],
             ['invalid delimited file', 'The file has no rows Kition can read. Open it in a text editor and check its contents.'],
@@ -581,7 +598,7 @@ export const DOCS_REFERENCE = [
           'Prepare the file in the app that made it. Give every column a short, unique name in the first row, because those names become the field names. Keep one kind of value in each column: a column that mixes dates and notes is imported as text. Remove totals, merged title rows and empty rows above the header, which would otherwise be read as records or as the header itself.',
           'File › **Import…** always makes a new table inside the open table file and never changes the tables already there. A dropped file changes the table you drop it on: **Append to current table** adds its rows; **Replace current table** first deletes every record in the table, as the dialog warns. If a new table is not what you wanted, delete it, fix the file and import it again.',
         ],
-        note: { kind: 'warn', body: 'Undo does not take an import back. Before you import into a table that already has records, save the file (Cmd/Ctrl+S). If the result is wrong, open the tab’s menu, choose **Version history** and restore the version you saved.' },
+        note: { kind: 'info', body: 'Undo (Cmd/Ctrl+Z) takes a whole import back in one step, also the records that **Replace current table** deleted. To go back later, save the file before you import (Cmd/Ctrl+S); then open the tab’s menu, choose **Version history** and restore the version you saved.' },
       },
       {
         heading: 'When the result looks wrong',
@@ -595,7 +612,7 @@ export const DOCS_REFERENCE = [
       },
     ],
     related: ['tables/csv-import', 'tables/csv-export', 'tables/field-types', 'kits/version-history'],
-    sources: [{ label: 'File › Import…', path: `${TABLE}:web/src/TableTabs.tsx` }, { label: 'Import dialog', path: `${TABLE}:web/src/editor/table/components/TableFileImportDialog.tsx` }, { label: 'File parsing', path: `${TABLE}:crates/formats/import/src/parse.rs` }, { label: 'Import limits, and why Undo skips an import', path: `${TABLE}:crates/formats/import/src/lib.rs` }, { label: 'Table strings', path: `${TABLE}:web/locales/en-US/table.json` }],
+    sources: [{ label: 'File › Import…', path: `${TABLE}:web/src/TableTabs.tsx` }, { label: 'Import dialog', path: `${TABLE}:web/src/editor/table/components/TableFileImportDialog.tsx` }, { label: 'File parsing', path: `${TABLE}:crates/formats/import/src/parse.rs` }, { label: 'Import limits, and an import as one undo step', path: `${TABLE}:crates/formats/import/src/lib.rs` }, { label: 'Table strings', path: `${TABLE}:web/locales/en-US/table.json` }],
   }, 8),
 
   guide({

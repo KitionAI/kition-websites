@@ -102,9 +102,9 @@ export const DOCS_START: DocPage[] = [
         heading: 'Install',
         steps: [
           'Download the file for your system and processor from [kition.ai/download](https://kition.ai/download). On a Mac, Apple menu › About This Mac names the chip: Apple M1 or later takes the Apple silicon (arm64) file, an Intel processor the Intel (x64) one.',
-          'macOS: open the `.dmg` and drag Kition into the Applications folder. Windows: run the `-setup.exe` file. Linux: make the `.AppImage` file executable (for example `chmod +x Kition*.AppImage`) and run it.',
+          'macOS: open the `.dmg` and drag Kition into the Applications folder. Windows: run the `-setup.exe` file; the folder it proposes needs no permission. In a folder that only an administrator may change, Windows asks for permission when your account is an administrator’s; with another account, choose a folder you may write in. Linux: make the `.AppImage` file executable (for example `chmod +x Kition*.AppImage`) and run it.',
           'Start Kition. On the first launch it makes a default workspace, a folder named `workspace` inside its data folder, opens it and adds the **Getting Started** files.',
-          'Nothing asks you to sign in or to set up AI. When you want AI, open **AI Chat** and choose one of the answers below.',
+          'Nothing asks you to sign in or to set up AI. Kition may ask once whether you want to type `kition` commands in a terminal; **No thanks** changes nothing. When you want AI, open **AI Chat** and choose one of the answers below.',
         ],
       },
       {
@@ -218,8 +218,8 @@ export const DOCS_START: DocPage[] = [
         bullets: [
           'When Kition starts, it opens the workspace you used last. If that folder is gone, or **Restore workspace on launch** is off in Settings › General, it shows the workspace launcher.',
           'On macOS, the **Window** menu ends with the open Kition windows, by workspace. Choose one to bring it to the front.',
-          'A workspace opened with **Open new window** runs as a separate copy of Kition with the same settings, API keys and workspace list.',
-          'You can open the same workspace in two windows, but only one window records its version history. The other shows "Version history is read-only in this window"; your edits are still saved to your files.',
+          'All windows belong to one Kition, with the same settings, API keys and workspace list. Each window has a workspace of its own.',
+          'A workspace is open in one window at a time. If you open it again, Kition brings its window to the front.',
           'Files and folders you drag in from your file manager are copied into the workspace.',
           'A file with unsaved edits cannot be renamed or moved until you save it.',
         ],
@@ -233,7 +233,7 @@ export const DOCS_START: DocPage[] = [
       { label: 'First-run seeding', path: 'src/features/onboarding/maybeSeedOnboardingPack.ts' },
       { label: 'Version history strings', path: 'src/i18n/locales/en-US/history.json' },
       { label: 'Workspace windows', path: 'src-tauri/src/workspace_window.rs' },
-      { label: 'Open windows in the Window menu', path: 'src-tauri/src/window_menu.rs' },
+      { label: 'Open windows in the Window menu', path: 'src-tauri/src/menu.rs' },
     ],
   }, 3),
 
@@ -248,7 +248,7 @@ export const DOCS_START: DocPage[] = [
         bullets: [
           '**The file tree** lists the workspace folder. Right-click a file for **Add to chat**, **Add to new chat**, **Change icon**, **Rename**, **Duplicate** (notes only), **Move to...**, **Show in Finder** (**Show in File Explorer** on Windows, **Show in File Manager** on Linux) and **Delete**. A file the agent changed is marked "Modified by Agent".',
           '**New page** (+) opens the create menu: one item per kit, grouped as Office, Design, Media and Engineering, plus **Folder**. The kit makes the new file under an unused name, such as "Untitled doc.docx".',
-          '**Refresh workspace** reads the folder again; **Collapse sidebar** hides the sidebar.',
+          '**Refresh workspace** reads the folder again; **Expand all folders** opens the folders of the file tree, and the same button then reads **Collapse all folders**; **Collapse sidebar** hides the sidebar.',
           'At the top: **Star Kition on GitHub**, **Join the Discord**, **Kition on Reddit** and **Sponsor Kition** open those pages in your browser. While the sidebar is collapsed, they move to the top bar.',
           'At the bottom: **Switch workspace**, **Profile** and **Settings**. When you are signed in to Kition Cloud, **Profile** shows your credits; it opens Settings › Account & credits. When a new version of Kition is available, a **Download v…** button appears above them.',
         ],
@@ -263,8 +263,8 @@ export const DOCS_START: DocPage[] = [
       {
         heading: 'Tabs and the editor area',
         paragraphs: [
-          'Each open file has a tab. A kit document opens in its kit, with that kit\'s own menus or ribbon; other files open in the read-only Viewer. Right-click a tab for **Close**, **Close other tabs**, **Close all tabs**, **Close unmodified tabs**, **Close tabs to the left/right**, **Close all read-only tabs**, **Copy path/reference** and, for kit documents, **Version history**. Cmd/Ctrl+W closes the current tab. If it has unsaved changes, Kition asks **Save**, **Don\'t save** or **Cancel**.',
-          'Doc, Sheet, Slide and PDF open in Classic mode, where the tools stay open under the tabs; the other kits open in Menus mode, with drop-down menus. To switch (every kit but Table), open **More** in the kit\'s top bar and choose under **Display mode**. A kit\'s **File** menu also has the workspace\'s own commands for the document, such as **Rename…**, **Move to…**, **Show in Finder** (**Show in File Explorer** on Windows and Linux), **Version History** and **Delete**. [**Send a Copy…**](/docs/kits/send-a-copy) saves the document with the pictures and linked files it uses, ready to send to someone.',
+          'Each open file has a tab. A kit document opens in its kit, with that kit\'s own menus or ribbon; other files open in the read-only Viewer. Right-click a tab for **Close**, **Close other tabs**, **Close all tabs**, **Close unmodified tabs**, **Close tabs to the left/right**, **Close all read-only tabs**, **Copy path/reference** and, for kit documents, **Version history**. **File before Kition…** shows the file as another program left it, if Kition kept it before it first wrote over it. Cmd/Ctrl+W closes the current tab. If it has unsaved changes, Kition asks **Save**, **Don\'t save** or **Cancel**.',
+          'Doc, Sheet, Slide and PDF open in Classic mode, where the tools stay open under the tabs; the other kits open in Menus mode, with drop-down menus. To switch (every kit but Table), open **More** in the kit\'s top bar and choose under **Display mode**. A kit\'s **File** menu also has the workspace\'s own commands for the document, such as **Rename…**, **Move to…**, **Show in Finder** (**Show in File Explorer** on Windows and Linux), **Version History** and **Delete**. [**Send a Copy…**](/docs/kits/send-a-copy) saves a copy to send to someone, with the pictures Kition keeps for it and, in a Kition format, the media it links.',
         ],
       },
       {
@@ -295,6 +295,7 @@ export const DOCS_START: DocPage[] = [
             ['Appearance', 'Theme, zoom, density, reduced motion, code font'],
             ['Models & providers', 'AI providers, their API keys and their models'],
             ['Local agents', 'Agents installed on this computer, and how an agent edits documents'],
+            ['AI apps', 'The `kition` command that other AI apps start to edit your documents, and the lines that connect Claude Code, Codex and Cursor'],
             ['Account & credits', 'Kition Account sign-in, credits and plan'],
             ['Files & data', 'Where Kition keeps its files, and sample data'],
             ['Notifications', 'What happens when an agent finishes or needs approval, and Kition\'s tips'],
@@ -302,6 +303,7 @@ export const DOCS_START: DocPage[] = [
             ['Updates', 'Version, update checks, beta channel'],
             ['Privacy', 'Privacy switch, diagnostics, privacy policy'],
             ['Network (Advanced)', 'Proxy'],
+            ['Kits (Advanced)', 'The file types and commands of each kit, the background programs that let other AI apps edit files not open in Kition, and the disk space they take'],
             ['Extensions (Advanced)', 'Install, turn on or off, and remove extensions'],
             ['Developer (Advanced)', 'Debug mode'],
             ['Help & feedback', 'First-run guide, checklist, documentation, changelog, support, feedback, community'],
@@ -348,7 +350,7 @@ export const DOCS_START: DocPage[] = [
       {
         paragraphs: [
           'Kition works without AI. To use the agent, connect at least one model provider in Settings › **Models & providers**, or use an agent that is already installed on your computer. This page is the short version; each provider has its own page with the details.',
-          'You can connect several providers at once. The model you pick in the message box of AI Chat is used by every chat from the next message on.',
+          'You can connect several providers at once. The model you pick in the message box of AI Chat is used by every chat with Kition Agent from the next message on.',
         ],
         table: {
           caption: 'The providers in Settings › Models & providers',
@@ -376,9 +378,8 @@ export const DOCS_START: DocPage[] = [
         heading: 'Option 2: your own API key',
         steps: [
           'Open Settings › **Models & providers** and select OpenAI or DeepSeek, or click **Add custom** for another endpoint, such as Kimi (see [DeepSeek and Kimi](/docs/providers/common-models-setup)). Anthropic and Kimi also have entries of their own in the list: select one and go on with the key.',
-          'For a custom provider, fill in its **Base URL** and, under **Advanced**, its **Wire API** and **Auth scheme**.',
-          'Paste the key into **API key** and click **Save** beside it.',
-          'Click **Sync now**. Kition asks the provider for its models; the provider is on once that works.',
+          'For a custom provider, fill in its **Base URL** first and, under **Advanced**, its **Wire API**, **Auth scheme** and **Models endpoint**. A full address under **Models endpoint** receives the key too, also when it is another host.',
+          'Paste the key into **API key** and click **Save** beside it. Kition then asks the provider for its models by itself; once that works the first time, the provider is on and in use. A new key for a provider that is on already does not change which one is in use. **Sync now** asks again.',
           'Pick a model in the message box of AI Chat.',
         ],
         note: { kind: 'info', body: 'To work with Claude, use an Anthropic key (see [Anthropic](/docs/providers/anthropic-setup)), or Claude Code on your computer (option 3).' },
@@ -393,7 +394,7 @@ export const DOCS_START: DocPage[] = [
         heading: 'Where to go next',
         bullets: [
           '[OpenAI](/docs/providers/openai-setup), [Anthropic](/docs/providers/anthropic-setup), [DeepSeek and Kimi](/docs/providers/common-models-setup) and [custom endpoints](/docs/providers/custom-provider-setup).',
-          '[Change the model](/docs/providers/switch-default-model) in the message box; the choice applies to every chat.',
+          '[Change the model](/docs/providers/switch-default-model) in the message box; the choice applies to every chat with Kition Agent.',
           '[How Kition stores your API key](/docs/secure-api-key).',
         ],
         note: { kind: 'tip', body: 'If **Sync now** reports "No usable models returned from the provider endpoint", check the key and, for a custom provider, the Base URL and **Models endpoint** (it defaults to `/models`).' },
@@ -418,7 +419,7 @@ export const DOCS_START: DocPage[] = [
       {
         paragraphs: [
           'When you save an API key in Settings › Models & providers, Kition writes it to a file on your computer. The key is **not encrypted** and is **not kept in the macOS Keychain or another system keychain**. Kition chose files because a keychain would ask for permission again after every app update. The files are protected by your user account\'s file permissions, like your other documents.',
-          'The settings page says the key is "Stored locally; never sent off-device except to this provider". Kition sends it only with requests to that provider.',
+          'The settings page says the key is "Stored locally; never sent off-device except to this provider". Kition sends it with requests to that provider and to the address it lists the models from. For a custom provider that can be another host (**Models endpoint**): check both addresses before you save the key.',
         ],
       },
       {
@@ -481,7 +482,7 @@ export const DOCS_START: DocPage[] = [
           rows: [
             ['The workspace folder', 'Your documents, and `attachments` with the files you dropped into chats', 'Your work is gone'],
             ['`.kition/objects`', 'Pictures and other attachments of your documents, such as a picture pasted into a note', 'Documents show those pictures and attachments as missing'],
-            ['`.kition/data`', 'What belongs to a document but is not in its file: version history, comments the file cannot hold (such as a note\'s comments), and agents\' drafts', 'You lose that history, those comments and drafts not yet merged; the text in your files stays'],
+            ['`.kition/data`', 'What belongs to a document but is not in its file: version history, comments the file cannot hold (such as a note\'s comments), agents\' drafts, and files as they were before Kition first wrote over them', 'You lose that history, those comments, drafts not yet merged and those earlier files; the text in your files stays'],
             ['`.kition/agents`', 'The workspace\'s agent chats', 'Past chats are gone from this workspace'],
           ],
         },
@@ -513,7 +514,7 @@ export const DOCS_START: DocPage[] = [
         heading: 'What a workspace backup does not hold',
         paragraphs: [
           'Your settings, API keys, the chat database and the list of workspaces are in Kition\'s data folder, not in the workspace (see [Where Kition keeps its data](/docs/desktop/log-and-config-locations)). To keep them, copy the data folder while Kition is closed. API keys there are not encrypted, so protect that copy.',
-          'The names and pins you gave chats stay on this computer, for the workspace at its present path. In a restored or moved workspace the chats are there, with their original titles and without pins.',
+          'A message you typed in AI Chat and did not send stays on this computer. The names and pins you gave chats are kept with the chats in `.kition/agents`, so a restored or moved workspace has them.',
         ],
       },
       {
@@ -531,7 +532,7 @@ export const DOCS_START: DocPage[] = [
       { label: 'Attachments store', path: 'src-tauri/src/workspace/assets.rs' },
       { label: 'Send a Copy', path: 'src-tauri/src/workspace/package.rs' },
       { label: 'Agent chats in the workspace', path: 'crates/kition-workspacestorage/src/state.rs' },
-      { label: 'Names and pins of chats', path: 'src/features/agent/lib/agentChatIndex.ts' },
+      { label: 'Names and pins of chats', path: 'crates/kition-workspacestorage/src/files.rs' },
       { label: 'Version history strings', path: 'src/i18n/locales/en-US/history.json' },
       { label: 'Data folder locations', path: 'src-tauri/src/env.rs' },
       launcher,

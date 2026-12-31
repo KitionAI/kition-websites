@@ -78,7 +78,7 @@ export default {
     },
   ],
   formats: [
-    { ext: 'kscene', open: true, save: true, note: 'Scene\'s own file: objects, materials, modifiers, animation, images and comments in one file.' },
+    { ext: 'kscene', open: true, save: true, note: 'Scene\'s own file: objects, materials, modifiers, animation and comments. The workspace keeps its meshes and images; File › Send a Copy… puts them in one file with the scene for someone else.' },
     {
       ext: 'glb',
       open: false,
@@ -91,7 +91,7 @@ export default {
       open: false,
       imports: true,
       save: true,
-      note: 'Imports into a scene and exports from one, as JSON with the buffer embedded in the file. Imports need embedded buffers and images; a .gltf that points at a separate .bin file is refused.',
+      note: 'Imports into a scene and exports from one, as JSON with the buffer embedded in the file. A .gltf comes in with the .bin file and the pictures it names when they lie beside it, up to 256 files and 512 MB.',
     },
     {
       ext: 'fbx',
@@ -115,7 +115,7 @@ export default {
       open: false,
       imports: true,
       save: false,
-      note: 'Imports into a scene; not saved back. Objects, hierarchy, meshes with one UV map, curves, text, materials and the images packed in the file, cameras, lights, empties, armatures with their pose and weights, hair, object keyframes and common modifiers. Shape keys and node groups are not read.',
+      note: 'Imports into a scene; not saved back. Objects, hierarchy, meshes with the UV maps their materials read, curves, text, materials and the images packed in the file, cameras, lights, empties, armatures with their pose and weights, hair, object keyframes and common modifiers. Shape keys come with their values, and materials with their nodes and node groups. Editing the faces of a mesh drops its extra UV maps, and exports have only the mesh’s own.',
     },
     { ext: 'png', open: false, save: true, note: 'Export only: a render of the camera view. PNG and JPEG images also load as textures.' },
     { ext: 'mp4', open: false, save: true, note: 'Export only: the camera animation as video, with optional sound cues. Up to two minutes, about 50 seconds at 1920 × 1080 and 24 fps.' },
@@ -156,7 +156,7 @@ export default {
   ],
   limits: [
     'Your AI does not rig, sculpt, or make particles, hair, shape keys, object constraints, drivers, NLA tracks or a new compositing setup yet; those are for you in the editor.',
-    'You cannot save back to .blend, and .blend import skips shape keys, node groups and images that are not packed in the file.',
+    'You cannot save back to .blend, and .blend import skips images that are not packed in the file and some material nodes.',
     'Text objects have one regular typeface each for Latin, Chinese, Japanese and Korean. Emoji, Arabic, Hebrew, Thai and Indian scripts come out as question marks, and the check says so.',
     'The timeline does not store sound: you add sound cues when you export a video. glTF export animates transforms, bones and shape keys; light power, lens and material colour stay out.',
     'The rendered viewport preview tops out at 512 pixels per side and 256 samples; motion blur and compositing appear only in final renders.',
@@ -164,7 +164,7 @@ export default {
   faq: [
     {
       q: 'Can Scene open Blender files?',
-      a: 'It imports .blend files: objects and their hierarchy, meshes with one UV map, curves, text, materials (the Principled BSDF values and packed images), cameras, lights, empties, armatures, object keyframes and common modifiers. Shape keys and node groups are not read, and it cannot save .blend.',
+      a: 'It imports .blend files: objects and their hierarchy, meshes with the UV maps their materials read, curves, text, materials (the Principled BSDF values and packed images), cameras, lights, empties, armatures, object keyframes and common modifiers. Shape keys come with their values, and materials with their nodes and node groups. Editing the faces of a mesh drops its extra UV maps. It cannot save .blend.',
     },
     {
       q: 'Which 3D formats can I export?',
@@ -194,7 +194,7 @@ export default {
     'kition-scene bindings/wasm/src/check.rs, agent/checks.json, agent/guide.md (check codes, tools, fixes, previews, drafts, undo scope)',
     'kition-scene bindings/wasm/src/commands_anim.rs, bindings/wasm/src/movie.rs, web/src/RenderDialog.tsx (MP4 with sound cues and its length limit, stills, path tracer)',
     'kition-scene crates/engine/model/src/{modifiers,constraints,fmodifier,physics,text}.rs, crates/engine/model/src/sculpt/mod.rs (kinds; the one bundled font)',
-    'kition-scene crates/formats/exchange/src/{lib,gltf,gltf_anim,gltf_skin,obj,stl}.rs, crates/formats/exchange/tests/round_trip.rs (glTF/OBJ/STL fidelity, embedded-buffer requirement)',
+    'kition-scene crates/formats/exchange/src/{lib,gltf,gltf_anim,gltf_skin,obj,stl}.rs, crates/formats/exchange/tests/round_trip.rs (glTF/OBJ/STL fidelity)',
     'kition-scene crates/formats/fbx/src/{lib,import,export}.rs (FBX read binary/ASCII, write binary 7400)',
     'kition-scene crates/formats/usd/src/{lib,import,export,skel}.rs, docs/features/usdc.md (USDA/USDC/USDZ, raw layers without images)',
     'kition-scene crates/formats/blend/src/{lib,mesh,rig,anim,shape,strands,surface}.rs, crates/formats/blend/tests/synthetic.rs (.blend import: UV map, packed images, armatures, hair, modifiers)',

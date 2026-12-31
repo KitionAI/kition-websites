@@ -124,8 +124,8 @@ export default {
   ],
   limits: [
     'Open and save .kcad and .dxf drawings only. Convert DWG to DXF first. DXF is always saved as R2000 ASCII.',
-    'Object types the editor does not model, such as MLINE, other programs’ MULTILEADER, 3D solids and regions, are kept in a DXF but not drawn or edited, and the styles they refer to are not kept. Other programs’ extended data is dropped. Keep a copy of a drawing made elsewhere before saving over it.',
-    'Drawings saved before the 2007 format with Chinese, Japanese, Korean or Cyrillic text may show garbled text. SHX fonts are drawn with a substitute, and an attached image shows as an empty frame.',
+    'Object types the editor does not model, such as MLINE, other programs’ MULTILEADER, 3D solids and regions, are kept in a DXF but not drawn or edited. What a save leaves out, such as other programs’ extended data and some dimension settings, is listed before the first save, and a file CAD could not read whole is not saved over.',
+    'SHX fonts are drawn with a substitute, and an attached image shows as an empty frame.',
     'No external references (xrefs can be read but not loaded), block editor, dynamic blocks or 3D modelling.',
   ],
   faq: [
@@ -139,7 +139,7 @@ export default {
     },
     {
       q: 'Is anything lost when I open and save someone else’s drawing?',
-      a: 'It can be. Common 2D objects, layers, styles, blocks, dimensions and hatches are kept, and object types it does not model, such as multilines and 3D solids, are written back as they were read. Other programs’ extended data and the styles of those unmodelled objects are dropped, and 3D meshes become 3D polylines.',
+      a: 'It can be. Common 2D objects, layers, styles, blocks, dimensions and hatches are kept, and object types it does not model, such as multilines and 3D solids, are written back as they were read. What the save leaves out, such as other programs’ extended data and some dimension settings, is listed before the first save, and a file CAD could not read whole is not saved over. 3D meshes become 3D faces.',
     },
     {
       q: 'Does it have a command line?',
@@ -159,7 +159,7 @@ export default {
     'kition-cad bindings/wasm/src/lib.rs (DXF support; PNG size and scale)',
     'kition-cad crates/formats/io/src/dxf_read.rs (entity types read; others kept as Unknown)',
     'kition-cad crates/formats/io/src/dxf_write.rs (R2000 AC1015; Unknown written back with its tags; MLeader written as LEADER+MTEXT; VIEW/UCS/GROUP/true colour written)',
-    'kition-cad crates/formats/dxf/src/lib.rs (ASCII and binary parse; UTF-8 else Latin-1)',
+    'kition-cad crates/formats/dxf/src/lib.rs (ASCII and binary parse; UTF-8, else the code page the file names)',
     'kition-cad crates/formats/io/tests/tables_objects_roundtrip.rs, crates/formats/io/tests/passthrough_image_roundtrip.rs, crates/formats/io/tests/unknown_entities_roundtrip.rs',
     'kition-cad crates/engine/doc/src/entity.rs (dimension kinds), crates/engine/doc/src/library.rs (linetypes, hatch patterns)',
     'kition-cad crates/engine/engine/src/pointmod.rs (FROM, M2P, point filters)',

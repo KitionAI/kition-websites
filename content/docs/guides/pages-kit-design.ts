@@ -4,11 +4,11 @@ import { guide } from './guide'
 // The design kits as Kition Desktop ships them (kits/kits.lock.json). Every statement below
 // describes the release commits named here.
 
-const HTML = 'kition-html@c6fedad0'
-const PHOTO = 'kition-photo@c072e0da'
-/** The kit's source as released, before it was renamed from Design to Mockup. */
-const MOCKUP = 'kition-mockup@a2c4ccea'
-const SDK = 'kition-sdk@0a76ab86'
+const HTML = 'kition-html@75bdafd9'
+const PHOTO = 'kition-photo@5451853b'
+/** The Mockup kit, which was named Design before. */
+const MOCKUP = 'kition-mockup@d8586f2b'
+const SDK = 'kition-base@9bf253dc'
 
 const desktopAgent = [
   { label: 'Edit directly and Draft first', path: 'src/features/agent/lib/agentKitEditMode.ts' },
@@ -52,9 +52,9 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         'It does not load linked files from the web or from outside the page\'s folder; write them into the page or keep them beside it.',
         'You edit the source only: no editing on the preview, and no syntax highlighting.',
         'Only clicks reach the page in the preview: you cannot type into fields, hover over something or open a drop-down list, and date and color inputs are barely drawn. Some browser interfaces are missing for scripts, such as network requests.',
-        'The preview\'s own fonts cover Latin, Greek, Cyrillic, Chinese, Japanese and Korean. Other characters, such as emoji and Arabic, can show as boxes there unless the page brings a font for them.',
+        'The preview\'s own fonts cover Latin, Greek, Cyrillic, Chinese, Japanese and Korean, and a font installed on your computer is used when the page names it. Other characters, such as emoji and Arabic, can show as boxes unless the page brings or names a font that has them.',
         'There is no export to a picture or a PDF, and no printing.',
-        'The source pane takes about one million characters.',
+        'A page can have up to 8 MiB of source.',
       ] },
       { note: { kind: 'info', body: 'Kition Desktop offers two display modes, **Menus** and **Classic**. The HTML kit has two menus, **File** and **Edit**, so both modes show the same few commands.' } },
     ],
@@ -64,7 +64,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
       { label: 'HTML editor panes and strings', path: `${HTML}:web/src/App.tsx` },
       { label: 'HTML kit menus', path: `${HTML}:web/src/menus.ts` },
       { label: 'Files beside the page', path: `${HTML}:web/src/pageFiles.ts` },
-      { label: 'Fonts of the preview', path: `${HTML}:web/src/fonts.ts` },
+      { label: 'Fonts of the preview', path: `${HTML}:docs/features/native-rendering.md` },
       { label: 'HTML feature list and limits', path: `${HTML}:features.yaml` },
       { label: 'JavaScript in the preview', path: `${HTML}:docs/features/javascript.md` },
       { label: 'HTML kit gaps', path: `${HTML}:docs/gaps.md` },
@@ -82,26 +82,26 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
       { heading: 'Save a version to share', steps: [
         'Clear the diagnostics strip under the preview first, so the page has no missing files or script errors.',
         'The kit saves by itself a moment after each change; press Cmd/Ctrl+S to save at once.',
-        'To keep the current page and branch off a copy on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu and pick a new `.html` name in the workspace. The new file opens after it is written. On Windows and Linux, right-click the page in the sidebar and choose **Duplicate**.',
+        'To keep the current page and branch off a copy on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu and pick a new `.html` name in the workspace. The new file opens after it is written. On Windows and Linux, choose **File › Send a Copy…** and import the saved copy into your workspace.',
         'To hand the page to someone, choose **File › Send a Copy…** in the editor and pick where to save the copy. The page leaves as a `.zip` with its comments. Pictures and style sheets that lie beside the page are not in it: send them too, or write them into the page first.',
         'In the file tree, right-click the file and choose **Show in Finder** to reach it on disk, or **Add to chat** to hand it to the agent.',
         'Open the file in a web browser to check it there before you publish it.',
       ] },
       { heading: 'Export a video of the page', steps: [
         'Choose **File › Export…** (Cmd/Ctrl+Shift+E). The **Export** dialog opens with the format **MP4**.',
-        'Set **Duration** in milliseconds (3000 to start with, 60000 at most) and **Fps**, the frames per second (24 to start with, 60 at most).',
+        'Set **Duration** in milliseconds (3000 to start with, 60000 at most) and **Fps**, the frames per second (24 to start with, 60 at most). For a long page the most is less, and the dialog says how much.',
         'Under **Save to**, change the name or the folder if you want, then choose **Export**. Without a change, the video goes beside the page.',
       ] },
       { note: { kind: 'info', body: 'The video starts when the page loads, so what you clicked in the preview is not in it. It has the sound of audio and video that start by themselves (`autoplay`).' } },
       { heading: 'Ways to keep or share a page', table: { caption: 'Options for an HTML page', headers: ['Goal', 'Use', 'Note'], rows: [
         ['Keep working on the page', 'Save (Cmd/Ctrl+S)', 'Writes the source as it is in the editor'],
-        ['A second version of the page', 'Save As… (Cmd+Shift+S, macOS), or Duplicate in the sidebar', 'Must stay an `.html` or `.htm` file in the workspace'],
+        ['A second version of the page', 'Save As… (Cmd+Shift+S, macOS), or File › Send a Copy… and import the copy', 'Must stay an `.html` or `.htm` file in the workspace'],
         ['An earlier state of the page', 'Version history in the tab menu, or File › Version History', 'Restore this version is one change you can undo'],
         ['A video of the page', 'File › Export…', 'MP4, up to 60 seconds; less for a long page'],
         ['A picture of the page', 'Open the page in a browser and use its own tools', 'The kit exports no PNG or PDF'],
       ] } },
       { heading: 'Known limits', paragraphs: [
-        'There is no picture or PDF export for HTML pages and no printing, for you or for the agent. The video shows the page from its top to the end of its content, at most 2880 pixels down, laid out 640 pixels wide as in the preview. A long page makes a large picture, so its video can hold less time: when the export asks you to reduce the duration or frame rate, set a smaller **Duration** or **Fps**.',
+        'There is no picture or PDF export for HTML pages and no printing, for you or for the agent. The video shows the page from its top to the end of its content, at most 2880 pixels down, laid out 640 pixels wide as in the preview. A long page makes a large picture, so its video can hold less time: the dialog says the most that **Duration** and **Fps** can be for this page and takes no more.',
         'Version history keeps earlier states of the file: Kition records a version when you save, after an agent edits, and every few minutes while you edit. Use it instead of keeping copies when you only want a way back.',
       ] },
     ],
@@ -121,7 +121,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
     summary: 'In the HTML kit the agent rewrites the page source, runs the kit\'s check for missing files and script errors, can click or advance the preview to test a page, and can export it as a video.',
     body: [
       { heading: 'How the agent edits a page', paragraphs: [
-        'The agent in Kition Desktop edits an HTML page through the kit\'s own commands. The HTML kit has few: `file.setSource` replaces the whole page as one undo step; `preview.click` clicks the preview at a point; `preview.advance` moves the page\'s clock forward by a `duration` in milliseconds, at most 1000 per call; `edit.undo` and `edit.redo` take back or reapply the agent\'s own last change; `comment.list`, `comment.add`, `comment.reply`, `comment.edit` and `comment.resolve` work with the page\'s comments. The kit has no commands for single elements: the agent sends the full page each time and keeps the parts it did not change.',
+        'The agent in Kition Desktop edits an HTML page through the kit\'s own commands. The HTML kit has few: `file.setSource` replaces the whole page as one undo step; `preview.click` clicks the preview at a point; `preview.advance` moves the page\'s clock forward by a `duration` in milliseconds, at most 1000 per call; `edit.undo` and `edit.redo` take back or reapply the agent\'s own last change; `comment.list`, `comment.add`, `comment.reply`, `comment.edit`, `comment.move`, `comment.resolve` and `comment.delete` work with the page\'s comments. The kit has no commands for single elements: the agent sends the full page each time and keeps the parts it did not change.',
         'It reads the page, sends the new source, runs the kit\'s check, fixes what the check reports, then looks at the preview. The agent\'s own check and preview load no linked files, even those beside the page in the workspace (only your editor\'s preview draws them). So the check reports them as missing, and the agent writes pictures into the page as `data:` addresses or inline SVG.',
       ] },
       { heading: 'Example requests', table: { caption: 'Requests and the commands they lead to', headers: ['You ask', 'The agent runs'], rows: [
@@ -171,7 +171,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         'Choose **New page** (+) in the sidebar and pick **Photo** in the **Design** group. Kition creates **Untitled photo.psd** (1920 × 1080) and opens it.',
         'Or click a `.psd`, `.psb` or `.kphoto` file in the file tree to open it in Photo.',
         'Inside the kit, **File › New Image…** opens a dialog with **Preset** (for example Default Photo Size, Square, 4K UHD, A4) and **Background Contents** (White, Black, Background Color, Transparent). **Create** writes the new image beside the current one; open it from the workspace.',
-        'Photo saves by itself a moment after each change (not while a dialog is open); Cmd/Ctrl+S saves at once. A `.psd` is saved back as `.psd`.',
+        'Photo saves by itself a moment after each change (not while a dialog is open); Cmd/Ctrl+S saves at once. A `.psd` is saved back as `.psd`. A file that Photo opened flattened or could not read whole is not saved over: choose **File › Save as Kition Image…** or **File › Save As…** to keep your work.',
         'To keep working in Kition\'s own format, choose **File › Save as Kition Image…** on a `.psd`: it writes a `.kphoto` beside it and goes on in that file in the same tab. On a `.kphoto`, **File › Export as PSD…** writes a `.psd` beside it and stays.',
         'To bring in a JPEG, a PNG or another flat picture, choose **File › Place Embedded…**: it becomes a layer of the open image.',
       ] },
@@ -188,10 +188,10 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
       ] } },
       { heading: 'What it does not do yet', bullets: [
         'JPEG, PNG and other flat pictures do not open as documents; place them as layers.',
-        'Filter Gallery, Liquify, Vanishing Point, Raw Develop, layer comps and a video timeline are not in the editor. In **Edit › Transform**, Perspective stays greyed.',
+        'Filter Gallery, Liquify, Vanishing Point, Raw Develop, layer comps and a video timeline are not in the editor. In **Edit › Transform**, Distort, Perspective and Warp work on pixels only: rasterize a type or shape layer first.',
         'The color picker has no CMYK fields, Only Web Colors or Color Libraries. Preferences has only a few settings. There is no printing from the editor.',
         '**Select › Subject** and **Remove Background** work from the picture\'s colors and edges, so a busy photo may need a touch-up by hand.',
-        'Indexed, Duotone and Bitmap `.psd` files open flattened.',
+        'Indexed, Duotone and Bitmap `.psd` files open flattened and are not saved over, also not by themselves: the editor says so when the file opens. Choose **File › Save as Kition Image…** or **File › Save As…** to keep your work.',
         'A font that is not installed is drawn with a substitute; the file keeps the original name.',
         'A `.psd` stores opacity and fill in steps of 1/255, so 37% comes back as about 36.9%.',
         'Save As keeps the format; use **Save as Kition Image…** or **Export as PSD…** to change it.',
@@ -217,7 +217,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
     summary: 'Photo exports the flattened image or the selected layer as PNG, JPEG, WebP or TIFF, and an image with a video clip as MP4, from one Export dialog. The layered .psd or .kphoto stays as it is for editing.',
     body: [
       { heading: 'Saving and exporting are different', paragraphs: [
-        'Saving keeps the layers. `.psd` is the format to exchange layered images with other people and other image editors; `.kphoto` is the kit\'s own format, for work that stays in Kition. Photo saves by itself a moment after each change, and Cmd/Ctrl+S saves at once. **File › Save as Kition Image…** turns a `.psd` into a `.kphoto`, and **File › Export as PSD…** writes a `.psd` of a `.kphoto`. To save under a new name in the same format on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu; on Windows and Linux, right-click the image in the sidebar and choose **Duplicate**.',
+        'Saving keeps the layers. `.psd` is the format to exchange layered images with other people and other image editors; `.kphoto` is the kit\'s own format, for work that stays in Kition. Photo saves by itself a moment after each change, and Cmd/Ctrl+S saves at once. **File › Save as Kition Image…** turns a `.psd` into a `.kphoto`, and **File › Export as PSD…** writes a `.psd` of a `.kphoto`. To save under a new name, choose **File › Save As…**.',
         'Exporting writes a flat picture for a page, a message or a print shop. The **Export** dialog exports the whole image (**Image**) or the selected layer alone (**Selected Layer**), flattened; there is no export of artboards or of one file per layer, and no export presets.',
       ] },
       { heading: 'Export the image', steps: [
@@ -318,12 +318,12 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         ['Menus', 'File, Edit, View, Object, Text, Arrange, Vector, Preferences, Libraries, Help'],
       ] } },
       { heading: 'What it does not do yet', bullets: [
-        'A `.kdesign` file made when this kit was called Design does not open as it is: Kition Desktop makes a `.kmockup` file with the same content beside it when you open it, and moves the old file to the Trash.',
+        'A `.kdesign` file made when this kit was called Design does not open as it is: Kition Desktop makes a `.kmockup` file with the same content beside it when you open it, and leaves the old file unchanged. Opening the old file again opens that copy. When no copy can be saved beside it, you can open one that is not saved yet, without the earlier versions, and choose where to keep it.',
         'There is no **Share** button and no live sharing from the editor.',
         'No plug-ins or widgets and no spell check.',
         'HEIC pictures cannot be placed. A video fill plays without sound when you present.',
         'Tables, connectors and similar objects in a `.fig` become the nearest frames, text or vectors, and the Import report lists what changed.',
-        'Text is laid out again when a file opens. A font the kit does not have is drawn with a substitute, so lines can break elsewhere.',
+        'Text is laid out again when a file opens. A font that neither the kit nor your computer has is drawn with a substitute, so lines can break elsewhere.',
       ] },
     ],
     related: ['kits/mockup/export', 'kits/mockup/agent', 'kits/overview', 'file-wont-open'],
@@ -339,7 +339,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
       { label: 'Menu bar menus', path: `${MOCKUP}:web/src/menus/catalog.ts` },
       { label: 'Keyboard shortcuts', path: `${MOCKUP}:web/src/menus/keymap.ts` },
       { label: 'Import report', path: `${MOCKUP}:web/src/dialogs/FileDialogs.tsx` },
-      { label: 'Save as Kition mockup', path: `${MOCKUP}:web/src/menus/saveAsDesign.ts` },
+      { label: 'Save as Kition mockup', path: `${MOCKUP}:web/src/menus/saveAsMockup.ts` },
       { label: 'Save As keeps the format', path: 'src/features/kits/kition/kitSaveAs.ts' },
     ],
   }, 10),
@@ -376,7 +376,7 @@ export const DOCS_KIT_DESIGN: DocPage[] = [
         ['.kmockup', 'Further editing', 'Saved by itself'],
       ] } },
       { heading: 'Save As and limits', paragraphs: [
-        'Mockup has no **Save a Copy** of its own. On macOS, Kition Desktop\'s **Save As…** (Cmd+Shift+S) saves the design under a new `.kmockup` name; on Windows and Linux, right-click the design in the sidebar and choose **Duplicate**. To keep a named state without a second file, choose **File › Save to version history…**.',
+        'Mockup has no **Save a Copy** of its own. On macOS, Kition Desktop\'s **Save As…** (Cmd+Shift+S) saves the design under a new `.kmockup` name; on Windows and Linux, choose **File › Send a Copy…** and import the saved copy into your workspace. To keep a named state without a second file, choose **File › Save to version history…**.',
         'An export never replaces a file: if the name is taken, the new file gets a number. If a font is missing, the export has the substitute you see on the canvas; **Text › Missing fonts…** lists them.',
       ] },
     ],

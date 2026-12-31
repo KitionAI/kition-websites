@@ -115,7 +115,7 @@ export default {
     },
   ],
   agentChecks: [
-    '`note_check` finds links, embeds and pictures whose file is missing, links to a missing heading or block, links with no target, unclosed code fences, front matter that is not valid YAML or repeats a key, duplicate block ids, tables with uneven rows, skipped heading levels, and more.',
+    '`note_check` finds links, embeds and pictures whose file is missing (not a bare [[name]], which may be a note in another folder), links to a missing heading or block, links with no target, unclosed code fences, front matter that is not valid YAML or repeats a key, duplicate block ids, tables with uneven rows, skipped heading levels, and more.',
     '`note_inspect` gives the outline, properties, tables, tasks, links, number of comment threads, word count and a preview image of the page.',
     'Drafts: edits made with draft on go to a copy that only you merge or discard.',
     'Edits can carry the text they expect to replace, so a stale position fails instead of changing the wrong words.',

@@ -3,12 +3,12 @@ import { guide } from './guide'
 const desktop = { label: 'Kition Desktop: kits and the agent', path: 'README.md' }
 const agentStrings = { label: 'Agent: context and How the agent writes', path: 'src/i18n/locales/en-US/agent.json' }
 const history = { label: 'Version history', path: 'src/i18n/locales/en-US/history.json' }
-const table = { label: 'Table kit', path: 'kition-table@241cbafa:README.md' }
-const tableStrings = { label: 'Table kit strings', path: 'kition-table@241cbafa:web/locales/en-US/table.json' }
-const note = { label: 'Note kit', path: 'kition-note@38e80935:README.md' }
-const board = { label: 'Board kit', path: 'kition-board@ead32c3c:README.md' }
-const photo = { label: 'Photo kit', path: 'kition-photo@c072e0da:README.md' }
-const slide = { label: 'Slide kit', path: 'kition-slide@efb21ed3:README.md' }
+const table = { label: 'Table kit', path: 'kition-table@b62b35b2:README.md' }
+const tableStrings = { label: 'Table kit strings', path: 'kition-table@b62b35b2:web/locales/en-US/table.json' }
+const note = { label: 'Note kit', path: 'kition-note@1386bb40:README.md' }
+const board = { label: 'Board kit', path: 'kition-board@fcd72ba9:README.md' }
+const photo = { label: 'Photo kit', path: 'kition-photo@5451853b:README.md' }
+const slide = { label: 'Slide kit', path: 'kition-slide@e82df974:README.md' }
 const templates = { label: 'Note templates', path: 'src/i18n/locales/en-US/workspace.json' }
 
 export const DOCS_PROJECT_RECIPES = [
@@ -170,8 +170,8 @@ export const DOCS_PROJECT_RECIPES = [
           'Ask the agent to help: @-mention the main files and ask for a list of each file with one line on what it holds. Check the list against the folder and correct it.',
           'Export a readable copy of each main file in a format from the table below. Each kit’s guide says where its export is: in a note, File › Export › **PDF…** or **HTML…**; in a table, File › Export › **CSV…** or **MD…**.',
           'Put the exports in a subfolder such as `exports`, and list them in the handoff note.',
-          'To send one document with everything it needs, open it and choose File › **Send a Copy…**. Kition saves one file that holds the document, the pictures and attachments it keeps in the workspace, and the workspace files it links; opened or imported in Kition, the copy unpacks again. A note leaves as a `.zip` that shows its pictures in any Markdown editor once unzipped. A `.docx`, `.xlsx`, `.pptx`, `.pdf` or `.psd` holds its pictures itself, so its copy is the file as it is.',
-          'To send the whole project, copy the whole workspace with its hidden `.kition` folder. Pictures pasted into notes and attachments of tables are kept in `.kition/objects/`, so a copy of the project folder alone loses them. The `.kition` folder also holds the version history and the agent chats.',
+          'To send one document with everything it needs, open it and choose File › **Send a Copy…**. Kition saves one file that holds the document, the pictures and attachments it keeps in the workspace, and, for a Kition format, the media and documents of the workspace it links, up to 1,000 files, 2 GB each and 4 GB together. Hidden files and text files it links, such as notes and web pages, stay behind. Opened or imported in Kition, the copy unpacks again. A note leaves as a `.zip` that shows its attached pictures in any Markdown editor once unzipped; send pictures it links as separate files yourself. A `.docx`, `.xlsx`, `.pptx`, `.pdf` or `.psd` holds its pictures itself, so its copy is the file as it is.',
+          'To send the whole project, copy the whole workspace with its hidden `.kition` folder. Pictures pasted into notes and attachments of tables are kept in `.kition/objects/`, so a copy of the project folder alone loses them. The `.kition` folder also holds the version history, files as they were before Kition first wrote over them, and the agent chats: what you removed or redacted since can still be read there.',
           'Open the copy on another computer, or in a second workspace, and check that every file opens.',
         ],
       },
@@ -195,7 +195,7 @@ export const DOCS_PROJECT_RECIPES = [
         heading: 'Exports are not backups',
         paragraphs: [
           'An export is a picture of the work, not the work. A CSV loses the table’s field types, views and attachments; a PNG of a board is a flat picture without its shapes and connectors; a PDF cannot be edited like the document it came from. Always send the editable file next to the copy when the recipient will continue.',
-          'Do not send what is not yours to share: provider API keys live in Kition’s data folder, not in the workspace, so copying a workspace does not copy them. Check the `attachments` folder, where files dropped into chats are kept, before you include it.',
+          'Do not send what is not yours to share: provider API keys live in Kition’s data folder, not in the workspace, so copying a workspace does not copy them. The hidden `.kition` folder can hold earlier contents of the documents, with what you removed or redacted: to share only a document as it is now, use **Send a Copy…**. Check the `attachments` folder, where files dropped into chats are kept, before you include it.',
         ],
       },
     ],

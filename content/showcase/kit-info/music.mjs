@@ -62,7 +62,7 @@ export default {
   formats: [
     { ext: 'kmusic', open: true, save: true, note: 'The native format: tempo, sections, tracks, patterns and clips. The workspace keeps the recordings; File › Send a Copy… puts them with the song in one file for someone else.' },
     { ext: 'wav', open: false, save: true, imports: true, note: 'Exports the song as it sounds, or a file for each track or submix. WAV files can be placed on a track.' },
-    { ext: 'mid', open: false, save: true, imports: true, note: 'Exports the notes, with each track’s volume and pan; effects and automation are not in it. MIDI files are imported with tempos, time signatures, key and markers.' },
+    { ext: 'mid', open: false, save: true, imports: true, note: 'Exports the notes, with each track’s volume and pan; effects and automation are not in it. MIDI files are imported with tempos, time signatures, key and markers; when a song cannot have the file’s tempos or time signatures, with the notes alone.' },
   ],
   prompts: [
     {
@@ -123,6 +123,6 @@ export default {
     },
   ],
   sources: [
-    'kition-music c075457: kit.json (formats, exports), README.md (what it does, formats, maturity), agent/guide.md (tools, commands, instruments), agent/checks.json (what the check finds), docs/gaps.md (limits)',
+    'kition-music 0e0bb1d8: kit.json (formats, exports), README.md (what it does, formats, maturity), agent/guide.md (tools, commands, instruments), agent/checks.json (what the check finds), docs/gaps.md (limits)',
   ],
 }

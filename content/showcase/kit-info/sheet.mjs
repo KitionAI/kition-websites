@@ -90,7 +90,7 @@ export default {
       ext: 'xlsx',
       open: true,
       save: true,
-      note: 'Keeps cells, formulas, styles, themes, merges, conditional formatting, validation, tables, comments, names, pictures and PivotTables, and charts with the settings Sheet has; form controls, slicers, external links and embedded objects are kept in the file as they were, but cannot be edited',
+      note: 'Keeps cells, formulas, styles, themes, merges, conditional formatting, validation, tables, comments, names, pictures, PivotTables and charts. What you do not change stays as the file had it where Sheet can keep it; a chart it writes again keeps the settings Sheet has. Form controls, slicers, external links and embedded objects are kept in the file as they were, but cannot be edited',
     },
     { ext: 'pdf', open: false, save: true, note: 'Export only, from File › Export: the workbook, chosen sheets or the selection, laid out by the page setup, as a new file beside the workbook' },
     { ext: 'csv', open: true, save: true, exports: true, note: 'Sheet can read CSV and export the active sheet. Kition Desktop opens CSV in its text viewer.' },
@@ -133,7 +133,7 @@ export default {
   ],
   limits: [
     'Form controls, slicers, timelines, external links and embedded objects are kept in the file, but cannot be edited',
-    'Chart details that Sheet has no setting for, such as a logarithmic axis or a data table under the chart, are lost when you save the workbook',
+    'Chart details that Sheet has no setting for, such as a logarithmic axis or a data table under the chart, are lost when Sheet writes the chart again, for example after you change it or the cells it shows',
     'No PivotCharts, and no calculated fields in PivotTables',
     'No spelling check',
     'Remove password protection before opening an encrypted workbook',

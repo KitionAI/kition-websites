@@ -22,13 +22,13 @@ export default {
     },
     {
       title: 'HTML and CSS rendering',
-      lead: 'A Rust engine lays out and paints the page without a browser, a GPU or system fonts.',
+      lead: 'A Rust engine lays out and paints the page without a browser or a GPU.',
       items: [
         'Flexbox, grid (including subgrid and template areas), floats and multi-column layout',
         'Gradients, shadows, borders, blend modes, clip paths, transforms and SVG',
         'Custom properties, cascade layers, :has(), container queries and media queries',
         'Tables, lists, counters, right-to-left text and vertical writing',
-        'Bundled fonts for Latin, Chinese, Japanese and Korean, so plain text renders the same everywhere',
+        'Bundled fonts for Latin, Chinese, Japanese and Korean, and the fonts installed on your computer when the page names them',
         'CSS animations and transitions, in the preview and in the exported MP4',
       ],
     },

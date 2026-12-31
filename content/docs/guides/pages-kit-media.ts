@@ -3,12 +3,12 @@ import { guide } from './guide'
 
 // Film, Motion, CAD and Scene as Kition Desktop ships them (kits/kits.lock.json). Every kit fact below
 // is from the release commits named here; the File menu, the export dialog and the top bar they share
-// are the SDK's.
-const FILM = 'kition-film@69b4fd68'
-const MOTION = 'kition-motion@c1ebcdd0'
-const CAD = 'kition-cad@a4f6de2d'
-const SCENE = 'kition-scene@89c7a743'
-const SDK = 'kition-sdk@0a76ab86'
+// are Kition Base's.
+const FILM = 'kition-film@fd27ef75'
+const MOTION = 'kition-motion@131660ba'
+const CAD = 'kition-cad@e0f636cc'
+const SCENE = 'kition-scene@078f3ca6'
+const SDK = 'kition-base@9bf253dc'
 
 const agentStrings = { label: 'Agent strings (How the agent writes, change card)', path: 'src/i18n/locales/en-US/agent.json' }
 const draftReview = { label: 'Draft review strings', path: 'src/i18n/locales/en-US/workspace.json' }
@@ -73,7 +73,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
       {
         heading: 'Core tasks',
         steps: [
-          'Bring media in: choose **File › Import…** or drop files on the Project panel ("Drop files here to import them"); files dropped from your computer are written beside the project first. One status message names each file that did not come in and why.',
+          'Bring media in: choose **File › Import…** or drop files on the Project panel ("Drop files here to import them"); files dropped from your computer are written beside the project first. Bring in a file over 1 GB with **File › Import…**: it cannot be dropped. One status message names each file that did not come in and why.',
           'Sequences: a new project has one, **Sequence 01**. For another, choose **New Sequence** on the Home tab (File › New Item › Sequence…).',
           'Place clips: open a clip in the Source monitor and choose **Clip › Insert** or **Clip › Overwrite**, or drag it to the Timeline.',
           'Cut and trim: use the **Razor Tool** (C) or **Sequence › Add Edit**, trim with the **Ripple Edit Tool** (B) or **Rolling Edit Tool** (N), remove a clip and its gap with **Edit › Ripple Delete** (Shift+Delete), and close a gap at the playhead with **Sequence › Close Gap**.',
@@ -116,7 +116,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
         heading: 'Formats and where the file goes',
         paragraphs: [
           '**File › Export** lists one row per format Film writes, then **More Export Options…**; each opens the **Export** dialog, on that format or on the values you used last. Cmd/Ctrl+Shift+E opens it too. Film writes movies (MP4, MOV, MXF), pictures (PNG, TIF and BMP, one numbered file per frame, or an animated GIF), sound (WAV, AIF), timelines for other editors (EDL, XML, FCPXML, OTIO, AAF, OMF) and a media list (ALE). An `.mp4` is H.264 with sound unless you pick another codec.',
-          'The file goes into the project\'s folder and is named after the project (`Holiday.kfilm` → `Holiday.mp4`). You can change the name in the dialog; when a file of that name exists, Kition adds a number instead of replacing it. The project itself saves by itself as you edit. To save it under a new name on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu; on Windows and Linux, right-click it in the sidebar and choose **Duplicate**. Footage stays where it is, so keep the project inside the workspace that holds its media.',
+          'The file goes into the project\'s folder and is named after the project (`Holiday.kfilm` → `Holiday.mp4`). You can change the name in the dialog; when a file of that name exists, Kition adds a number instead of replacing it. The project itself saves by itself as you edit. To save it under a new name on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu; on every system, **File › Save a Copy…** writes a copy. Footage stays where it is, so keep the project inside the workspace that holds its media.',
         ],
       },
       {
@@ -176,7 +176,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
         heading: 'How the agent works in Film',
         paragraphs: [
           'The agent does not drive the screen. It reads the project with `film_inspect` (the items, the sequences with their tracks and clips, and on request a picture of a frame), changes it with `film_run`, which runs Film\'s commands, looks for problems with `film_check`, and writes the finished file with `film_export`. It can also make a new `.kfilm`.',
-          'It names what it acts on and when: a track, a clip, 3.5 seconds into the sequence. It does not move your playhead or change your selection. If one step fails, the whole run is taken back. `film_export` writes the whole sequence in any format of the Export dialog; as a picture it writes the first frame.',
+          'It names what it acts on and when: a track, a clip, 3.5 seconds into the sequence. It does not move your playhead or change your selection. If a step fails, Kition takes the steps before it back where it can, and the agent is told what stayed, or that it is not known. `film_export` writes the whole sequence in any format of the Export dialog; as a picture it writes the first frame.',
         ],
       },
       {
@@ -256,7 +256,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
           'Click **New page** (+) in the sidebar and choose **Motion** under **Media**. Kition creates `Untitled motion.kmotion` and opens it.',
           'Or click an existing `.kmotion` file in the file tree to open it in a tab.',
           'Set the size, frame rate and length with **Composition › Composition Settings…**, or make another with **Composition › New Composition…** (Cmd/Ctrl+Alt+N).',
-          'Motion saves the project by itself a moment after each edit: the top bar says **Saved**, and **Save** shows there only while an edit is waiting. To save under a new name on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu; on Windows and Linux, right-click the project in the sidebar and choose **Duplicate**.',
+          'Motion saves the project by itself a moment after each edit: the top bar says **Saved**, and **Save** shows there only while an edit is waiting. To save under a new name on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu; on every system, **File › Save a Copy…** writes a copy.',
         ],
       },
       {
@@ -357,7 +357,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
       {
         heading: 'Known limits',
         paragraphs: [
-          'Rendering happens inside the editor, a little at a time, so long or large compositions take a while. There is no bitrate setting. Lottie carries vector layers and keyframes, not everything Motion draws, so check its notice.',
+          'Rendering happens inside the editor, a little at a time, so long or large compositions take a while. The dialog has no bitrate setting: an H.264 movie is written at 10 Mbit/s, and the agent can export one at another bitrate. An export that needs footage which is missing or cannot be read fails and names the file. Lottie carries vector layers and keyframes, not everything Motion draws, so check its notice.',
         ],
       },
     ],
@@ -379,8 +379,8 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
       {
         heading: 'How the agent works in Motion',
         paragraphs: [
-          'The agent reads a project with `motion_inspect` (its compositions and layers, what is animated, and on request a picture of a frame), changes it with `motion_run`, which runs Motion\'s commands, looks for problems with `motion_check` (missing footage, broken parents and mattes, type that reads poorly on video), and renders with `motion_export` to a new file: `.mp4`, `.webm`, `.gif`, `.wav`, Lottie `.json` or `.lottie`, or one frame as PNG or JPEG. It can also make a new `.kmotion`.',
-          'The agent gives times in seconds and names the layer and the time of each keyframe, so your current time and selection stay as you left them. A run that fails part-way is taken back as a whole.',
+          'The agent reads a project with `motion_inspect` (its compositions and layers, what is animated, and on request a picture of a frame), changes it with `motion_run`, which runs Motion\'s commands, looks for problems with `motion_check` (missing footage, broken parents and mattes, type that reads poorly on video), and renders with `motion_export` to a new file: `.mp4`, `.webm`, `.gif`, `.wav`, Lottie `.json` or `.lottie`, or PNG and JPEG pictures: one frame, or a numbered picture for each frame of a time span. It can also make a new `.kmotion`.',
+          'The agent gives times in seconds and names the layer and the time of each keyframe, so your current time and selection stay as you left them. When a run fails part-way, Kition takes the steps before back where it can, and the agent is told what stayed, or that it is not known.',
         ],
       },
       {
@@ -457,7 +457,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
         steps: [
           'Click **New page** (+) in the sidebar and choose **CAD** under **Engineering**. Kition creates `Untitled CAD.dxf` and opens it.',
           'Or click any `.dxf` or `.kcad` file in the file tree; it opens in CAD in a tab.',
-          'CAD saves the drawing by itself a moment after each edit: the top bar says **Saved**, and **Save** (Cmd/Ctrl+S) shows there only while an edit is waiting. To save it under a new name on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu; on Windows and Linux, right-click the drawing in the sidebar and choose **Duplicate**.',
+          'CAD saves the drawing by itself a moment after each edit: the top bar says **Saved**, and **Save** (Cmd/Ctrl+S) shows there only while an edit is waiting. To save it under a new name on macOS, choose **Save As…** (Cmd+Shift+S) in Kition Desktop\'s File menu; on Windows and Linux, choose **File › Send a Copy…** and import the saved copy into your workspace.',
           'Close the tab with Cmd/Ctrl+W.',
         ],
       },
@@ -494,7 +494,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
         heading: 'What CAD does not do yet',
         paragraphs: [
           'CAD edits `.dxf` and `.kcad`. It does not open DWG: convert the drawing to DXF first. A `.dxf` is saved as ASCII DXF R2000.',
-          'Some objects from other programs, such as multilines, their multileaders, 3D solids and regions, are kept in the `.dxf` but not drawn or edited, and extra data those programs attach is dropped. So keep a copy of a drawing made elsewhere before you save over it. A drawing from before the 2007 format with Chinese, Japanese, Korean or Cyrillic text may show garbled text. An attached image shows as an empty frame, and SHX fonts are drawn with a substitute.',
+          'Some objects from other programs, such as multilines, their multileaders, 3D solids and regions, are kept in the `.dxf` but not drawn or edited. Some of what those programs add cannot be kept, such as extended data, some dimension settings and the geometry of newer solids: before the first save, CAD lists what it leaves out and offers **Save as Kition Drawing**. A file CAD could not read whole is not saved over, and a notice says what is missing. The file as it was before Kition first wrote it stays under **File before Kition…** in the tab\'s menu. An attached image shows as an empty frame, and SHX fonts are drawn with a substitute.',
           'External references are not loaded, and there is no block editor and no 3D modelling. For 3D scenes, use the Scene kit.',
         ],
       },
@@ -658,8 +658,8 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
         steps: [
           'Click **New page** (+) in the sidebar and choose **Scene** under **Engineering**. Kition creates `Untitled scene.kscene` with a cube, a light and a camera, and opens it; or click an existing `.kscene` file.',
           'To use a model file, put it in the workspace first (drop it into the file tree). A `.glb` or `.fbx` file does not open in Scene by itself.',
-          'In Object Mode, choose **File › Import…** and pick the model. Scene places it into the open scene. An import that fails says "The import failed". A `.gltf` that points at a separate `.bin` file is refused: use a `.glb`.',
-          'Scene saves by itself a moment after each edit; the top bar says **Saved**. The imported model is part of the `.kscene`; the original file is not changed.',
+          'In Object Mode, choose **File › Import…** and pick the model. Scene places it into the open scene. An import that fails says "The import failed", and one that leaves parts of the file out says which. A `.gltf` brings the `.bin` file and the pictures it names when they lie beside it, up to 256 files and 512 MB.',
+          'Scene saves by itself a moment after each edit; the top bar says **Saved**. The original file is not changed, and the scene does not need it any more. To give the scene to someone, use **File › Send a Copy…**: Kition keeps the meshes and pictures in the workspace, and the copy carries them.',
         ],
       },
       {
@@ -694,7 +694,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
       {
         heading: 'What Scene does not do yet',
         paragraphs: [
-          'You cannot save back to `.blend`, and importing one leaves out shape keys, node groups and images that are not packed in the file. An `.obj` brings its material names only.',
+          'You cannot save back to `.blend`, and importing one leaves out images that are not packed in the file and some material nodes, such as sky and brick textures. An `.obj` brings its material names only.',
           'You cannot choose a font for text objects. The built-in ones cover Latin, Greek, Cyrillic, Chinese, Japanese and Korean; emoji and other scripts come out as question marks. The timeline holds no sound: you add sound when you export a video. Motion blur and compositing show only in final renders, not in the viewport.',
         ],
       },
@@ -753,7 +753,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
       {
         heading: 'Render a picture or a video',
         paragraphs: [
-          'Choose **Render › Render Image** (F12) to open the **Render** dialog; it renders through the scene\'s active camera and cannot be chosen while the scene has none. **Fast** renders at once with shadows and ambient occlusion; **Path tracing** traces bounced light and soft shadows a few samples at a time, with **Samples**, **Workers** and **Denoise**. Then click **Save Image**. Both show the camera\'s depth of field and, when you switch it on, motion blur. A volume in a material shows only in path-traced renders.',
+          'Choose **Render › Render Image** (F12) to open the **Render** dialog; it renders through the scene\'s active camera and cannot be chosen while the scene has none. **Fast** renders at once with shadows and ambient occlusion; **Path tracing** traces bounced light and soft shadows a few samples at a time, with **Samples**, **Workers** and **Denoise**. Then click **Save Image**. Both show the camera\'s depth of field and, when you switch it on, motion blur. A volume in a material, light that passes under a surface, coats and sheen show only in path-traced renders.',
           'For a video, choose **Export MP4 (Fast)** in the same dialog, or **File › Export › MP4…**. It plays the frames between the start and end of the timeline. **Add sound to MP4** in the Render dialog puts sound files under it.',
         ],
       },
@@ -825,7 +825,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
         heading: 'Drafts and review',
         paragraphs: [
           'Cmd/Ctrl+Z takes back your own edits, not the agent\'s. For the agent\'s, use **Undo this turn**, ask the agent to undo its last change, or restore an earlier state from **Version history**. With **Draft first** the review shows "Document now" beside "With the draft merged" and counts the objects added, changed and removed. After a merge, one Undo takes the whole merge back. A change you make while the agent works is not written over.',
-          'The check reports zero scale, empty or inside-out meshes, faces without area, image materials without UVs, text in characters Scene has no font for, a missing camera or light, meshes outside the camera\'s view and unused materials.',
+          'The check reports zero scale, empty or inside-out meshes, faces without area, image materials without UVs, text in characters Scene has no font for, a missing camera or light, meshes outside the camera\'s view, unused materials, and meshes and pictures that are not on this computer.',
           'Rigging, sculpting, shape keys, object constraints, drivers, NLA tracks and compositing are yours to do in the editor; the agent has no commands for them. In a compositing group you have made, it can change the nodes.',
         ],
       },

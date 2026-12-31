@@ -39,7 +39,7 @@ export default {
         'Page, column and section breaks, and 1 to 12 text columns',
         'Headers and footers, with a different first page and odd and even pages',
         'Page numbers in several formats, and line numbers',
-        'Print Layout, Web Layout and Read Mode views',
+        'Print Layout, Web Layout and Read Mode views, and a Navigation Pane that lists the headings',
       ],
     },
     {
@@ -132,9 +132,9 @@ export default {
   limits: [
     'Convert older .doc, .rtf and .odt files to .docx before opening them in Doc.',
     'SmartArt and embedded objects from other files are shown and kept, but cannot be edited. Fine chart formatting, such as the look of one label or data point, is also kept but cannot be changed.',
-    'Legacy form fields are not supported, and a content control around a whole table cell is not kept on save.',
+    'Legacy form fields are kept in the file but cannot be filled in, and a content control around a whole table cell is not kept on save.',
     'Page layout is not an exact match for Word, and Doc does not hyphenate words, so long or complex files can break pages differently. PDF and PNG exports follow Doc’s own pages.',
-    'Your AI cannot compare two files, load a mail merge list or replace a picture’s file. You can do those in the editor.',
+    'Your AI cannot compare two files or load a mail merge list; you can do both in the editor. It changes a picture by putting a new one in its place.',
   ],
   faq: [
     {

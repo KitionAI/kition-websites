@@ -16,7 +16,7 @@ export default {
         'Single line and long text, number, rating, checkbox, URL, date, and date and time',
         'Single and multiple select with colored options',
         'Attachments, with an image preview that zooms and rotates',
-        'User, document link and button fields; a button opens a web address',
+        'User, document link and button fields; a button opens a web or mail address',
         'Formula fields with + - * /, if, concat, upper, lower and len',
         'Read-only fields, column colors and field descriptions',
       ],
@@ -58,9 +58,9 @@ export default {
       title: 'Import and export',
       lead: 'Bring data in from spreadsheets and take it back out as text.',
       items: [
-        'File > Import takes CSV, TSV and XLSX; dropping a file on the table also takes XLSM, XLS and ODS',
+        'File > Import and dropping a file on the table take CSV, TSV, XLSX, XLSM, XLS and ODS',
         'See the sheets, rows, fields and sample values first. Column types are inferred: text, long text, number, checkbox, date, date and time, URL, single select; codes such as 00123 stay text',
-        'Change any inferred type before importing; make a new table, or append to or replace the one shown',
+        'Change any inferred type before importing; make a new table, or append to or replace the one shown; one Undo takes the whole import back',
         'File > Export writes the table shown, or every table, as new CSV or Markdown files beside the document',
         'In a file with several tables, the new file\'s name says which table it holds',
         'Your AI exports the same way with `table_export`, in the open editor or without it',
@@ -90,21 +90,21 @@ export default {
       open: false,
       imports: true,
       save: true,
-      note: 'Imported into a new or existing table, not edited in place. UTF-8 only. Export writes one table as a new .csv beside the document, from the File menu or your AI, one column per field; links, users and attachments become their display text.',
+      note: 'Imported into a new or existing table, not edited in place. Read as UTF-8, UTF-16 with a byte-order mark, GB18030 or Windows-1252. Export writes one table as a new .csv beside the document, from the File menu or your AI, one column per field; links, users and attachments become their display text.',
     },
     {
       ext: 'tsv',
       open: false,
       imports: true,
       save: false,
-      note: 'Imported into a new or existing table with the same type inference as CSV. UTF-8 only.',
+      note: 'Imported into a new or existing table with the same encodings and type inference as CSV.',
     },
     {
       ext: 'xlsx',
       open: false,
       imports: true,
       save: false,
-      note: 'One sheet per import, cell values only; formatting and formulas are not brought over. XLSM, XLS and ODS files import the same way when dropped on the table.',
+      note: 'One sheet per import, cell values only; formatting and formulas are not brought over. XLSM, XLS and ODS files import the same way.',
     },
     {
       ext: 'md',
@@ -137,7 +137,7 @@ export default {
   ],
   agentChecks: [
     '`table_check` reports broken links and lookups, formula errors, formulas naming missing fields, values a field type cannot show, select values that are not options, empty required fields, duplicate primary values, and dashboards on missing tables.',
-    'Many findings come with a fix the agent can run as its next step, such as adding a missing select option or turning "five" into 5.',
+    'Many findings come with a fix the agent can run as its next step, such as adding a missing select option or turning the text "5" in a number field into the number 5.',
     '`table_inspect` draws a PNG preview of the table, a field or the exact cell a finding points at.',
     'An agent\'s edits go into the file, or into a draft that only you merge or discard. Its steps undo separately from yours.',
   ],
@@ -155,7 +155,7 @@ export default {
     'Auto number, created time, last modified time, created by and last modified by fields can be added, but do not fill in values yet.',
     'Formulas are basic: arithmetic, if, concat, upper, lower and len. No comparisons and no date functions.',
     'The calendar view is a list of records ordered by a date field, not a month grid you can drag on.',
-    'No XLSX export, and CSV and TSV imports must be UTF-8. CSV export does not add a byte-order mark, so Excel may garble non-English text.',
+    'No XLSX export: a table goes out as CSV or Markdown.',
     'In the editor you cannot choose the table a link points at, the source of a lookup or rollup, or add widgets to a dashboard. Your AI can set all of these.',
   ],
   faq: [
@@ -165,7 +165,7 @@ export default {
     },
     {
       q: 'Can my AI answer comments on a table?',
-      a: 'No. Comments on cells, records and fields are for people: an agent can neither read nor write them.',
+      a: 'Yes. It can read the threads on cells, records and fields, start one, answer, resolve, move and delete them. It writes under its own name and can change the words of its own comments only.',
     },
     {
       q: 'What is a .ktable file?',

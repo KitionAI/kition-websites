@@ -5,7 +5,7 @@ export default {
   id: 'pdf',
   verb: 'Mark up.',
   pitch:
-    'Kition PDF opens the PDFs you already have and lets you organize pages, edit text, comment, fill forms and redact. Your AI can rotate pages, fill a form or black out every email address, then check the file and look at the result. Edits are appended to the original file, so everything you did not touch stays as it was.',
+    'Kition PDF opens the PDFs you already have and lets you organize pages, edit text, comment, fill forms and redact. Your AI can rotate pages, fill a form or black out every email address, then check the file and look at the result. Most edits are appended to the original file, so what you did not touch stays as it was; a few, such as applying redaction, write the whole file again.',
   forWho: 'People who review, fill, mark up and clean up PDFs, and want their AI to do the repetitive parts.',
   features: [
     {
@@ -26,7 +26,7 @@ export default {
       items: [
         'Replace the words of a line or a whole paragraph, keeping their position, size and colour; you type them in a dialog, not on the page',
         'Restyle a paragraph: font, bold, italic, size, colour, alignment, spacing, width',
-        'Click a page to add new text in Helvetica, Times or Courier, and change it later',
+        'Click a page to add new text, and change it later; your AI can set it in any font of your computer',
         'Find text, extract it in reading order, or drag to select; Alt-drag selects a column of a table',
         'Move, rotate, flip or delete images, and move several page objects in one step',
         'Export pages as PNG or JPEG pictures, or the document as a Word file, a web page or plain text',
@@ -87,8 +87,8 @@ export default {
     },
     { ext: 'png', open: false, save: true, note: 'Export only, from File › Export… or through your AI: the pages you choose, one file a page.' },
     { ext: 'jpg', open: false, save: true, note: 'Export only, from File › Export… or through your AI: the pages you choose, one file a page.' },
-    { ext: 'docx', open: false, save: true, note: 'Export only: the paragraphs and pictures as a Word document, not the page layout.' },
-    { ext: 'html', open: false, save: true, note: 'Export only: the paragraphs and pictures as a web page, not the page layout.' },
+    { ext: 'docx', open: false, save: true, note: 'Export only: the paragraphs, tables and pictures as a Word document, with the headers and footers of the pages, not the page layout.' },
+    { ext: 'html', open: false, save: true, note: 'Export only: the paragraphs, tables and pictures as a web page, with the headers before the text and the footers after it, not the page layout.' },
     { ext: 'txt', open: false, save: true, note: 'Export only: the text in reading order.' },
   ],
   prompts: [
@@ -126,8 +126,8 @@ export default {
     },
   ],
   limits: [
-    'A file you protect with a password here may not open in every PDF reader, and your AI cannot open a PDF that needs a password.',
-    'No combining or splitting files, extracting pages into a new PDF, or digital signing in the kit today. A Word or web page export carries the paragraphs and pictures, not the page layout.',
+    'A file you protect with a password here may not open in every PDF reader, and your AI cannot give the password a PDF needs to open: open such a PDF in the editor first, and type its password there.',
+    'No combining or splitting files, extracting pages into a new PDF, or digital signing in the kit today. A Word or web page export carries the paragraphs, tables, pictures, headers and footers, not the page layout.',
     'No text recognition: the words in a scanned page cannot be found, edited or redacted by pattern.',
     'Added or edited text does not push the rest of the page down, and text that the original font cannot show falls back to a standard font.',
     'Text you replace and comments you delete can still be recovered from the saved file, because edits are added to the original. Use redaction or Remove Hidden Information before you share something private.',
@@ -151,11 +151,11 @@ export default {
     },
     {
       q: 'Can I convert a PDF to Word?',
-      a: 'Yes. File › Export… writes a .docx with the paragraphs and pictures of the PDF, or your AI does it for you. It does not keep the page layout, so expect to tidy up a complex page.',
+      a: 'Yes. File › Export… writes a .docx with the paragraphs, tables and pictures of the PDF, and its headers and footers, or your AI does it for you. It does not keep the page layout, so expect to tidy up a complex page.',
     },
     {
       q: 'Will saving change parts of my file I did not touch?',
-      a: 'No. The kit appends your edits to the original file instead of rewriting it. Only a few actions rewrite the whole file, such as applying redaction, removing hidden information and changing password security. A damaged file is also rewritten when it is saved.',
+      a: 'No. The kit appends most edits to the original file instead of rewriting it. Only a few actions rewrite the whole file, such as applying redaction, removing hidden information and changing password security. A damaged file whose index had to be rebuilt is also written again when it is saved, or opens read-only when a part of it cannot be read. A signed PDF is never rewritten as a whole.',
     },
   ],
   sources: [

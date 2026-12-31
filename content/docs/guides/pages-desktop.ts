@@ -48,8 +48,9 @@ export const DOCS_DESKTOP = [
             ['`kition.desktop.state.v1.json`', 'How much you have used Kition on this computer, the Getting Started checklist, and the tips already shown. Kition sends it nowhere'],
             ['`workspace/`', 'The default workspace Kition makes on its first launch. If you work in it, your own files are here'],
             ['`view-state/`', 'Where you were in each document: page, zoom and open panels'],
-            ['`workspace-window-profiles/`', 'The chat database and logs of workspaces you opened with **Open new window**'],
+            ['`workspace-window-profiles/`', 'The chat database and working folders of workspaces you opened with **Open new window**'],
             ['`uploads/` and `exports/`', 'Working folders of the app. A kit’s export goes into your workspace, not here'],
+            ['`originals/`', 'Files from outside a workspace, as they were before Kition first wrote over them'],
             ['`logs/`', 'The logs, on Windows and Linux'],
           ],
         },
@@ -59,7 +60,7 @@ export const DOCS_DESKTOP = [
         heading: 'Agent configuration in ~/.kition',
         paragraphs: [
           'The Kition Agent reads two files from the `.kition` folder in your home folder: `mcp.toml`, the MCP servers you added by hand, and `execpolicy.toml`, the shell commands you chose to always allow. If the `KITION_CONFIG_DIR` environment variable is set, Kition reads both files from that folder instead.',
-          'The separate `kition` command line tool also keeps its kits under `~/.kition/kits`. If you use that tool, keep the folder. Agents installed on your computer, such as Codex or Claude Code, keep their own settings in their own places.',
+          'The same folder also holds the `kition` command that Kition puts there for other AI apps (`desktop/`), the background programs of kits you downloaded in Settings › Kits (`kits/`), and fonts and other files the kits share (`resources/`). If you installed the `kition` command line tool yourself, it uses this folder too. Agents installed on your computer, such as Codex or Claude Code, keep their own settings in their own places.',
         ],
       },
       {
@@ -67,7 +68,7 @@ export const DOCS_DESKTOP = [
         paragraphs: ['A workspace is a normal folder, and Kition stores its per-workspace data inside it, in a hidden `.kition` folder that the file tree does not show.'],
         bullets: [
           '`.kition/objects/`: the pictures and other attachments your documents use, such as a picture pasted into a note. Without it those documents show missing pictures.',
-          '`.kition/data/`: what belongs to a document but is not in its file: version history, comments the file cannot hold, and agents’ drafts. Deleting it loses those, never the text in your files.',
+          '`.kition/data/`: what belongs to a document but is not in its file: version history, comments the file cannot hold, agents’ drafts, and files as they were before Kition first wrote over them. Deleting it loses those, never the text in your files. It can hold words you have since removed or redacted: think of that before you share a workspace with this folder.',
           '`.kition/agents/`: the agent chats of that workspace.',
           '`attachments/`, a visible folder: the files you dropped into the chat’s message box.',
         ],
@@ -92,7 +93,7 @@ export const DOCS_DESKTOP = [
       {
         heading: 'How updates arrive',
         paragraphs: [
-          'About 30 seconds after launch, and then every six hours while it runs, Kition Desktop checks whether a newer version exists. It asks kition.ai first, and GitHub Releases if kition.ai does not answer. The kits are part of the app, so an app update is also how the kits get updated: you cannot update one kit on its own.',
+          'About 30 seconds after launch, and then every six hours while it runs, Kition Desktop checks whether a newer version exists. It asks kition.ai first, and GitHub Releases if kition.ai does not answer. The kits are part of the app, so an app update is also how the kits get updated: you cannot update one kit’s editor on its own. Only a kit’s background program, which you download in Settings › Kits for other AI apps to use, is updated there.',
           'Kition checks by itself only while **Auto-check** in Settings › Updates is on, which is the default. Builds made from source for development and unsigned builds do not update themselves; Settings › Updates then says that auto-update is unavailable.',
         ],
       },
@@ -184,7 +185,7 @@ export const DOCS_DESKTOP = [
       {
         heading: 'Use your own provider instead',
         paragraphs: [
-          'With your own API key, model calls go straight from your computer to that provider, and the provider bills you under its own prices. Add the key in Settings › **Models & providers**, click **Save** beside it and then **Sync now** to list the provider’s models, and pick a model in the message box of AI Chat. You can mix both options: the picker lists the Kition Cloud models and your own providers’ models, and the model you pick is used by every chat.',
+          'With your own API key, model calls go straight from your computer to that provider, and the provider bills you under its own prices. Add the key in Settings › **Models & providers**, click **Save** beside it, wait until Kition has listed the provider’s models, and pick a model in the message box of AI Chat. You can mix both options: the picker lists the Kition Cloud models and your own providers’ models, and the model you pick is used by every chat with Kition Agent.',
         ],
       },
       {
@@ -205,7 +206,7 @@ export const DOCS_DESKTOP = [
       {
         heading: 'What uninstalling removes',
         paragraphs: [
-          'Uninstalling removes the application only. Kition does not delete your data when you remove it, so reinstalling later picks up your settings, provider keys, chats and workspace list again. Your workspaces are ordinary folders that you chose; uninstalling does not delete them.',
+          'Uninstalling removes the application and, on Windows, the `kition` command it put on the computer for other AI apps. On macOS and Linux you turn that command off first, as the table below says. Kition does not delete your data when you remove it, so reinstalling later picks up your settings, provider keys, chats and workspace list again. Your workspaces are ordinary folders that you chose; uninstalling does not delete them.',
           'Decide first what you want to keep. If you plan to come back, uninstalling the app is enough. If you want no trace of Kition, also delete the folders below. Provider API keys are saved as files in the data folder, so delete that folder before you give the computer away, and revoke the keys at the provider.',
         ],
       },
@@ -215,9 +216,9 @@ export const DOCS_DESKTOP = [
           caption: 'Remove the application',
           headers: ['System', 'How'],
           rows: [
-            ['macOS', 'Quit Kition, then move **Kition** from the Applications folder to the Trash.'],
+            ['macOS', 'In Settings › **AI apps**, turn off **Use kition in a terminal** if it is on, and then **Kition command on this computer**; otherwise the command stays. Quit Kition, then move **Kition** from the Applications folder to the Trash.'],
             ['Windows', 'Kition is installed for your user account. In Windows Settings, open Apps, find **Kition** and choose Uninstall.'],
-            ['Linux', 'Kition is an AppImage. Delete the AppImage file, and any launcher you created for it.'],
+            ['Linux', 'Kition is an AppImage. In Settings › **AI apps**, turn off **Use kition in a terminal** if it is on, and then **Kition command on this computer**; otherwise the command stays. Then delete the AppImage file, and any launcher you created for it.'],
           ],
         },
       },
@@ -225,18 +226,19 @@ export const DOCS_DESKTOP = [
         heading: 'Delete Kition’s data',
         steps: [
           'Before you uninstall, open Settings › **Files & data** in Kition and note the paths of the data, cache and logs folders. They may differ from the defaults if you started Kition with `--user-data-dir`.',
+          'If you connected other AI apps in Settings › **AI apps**, take Kition out of each while the `kition` command is still there: turn on **Use kition in a terminal** on that page and run `kition agent remove claude --scope user` (or `codex`, `cursor`) in a new terminal. Then close those apps.',
           'Quit Kition so that no file is in use.',
           'Delete the data folder: `~/Library/Application Support/Kition` on macOS, `%APPDATA%\\Kition` on Windows, `~/.config/Kition` on Linux. This removes settings, keys, chats, the workspace list and **the default workspace in its `workspace` subfolder**. If you worked in that workspace, move your files out first.',
           'Delete the cache folder: `~/Library/Caches/Kition`, `%LOCALAPPDATA%\\Kition\\Cache` or `~/.cache/Kition`.',
           'On macOS, delete the logs folder `~/Library/Logs/Kition`. On Windows and Linux the logs were inside the data folder.',
-          'Delete the `.kition` folder in your home folder (`mcp.toml`, `execpolicy.toml`). Keep it if you use the `kition` command line tool, which keeps its kits there.',
+          'Delete the `.kition` folder in your home folder. It holds `mcp.toml`, `execpolicy.toml`, the `kition` command, and the background programs and fonts of kits. Look into its `kept` folder first, if there is one: a file of your own that Kition moved aside is there. Keep the `.kition` folder if you installed the `kition` command line tool yourself and still use it.',
         ],
       },
       {
         heading: 'Clean up workspaces',
         paragraphs: [
-          'Each workspace you opened has a hidden `.kition` folder with the pictures and other attachments of its documents, version history, comments the files cannot hold, agent chats and agent drafts. Deleting it does not change your document files, but you lose their history, those comments and those chats, and documents that use attachments, such as a note with pasted pictures, show them as missing. Delete it only together with the documents, or after you have sent the ones you keep out with **Send a Copy…**. Files you dropped into the chat are in the workspace’s `attachments` folder, and the Getting Started folder holds the sample files Kition added; delete those too if you do not want them.',
-          'If a folder named `com.kition.desktop` exists in your user’s application data (for example under `~/Library/WebKit` on macOS or `%LOCALAPPDATA%` on Windows), it holds the app window’s browser storage: your recent files, the names and pins of chats, a feedback message you have not sent, and the like. You can delete it as well.',
+          'Each workspace you opened has a hidden `.kition` folder with the pictures and other attachments of its documents, version history, files as they were before Kition first wrote over them, comments the files cannot hold, agent chats and agent drafts. Deleting it does not change your document files, but you lose their history, those earlier files, those comments and those chats, and documents that use attachments, such as a note with pasted pictures, show them as missing. Delete it only together with the documents, or after you have sent the ones you keep out with **Send a Copy…**. Files you dropped into the chat are in the workspace’s `attachments` folder, and the Getting Started folder holds the sample files Kition added; delete those too if you do not want them.',
+          'If a folder named `com.kition.desktop` exists in your user’s application data (for example under `~/Library/WebKit` on macOS or `%LOCALAPPDATA%` on Windows), it holds the app window’s browser storage: your recent files, chat messages you have not sent or have replaced, a feedback message you have not sent, and the like. You can delete it as well.',
         ],
         note: { kind: 'tip', body: 'To start over without uninstalling, quit Kition and rename the data folder. Kition starts as if new; rename the folder back to return to your old setup.' },
       },

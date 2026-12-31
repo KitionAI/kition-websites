@@ -24,7 +24,7 @@ export default {
       lead: 'Everything on the page is a layer, and words stay words.',
       items: [
         'Write on the page where the text lies; make part of a text look different',
-        'Chinese, Latin and right-to-left scripts break into lines by their own rules',
+        'Chinese, Latin and right-to-left scripts break into lines by their own rules; Arabic and Hebrew need a font installed on your computer',
         'Shapes with solid or gradient fills, strokes and shadows',
         'Pictures that cover their box without being stretched, with a focus point, and cut to an outline',
         'QR codes, checked for size and contrast',
@@ -74,7 +74,7 @@ export default {
   prompts: [
     {
       ask: 'Make a poster for our autumn market: 10 October, 10:00 to 18:00, Pier 3, free entry.',
-      does: 'Names the brand colors with `swatch.add`, sets the heading with `text.add` and puts the date and place in a frame that lays them out with `frame.add`, all in one step you can undo.',
+      does: 'Writes the words, looks through the arrangements with `arrangement.list` and makes the finished page with `page.compose`. Every text, shape and color on it is a layer you can change.',
     },
     {
       ask: 'I also need it as a square post and as a story.',
@@ -105,7 +105,7 @@ export default {
     'No bleed, crop marks or CMYK: a PDF has the page’s own size.',
     'A design is still: there is no animation or video.',
     'No comments and no live co-editing yet.',
-    'The fonts that come with it have no Chinese serif, and emoji are not drawn in color.',
+    'The fonts that come with it have no Chinese serif and no Arabic, Hebrew or Thai letters; those need a font installed on your computer. Emoji are not drawn: each is an empty box.',
     'Another size places and scales what is there. A very different shape needs a look, and it does not shorten your words.',
   ],
   faq: [
@@ -123,7 +123,7 @@ export default {
     },
     {
       q: 'Which sizes can I make?',
-      a: 'Any. There are presets such as 1080 × 1440 for a portrait post, 1240 × 1754 for a poster, 1080 × 1080 for a square post, 1080 × 1920 for a story and 1200 × 630 for the picture of a link.',
+      a: 'Any. There are presets such as 1080 × 1440 for a portrait post, 1080 × 1080 for a square post, 1080 × 1920 for a story, 1200 × 630 for the picture of a link and 297 × 420 mm for a poster.',
     },
     {
       q: 'How much does it cost?',
@@ -131,7 +131,7 @@ export default {
     },
   ],
   sources: [
-    'kition-design 54d0fba (before its rename to Design): kit.json (formats, exports), README.md (what it does, formats, maturity), agent/guide.md (tools, sizes, layers, other sizes, brand), agent/checks.json (what the check finds), docs/gaps.md (limits)',
+    'kition-design 273d4972: kit.json (formats, exports), README.md (what it does, formats, maturity), agent/guide.md (tools, sizes, layers, other sizes, brand), agent/checks.json (what the check finds), docs/gaps.md (limits)',
     'owner, 2026-12-28: the kit’s name, its id kit.design and its .kdesign files',
   ],
 }

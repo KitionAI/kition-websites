@@ -71,7 +71,7 @@ export default {
         'Slide show from the start or the current slide, with a presenter panel beside it (next slide and speaker notes)',
         'Rehearsed timings, hidden slides and custom shows, kept in the file (the slide show does not apply them yet)',
         'Comments with replies and resolve, saved in the .pptx file',
-        'Export the slides, or some of them, as a PDF, an MP4 video, or PNG or JPEG pictures, from File › Export',
+        'Export the slides, or some of them, as a PDF, an MP4 video, or PNG or JPEG pictures, or a .kslide as a PowerPoint file, from File › Export',
       ],
     },
   ],
@@ -135,7 +135,7 @@ export default {
     'Legacy .ppt, macro-enabled .pptm, .odp and password-protected files do not open.',
     'Presenter view is a panel on the same screen as the slide, without a timer.',
     'The spelling check only knows a short list of common English misspellings.',
-    'Waterfall, funnel, treemap, sunburst, histogram and box charts cannot be edited.',
+    'Waterfall, funnel, treemap, sunburst, histogram and box charts from another program show as a picture: you can move and resize them, and they stay charts in the file, but their data cannot be edited.',
   ],
   faq: [
     {

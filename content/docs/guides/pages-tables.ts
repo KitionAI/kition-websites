@@ -1,7 +1,7 @@
 import { guide } from './guide'
 
 /** The Table kit build Kition Desktop ships (kits/kits.lock.json). */
-const TABLE = 'kition-table@241cbafa'
+const TABLE = 'kition-table@b62b35b2'
 const table = (label: string, path: string) => ({ label, path: `${TABLE}:${path}` })
 const strings = table('Table editor strings', 'web/locales/en-US/table.json')
 
@@ -62,7 +62,7 @@ export const DOCS_TABLES = [
       { label: 'Create menu layout', path: 'kits/menu.json' },
       { label: 'Getting Started samples', path: 'public/onboarding/manifest.json' },
       { label: 'Send a Copy packs a document with its attachments', path: 'src-tauri/src/workspace/package.rs' },
-      { label: 'The kits’ File menu', path: 'kition-sdk@0a76ab86:packages/kit-editor/src/frame/FileMenu.tsx' },
+      { label: 'The kits’ File menu', path: 'kition-base@9bf253dc:packages/kit-editor/src/frame/FileMenu.tsx' },
     ],
   }, 1),
   guide({
@@ -97,7 +97,7 @@ export const DOCS_TABLES = [
             ['Lookup', 'Values of a field of the linked records'],
             ['Rollup', 'A summary of the linked records’ values'],
             ['Formula', 'A value computed from other fields with + - * / and `if`, `concat`, `upper`, `lower` and `len`; no comparisons and no dates'],
-            ['Button', 'A button on each record that opens a web address'],
+            ['Button', 'A button on each record that opens a web or mail address'],
             ['Auto number, Created time, Last modified time, Created by, Last modified by', 'System fields; see below'],
           ],
         },
@@ -330,7 +330,7 @@ export const DOCS_TABLES = [
           caption: 'Import formats',
           headers: ['File', 'Notes'],
           rows: [
-            ['`.csv`, `.tsv`', 'Must be UTF-8. Comma, tab or semicolon separators are detected; quoted commas, quotes and line breaks are kept; a byte-order mark is ignored; blank rows are dropped.'],
+            ['`.csv`, `.tsv`', 'Text in UTF-8, UTF-16 with a byte-order mark, GB18030 or Windows-1252. When the file is in one of the last two, a warning in the dialog says so: check that the text looks right. Comma, tab or semicolon separators are detected; quoted commas, quotes and line breaks are kept; a byte-order mark is not taken as text; blank rows are dropped.'],
             ['`.xlsx`, `.xlsm`, `.xls`', 'One sheet per import, cell values only: formatting and formulas are not brought over, and macros in an `.xlsm` are not run.'],
             ['`.ods`', 'One sheet per import, cell values only, as for Excel workbooks.'],
           ],
@@ -355,7 +355,7 @@ export const DOCS_TABLES = [
       {
         heading: 'Into an existing table',
         paragraphs: [
-          '**File › Import…** always makes a new table. To bring a file’s rows into a table you already have, drag the CSV, TSV, Excel or ODS file from your file manager onto the table (not onto an attachment field). The import dialog opens with **Write mode**: **Append to current table** adds the rows, **Replace current table** deletes every record of the table first, and the dialog warns you that this cannot be undone. The agent can import files too, but it cannot choose the field types; import the file yourself when a suggested type is wrong. Undo does not take an import back, so save the file first; if the result is wrong, restore that version from **File › Version History**. Check the record count, and keep the source file until you have.',
+          '**File › Import…** always makes a new table. To bring a file’s rows into a table you already have, drag the CSV, TSV, Excel or ODS file from your file manager onto the table (not onto an attachment field). The import dialog opens with **Write mode**: **Append to current table** adds the rows, **Replace current table** deletes every record of the table first, and the dialog says so. The agent can import files too, but it cannot choose the field types; import the file yourself when a suggested type is wrong. If the result of your own import is wrong, one Undo (Cmd/Ctrl+Z) takes the whole import back and brings the replaced records back. To take back an import the agent made, ask the agent to undo it. Check the record count, and keep the source file until you have.',
         ],
       },
     ],
@@ -401,7 +401,7 @@ export const DOCS_TABLES = [
         },
         paragraphs: [
           'Values are written as text: numbers as plain digits, checkboxes as `true` or `false`, and empty cells as empty. In the Markdown file, a `|` inside a cell is escaped as `\\|`, so the table stays valid; you can paste it straight into a note, where it becomes an editable grid.',
-          'CSV is written as UTF-8 without a byte-order mark. If another app shows accented or non-Latin text wrongly, import the file into it as UTF-8 instead of opening it directly.',
+          'CSV is written as UTF-8 with a byte-order mark, so spreadsheet programs read accented and non-Latin text. If another app shows it wrongly, import the file into it as UTF-8 instead of opening it directly.',
         ],
         note: {
           kind: 'warn',
@@ -473,7 +473,7 @@ export const DOCS_TABLES = [
     sources: [
       table('Document link cells', 'web/src/editor/table/components/TableEditorCells.tsx'),
       table('Table editor in the kit page', 'web/src/App.tsx'),
-      { label: 'Note link opening', path: 'kition-note@38e80935:web/src/links.ts' },
+      { label: 'Note link opening', path: 'kition-note@1386bb40:web/src/links.ts' },
       { label: 'How Kition resolves a kit’s links', path: 'src/features/workspace/components/kits/kitLinks.ts' },
       strings,
     ],

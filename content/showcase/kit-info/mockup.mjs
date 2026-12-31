@@ -149,10 +149,10 @@ export default {
     },
   ],
   limits: [
-    'A .kdesign file made when this kit was called Design does not open as it is: Kition Desktop makes a .kmockup file with the same content beside it when you open it, and moves the old file to the Trash.',
+    'A .kdesign file made when this kit was called Design does not open as it is: Kition Desktop makes a .kmockup file with the same content beside it when you open it, and leaves the old file unchanged. Opening the old file again opens that copy.',
     'Prototype links, variables, libraries and Dev Mode code are yours to make in the editor; the AI does not. It works on .kmockup files, not on a .fig or .sketch.',
     '.fig and .sketch files open read-only, best effort; save them as a .kmockup file to edit. Export to .fig is experimental.',
-    'Text is laid out again on open, and a font the kit does not have is drawn with a substitute, so text can wrap differently; the check reports substituted fonts.',
+    'Text is laid out again on open, and a font that neither the kit nor your computer has is drawn with a substitute, so text can wrap differently; the check reports substituted fonts.',
     'HEIC images cannot be placed, video fills play without sound in the player, and plug-ins do not run.',
     'Connectors, tables and other whiteboard layers in .fig files come in as the closest frames, text and vectors, with a warning.',
   ],
@@ -184,7 +184,7 @@ export default {
   ],
   sources: [
     'the kit was renamed from Design to Mockup on 2026-12-28 (repository kition-mockup, ids kit.mockup and .kmockup); the evidence below is the kit as released before, under its old name',
-    'kition-mockup b4aaa85 kit.json (version 0.2.7; kdesign edit, fig and sketch view; exports png, jpg, webp, svg, pdf, xml, fig, mp4); README.md; docs/format.md (no history, no image bytes in the file)',
+    'kition-mockup d8586f2b kit.json ( kdesign edit, fig and sketch view; exports png, jpg, webp, svg, pdf, xml, fig, mp4); README.md; docs/format.md (no history, no image bytes in the file)',
     'kition-mockup docs/writing-format.md, docs/gaps.md, docs/parity/file-format-parity.md (.fig, .sketch, HEIC, MP4), docs/parity/collaboration-parity.md (no branches)',
     'kition-mockup crates/support/color/src/blend.rs, crates/support/color/src/lib.rs; crates/engine/doc/src/proto.rs, props.rs, styles.rs (triggers, actions, transitions, easings, effects, variable types)',
     'kition-mockup agent/checks.json, agent/guide.md (checks, tools, what an agent does not do here)',

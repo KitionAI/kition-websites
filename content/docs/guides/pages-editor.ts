@@ -1,10 +1,10 @@
 import { guide } from './guide'
 
 /** The Note kit build Kition Desktop ships (kits/kits.lock.json). */
-const NOTE = 'kition-note@38e80935'
+const NOTE = 'kition-note@1386bb40'
 const note = (label: string, path: string) => ({ label, path: `${NOTE}:${path}` })
 /** The shared kit editor the Note kit is built with (its File menu, export and print). */
-const SDK = 'kition-sdk@0a76ab86'
+const SDK = 'kition-base@9bf253dc'
 const sdk = (label: string, path: string) => ({ label, path: `${SDK}:${path}` })
 
 export const DOCS_EDITOR = [
@@ -66,8 +66,9 @@ export const DOCS_EDITOR = [
         bullets: [
           'Paste or drop an image and Kition keeps it in the workspace’s hidden `.kition/objects` folder; the note links it as `![name](kition-asset:…)`. A picture pasted from a web page by its address is downloaded and kept the same way. Other Markdown tools cannot show these pictures: to give the note to someone, use **File › Send a Copy…**, which saves a `.zip` with the note, its pictures as ordinary files, and its comments.',
           'A picture linked by a path, such as `![alt](picture.png)` written by another tool, stays a file beside the note and is read from there.',
+          'Right-click a picture for a menu of its own: **Copy**, **Delete**, **Change picture…**, **Save picture as…** and **Copy link**, and **Open picture** when it is linked by a path in the workspace. **Delete** takes the picture out of the note and leaves its file. A note you may only read has no **Delete** and no **Change picture…**.',
           'Select text and press Cmd/Ctrl+Alt+M to start a comment thread. Threads are kept beside the note, never inside the `.md` file (see [Comments](/docs/kits/comments)).',
-          '**View › Outline** lists the headings so you can jump between them; **View** also folds and unfolds headings.',
+          '**View › Outline** lists the headings so you can jump between them; **View** also folds and unfolds headings. **View › Full width** lets the text use the whole width of the editor, and **View › Document theme** shows notes light or dark whatever theme Kition has; neither is written into the note.',
         ],
       },
       {
@@ -143,7 +144,7 @@ export const DOCS_EDITOR = [
         bullets: [
           'There is no backlinks panel, unlinked-mentions list or graph view.',
           'Renaming or moving a file in Kition Desktop does not rewrite the links to it in other notes. After a rename, update the links by hand, or ask the agent to find and fix them.',
-          'The agent’s check of a note reports links and embeds to a file, heading or block that does not exist. It looks for a bare name only beside the note and at the top of the workspace, so it can also report a link that opens a note in another folder: click the link to be sure.',
+          'The agent’s check of a note reports links and embeds to a file, heading or block that does not exist. A bare name such as `[[Plan]]` that is neither beside the note nor at the top of the workspace is not reported, because the note may be in another folder: click the link to be sure.',
           'Web links (`https://…`) ask **Open this web address?** before they open in your browser.',
         ],
       },
@@ -178,9 +179,9 @@ export const DOCS_EDITOR = [
         heading: 'Insert a callout',
         steps: [
           'Put the caret where the callout should go, or select the lines that should go inside it.',
-          'Choose **Insert › Callout**, or type `/` and choose **Callout**, or right-click and choose **Insert › Callout**.',
-          'The note inserts a `> [!NOTE]` callout, or wraps the selected lines in one.',
-          'Change `NOTE` to the type you want, and type a title after the brackets if you want one.',
+          'Choose **Insert › Callout** and a kind, such as **Tip** or **Warning**. Or type `/` and choose **Callout**, or right-click and choose **Insert › Callout**: both make a `[!NOTE]` callout.',
+          'The note starts a callout of that kind, such as `> [!TIP]`, or puts the selected lines in one.',
+          'To change the type later, write another one between the brackets. Type a title after them if you want one.',
         ],
       },
       {
@@ -410,7 +411,7 @@ export const DOCS_EDITOR = [
           'Open the new file and check it.',
         ],
         paragraphs: [
-          'By default the exported file is a new file beside the note, with the note’s name and the new extension. Kition never replaces an existing file. There is no Markdown export: the note already is a `.md` file. To save the note itself under another name on macOS, use **Save As…** (Cmd+Shift+S) in Kition’s **File** menu. Windows and Linux have no Save As for a note: right-click the note in the sidebar, choose **Duplicate** and rename the copy.',
+          'By default the exported file is a new file beside the note, with the note’s name and the new extension; if that name is taken, Kition adds a number. With **Choose…** you can pick an existing file instead, and confirm that it is replaced. There is no Markdown export: the note already is a `.md` file. To save the note itself under another name on macOS, use **Save As…** (Cmd+Shift+S) in Kition’s **File** menu. Windows and Linux have no Save As for a note: right-click the note in the sidebar, choose **Duplicate** and rename the copy.',
           'To print, choose **File › Print…**. The note first asks for the page size (letter or a4; Letter when you leave it empty), then **Print** hands the pages to your system’s print dialog, where you choose the printer.',
         ],
       },

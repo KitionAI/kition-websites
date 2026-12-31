@@ -21,7 +21,7 @@ const src = {
   kitGenerate: { label: 'Model used for kit AI actions', path: 'src/features/kits/kition/kitGenerate.ts' },
 }
 
-const keyStorage = 'Kition saves the key as a plain-text file in the `secrets` folder of its data folder (for example `~/Library/Application Support/Kition/secrets` on macOS), not in the system keychain and not in the workspace. It sends the key only to this provider. **Disconnect** asks first, then turns the provider off and deletes its saved key; while the provider is off, **Clear** beside **API key** deletes it. Revoke the key at the provider as well if it may have leaked.'
+const keyStorage = 'Kition saves the key as a plain-text file in the `secrets` folder of its data folder (for example `~/Library/Application Support/Kition/secrets` on macOS), not in the system keychain and not in the workspace. It sends the key only to the address of this provider and to the address it lists the models from. **Disconnect** asks first, then turns the provider off and deletes its saved key; while the provider is off, **Clear** beside **API key** deletes it. Revoke the key at the provider as well if it may have leaked.'
 
 export const DOCS_PROVIDERS: DocPage[] = [
   guide({
@@ -34,7 +34,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
         heading: 'Before you start',
         paragraphs: [
           'You need an OpenAI API key from the OpenAI platform. OpenAI bills that key and sets its rate limits; Kition credits are not used. A key for a separate project, with a spending limit set at OpenAI, is the safest choice.',
-          'The key is used only for requests from this computer to OpenAI, or to the address you enter under **Base URL** or **Models endpoint** in its place. Kition Cloud and your OpenAI key are separate: you can connect both and switch between their models in AI Chat.',
+          'The key is used only for requests from this computer to OpenAI, and to the address you enter under **Models endpoint**, if you do. The **Base URL** is fixed: for a gateway, set up a Custom provider. Kition Cloud and your OpenAI key are separate: you can connect both and switch between their models in AI Chat.',
           'Kition talks to OpenAI through the Responses API at `https://api.openai.com/v1`, and asks OpenAI not to store the responses. With OpenAI models the agent can use OpenAI\'s hosted web search.',
         ],
       },
@@ -44,12 +44,12 @@ export const DOCS_PROVIDERS: DocPage[] = [
           'Open **Settings** (Cmd/Ctrl+,) and choose **Models & providers**.',
           'Select **OpenAI** in the provider list.',
           'Paste the key into **API key** and choose **Save** beside it.',
-          'Choose **Sync now**. Kition asks OpenAI for the models the key can use, turns the provider on and makes it the current provider. The row then shows "N models" and the time.',
+          'Wait a moment. Kition asks OpenAI for the models the key can use. The first time that works, it turns the provider on and makes it the current provider. The row then shows "N models" and the time; **Sync now** there asks again.',
           'Open AI Chat and check the model in the message box. Kition keeps your earlier choice if OpenAI still lists it; otherwise it picks the first model in the list, which may not be a chat model. Pick the model you want.',
         ],
         note: {
           kind: 'info',
-          body: 'The key is the only field with a **Save** button; the other fields are saved as you change them. Saving does not turn the provider on: its models appear in AI Chat after a successful **Sync now**.',
+          body: 'The key is the only field with a **Save** button; the other fields are saved as you change them. Saving a key also asks the provider for its models; they appear in AI Chat once that has worked. If it fails, the row says why and has **Retry**. A new key for a provider that is already on does not change which provider is in use.',
         },
       },
       {
@@ -72,7 +72,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
       {
         heading: 'If it does not work',
         bullets: [
-          '"Sync failed · Please fill in the API Key first" — no key is saved. Paste it, choose **Save**, then **Sync now**.',
+          '"Sync failed · Please fill in the API Key first" — no key is saved. Paste it and choose **Save**; Kition then asks for the models by itself.',
           '"Sync failed · Model endpoint returned 401" — the key is wrong or revoked. Paste it again without spaces.',
           '"…returned 404" — restore **Models endpoint** to `/models`.',
           '"…returned 429" — check the key\'s quota, rate limits and billing at OpenAI.',
@@ -102,7 +102,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
         steps: [
           'Open **Settings › Models & providers** and select **Anthropic**.',
           'Paste the key into **API key** and choose **Save** beside it.',
-          'Choose **Sync now**. Kition asks Anthropic for the models the key can use, turns the provider on and makes it the current provider.',
+          'Wait a moment. Kition asks Anthropic for the models the key can use. The first time that works, it turns the provider on and makes it the current provider. **Sync now** asks again.',
           'Open AI Chat and check the model in the message box. Kition keeps your earlier choice if Anthropic still lists it; otherwise it picks `claude-opus-5` when the list has it, or else the first model in the list.',
         ],
       },
@@ -157,9 +157,9 @@ export const DOCS_PROVIDERS: DocPage[] = [
         steps: [
           'Open **Settings › Models & providers** and choose **Add custom** (or select **Custom** in the list).',
           'Enter the **Base URL** given by the service, for example `https://llm.example.com/v1`.',
-          'Enter the key or token in **API key** and choose **Save** beside it. The other fields are saved as you change them.',
-          'Open **Advanced** and set **Wire API**, **Auth scheme**, **Models endpoint** and **Reasoning effort** as the table below explains.',
-          'Choose **Sync now**. On success, Custom is turned on and becomes the current provider.',
+          'Open **Advanced** and set **Wire API**, **Auth scheme**, **Models endpoint** and **Reasoning effort** as the table below explains. Do this before you save the key: a full address under **Models endpoint** receives the key too, also when it is another host. These fields are saved as you change them.',
+          'Enter the key or token in **API key** and choose **Save** beside it. Kition then asks the service for its models. The first time that works, Custom is turned on and becomes the current provider.',
+          'After you change a field, choose **Sync now** to ask again with the new settings.',
           'Pick a model in AI Chat and send a short test message with no private content.',
         ],
       },
@@ -226,7 +226,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
           'Create an API key on the DeepSeek platform.',
           'Open **Settings › Models & providers** and select **DeepSeek**.',
           'Paste the key into **API key** and choose **Save** beside it.',
-          'Choose **Sync now**. Kition lists the models from `https://api.deepseek.com/v1/models`, turns DeepSeek on and makes it the current provider.',
+          'Wait a moment. Kition lists the models from `https://api.deepseek.com/v1/models`. The first time that works, it turns DeepSeek on and makes it the current provider. **Sync now** lists them again.',
           'Pick a DeepSeek model in AI Chat.',
         ],
         paragraphs: [
@@ -239,7 +239,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
           'Create an API key on the Moonshot AI platform.',
           'Open **Settings › Models & providers** and select **Kimi**.',
           'Paste the key into **API key** and choose **Save** beside it.',
-          'Choose **Sync now**. Kition lists the models from `https://api.moonshot.cn/v1/models`, turns Kimi on and makes it the current provider.',
+          'Wait a moment. Kition lists the models from `https://api.moonshot.cn/v1/models`. The first time that works, it turns Kimi on and makes it the current provider. **Sync now** lists them again.',
           'Pick a Kimi model in AI Chat.',
         ],
         paragraphs: [
@@ -266,14 +266,14 @@ export const DOCS_PROVIDERS: DocPage[] = [
     path: 'providers/switch-default-model',
     group: 'providers',
     title: 'Switch the model',
-    summary: 'How Kition decides which provider and model the agent uses, and how to change it in AI Chat or with Sync now.',
+    summary: 'How Kition decides which provider and model the agent uses, and how to change it in AI Chat or in Settings.',
     body: [
       {
         heading: 'One current model for the whole app',
         paragraphs: [
           'Kition keeps one current provider, and for each provider the model you last chose. They are saved in Kition\'s own settings on this computer, not in the workspace. On a new installation the current provider is Kition Cloud.',
-          'The choice is not stored per chat or per workspace: when you pick a model, every chat with Kition Agent uses it from the next message on. Kit AI actions that do not name a model of their own, such as a Table AI field without a model, use it too.',
-          '**Settings › Models & providers** has no separate default model control. You change the model in one of the two ways below.',
+          'The choice is not stored per chat or per workspace: when you pick a model, every chat with Kition Agent uses it from the next message on. Text actions of the kits that do not name a model of their own, such as a Table AI field without a model, use it too; for pictures they use the image model you prefer. If the current provider has no key, or is Kition Cloud before you sign in, they use one of your own providers that can answer. When Kition Cloud cannot be reached for the moment, Kition says so and does not switch. Agents installed on this computer use models of their own.',
+          'In **Settings › Models & providers** each provider has the row **Provider for AI**. **Use this provider** there makes it the current provider, with the model you last chose for it. You change the model itself in one of the two ways below.',
         ],
       },
       {
@@ -289,7 +289,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
       {
         heading: 'Change it with Sync now',
         paragraphs: [
-          'Choosing **Sync now** on a provider in **Settings › Models & providers** turns that provider on and makes it the current one. If the model you chose for it earlier is still listed, it stays; otherwise Kition picks the first model returned (for Anthropic, `claude-opus-5` when the list has it). Check the model in the message box after a sync. For **Kition Cloud** the list is kept up to date by itself, and a sync does not change the current provider.',
+          'Choosing **Sync now** on a provider in **Settings › Models & providers** turns that provider on and makes it the current one, unless you put another one in use while it was asking. If the model you chose for it earlier is still listed, it stays; otherwise Kition picks the first model returned (for Anthropic, `claude-opus-5` when the list has it). Check the model in the message box after a sync. For **Kition Cloud** the list is kept up to date by itself, and a sync does not change the current provider.',
         ],
       },
       {
@@ -299,7 +299,7 @@ export const DOCS_PROVIDERS: DocPage[] = [
           headers: ['Provider', 'Listed when'],
           rows: [
             ['Kition Cloud', 'You are signed in to your Kition Account. Only text models are listed.'],
-            ['OpenAI, Anthropic, DeepSeek, Kimi, Custom', 'The provider is on: its last **Sync now** succeeded and you have not chosen **Disconnect**. All returned models are listed, including ones that cannot chat.'],
+            ['OpenAI, Anthropic, DeepSeek, Kimi, Custom', 'The provider is on: Kition has listed its models and you have not chosen **Disconnect**. All returned models are listed, including ones that cannot chat.'],
           ],
         },
         bullets: [

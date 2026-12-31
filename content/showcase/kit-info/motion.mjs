@@ -90,7 +90,7 @@ export default {
     },
     { ext: 'webm', open: false, save: true, note: 'Export only: the composition as VP9 video. WebM files with VP9 video can be brought in as footage.' },
     { ext: 'gif', open: false, save: true, note: 'Export only: the composition as an animated GIF.' },
-    ...['png', 'jpg'].map((ext) => ({ ext, open: false, save: true, note: 'Export only: the current frame as a picture, or numbered pictures of every frame; your AI writes one frame.' })),
+    ...['png', 'jpg'].map((ext) => ({ ext, open: false, save: true, note: 'Export only: the current frame as a picture, or numbered pictures of every frame; your AI writes one frame, or numbered pictures of a time span.' })),
     { ext: 'wav', open: false, save: true, note: 'Export only: the sound of the composition.' },
     { ext: 'json', open: false, save: true, note: 'Export only: the composition as a Lottie animation.' },
     { ext: 'lottie', open: false, save: true, note: 'Export only: the composition as a dotLottie file.' },

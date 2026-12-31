@@ -151,7 +151,7 @@ export const DOCS_AGENT: DocPage[] = [
           'Each chat in the history has **Pin**, **Rename** and **Delete**. For a few seconds after **Delete** you can choose **Undo**. Deleting a chat does not change the documents it worked on.',
           '**Close chat** removes a tab from the chat bar. The chat stays in history.',
           'Under a reply, **Branch into a new chat from here** continues from that point in a second chat, and **Regenerate** asks for the reply again. **Edit and resend** on your own message replaces it and the replies after it; files the agent already changed stay changed.',
-          'Chats are kept in Kition\'s data folder and copied into the workspace\'s hidden `.kition/agents/` folder, so a copy of the workspace carries its chats with it. Deleting a chat removes the copy in the workspace; its messages stay in the chat database of the data folder. They can contain document text and tool output, so treat workspace copies as sensitive.',
+          'Chats are kept in Kition\'s data folder and copied into the workspace\'s hidden `.kition/agents/` folder, so a copy of the workspace carries its chats, their names and their pins with it. Deleting a chat removes its messages from both places; only a mark without a title or text stays. Another computer removes them when Kition opens the workspace there with that mark. A separate copy of the workspace, or a chat that branched from this one, can still hold the messages. Chats can contain document text and tool output, so treat workspace copies as sensitive.',
         ],
       },
       {
@@ -176,8 +176,8 @@ export const DOCS_AGENT: DocPage[] = [
         heading: 'The agent uses the kits\' own commands',
         paragraphs: [
           'Every kit has a list of commands: the actions behind its menus and buttons. The agent edits a kit document by running those same commands on the same engine. For each kit it has tools to inspect a file (with a rendered preview where the kit draws one), to search the kit\'s commands, to run a list of commands in order, and to check the document for problems such as broken references or overflowing text. A few commands only work from the editor, because they need your pointer or a window.',
-          'If one step of a run fails, the kit takes back the steps before it, so you are not left with half an edit. Now and then a step cannot be taken back, for example when you were editing at the same time; the agent is then told which steps stayed. Each successful step is an ordinary undoable edit.',
-          'The agent edits a kit document in its editor, and you watch the change happen. If the document is not open, the agent opens it in a tab first. It changes notes the same way, through the Note kit\'s commands.',
+          'If one step of a run fails, Kition tries to take back the steps before it. Now and then a step cannot be taken back, for example when you were editing at the same time; the agent is then told which steps stayed, or that it is not known.',
+          'The agent edits a kit document in its editor, and you watch the change happen. A document that it only reads opens out of your sight. One that it changes or makes gets a tab, which comes to the front only when no other tab is open. A document you closed stays closed, also when the agent edits it, unless you ask to see it. It changes notes the same way, through the Note kit\'s commands.',
         ],
       },
       {
@@ -284,7 +284,7 @@ export const DOCS_AGENT: DocPage[] = [
         heading: 'When the agent writes a draft',
         paragraphs: [
           'By default the agent changes the open document (**Edit directly**). With **Draft first**, it works in a draft and the document stays as it is. You choose under **How the agent writes** in **More options** of the message box, with `/draft`, or in **Settings › Local agents**.',
-          'For a draft, the change card says "In a draft: the document stays as it was until you merge it." **Review** compares the document with the draft, and there you choose **Merge** or **Discard**. **Discard draft** on the card drops it at once. Only a person merges a draft: the agent has no tool for it. See [Edit directly or draft first](/docs/agent/plan-mode).',
+          'For a draft, the change card says "In a draft: the document stays as it was until you merge it." **Review** compares the document with the draft, and there you choose **Merge** or **Discard**. **Discard draft** on the card drops the draft as it is now. If the document is not open and the agent has changed its draft since Kition last listed it, the draft stays and opens for you to review. Only a person merges a draft: the agent has no tool for it. See [Edit directly or draft first](/docs/agent/plan-mode).',
         ],
       },
       {
@@ -297,7 +297,7 @@ export const DOCS_AGENT: DocPage[] = [
           'Each time a turn ends, the first message in the queue is sent.',
           'Edit or remove a waiting message with the buttons beside it.',
           'After **Stop** or an error, the queue waits: "Waiting for you: send one to go on". Choose **Send now** on the message you want.',
-          'The queue is not saved. Closing Kition Desktop empties it.',
+          'The queue is not saved. Closing Kition Desktop empties it. If you open another workspace in the window, the waiting messages go back into the message box of their chat.',
         ],
       },
       {
@@ -356,7 +356,7 @@ export const DOCS_AGENT: DocPage[] = [
       {
         heading: 'When to use which',
         paragraphs: [
-          'Whichever setting you use, Kition records the result in **Version history**. A direct edit appears there as "Edited by the agent", so you can restore the version from before it even after you have closed and reopened the document.',
+          'Whichever setting you use, Kition records the result in **Version history**. A direct edit appears there as "Edited by the agent", so you can restore the version from before it even after you have closed and reopened the document. A file that needs a password to open has no versions: make a copy of it before the agent edits it.',
           'Use **Edit directly** for small, visible changes that you will check at once: fixing a table, renaming headings, filling cells. Use **Draft first** for large or risky changes, such as restyling a whole deck or restructuring a long document, where you want to compare before and after first.',
           'Drafts made by agents outside Kition Desktop are reviewed in a similar panel. See [Use Kition\'s files from Claude Code, Codex or Cursor](/docs/agent/external-agents).',
         ],
@@ -483,6 +483,10 @@ export const DOCS_AGENT: DocPage[] = [
       },
       {
         heading: 'Set it up',
+        paragraphs: [
+          'With Kition Desktop, open **Settings › AI apps**, run the line it shows for Claude Code, Codex or Cursor once in a terminal, restart that app and open the folder it should work in. This registers Kition for your user account, in every folder, and you need neither npm nor the steps below. **Use kition in a terminal** on that page lets you type the `kition` commands of this guide.',
+          'Without Kition Desktop:',
+        ],
         steps: [
           'Install the command line: `npm install -g @kition/cli`.',
           'Open a terminal in the folder you want the agent to work in. It can be the folder you open as a workspace in Kition Desktop.',
@@ -499,7 +503,7 @@ export const DOCS_AGENT: DocPage[] = [
         heading: 'Where each agent is registered',
         table: {
           caption: 'What kition agent add does',
-          headers: ['Agent', 'Default registration'],
+          headers: ['Agent', 'Registration when you run it without --scope'],
           rows: [
             ['Claude Code', 'For this folder only (Claude Code\'s `local` scope). `--scope user` registers it for every folder.'],
             ['Codex', 'For the user: Codex keeps MCP servers per user only. It then edits the folder you start Codex in.'],
@@ -537,7 +541,7 @@ export const DOCS_AGENT: DocPage[] = [
         steps: [
           'Open the same folder as a workspace in Kition Desktop.',
           'In the file tree, a file with a waiting draft has a **Draft** badge: "An agent\'s draft of this file is waiting for your review". Click it.',
-          'The panel "Review the agent\'s draft of …" compares **Document now** with **With the draft merged**. Some kits compare by summary and preview only, not object by object.',
+          'The panel "Review the agent\'s draft of …" compares **Document now** with **With the draft merged**. Some kits compare by summary and preview only, not object by object. If Kition says that it needs the kit\'s program to compare, download it in **Settings › Kits**, then choose **Compare again**.',
           'Choose **Merge** to write the draft into the file, or **Discard** to drop it.',
           'If the file changed after the agent started its draft, Kition warns you, and the button becomes **Merge and replace**: merging replaces those changes with the draft.',
           'If the file has unsaved edits in an open tab, the merge is refused. Save or discard those edits first.',
@@ -561,7 +565,7 @@ export const DOCS_AGENT: DocPage[] = [
       },
     ],
     related: ['agent/local-agents', 'agent/plan-mode', 'agent/mcp-setup', 'agent/agent-permissions'],
-    sources: [src.cli, src.sdkAgent, src.claudePlugin, src.dshPlugin, src.headlessDraft, src.workspaceStrings, src.kitsDoc],
+    sources: [src.cli, src.sdkAgent, src.claudePlugin, src.dshPlugin, src.headlessDraft, src.workspaceStrings, src.settingsStrings, src.kitsDoc],
   }, 6),
 
   guide({
@@ -599,7 +603,7 @@ export const DOCS_AGENT: DocPage[] = [
             ['`name`', 'both', 'Required. No spaces, `/`, `\\`, `:` or `__`. Tool names start with it.'],
             ['`transport`', 'both', '`stdio` or `streamable_http`.'],
             ['`enabled`', 'both', '`true` to connect the server. Leaving it out means `false`.'],
-            ['`command`', 'stdio', 'Required. The program to start. A full path is safest.'],
+            ['`command`', 'stdio', 'Required. The program to start: its full path, or its name, such as `npx`. Kition looks for a name on the `PATH` of your terminal and in the usual install folders.'],
             ['`args`', 'stdio', 'A list of arguments for the program.'],
             ['`env`', 'stdio', 'Environment variables for the program.'],
             ['`url`', 'streamable_http', 'Required. The server\'s MCP address.'],
@@ -612,7 +616,7 @@ export const DOCS_AGENT: DocPage[] = [
         bullets: [
           'Each tool is offered to the agent as `server__tool`, for example `tracker__list_issues`, and shown in the chat as "Used MCP tracker: list_issues".',
           'Kition waits up to 15 seconds for a server to connect and up to 60 seconds for one tool call.',
-          'A server that fails to connect in time is skipped, and its tools are not offered. The other servers still connect.',
+          'A server that fails to connect in time is skipped, and its tools are not offered. The other servers still connect. A server that ends later is started again when you send your next message.',
           'Kition does not ask before an MCP tool call. A stdio server runs as a program with your account\'s permissions.',
         ],
         note: {
@@ -746,7 +750,7 @@ export const DOCS_AGENT: DocPage[] = [
           headers: ['Button', 'Effect'],
           rows: [
             ['**Allow once**', 'Runs this exact command, or fetches this address, once. For a web site, other addresses on the same site are then allowed for the rest of the chat.'],
-            ['**Always allow "…"**', 'Shell commands only, when Kition can suggest a rule. Its tooltip reads "Allow and remember prefix …". The prefix is the command\'s first word, so **Always allow "npm"** allows every later `npm` command. The rule is saved for all workspaces.'],
+            ['**Always allow "…", also with more arguments**', 'Shell commands only, when Kition can suggest a rule. The button names what it allows: the program and its subcommand where that says what the command does, such as `git push` or `npm test`, else the whole command, such as `npm run build`. Kition suggests no rule for a program that runs whatever it is given, such as `bash`, `python`, `node` or `npx`. The rule is saved for all workspaces.'],
             ['**Deny**', 'Does not run the command or fetch the address.'],
           ],
         },
@@ -755,8 +759,8 @@ export const DOCS_AGENT: DocPage[] = [
         heading: 'Commands that never ask, and commands that are refused',
         bullets: [
           'Run without asking, inside the workspace: `ls`, `pwd`, `cat`, `head`, `tail`, `wc`, `echo`, `file`, `stat`, `find .`, `grep`, `rg`, `git status`, `git log`, `git diff`, `git show`.',
-          'Even these ask when an argument points outside the workspace (an absolute path, `~`, `..` above the workspace, a `$` variable) or makes them run programs or write files (`-exec`, `-delete`, `--output`, …).',
-          'A command line that uses substitution, redirection or background jobs always asks. Package installs with `pip` always ask.',
+          'Even these ask when an argument points outside the workspace (an absolute path, `~`, `..` above the workspace, a `$` variable) or makes them run programs or write files (`-exec`, `-delete`, `--output`, …). The `git` ones also ask in a folder whose own git settings name a program that git would start.',
+          'A command line that uses substitution, redirection or background jobs always asks. On Windows, so does one with a quote, a backslash, `%`, `^`, `!` or `;` in it. Package installs with `pip` always ask.',
           'Always refused: `sudo`, `su`, `shutdown`, `reboot`, `mkfs`, `rm -rf /`, `diskutil erase`, `dd if=`, `git reset --hard`, `git clean -fd`.',
         ],
       },
@@ -768,11 +772,11 @@ export const DOCS_AGENT: DocPage[] = [
         ],
         code: {
           lang: 'toml',
-          body: '[[rule]]\nprefix = ["npm"]\ndecision = "allow"',
+          body: '[[rule]]\nprefix = ["npm", "test"]\ndecision = "allow"',
         },
         note: {
           kind: 'warn',
-          body: 'A short prefix allows a lot. Prefer **Allow once** unless you would accept every command that starts with that word.',
+          body: 'A rule also allows the command with other arguments after it. Prefer **Allow once** unless you would accept every command that starts with those words. Earlier versions saved only the first word: a rule such as `["npm"]` in the file matches every `npm` command, though a command that always asks, or that a rule forbids, still does.',
         },
       },
     ],
@@ -802,13 +806,13 @@ export const DOCS_AGENT: DocPage[] = [
           'For the details, open **Settings › Account & credits**.',
           'Read **Plan credits** and **Purchased credits**, and the state of your subscription.',
           'Choose **Top up credits** to buy more on kition.ai, or **Manage plan** to change your plan.',
-          'If credits run out, the chat shows "Kition credits are used up" with **Top up** and **Use your own API key**. After topping up, send your message again.',
+          'If credits run out, the chat shows "Kition credits are used up", how to go on, and the buttons **Top up** and **Use your own API key**. After topping up, send your message again.',
         ],
       },
       {
         heading: 'Warnings before credits run out',
         paragraphs: [
-          'Kition warns you before the balance reaches zero. The chat says "Kition credits are running low" and how many are left, with **Top up**, and your messages still run. **Settings › Models & providers** shows "Connected · credits low" for Kition Cloud, and **Settings › Account & credits** says "Your credits are running low." When nothing is left, the two read "Connected · credits empty" and "Your credits are empty. Top up to continue using Kition Cloud.", and the chat offers to top up instead of running your message.',
+          'Kition warns you before the balance reaches zero. The chat says "Kition credits are running low" and how many are left, with **Top up**, and your messages still run. **Settings › Models & providers** shows "Connected · credits low" for Kition Cloud, and **Settings › Account & credits** says "Your credits are running low." When nothing is left, the two read "Connected · credits empty" and "Your credits are empty. Rent compute or top up to continue using Kition Cloud.", and the chat offers to top up instead of running your message.',
           'If you also connected your own provider, you can keep working while you top up: pick one of its models in the message box. Its usage goes to that provider\'s bill, not to your credits.',
         ],
       },
