@@ -24,8 +24,8 @@
     "text": "Ajan gerçek komutları kullanır"
   },
   "sections.1.body": {
-    "source": "a213cc19a73b",
-    "text": "Ajanınız ekran görüntüsünü değil, belgenin kendisini okur: bu paragrafı, şu hücreyi, bu katmanı. Ardından düzenleyicinin menüleriyle aynı komutları çalıştırır. Her çağrı çalışmadan önce denetlenir. Bir çalıştırmadaki bir adım başarısız olursa çalıştırmanın tamamı geri alınır."
+    "source": "e8b712f2c2bf",
+    "text": "Ajanınız ekran görüntüsünü değil, belgenin kendisini okur: bu paragrafı, şu hücreyi, bu katmanı. Ardından düzenleyicinin menüleriyle aynı komutları çalıştırır. Her çağrı çalışmadan önce denetlenir. Bir çalıştırmadaki bir adım başarısız olursa önceki adımlar geri alınır. Bu da başarısız olursa ajan bilgilendirilir."
   },
   "sections.2.title": {
     "source": "42a7dc3f4554",

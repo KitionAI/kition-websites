@@ -52,8 +52,8 @@
     "text": "Mỗi lệnh gọi đều được kiểm tra trước khi chạy. Lệnh gọi sai không thay đổi gì, và câu trả lời cho biết cần viết thế nào."
   },
   "D89": {
-    "source": "7f3da2e58436",
-    "text": "Khi một bước của lần chạy thất bại, các bước trước đó được hoàn tác, nên bạn không bị bỏ lại với chỉnh sửa dở dang. Câu trả lời nêu rõ bước nào không hoàn tác được."
+    "source": "8a530acfa371",
+    "text": "Khi một bước của lần chạy thất bại, các bước trước đó được hoàn tác. Nếu việc đó cũng thất bại, câu trả lời nêu rõ bước nào còn lại, hoặc cho biết là không xác định được."
   },
   "D90": {
     "source": "c4866c8e3e4a",

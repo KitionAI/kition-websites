@@ -52,8 +52,8 @@
     "text": "Chaque appel est vérifié avant de s’exécuter. Un appel erroné ne change rien, et la réponse indique quoi écrire à la place."
   },
   "D89": {
-    "source": "7f3da2e58436",
-    "text": "Quand une étape d’une exécution échoue, les étapes précédentes sont annulées : il ne reste pas de modification à moitié faite. La réponse nomme les étapes qui n’ont pas pu l’être."
+    "source": "8a530acfa371",
+    "text": "Quand une étape d’une exécution échoue, les étapes précédentes sont annulées. Si cela échoue aussi, la réponse indique quelles étapes sont restées, ou qu’on ne le sait pas."
   },
   "D90": {
     "source": "c4866c8e3e4a",

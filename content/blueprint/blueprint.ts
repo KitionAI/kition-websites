@@ -726,7 +726,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
           {
             requires: ['D75'],
             paragraphs: [
-              'The steps run in order, each one undoable, and then the file is saved. If a step fails, the run stops and is rolled back: nothing is saved. The answer says what changed: the objects created, changed, moved and deleted.',
+              'The steps that edit the document run in order, each one undoable, and then the file is saved. The answer says what changed: the objects created, changed, moved and deleted. If a step fails, the run stops and the steps before it are taken back. If that fails too, the answer says which steps stayed, or that it is not known: look at the document before you go on. File operations are not taken back. To export a file, call `<kit>_export` separately.',
             ],
           },
           {
@@ -854,7 +854,7 @@ export const BLUEPRINT_PAGES: BlueprintPage[] = [
           {
             requires: ['D75'],
             paragraphs: [
-              '步骤按顺序执行，每一步都能撤销，做完再保存文件。有一步失败，整次调用就停下并回滚，什么都不保存。返回结果里写着改了什么：新建、修改、移动、删除了哪些对象。',
+              '编辑文档的步骤按顺序执行，每一步都能撤销，做完再保存文件。返回结果里写着改了什么：新建、修改、移动、删除了哪些对象。有一步失败，执行就停下，之前的步骤会被撤回。如果撤回也失败了，结果里会写明哪些步骤留了下来，或者说明无法确定。继续之前，先检查文档。文件操作不会被撤回。要导出文件，请单独调用 `<kit>_export`。',
             ],
           },
           {

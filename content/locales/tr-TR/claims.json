@@ -52,8 +52,8 @@
     "text": "Her çağrı çalışmadan önce denetlenir. Yanlış bir çağrı hiçbir şeyi değiştirmez; yanıt, onun yerine ne yazılacağını söyler."
   },
   "D89": {
-    "source": "7f3da2e58436",
-    "text": "Bir çalıştırmanın bir adımı başarısız olursa önceki adımlar geri alınır; elinizde yarım kalmış bir düzenleme kalmaz. Yanıt, geri alınamayan adımları belirtir."
+    "source": "8a530acfa371",
+    "text": "Bir çalıştırmanın bir adımı başarısız olursa önceki adımlar geri alınır. Bu da başarısız olursa yanıt, hangi adımların kaldığını ya da bunun bilinmediğini belirtir."
   },
   "D90": {
     "source": "c4866c8e3e4a",

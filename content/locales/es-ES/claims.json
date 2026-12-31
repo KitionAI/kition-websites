@@ -52,8 +52,8 @@
     "text": "Cada llamada se comprueba antes de ejecutarse. Una incorrecta no cambia nada, y la respuesta dice qué escribir en su lugar."
   },
   "D89": {
-    "source": "7f3da2e58436",
-    "text": "Si falla un paso de una ejecución, se deshacen los pasos anteriores, así que no te queda una edición a medias. La respuesta indica los pasos que no se pudieron deshacer."
+    "source": "8a530acfa371",
+    "text": "Si falla un paso de una ejecución, se deshacen los pasos anteriores. Si eso también falla, la respuesta indica qué pasos han quedado o que no se sabe."
   },
   "D90": {
     "source": "c4866c8e3e4a",

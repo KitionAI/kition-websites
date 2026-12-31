@@ -27,7 +27,7 @@ export const SIMPLE_PAGES: Record<string, SimplePageContent> = {
       },
       {
         title: 'The agent uses real commands',
-        body: 'Your agent reads the document itself, not a screenshot: this paragraph, that cell, this layer. It then runs the same commands as the editor’s menus. Each call is checked before it runs. If a step in a run fails, the whole run is taken back.',
+        body: 'Your agent reads the document itself, not a screenshot: this paragraph, that cell, this layer. It then runs the same commands as the editor’s menus. Each call is checked before it runs. If a step in a run fails, the steps before it are taken back. If that fails too, the agent is told.',
       },
       {
         title: 'The kit checks the work',

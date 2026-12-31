@@ -52,8 +52,8 @@
     "text": "Cada chamada é conferida antes de rodar. Uma chamada errada não altera nada, e a resposta diz o que escrever no lugar."
   },
   "D89": {
-    "source": "7f3da2e58436",
-    "text": "Quando um passo de uma execução falha, os passos anteriores são desfeitos, e você não fica com uma edição pela metade. A resposta indica os passos que não puderam ser desfeitos."
+    "source": "8a530acfa371",
+    "text": "Quando um passo de uma execução falha, os passos anteriores são desfeitos. Se isso também falhar, a resposta indica quais passos ficaram, ou que não se sabe."
   },
   "D90": {
     "source": "c4866c8e3e4a",

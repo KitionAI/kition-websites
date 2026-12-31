@@ -197,7 +197,7 @@ export const CLAIMS: Record<string, Claim> = Object.fromEntries(
       ['D72', 'A command id is namespace.action, each part in lower camel case; the namespace is the object the command acts on, not a menu, ribbon tab or panel; a file is file, never document. The share of agent commands named so is counted, not typed.', 'now'],
       ['D73', 'The common verbs of command ids each have one meaning (add, new, insert, delete, remove, clear, set, update, change, get, list, inspect, toggle, show/hide, lock/unlock), and a word a profession already uses stays (timeline.razor).', 'now'],
       ['D74', 'Where kits share an action, they share its id; the table counts, for each shared command, how many of the kits have it.', 'now'],
-      ['D75', 'An agent calls <kit>_run with the file and a list of steps; a step has command and params, and may have on (the objects, by the ids <kit>_inspect lists) and at (the part it acts in). The steps run in order, each undoable, then the file is saved; a failing step stops the run and rolls it back, and the answer says what changed.', 'now'],
+      ['D75', 'An agent calls <kit>_run with the file and a list of steps; a step has command and params, and may have on (the objects, by the ids <kit>_inspect lists) and at (the part it acts in). The steps that edit the document run in order, each undoable, then the file is saved; a failing step stops the run and the steps before it are taken back where possible. The answer says what changed, or what is known to stay.', 'now'],
       ['D76', 'The commands an agent can call are in commands.jsonl, one JSON object per line with kit, id, title, description and the JSON Schema of params and result, and <kit>_commands searches them by keywords in a session (detail: true gives the full schema).', 'now'],
       ['D77', 'Regular names are there so that what is learned in one kit carries to the next: edit.undo and comment.add are the same commands in Sheet and in Slide.', 'now'],
       ['D78', 'The Kit Harness Protocol (KHP) specification is open source under Apache-2.0, on GitHub.', 'now'],
@@ -212,7 +212,7 @@ export const CLAIMS: Record<string, Claim> = Object.fromEntries(
       ['D86', 'The same few tools on every kit: read the document, find a command, run it, check the result.', 'now'],
       ['D87', 'Your agent reads the document itself, not a screenshot: its text, cells, shapes and layers, each with an id it can use in the next call.', 'now'],
       ['D88', 'Each call is checked before it runs. A wrong one changes nothing, and the answer says what to write instead.', 'now'],
-      ['D89', 'When a step of a run fails, the steps before it are taken back, so you are not left with half an edit. The answer names any step that could not be.', 'now'],
+      ['D89', 'When a step of a run fails, the steps before it are taken back. If that fails too, the answer says which steps stayed, or that it is not known.', 'now'],
       ['D90', 'The kit’s own engine recalculates, lays out and renders the result. Then it reports what is wrong, such as text that overflows its box, and where.', 'now'],
     ] as const
   ).map(([id, text, status]) => [id, { id, text, status }]),

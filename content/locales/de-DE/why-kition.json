@@ -24,8 +24,8 @@
     "text": "Der Agent nutzt echte Befehle"
   },
   "sections.1.body": {
-    "source": "a213cc19a73b",
-    "text": "Ihr Agent liest das Dokument selbst, keinen Screenshot: diesen Absatz, jene Zelle, diese Ebene. Dann führt er dieselben Befehle aus wie die Menüs des Editors. Jeder Aufruf wird geprüft, bevor er läuft. Schlägt ein Schritt in einem Lauf fehl, wird der ganze Lauf zurückgenommen."
+    "source": "e8b712f2c2bf",
+    "text": "Ihr Agent liest das Dokument selbst, keinen Screenshot: diesen Absatz, jene Zelle, diese Ebene. Dann führt er dieselben Befehle aus wie die Menüs des Editors. Jeder Aufruf wird geprüft, bevor er läuft. Schlägt ein Schritt in einem Lauf fehl, werden die Schritte davor zurückgenommen. Gelingt auch das nicht, erfährt es der Agent."
   },
   "sections.2.title": {
     "source": "42a7dc3f4554",

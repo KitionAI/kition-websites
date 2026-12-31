@@ -52,8 +52,8 @@
     "text": "Jeder Aufruf wird geprüft, bevor er läuft. Ein falscher ändert nichts, und die Antwort sagt, was stattdessen zu schreiben ist."
   },
   "D89": {
-    "source": "7f3da2e58436",
-    "text": "Schlägt ein Schritt eines Laufs fehl, werden die Schritte davor zurückgenommen. So bleibt keine halbfertige Änderung zurück. Die Antwort nennt jeden Schritt, bei dem das nicht möglich war."
+    "source": "8a530acfa371",
+    "text": "Schlägt ein Schritt eines Laufs fehl, werden die Schritte davor zurückgenommen. Gelingt auch das nicht, sagt die Antwort, welche Schritte geblieben sind oder dass es nicht bekannt ist."
   },
   "D90": {
     "source": "c4866c8e3e4a",

@@ -24,8 +24,8 @@
     "text": "L’agent utilise de vraies commandes"
   },
   "sections.1.body": {
-    "source": "a213cc19a73b",
-    "text": "Votre agent lit le document lui-même, pas une capture d’écran : ce paragraphe, cette cellule, ce calque. Il exécute ensuite les mêmes commandes que les menus de l’éditeur. Chaque appel est vérifié avant de s’exécuter. Si une étape d’une exécution échoue, toute l’exécution est annulée."
+    "source": "e8b712f2c2bf",
+    "text": "Votre agent lit le document lui-même, pas une capture d’écran : ce paragraphe, cette cellule, ce calque. Il exécute ensuite les mêmes commandes que les menus de l’éditeur. Chaque appel est vérifié avant de s’exécuter. Si une étape d’une exécution échoue, les étapes précédentes sont annulées. Si cela échoue aussi, l’agent en est informé."
   },
   "sections.2.title": {
     "source": "42a7dc3f4554",

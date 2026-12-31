@@ -24,8 +24,8 @@
     "text": "El agente usa comandos de verdad"
   },
   "sections.1.body": {
-    "source": "a213cc19a73b",
-    "text": "Tu agente lee el propio documento, no una captura de pantalla: este párrafo, aquella celda, esta capa. Después ejecuta los mismos comandos que los menús del editor. Cada llamada se comprueba antes de ejecutarse. Si falla un paso de una ejecución, se revierte la ejecución entera."
+    "source": "e8b712f2c2bf",
+    "text": "Tu agente lee el propio documento, no una captura de pantalla: este párrafo, aquella celda, esta capa. Después ejecuta los mismos comandos que los menús del editor. Cada llamada se comprueba antes de ejecutarse. Si falla un paso de una ejecución, se deshacen los pasos anteriores. Si eso también falla, se avisa al agente."
   },
   "sections.2.title": {
     "source": "42a7dc3f4554",

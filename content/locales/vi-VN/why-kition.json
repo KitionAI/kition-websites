@@ -24,8 +24,8 @@
     "text": "Agent dùng lệnh thật"
   },
   "sections.1.body": {
-    "source": "a213cc19a73b",
-    "text": "Agent của bạn đọc chính tài liệu, không phải ảnh chụp màn hình: đoạn này, ô kia, layer này. Sau đó nó chạy đúng những lệnh có trong menu của trình soạn thảo. Mỗi lệnh gọi đều được kiểm tra trước khi chạy. Nếu một bước trong lần chạy thất bại, cả lần chạy được hoàn lại."
+    "source": "e8b712f2c2bf",
+    "text": "Agent của bạn đọc chính tài liệu, không phải ảnh chụp màn hình: đoạn này, ô kia, layer này. Sau đó nó chạy đúng những lệnh có trong menu của trình soạn thảo. Mỗi lệnh gọi đều được kiểm tra trước khi chạy. Nếu một bước trong lần chạy thất bại, các bước trước đó được hoàn tác. Nếu việc đó cũng thất bại, agent sẽ được thông báo."
   },
   "sections.2.title": {
     "source": "42a7dc3f4554",

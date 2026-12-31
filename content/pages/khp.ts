@@ -22,7 +22,7 @@ export const KHP_CAPS = [
 /** What KHP promises an agent and the person who started it. */
 export const KHP_GUARANTEES: { title: string; body: string }[] = [
   { title: 'The same tools on every kit', body: 'What an agent learns on one kind of file works on the next.' },
-  { title: 'A failed run is undone', body: 'When a step fails, the steps before it are taken back, and the answer names any that could not be.' },
+  { title: 'A failed run reports what happened', body: 'When a step fails, the steps before it are taken back. If that fails too, the answer says which steps stayed, or that it is not known.' },
   { title: 'Nothing is dropped on save', body: 'A kit that cannot write a value to its file refuses the edit.' },
   { title: 'Errors say what to do', body: 'Each error has a code for the program and a message with the next step.' },
   { title: 'Only a person merges', body: 'An agent can mark its draft ready. Merge and discard are never offered to it.' },
