@@ -35,7 +35,7 @@ npx -y @kition/cli mcp --workspace <folder>
 # without Node.js, macOS and Linux (glibc): the latest kition from npm, into ~/.kition/bin/kition
 curl -fsSL https://unpkg.com/@kition/cli/dist/install.sh | sh
 # To pin the installer and the command line to the same release, choose one source.
-v=0.2.2026123007
+v=0.2.2027010117
 curl -fsSL "https://unpkg.com/@kition/cli@$v/dist/install.sh" | sh -s -- "$v"
 # Or extract the installer from that release's npm tarball on a mirror.
 curl -fsSL "https://registry.npmmirror.com/@kition/cli/-/cli-$v.tgz" | tar -xzO package/dist/install.sh | sh -s -- "$v"
@@ -51,7 +51,7 @@ npm 包 `@kition/cli`（kition-sdk 中的 `packages/kition`）是一个小的 No
 安装脚本（kition-sdk 中的 `install/`，在 `@kition/cli` 中以 `dist/install.sh` 和 `dist/install.ps1` 发布）既不需要 Node.js 也不需要 npm，只需要 `curl`（或 `wget`）和 `tar`。它们按顺序依次尝试[各个仓库](#the-registries)：从第一个能提供的仓库中，读取本机对应的 `@kition/cli-<platform>` 的元数据（它的 `latest`，或给定的版本），下载它的 tarball，对照元数据给出的完整性（SHA-512）进行校验，检查它的 `bin/kition` 能够运行，再用一次重命名把它移到 `$KITION_HOME/bin`（`~/.kition/bin`）中。一个仓库如果 5 秒内没有应答、缺少该版本或提供了不同的字节，就转到下一个；当所有仓库都提供不了时，什么都不安装，消息会列出每个尝试过的仓库及原因。它们从不要求管理员权限，从不修改 shell 配置文件或 `PATH`：它们打印出需要添加的那一行。`install.sh` 拒绝使用 musl C 库的 Linux（Alpine）并说明这一点；`kition` 是为 glibc 2.17 或更高版本构建的。两者都读取 `KITION_HOME`、`KITION_VERSION`（作为参数）和 `KITION_NPM_REGISTRY`。手动安装：
 
 ```sh
-v=0.2.2026123007 p=darwin-arm64 r=https://registry.npmjs.org/      # or https://registry.npmmirror.com/
+v=0.2.2027010117 p=darwin-arm64 r=https://registry.npmjs.org/      # or https://registry.npmmirror.com/
 curl -fsSL "$r@kition%2fcli-$p/$v" | grep -o '"integrity":"[^"]*"'
 curl -fsSLO "$r@kition/cli-$p/-/cli-$p-$v.tgz"
 printf 'sha512-%s\n' "$(openssl dgst -sha512 -binary "cli-$p-$v.tgz" | openssl base64 -A)"   # the same
@@ -302,7 +302,7 @@ names another)`）。
 
 ## gateway
 
-`kition gateway --workspace <folder>` 在 `http://127.0.0.1:<port>` 上服务一个工作区的 kit，作为持有它们的唯一进程：一个在工作区文件所属 kit 自己的编辑器中打开该文件的编辑器页面（`/page/?path=<file>`）、各 kit 的编辑器包（`/kits-ui/`）、连接到它的编辑器的 Kit AI 桥、供这些编辑器使用的工作区文件、文件授权、供用户审阅的 agent 草稿（`/page/review?path=<file>`），以及各 kit 的 MCP 服务器。为同一个工作区启动的 `kition mcp` 会转发给它（[Agents (MCP)](/docs/agent#editors-attached-to-a-gateway)），所以 agent 对页面中已打开文件的编辑会实时发生在它的编辑器中。页面、它的地址、浏览器如何进入，以及宿主如何在代理后面以框架嵌入它：[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)。
+`kition gateway --workspace <folder>` 在 `http://127.0.0.1:<port>` 上服务一个工作区的 kit，作为持有它们的唯一进程：一个在工作区文件所属 kit 自己的编辑器中打开该文件的编辑器页面（`/page/?path=<file>`）、各 kit 的编辑器包（`/kits-ui/`）、连接到它的编辑器的 Kit AI 桥、供这些编辑器使用的工作区文件、文件授权、供用户审阅的 agent 草稿（`/page/review?path=<file>`），以及各 kit 的 MCP 服务器。为同一个工作区启动的 `kition mcp` 会转发给它（[Agents (MCP)](/docs/agent#editors-attached-to-a-gateway)），所以 agent 对页面中已打开文件的编辑会实时发生在它的编辑器中。页面、它的地址、浏览器如何进入，以及宿主如何在代理后面以框架嵌入它：[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/gateway-page.md)。
 
 ```sh
 kition gateway --workspace <folder> [--port <n>] [--stdin-lifetime] [--idle-timeout <seconds>]
@@ -341,7 +341,7 @@ $ kition gateway --workspace ~/notes
 | `PUT /kits/files?path=[&document=][&expected=][&protects=true]` | 编辑器保存它的文档（只覆盖 `expected` 指定的版本，否则为 `409 file_conflict`；`protects`：这些字节只有用密码才能打开，而原来的文件可能不需要密码，所以不保留它原来内容的拷贝），或写入一个新文件；应答新的 `version` |
 | `GET`/`PUT /kits/kdm-state?path=&kit=` | 编辑器为其文档保存的 KDM 状态，以及在同一次提交中与它一起写入的批注部件（放在请求体末尾，长度由 `Kition-Comments-Length` 给出；不带批注部件的写入会删除已保存的那一份，批注部件通不过检查时返回 `400 invalid`），存放在工作区的文档数据中（`.kition/data/<fileId>/state.bin` 和 `comments.json`）；这个 kit 没有保存任何东西时返回 `204`；保存的状态属于另一个 kit、或者只单独保存了批注部件时，返回 `200`，只带批注部件（快照为空）和 `Kition-Kdm-State: none`；保存的状态读不出来、而它的批注部件读得出来时，带 `Kition-Kdm-State: unreadable`；什么都读不出来时返回 `500 unreadable`；另一个 Kition（Kition Desktop）持有存储的锁时返回 `409 read-only`。读取在 `Kition-Data-Version` 中给出数据版本，即存储的提交代数（一个十进制字符串，任何写入者每次提交状态或批注部件都会产生新的值），什么都没保存时不带这个头。写入在 `Kition-Kdm-State-Version` 中给出它的快照的版本，在 `Kition-Expected-Data-Version` 中给出它读到的数据版本（之前什么都没保存时为 `none`；对其他调用者是可选的，页面总会发送）；存储在同一个临界区内比较并写入，当它不是已保存的版本时，写入被拒绝，返回 `409 conflict`，在 `data` 中带已保存的 `version`，什么都不写。写入应答 `200`，带 `data.version`，即新的代数（什么都没保存时为 `null`），当存储把这次写入视为已提交、而提交之后的某一步失败时还带 `warnings`；什么都没提交的写入是失败，它的 `data.version` 是仍然保存着的代数。gateway 启动时会删除被它取代的存储 `.kition/replicas/` 和 `.kition/drafts/`，并在 stderr 上说明 |
 | `POST /gateway/sign` | `{path}`：一个 `/kits-ui/`、`/kit-files/` 或 `/resources/` 下的签名 URL，供不发送头的框架或 worker 使用 |
-| `GET /gateway/page-session/<nonce>` | 只能通过一个签名的引导地址访问，并且只能一次：一个页面会话（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)） |
+| `GET /gateway/page-session/<nonce>` | 只能通过一个签名的引导地址访问，并且只能一次：一个页面会话（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/gateway-page.md)） |
 | `/kits/grants/*` | 编辑器所属 kit 的文件授权（KitFiles）；用户在 `POST /kits/grants/choices` 中做选择 |
 | `GET /kits/bridge`、`POST /kits/bridge?session=` | 通往已连接编辑器的 Kit AI 桥 |
 | `GET /kits/drafts`、`GET /kits/drafts/compare`、`POST /kits/drafts/merge`、`POST /kits/drafts/discard` | 用户对 agent 草稿的审阅。列出的草稿和比较应答 `stale`、`changed`（`file`、`data` 中哪些变了）和 `versions: { file, data }`。合并的请求体是 `{ path, overwrite?, versions? }`：当文件或它的数据自分叉以来、或者自覆盖所指明的 `versions` 以来发生了变化时，返回 `409 stale`（`40905`，在 `data` 中带 `changed` 和 `versions`）；文件的 headless 文档还有未保存的修改或未保存下来的数据时，返回 `409 unsaved`（`40915`）；成功时应答 `sha256` 和 `versions: { file, data }`，即合并之后留下的版本（保留的草稿与它们的比较只包含合并自己的修改），并可能加上 `warnings` 和 `draftKept: true`；再次合并保留的草稿是一次普通的合并，会以 `stale` 被拒绝，然后要用一次指明所比较版本的覆盖来合并。文件 id 的清单读不出来时，`versions.data` 为 `null`。丢弃可能应答 `discarded: false` 并带 `warnings`（[草稿](/docs/agent#drafts)） |
@@ -349,7 +349,7 @@ $ kition gateway --workspace ~/notes
 | `GET /kit-files/<path>`（无前缀） | kit 读取到的工作区文件（`ETag` 是版本戳）：没有隐藏文件，不包含链接指向的外部内容 |
 | `GET /kits-ui/<kit>@<version>/<file>`（无前缀） | 编辑器包的文件，`immutable`（开发构建为 `no-cache`），带有 `ETag` 和单一范围请求 |
 | `GET /resources/<kind>/<sha256>.<extension>`（无前缀） | 各 kit 共用的一个字体或其他文件，按内容取：从 `~/.kition/resources/` 读取，否则从开发构建自己的 `resources/` 读取，否则先下载，在那里但已损坏的文件视为不在那里；本机没有、也没有 kit 列出它时返回 `404`，现在取不到时返回 `503` 并说明原因 |
-| `GET /page/`、`/page/review`（无前缀） | 编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)） |
+| `GET /page/`、`/page/review`（无前缀） | 编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/gateway-page.md)） |
 
 `/api/v1/gateway` 和 `POST /api/v1/mcp/kits` 需要令牌本身；其他路由也接受 `Kition-Token` 中的页面会话，`/kit-files/`、`/kits-ui/`、`/page/` 下的读取以及桥的数据流接受签名 URL。
 
@@ -382,7 +382,7 @@ $ kition gateway --workspace ~/notes
 
 ```text
 $ kition doctor
-kition 0.2.2026123007 (kit protocol kition-kit/1, index format 1) on darwin-arm64
+kition 0.2.2027010117 (kit protocol kition-kit/1, index format 1) on darwin-arm64
 ok    home          /Users/me/.kition (writable)
 fail  PATH          /Users/me/.kition/bin (this kition's folder) is not on the PATH
                     fix: export PATH="/Users/me/.kition/bin:$PATH"   (add the line to your shell's profile, ~/.zshrc or ~/.bashrc)
@@ -428,7 +428,7 @@ Kition 主目录在每个系统上都是 `~/.kition`（Windows 上是 `%USERPROF
 
 ## kit 索引
 
-索引是一个 JSON 文件，由 [`schemas/kits-index.schema.json`](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/schemas/kits-index.schema.json) 描述。这个示例使用示意性的大小，并省略了完整性哈希。
+索引是一个 JSON 文件，由 [`schemas/kits-index.schema.json`](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/schemas/kits-index.schema.json) 描述。这个示例使用示意性的大小，并省略了完整性哈希。
 
 ```json
 {

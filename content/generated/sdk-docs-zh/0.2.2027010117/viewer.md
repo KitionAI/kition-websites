@@ -90,7 +90,7 @@ await KitionViewer.mount(element, {
 
 `.doc`、`.ppt`、图片（`.png`、`.jpg`）和纯文本（`.txt`）暂时还不能打开：它们得到 `unsupported-file`。
 
-"测试过"的意思是 [examples/viewer-chat](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/viewer-chat) 的端到端测试以只读方式、不带功能区选项卡打开该 kit 的一个文件，它的助手读取了文件，并且写入被拒绝。有些 kit 仍然显示超出查看器所需的东西（Note 的"文件"和"视图"菜单，Sheet 的公式栏，PDF 的批注工具）；kit 共用的编辑器外壳中的修复会随它们的下一次发布到达。
+"测试过"的意思是 [examples/viewer-chat](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2027010117/examples/viewer-chat) 的端到端测试以只读方式、不带功能区选项卡打开该 kit 的一个文件，它的助手读取了文件，并且写入被拒绝。有些 kit 仍然显示超出查看器所需的东西（Note 的"文件"和"视图"菜单，Sheet 的公式栏，PDF 的批注工具）；kit 共用的编辑器外壳中的修复会随它们的下一次发布到达。
 
 ## 向你的助手询问文档
 
@@ -118,7 +118,7 @@ void relayAgentPort(viewer.agentPort({ label: 'Assistant' }), {
 
 `<prefix>` 是 kit 的名字。例如，用 `sheet_commands` 找到 `cell.get`，并把 `steps: [{ command: 'cell.get', params: { cell: 'F3' } }]` 传给 `sheet_run`。对于 PDF，使用带 `text.extract` 和 `pages` 数组的 `pdf_run`，以读取超出初始预览的内容。端口在执行任何步骤之前先检查每一步。读取使用实时的文档，不保存，也不打开草稿，即使调用要求草稿也是如此。
 
-[examples/viewer-chat](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/viewer-chat) 是一个带有附件、查看器和对话面板的页面。它的助手是一个 Mock AI，根据查看器读到的内容回答，不需要模型，也不需要密钥；设置三个环境变量后，同一个接口就会与一个兼容 OpenAI chat-completions 端点背后的模型通信，只向它提供读取工具。
+[examples/viewer-chat](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2027010117/examples/viewer-chat) 是一个带有附件、查看器和对话面板的页面。它的助手是一个 Mock AI，根据查看器读到的内容回答，不需要模型，也不需要密钥；设置三个环境变量后，同一个接口就会与一个兼容 OpenAI chat-completions 端点背后的模型通信，只向它提供读取工具。
 
 ## 加载多少
 

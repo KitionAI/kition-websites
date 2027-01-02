@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { tmpdir } from 'node:os'
 import { join, relative } from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
-import { GIT, ROOT, compareVersions, newestVersion, outRoot, platformOf, sha256, sinceTag, sourceRecord, submoduleCommit, writeGroup } from './lib/sync.mjs'
+import { BASE_RENAMED, GIT, ROOT, compareVersions, newestVersion, outRoot, platformOf, sha256, sinceTag, sourceRecord, submoduleCommit, writeGroup } from './lib/sync.mjs'
 import { AGENT_CLOSED, agentSurface, callShape, checkAgreement, commandChanges, commandHref, commandRecord, editorCommandRecord, editorOnly, editorOnlyEntries, editorOnlyInstead, typeOf, withheldParams } from './sync-commands.mjs'
 import { formatsRow, releaseFacts } from './sync-viewer-formats.mjs'
 import { settingsPages } from './sync-desktop.mjs'
@@ -427,6 +427,15 @@ describe('tools/sync-sdk-docs.mjs', () => {
     expect(submoduleCommit(`160000 commit ${'a'.repeat(40)}\tbase\n`)).toBe('a'.repeat(40))
     expect(submoduleCommit('')).toBeNull()
     expect(submoduleCommit(`040000 tree ${'a'.repeat(40)}\tbase\n`)).toBeNull()
+  })
+
+  it('reads a commit of Kition Base that has a new id under the new one, and names a full id on both sides', () => {
+    expect(Object.keys(BASE_RENAMED).length).toBeGreaterThan(0)
+    for (const [old, now] of Object.entries(BASE_RENAMED)) {
+      expect(old).toMatch(/^[0-9a-f]{40}$/)
+      expect(now).toMatch(/^[0-9a-f]{40}$/)
+      expect(Object.keys(BASE_RENAMED)).not.toContain(now)
+    }
   })
 
   it('fails on a group page without a header, naming it, and on a link to a heading its page lacks', async () => {

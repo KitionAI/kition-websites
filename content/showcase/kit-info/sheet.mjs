@@ -136,7 +136,6 @@ export default {
     'Chart details that Sheet has no setting for, such as a logarithmic axis or a data table under the chart, are lost when Sheet writes the chart again, for example after you change it or the cells it shows',
     'No PivotCharts, and no calculated fields in PivotTables',
     'No spelling check',
-    'Remove password protection before opening an encrypted workbook',
   ],
   faq: [
     {
@@ -153,7 +152,7 @@ export default {
     },
     {
       q: 'Can it open password-protected workbooks?',
-      a: 'Not yet. It recognises an encrypted workbook and tells you to remove the password in Excel and try again.',
+      a: 'Yes. Type the password when the editor asks for it: the workbook opens, and it stays under that password when it is saved.',
     },
     {
       q: 'Can my AI change my spreadsheet without me seeing it?',

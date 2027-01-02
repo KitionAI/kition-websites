@@ -1,7 +1,7 @@
 {
   "locale": "zh-CN",
   "versions": {
-    "0.2.2026123007": [
+    "0.2.2027010117": [
       {
         "slug": "overview",
         "order": 0,
@@ -641,6 +641,11 @@
             "depth": 3,
             "text": "显示权限",
             "id": "display-permissions"
+          },
+          {
+            "depth": 2,
+            "text": "你自己的菜单",
+            "id": "your-own-menus"
           },
           {
             "depth": 2,

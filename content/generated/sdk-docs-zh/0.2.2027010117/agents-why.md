@@ -141,7 +141,7 @@ void relayAgentPort(port, {
 
 **Kition 的做法。** 服务器的 `initialize` 说明包含每个 kit 自己写给模型的指南 `agent/guide.md` 中的开头部分，即 agent 在做计划之前必须知道的内容（[Agents (MCP)](/docs/agent#instructions-and-kit-resources)）。kit 的清单、指南和检查目录都是 MCP 资源。`<prefix>_commands` 读取正在运行的 kit 的命令目录，所以搜索从不返回 kit 没有的命令。
 
-**机制。** kit 的指南是唯一的来源：Kition 的 agent 插件里各个 kit 的技能，由 kition-sdk 的 `tools/agent-plugin-skills.mjs` 从每个 kit 的 `agent/guide.md` 和 `kit.json` 生成，它的 `--check` 在技能和指南不一致时失败。`tools/docs-gen/build.mjs` 从与 SDK 命令类型相同的已提交命令目录，写出一份给 agent 的全部命令参考 `llms.txt` 和 `commands.jsonl`（[integration-reference.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/integration-reference.md)）。通用技能 [skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/skill/SKILL.md) 讲的就是原理 1 中的那个循环。
+**机制。** kit 的指南是唯一的来源：Kition 的 agent 插件里各个 kit 的技能，由 kition-sdk 的 `tools/agent-plugin-skills.mjs` 从每个 kit 的 `agent/guide.md` 和 `kit.json` 生成，它的 `--check` 在技能和指南不一致时失败。`tools/docs-gen/build.mjs` 从与 SDK 命令类型相同的已提交命令目录，写出一份给 agent 的全部命令参考 `llms.txt` 和 `commands.jsonl`（[integration-reference.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/integration-reference.md)）。通用技能 [skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/skill/SKILL.md) 讲的就是原理 1 中的那个循环。
 
 **例子。** 在服务器的说明中，每个 kit 的开头部分放在一个写明 kit 及其工具的标题下：``## Slide kit (`slide_*` tools)``。内容是 kit 指南中 `<!-- agent-start -->` 和 `<!-- /agent-start -->` 之间的部分。
 

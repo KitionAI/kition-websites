@@ -41,7 +41,7 @@ import { BASE_REPOSITORY, ROOT, SCOPE, SDK_REPOSITORY, isMain, latestVersion, ru
  * index.json `source` names the release the docs describe, and `text` the commit they were read at). The sync then
  * fails unless the commit changed nothing of the release but what describes or tests it (DOCS_ONLY).
  */
-export const DOCS_LATEST = { version: '0.2.2026123007', commit: '2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076' }
+export const DOCS_LATEST = null
 
 /** What a commit may have changed since a release and still describe that release: its docs, its cases and its tools' tests. */
 export const DOCS_ONLY = [/^docs\//, /^cases\//, /^features\.yaml$/, /^tools\/[^/]+\.test\.mjs$/]

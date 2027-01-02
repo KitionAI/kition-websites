@@ -1,9 +1,9 @@
 {
   "upstream": [
-    "github.com/KitionAI/kition at v0.2.2026123007: src/features/settings/sections/sectionRegistry.ts (sha256 1f35ec9b44aa0c12d0b499045a5474c213015826e58cdfa648d24d22527a2e39), src/i18n/locales/en-US/settings.json (sha256 b288c73c140fe8b50309a85333d5a7f2f7013c9b136c17c1e03fcae2c791546c)"
+    "github.com/KitionAI/kition at v0.2.2027010117: src/features/settings/sections/sectionRegistry.ts (sha256 1f35ec9b44aa0c12d0b499045a5474c213015826e58cdfa648d24d22527a2e39), src/i18n/locales/en-US/settings.json (sha256 b288c73c140fe8b50309a85333d5a7f2f7013c9b136c17c1e03fcae2c791546c)"
   ],
   "tool": "tools/sync-desktop.mjs",
   "files": {
-    "desktop.json": "d3b8f4a97cbdc2920a75cec2302fc705ebb5fd9d3fc998c5c27ebb12fdf06aed"
+    "desktop.json": "a0bd1baef48aab317923ef5c7a3050e93a2e5b34876b407777546af970350de2"
   }
 }

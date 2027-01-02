@@ -77,7 +77,39 @@ watermark: { text: 'Reader · Confidential' } }`。导出包括打印。复制�
 
 在嵌入上使用 `ui: { panels: [] }` 可以收回两侧面板栏的空间。
 
-示例：[examples/viewer-chat](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/viewer-chat) 是一个带有附件、查看器和对话面板的页面；它的服务器把助手转发给打开的查看器。
+示例：[examples/viewer-chat](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2027010117/examples/viewer-chat) 是一个带有附件、查看器和对话面板的页面；它的服务器把助手转发给打开的查看器。
+
+## 你自己的菜单
+
+`ui` 决定编辑器显示什么、按什么顺序显示。用户不需要任何配置：有了 `customize`，他们右键单击一个按钮，就能把它加入快速访问栏，或者把它隐藏。
+
+```ts
+const editor = await KitionEmbed.mount(element, {
+  kit, file, storage, identity,
+  ui: {
+    modes: { default: 'menus' }, // one row of menus; 'classic' is the ribbon
+    hide: ['command:file.export'], // refused on every path
+    add: [
+      { id: 'ticket', place: 'menu:Tickets', label: { 'en-US': 'Link a ticket…' } },
+      { id: 'warning', place: 'popup:slash', label: { 'en-US': 'Warning box' }, command: 'callout.insert', params: { kind: 'warning' } },
+    ],
+    layout: {
+      'menu:Insert': ['command:table.insert', '---', '*'], // the table first, then the rest
+      quick: ['command:format.bold'],
+    },
+    personal: await loadChoices(person.id, 'kit.note'),
+    customize: (personal) => saveChoices(person.id, 'kit.note', personal),
+  },
+})
+editor.on('action', ({ id }) => id === 'ticket' && openTicketPicker())
+```
+
+- 要禁止一个命令，用 `hide` 或 `disable`。`layout` 只负责整理：命令仍然可以用它的快捷键运行，用户也可以把它放回来。
+- `personal` 收到什么就原样保存什么，交还时也不要解读它。没有 `customize`，用户就什么都不能改。
+- `await editor.places()` 列出可以在 `layout` 中使用的菜单、弹出菜单和命令的 id。
+- `layout`、`personal.layout` 和弹出菜单中的按钮，需要一个菜单按列表排列的 kit（它会列出 `ui-layout`；不支持的 kit，`places()` 会 reject）。
+
+列表中可以写哪些条目，以及相关规则，见 [UI 协议第 9a 节](/docs/platform/reference/ui-protocol)。
 
 ## 链接、网址和你的快捷键
 
@@ -142,6 +174,6 @@ const relay = createAgentRelay()
 - 两端的认证由你自己负责：只转发给请求了 agent 的那个用户的页面。
 - 没有转发时，agent 以 **headless** 方式处理文件（`kition mcp`，[Agents (MCP)](/docs/agent)），页面把它的保存看作一个新版本（`storage.stamp` 变化；编辑器提示重新加载），而绝不是草稿。
 
-示例：[examples/embed-app](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/embed-app)。设置 `EMBED_WORKSPACE=<folder>` 时，它的服务器把文件保存在一个文件夹中（`workspace.mjs`、`src/workspace-storage.ts`），agent 示例就是这样与它共享文件的；它的服务器还把一个 agent 转发给打开的编辑器（`agent-relay.mjs`、`/api/agent/<name>/mcp`），页面为 agent 的草稿显示一个审阅栏。[examples/agent-mcp/live.mjs](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/agent-mcp/live.mjs) 就是这样一个 agent。
+示例：[examples/embed-app](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2027010117/examples/embed-app)。设置 `EMBED_WORKSPACE=<folder>` 时，它的服务器把文件保存在一个文件夹中（`workspace.mjs`、`src/workspace-storage.ts`），agent 示例就是这样与它共享文件的；它的服务器还把一个 agent 转发给打开的编辑器（`agent-relay.mjs`、`/api/agent/<name>/mcp`），页面为 agent 的草稿显示一个审阅栏。[examples/agent-mcp/live.mjs](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/examples/agent-mcp/live.mjs) 就是这样一个 agent。
 
 Kition kit 平台：[嵌入](/docs/platform/sets/embed)、Kit UI 协议（[参考](/docs/platform/reference/ui-protocol)）、[kit 编辑器](/docs/platform/kits/ui)。

@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/distribution.md.
-Translated from English revision sha256 53320b90d5743fa244f0c6ab32eb4bf60e029d40a31bbb15017e23e790c3db9a
+Translated from English revision sha256 d50b574ce3ae6028b74918a50545319c4e1bc9474c9e7201d468e930239b3df0
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 一次 Kition SDK 发布包含什么：npm 上的 kition（@kition/cli）、@kition/sdk 中的 TypeScript 库、以 @kition/<kit> 和 @kition/<kit>-<platform> 发布的每个 kit，以及 kit 索引 @kition/kits；如何校验和安装它们。
@@ -123,7 +123,7 @@ node tools/kits-index.mjs --modules <kition>/kits/modules.json --out kits-index.
 ## 获取一份
 
 ```sh
-v=0.2.2026123007 p=darwin-arm64
+v=0.2.2027010117 p=darwin-arm64
 base=https://github.com/KitionAI/kition-sdk/releases/download/sdk-v$v
 curl -fsSLO "$base/SHA256SUMS"
 curl -fsSLO "$base/kition-sdk-$v.json"
@@ -181,7 +181,7 @@ mkdir -p workspace
 # A rehearsal
 gh workflow run release.yml -R KitionAI/kition-sdk -f scope=@kitionstage -f tessera=@kitionstage/tessera@0.2.0-stage.2
 # The real release
-gh workflow run release.yml -R KitionAI/kition-sdk -f scope=@kition -f version=0.2.2026123007 \
+gh workflow run release.yml -R KitionAI/kition-sdk -f scope=@kition -f version=0.2.2027010117 \
   -f tessera=@kition/tessera@0.2.0 -f kition_commit=<KitionAI/kition commit>
 ```
 
@@ -227,7 +227,7 @@ npm install -g --prefix /tmp/kition-npm target/npm-pack/kition.tgz && /tmp/kitio
 `node tools/sdk-bundle.mjs`（`pnpm sdk:bundle`）在开发者机器上用那里构建的可执行文件组装一个捆绑包；它不发布任何东西。`--out` 指定一个新的或空的文件夹，或者一个较早的捆绑包：新的捆绑包完整之后才替换它，给出 `--archive` 时连同它的归档一起替换。较早的捆绑包里如果有文件是后来加入或改动过的（按它的 `SHA256SUMS` 中的校验和判断），就会被拒绝，并指出那个文件；系统在被查看过的文件夹里写下的文件（`.DS_Store`、`Thumbs.db`、`desktop.ini`）不算改动，会被移到新的捆绑包里。当新的捆绑包无法就位时，较早的那个会放回去，它的归档只在有 `.sha256` 时才放回，放不回去的或不属于这次运行的东西会保留在错误所说的位置。`tools/release-archives.mjs` 从一个包含若干 `bin-<platform>/` 文件夹（每个都含有 `kition`）的文件夹制作 `kition` 归档；`--version` 指定一次演练自己的版本：
 
 ```sh
-node tools/release-archives.mjs --bin <folder> --out <release folder> --version 0.2.2026123007
+node tools/release-archives.mjs --bin <folder> --out <release folder> --version 0.2.2027010117
 ```
 
 `install.sh` 可以从用 `KITION_NPM_REGISTRY` 指定的任何仓库安装（一个本地仓库，例如发布了 `@kition/cli-<platform>` 的 Verdaccio，或者以仓库布局提供的 `npm pack` 的 tarball，就像 `tools/install-script.test.mjs` 所做的那样）。`kition` 以同样的方式从这些仓库安装 kit，也可以从用 `KITION_INDEX` 或 `--index` 指定的任何索引安装：由 `tools/kits-index.mjs --out` 写出、其包在这些仓库上的索引。用 `--standard <folder>`（或 `KIT_STANDARD_DIR`；[kitharness/kitharness](https://github.com/kitharness/kitharness) 的一个克隆）提供一份 KHP 规范，用 `--lock <file>`（或 `KITION_KITS_LOCK`；Kition 的 `kits/kits.lock.json`，每个 kit 一个 npm 固定版本，按 `base/tools/kit-lock.mjs` 的读法）提供一个 kit 锁文件。编辑器包从 npm 仓库（`KITION_NPM_REGISTRY`、`.npmrc` 中的、npmjs.org、npmmirror.com）下载，并对照锁文件固定的完整性和大小检查。

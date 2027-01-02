@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/cli.md.
-Translated from English revision sha256 a093814d96e1c1a87549d869a618e095e2eae64500b18afabb6baba9d04aba00
+Translated from English revision sha256 7fd7d20e5d0642be67d3fb32176dc65d83a45a38157ce1db54144adc07940001
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: kition 从 kit 索引把 kit 安装到本地存储，并在一个工作区文件夹上运行它们，就像 Docker 拉取并运行镜像：kit install、upgrade、add 和 pack，agent add，mcp，serve，gateway 和 doctor。免费，不需要密钥。
@@ -42,7 +42,7 @@ npx -y @kition/cli mcp --workspace <folder>
 # without Node.js, macOS and Linux (glibc): the latest kition from npm, into ~/.kition/bin/kition
 curl -fsSL https://unpkg.com/@kition/cli/dist/install.sh | sh
 # To pin the installer and the command line to the same release, choose one source.
-v=0.2.2026123007
+v=0.2.2027010117
 curl -fsSL "https://unpkg.com/@kition/cli@$v/dist/install.sh" | sh -s -- "$v"
 # Or extract the installer from that release's npm tarball on a mirror.
 curl -fsSL "https://registry.npmmirror.com/@kition/cli/-/cli-$v.tgz" | tar -xzO package/dist/install.sh | sh -s -- "$v"
@@ -58,7 +58,7 @@ npm 包 `@kition/cli`（kition-sdk 中的 `packages/kition`）是一个小的 No
 安装脚本（kition-sdk 中的 `install/`，在 `@kition/cli` 中以 `dist/install.sh` 和 `dist/install.ps1` 发布）既不需要 Node.js 也不需要 npm，只需要 `curl`（或 `wget`）和 `tar`。它们按顺序依次尝试[各个仓库](#the-registries)：从第一个能提供的仓库中，读取本机对应的 `@kition/cli-<platform>` 的元数据（它的 `latest`，或给定的版本），下载它的 tarball，对照元数据给出的完整性（SHA-512）进行校验，检查它的 `bin/kition` 能够运行，再用一次重命名把它移到 `$KITION_HOME/bin`（`~/.kition/bin`）中。一个仓库如果 5 秒内没有应答、缺少该版本或提供了不同的字节，就转到下一个；当所有仓库都提供不了时，什么都不安装，消息会列出每个尝试过的仓库及原因。它们从不要求管理员权限，从不修改 shell 配置文件或 `PATH`：它们打印出需要添加的那一行。`install.sh` 拒绝使用 musl C 库的 Linux（Alpine）并说明这一点；`kition` 是为 glibc 2.17 或更高版本构建的。两者都读取 `KITION_HOME`、`KITION_VERSION`（作为参数）和 `KITION_NPM_REGISTRY`。手动安装：
 
 ```sh
-v=0.2.2026123007 p=darwin-arm64 r=https://registry.npmjs.org/      # or https://registry.npmmirror.com/
+v=0.2.2027010117 p=darwin-arm64 r=https://registry.npmjs.org/      # or https://registry.npmmirror.com/
 curl -fsSL "$r@kition%2fcli-$p/$v" | grep -o '"integrity":"[^"]*"'
 curl -fsSLO "$r@kition/cli-$p/-/cli-$p-$v.tgz"
 printf 'sha512-%s\n' "$(openssl dgst -sha512 -binary "cli-$p-$v.tgz" | openssl base64 -A)"   # the same
@@ -389,7 +389,7 @@ $ kition gateway --workspace ~/notes
 
 ```text
 $ kition doctor
-kition 0.2.2026123007 (kit protocol kition-kit/1, index format 1) on darwin-arm64
+kition 0.2.2027010117 (kit protocol kition-kit/1, index format 1) on darwin-arm64
 ok    home          /Users/me/.kition (writable)
 fail  PATH          /Users/me/.kition/bin (this kition's folder) is not on the PATH
                     fix: export PATH="/Users/me/.kition/bin:$PATH"   (add the line to your shell's profile, ~/.zshrc or ~/.bashrc)

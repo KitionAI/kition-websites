@@ -106,6 +106,14 @@ async function checkoutAt(repository, name, commit, paths) {
   return dir
 }
 
+/**
+ * Commits of kition-base that have another id since its history got new ones (2027-01-01), by the id a
+ * release of kition-sdk names: the same files, under an id GitHub has.
+ */
+export const BASE_RENAMED = {
+  b05bd6eb4b6cfd8e80b2beac3d24649a26c66857: '22bb786e81b3e283a9532723130427ce09a2a623', // v0.2.2027010117
+}
+
 /** The kition-base commit a listing of kition-sdk's tree (`git ls-tree <commit> base`) names as its submodule, or null. */
 export const submoduleCommit = (tree) => /^160000 commit ([0-9a-f]{40})\tbase$/m.exec(tree)?.[1] ?? null
 
@@ -116,7 +124,8 @@ export const submoduleCommit = (tree) => /^160000 commit ([0-9a-f]{40})\tbase$/m
  * is kition-base's (both keep the same folders, `docs/platform/` among them, and no file is in both).
  */
 export async function withBase(dir, paths) {
-  const commit = submoduleCommit(execFileSync(GIT, ['-C', dir, 'ls-tree', 'HEAD', 'base'], { encoding: 'utf8' }))
+  const named = submoduleCommit(execFileSync(GIT, ['-C', dir, 'ls-tree', 'HEAD', 'base'], { encoding: 'utf8' }))
+  const commit = BASE_RENAMED[named] ?? named
   const own = { read: (rel) => readFile(join(dir, rel), 'utf8'), list: (rel) => filesIn(dir, rel), base: null }
   if (!commit) return own
   const shared = await checkoutAt(BASE_REPOSITORY, 'kition-base', commit, paths)

@@ -77,7 +77,7 @@ args = ["mcp", "--workspace", "/absolute/path/to/folder"]
 - **DeepSeek Harness**：npm 上的插件 `@kition/dsh-kits`（源码在 kition-sdk 的 `plugins/deepseek-harness/kition-kits` 中，附有 README）。用 `dsh plugin --profile <profile> add @kition/dsh-kits` 安装它，或者从 kition-sdk 的检出中打包它（`npm pack ./plugins/deepseek-harness/kition-kits`）并添加该归档。它运行自己的 kition（与它版本相同的 `@kition/cli`）：每个 kit 文件在右侧边栏中以其 kit 的编辑器打开，工具通过每个会话自己的 `kition gateway` 作用于该会话自己的文件夹（在打开的编辑器中实时进行），每个 kit 一个编辑技能，以及用户的草稿审阅。
 - **Kition Desktop**：它在 AI Chat 中运行的 agent 从应用本身得到这些工具（它的回环端点 `POST /api/v1/mcp/kits`），并实时编辑在 kit 编辑器中打开的文件。这个端点需要应用每次启动时生成的令牌，`kition mcp` 不会连接到它：应用之外的 agent 编辑的是磁盘上的文件。
 - **该工作区的一个 `kition gateway`**：`kition mcp` 会转发给它（[见下文](#editors-attached-to-a-gateway)）。
-- **Agent 技能**：[skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/skill/SKILL.md) 告诉编码 agent 如何使用这些工具。
+- **Agent 技能**：[skill/SKILL.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/skill/SKILL.md) 告诉编码 agent 如何使用这些工具。
 
 ## 服务器
 
@@ -205,9 +205,9 @@ count, shift: { index } }`（200 个图层中最底层的移到了最顶层：`{
 
 ### 回执、替换和声明
 
-kit 作者应遵循[调用上下文指南](/docs/platform/kits/call-context)来处理声明、隔离的 batch 规划、投影对象、回调和历史限制。[环境任务](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/env.md)使用同样受防护的调用进行重放。
+kit 作者应遵循[调用上下文指南](/docs/platform/kits/call-context)来处理声明、隔离的 batch 规划、投影对象、回调和历史限制。[环境任务](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/env.md)使用同样受防护的调用进行重放。
 
-示例：[examples/agent-mcp](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/agent-mcp) 在一个笔记中追加一节，然后让 Note kit 检查它。
+示例：[examples/agent-mcp](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2027010117/examples/agent-mcp) 在一个笔记中追加一节，然后让 Note kit 检查它。
 
 ## 连接到 gateway 的编辑器
 
@@ -220,7 +220,7 @@ kition mcp: workspace /Users/me/notes: relaying to the Kition gateway (pid 32783
 
 之后每条消息都带着 gateway 的令牌（从它的锁文件读取）发往 gateway 的 `POST /api/v1/mcp/kits`，应答回到 stdout 上。对一个在连接到 gateway 的编辑器中打开的文件的调用，在那个编辑器中执行，作为编辑器历史中的一步（属于 agent 的撤销范围：agent 的 `edit.undo` 在那里撤回它，用户自己的撤销不动它），并应答 `live: true`；对任何其他文件的调用在 gateway 的 headless kit 中执行。Claude Code、Codex、Cursor 和 DeepSeek Harness 不需要其他任何东西：它们的 `kition mcp` 会自行转发。
 
-gateway 的编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)）就是这样一个编辑器：它用 kit 的能力（`context`、`changes`、`model`……）应答桥的 `kit/documents`，所以 gateway 能规划一次执行的调用上下文，为回执和修订链跟踪编辑器的 KDM 状态（`version`、`changes {since}`），并像在 headless 路径上一样防护前提（`premise`）。
+gateway 的编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/gateway-page.md)）就是这样一个编辑器：它用 kit 的能力（`context`、`changes`、`model`……）应答桥的 `kit/documents`，所以 gateway 能规划一次执行的调用上下文，为回执和修订链跟踪编辑器的 KDM 状态（`version`、`changes {since}`），并像在 headless 路径上一样防护前提（`premise`）。
 
 - 每个转发的 `kition mcp` 都是与 gateway 的一个独立连接（`Kition-Mcp-Connection` 头，16 到 128 个字母、数字、`-` 或 `_`）：它的请求 id 和取消都只属于它自己，它是一个独立的 agent，以客户端的 `clientInfo.name` 命名，gateway 重启后仍是同一个。`POST /api/v1/mcp/kits` 的任何其他客户端也可以用同样的方式命名它的连接（[kition CLI](/docs/cli#the-gateway) 列出了这些请求头）。
 - 宿主自己的写入（邮件同步、导入）不是 agent 的：使用宿主的令牌，一条消息可以请求 `origin: "system"`，它的执行就是应用的修改，不属于任何撤销历史，它的步骤和 agent 的写法相同（[Hosts (kition serve)](/docs/hosts#a-desktop-app-on-the-gateway)）。转发的 `kition mcp` 永远做不到。
@@ -276,7 +276,7 @@ kit 像处理其他文件一样读取和保存该文件，加密保持原样。�
 - `path` 是打开的文档的名字；只列出 kit 的编辑器支持的工具（有对象模型时的 `<prefix>_query`/`_batch`，有检查时的 `_check`，有草稿时的草稿工具）；
 - 应答和错误代码与 `kition mcp` 的相同。
 
-没有转发时，agent 像上面那样以 headless 方式处理文件，文件的版本改变时页面会重新加载。[examples/agent-mcp/live.mjs](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/agent-mcp/live.mjs) 通过示例页面在一个打开的笔记中起草。
+没有转发时，agent 像上面那样以 headless 方式处理文件，文件的版本改变时页面会重新加载。[examples/agent-mcp/live.mjs](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/examples/agent-mcp/live.mjs) 通过示例页面在一个打开的笔记中起草。
 
 ## 存储之外的 kit
 

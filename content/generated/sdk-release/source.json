@@ -1,18 +1,18 @@
 {
   "upstream": [
-    "github.com/KitionAI/kition-sdk at sdk-v0.2.2026123007 (fdc8382972a4e13391f684c8952622eb65d20d09): sdk.json",
-    "@kition/cli@0.2.2026123007 (npm, tarball sha256 29be0f26472258b060c329f7b61f0aa7fd439b75c634dcd158758662c157e3e1)",
-    "@kition/cli-darwin-arm64@0.2.2026123007 (npm metadata: os, cpu, libc)",
-    "@kition/cli-darwin-x64@0.2.2026123007 (npm metadata: os, cpu, libc)",
-    "@kition/cli-linux-arm64@0.2.2026123007 (npm metadata: os, cpu, libc)",
-    "@kition/cli-linux-x64@0.2.2026123007 (npm metadata: os, cpu, libc)",
-    "@kition/cli-win32-x64@0.2.2026123007 (npm metadata: os, cpu, libc)",
-    "@kition/sdk@0.2.2026123007 (npm metadata)",
-    "@kition/dsh-kits@0.2.2026123007 (npm, tarball sha256 8fbaca0db933a1d56ec86797b70a798cca63f8c01ca1cc83eb0dca0a550598cd)",
-    "@kition/kits@0.2.16 (npm, tarball sha256 715ae2fe976c77af035aacca1430f6180e61dda303781fbc3afa2487ba53319e)"
+    "github.com/KitionAI/kition-sdk at sdk-v0.2.2027010117 (52a6bb9c57910dae6d7376dd4acd9fa233457025): sdk.json",
+    "@kition/cli@0.2.2027010117 (npm, tarball sha256 40d20d0a432d1de246ce2746e1f09d7f5c5edcdca454059d036478e9992b16fd)",
+    "@kition/cli-darwin-arm64@0.2.2027010117 (npm metadata: os, cpu, libc)",
+    "@kition/cli-darwin-x64@0.2.2027010117 (npm metadata: os, cpu, libc)",
+    "@kition/cli-linux-arm64@0.2.2027010117 (npm metadata: os, cpu, libc)",
+    "@kition/cli-linux-x64@0.2.2027010117 (npm metadata: os, cpu, libc)",
+    "@kition/cli-win32-x64@0.2.2027010117 (npm metadata: os, cpu, libc)",
+    "@kition/sdk@0.2.2027010117 (npm metadata)",
+    "@kition/dsh-kits@0.2.2027010117 (npm, tarball sha256 3bc1e44efa8cac07d3b5d2d7e6c3e896eab6eba05599c768b1f4beb5a7e55b96)",
+    "@kition/kits@0.2.18 (npm, tarball sha256 e6a91b54bd9bd399f14c7283e029b2b49b9700f889c012eebdea52be32bae2fc)"
   ],
   "tool": "tools/sync-sdk-release.mjs",
   "files": {
-    "release.json": "b5b3a082281c01fc6e6c0ffb38d899ebffb1242d2faa1614de68ecd96a51defa"
+    "release.json": "4ed94d4c1627ec4a58395082c03a629bd4803a8542b55b89b4c3da76709ab4d4"
   }
 }

@@ -1,6 +1,5 @@
 {
-  "source": "kition-sdk@sdk-v0.2.2026123007 (fdc8382)",
-  "text": "kition-sdk@2b0ed6e (0.2.2026123007, after sdk-v0.2.2026123007)",
+  "source": "kition-sdk@sdk-v0.2.2027010117 (52a6bb9)",
   "pages": [
     {
       "slug": "overview",
@@ -641,6 +640,11 @@
           "depth": 3,
           "text": "Display permissions",
           "id": "display-permissions"
+        },
+        {
+          "depth": 2,
+          "text": "Your own menus",
+          "id": "your-own-menus"
         },
         {
           "depth": 2,
@@ -4354,6 +4358,11 @@
         },
         {
           "depth": 2,
+          "text": "Elements and menus",
+          "id": "elements-and-menus"
+        },
+        {
+          "depth": 2,
           "text": "Co-editing on the canvas",
           "id": "co-editing-on-the-canvas"
         },
@@ -4632,6 +4641,31 @@
           "depth": 3,
           "text": "Brand colors",
           "id": "brand-colors"
+        },
+        {
+          "depth": 2,
+          "text": "9a. Arranged menus (capability ui-layout)",
+          "id": "9a-arranged-menus-capability-ui-layout"
+        },
+        {
+          "depth": 3,
+          "text": "Places",
+          "id": "places"
+        },
+        {
+          "depth": 3,
+          "text": "Lists",
+          "id": "lists"
+        },
+        {
+          "depth": 3,
+          "text": "ui/places",
+          "id": "ui-places"
+        },
+        {
+          "depth": 3,
+          "text": "Rules",
+          "id": "rules-2"
         }
       ]
     },

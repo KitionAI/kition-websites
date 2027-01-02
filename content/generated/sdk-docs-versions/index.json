@@ -1,13 +1,13 @@
 {
-  "latest": "0.2.2026123007",
+  "latest": "0.2.2027010117",
   "versions": [
     {
-      "id": "0.2.2026123007",
-      "label": "0.2.2026123007",
+      "id": "0.2.2027010117",
+      "label": "0.2.2027010117",
       "released": true,
       "latest": true,
-      "source": "kition-sdk@2b0ed6e (0.2.2026123007, after sdk-v0.2.2026123007)",
-      "base": "9bf253dc45bcb674a2362c0fb99604f68ac2cdb3"
+      "source": "kition-sdk@sdk-v0.2.2027010117 (52a6bb9)",
+      "base": "22bb786e81b3e283a9532723130427ce09a2a623"
     }
   ]
 }

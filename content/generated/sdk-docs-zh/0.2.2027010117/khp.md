@@ -66,7 +66,7 @@ await call('note_check', { path: 'Notes.md' })   // 0 diagnostics, 0 errors
 
 ## Kition 怎样实现它
 
-Kition 的 16 个 kit 都是 KHP kit。一个 MCP 服务器服务全部 kit：`kition mcp --workspace <folder>`（[Agents (MCP)](/docs/agent)）。它后面是每个 kit 的原生可执行文件，运行的是和编辑器相同的引擎。同样的工具还可以通过 `kition gateway` 使用，它能实时编辑在编辑器中打开的文件（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)）；也可以通过 Kition Desktop 的本机端点，以及嵌入式编辑器的 `editor.agentPort()` 使用，在后者中 agent 能编辑的不会超过这个人自己被允许的范围（[Embed: in your page](/docs/embed)）。
+Kition 的 16 个 kit 都是 KHP kit。一个 MCP 服务器服务全部 kit：`kition mcp --workspace <folder>`（[Agents (MCP)](/docs/agent)）。它后面是每个 kit 的原生可执行文件，运行的是和编辑器相同的引擎。同样的工具还可以通过 `kition gateway` 使用，它能实时编辑在编辑器中打开的文件（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/gateway-page.md)）；也可以通过 Kition Desktop 的本机端点，以及嵌入式编辑器的 `editor.agentPort()` 使用，在后者中 agent 能编辑的不会超过这个人自己被允许的范围（[Embed: in your page](/docs/embed)）。
 
 KHP 对 kit 的内部没有任何要求。Kition 的 kit 加上了它们的平台提供的东西：供 `_query` 和 `_batch` 使用的对象模型（[KCA](/docs/kca)），从 [KDM](/docs/kdm) 的修改中读出的回执和冲突检查，以及作为文档 KDM 状态分叉的草稿，合并时是一个撤销步骤。其他厂商的 kit 包装一个现有的文件库，就能达到 basic 等级；规范的仓库里有一个处理 `.docx` 文件的小型 Python kit 作为示例。
 

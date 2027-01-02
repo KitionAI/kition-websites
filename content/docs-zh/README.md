@@ -1,13 +1,13 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/README.md.
-Translated from English revision sha256 bd19d8f42a328fcc083d4288efda0e4a3f306fa938136d2f50982e1b2005c96c
+Translated from English revision sha256 42940bd074172539d20d01fafe4c010eb9ce1811e4cdd40c12d8276824d8060c
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: Kition SDK 把真正的 docx、xlsx、pptx、PDF、PSD 等编辑器放进你的产品：嵌入它们、用脚本操作它们、以 headless 方式运行它们，或者把它们交给 AI agent。
 -->
 # Kition SDK 开发者文档
 
-版本 **0.2.2026123007**（`sdk.json`；变更见 [CHANGELOG.md](../../CHANGELOG.md)）。
+版本 **0.2.2027010117**（`sdk.json`；变更见 [CHANGELOG.md](../../CHANGELOG.md)）。
 
 Kition 是 16 个专业编辑器，称为 kit。同一个 kit、同一个引擎同时服务于人（编辑器）、AI agent（命令）和程序（代码），所以你 Web 应用里的用户、你的 agent 和你的服务器，用同一个引擎处理同一个文件。
 

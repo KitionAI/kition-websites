@@ -1,6 +1,6 @@
 <!--
 The Chinese (zh-CN) of kition-sdk docs/sdk/embed.md.
-Translated from English revision sha256 a658844a84dbfaef304bc6c5c7b42db2cec940a14c2cc8fc7ff6fc899f8dcdbe
+Translated from English revision sha256 e7922d8896fa160a39163c43eafbaad5eed4ba733064482cfc34ab2f00b9628f
 When the English page changes, translate the change and update this hash (docs/i18n.md, "The docs in Chinese").
 The title and the description below are the Chinese of what the site gives this page (tools/sync-sdk-docs.mjs PAGES).
 description: 用 KitionEmbed.mount 基于你的存储和你的用户挂载一个 kit 的编辑器（编辑器及其 WebAssembly 引擎从你的 CDN 加载），检查文档，并审阅 agent 的草稿，或者让你的 agent 在打开的编辑器中工作。
@@ -81,6 +81,38 @@ watermark: { text: 'Reader · Confidential' } }`。导出包括打印。复制�
 在嵌入上使用 `ui: { panels: [] }` 可以收回两侧面板栏的空间。
 
 示例：[examples/viewer-chat](../../examples/viewer-chat) 是一个带有附件、查看器和对话面板的页面；它的服务器把助手转发给打开的查看器。
+
+## 你自己的菜单
+
+`ui` 决定编辑器显示什么、按什么顺序显示。用户不需要任何配置：有了 `customize`，他们右键单击一个按钮，就能把它加入快速访问栏，或者把它隐藏。
+
+```ts
+const editor = await KitionEmbed.mount(element, {
+  kit, file, storage, identity,
+  ui: {
+    modes: { default: 'menus' }, // one row of menus; 'classic' is the ribbon
+    hide: ['command:file.export'], // refused on every path
+    add: [
+      { id: 'ticket', place: 'menu:Tickets', label: { 'en-US': 'Link a ticket…' } },
+      { id: 'warning', place: 'popup:slash', label: { 'en-US': 'Warning box' }, command: 'callout.insert', params: { kind: 'warning' } },
+    ],
+    layout: {
+      'menu:Insert': ['command:table.insert', '---', '*'], // the table first, then the rest
+      quick: ['command:format.bold'],
+    },
+    personal: await loadChoices(person.id, 'kit.note'),
+    customize: (personal) => saveChoices(person.id, 'kit.note', personal),
+  },
+})
+editor.on('action', ({ id }) => id === 'ticket' && openTicketPicker())
+```
+
+- 要禁止一个命令，用 `hide` 或 `disable`。`layout` 只负责整理：命令仍然可以用它的快捷键运行，用户也可以把它放回来。
+- `personal` 收到什么就原样保存什么，交还时也不要解读它。没有 `customize`，用户就什么都不能改。
+- `await editor.places()` 列出可以在 `layout` 中使用的菜单、弹出菜单和命令的 id。
+- `layout`、`personal.layout` 和弹出菜单中的按钮，需要一个菜单按列表排列的 kit（它会列出 `ui-layout`；不支持的 kit，`places()` 会 reject）。
+
+列表中可以写哪些条目，以及相关规则，见 [UI 协议第 9a 节](https://github.com/KitionPkg/kition-base/blob/main/docs/platform/reference/ui-protocol.md)。
 
 ## 链接、网址和你的快捷键
 

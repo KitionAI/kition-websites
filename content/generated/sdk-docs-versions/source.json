@@ -1,9 +1,9 @@
 {
   "upstream": [
-    "github.com/KitionAI/kition-sdk at sdk-v0.2.2026123007 (fdc8382972a4e13391f684c8952622eb65d20d09): docs/sdk/ (the versions /docs/<version> shows)"
+    "github.com/KitionAI/kition-sdk at sdk-v0.2.2027010117 (52a6bb9c57910dae6d7376dd4acd9fa233457025): docs/sdk/ (the versions /docs/<version> shows)"
   ],
   "tool": "tools/sync-sdk-docs.mjs",
   "files": {
-    "index.json": "6d356cfbde39d36d1710bdaeb0e6ddf4a08e886b98e376352f71cf466ff2a400"
+    "index.json": "a7ec2c3316f4e490d5b1190c7a833b9c4ac9e84c285cf42f8e6d096c97d14395"
   }
 }

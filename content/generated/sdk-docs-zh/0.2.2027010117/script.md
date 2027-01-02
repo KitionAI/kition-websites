@@ -44,6 +44,6 @@ await review.saveTo((bytes) => writeFileSync('Review.md', bytes))
 
 每个已发布 kit 的类型定义：`@kition/sdk/script/kits/<kit>`（从每个 kit 的 schema 生成）。
 
-在 kit 的 schema 声明了工具 id 的地方，对象按 kit 自己的工具对它们的命名方式命名（[对象模型](/docs/platform/sets/object-model)）：代理的 `id`、引用字段的值以及 batch 的 `refs` 读作 `item:10`，而不是 KDM 对象 id，所以脚本、agent 的 inspect 和 kit 的诊断共用一个 id 空间。其他对象保留它们的 KDM 对象 id。示例：[examples/sdk-scripts](https://github.com/KitionAI/kition-sdk/tree/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/examples/sdk-scripts)。
+在 kit 的 schema 声明了工具 id 的地方，对象按 kit 自己的工具对它们的命名方式命名（[对象模型](/docs/platform/sets/object-model)）：代理的 `id`、引用字段的值以及 batch 的 `refs` 读作 `item:10`，而不是 KDM 对象 id，所以脚本、agent 的 inspect 和 kit 的诊断共用一个 id 空间。其他对象保留它们的 KDM 对象 id。示例：[examples/sdk-scripts](https://github.com/KitionAI/kition-sdk/tree/sdk-v0.2.2027010117/examples/sdk-scripts)。
 
 Kition kit 平台：[对象模型](/docs/platform/sets/object-model)；[Kit Data Model](/docs/platform/sets/model) 中的交换和事务（origin、撤销）。

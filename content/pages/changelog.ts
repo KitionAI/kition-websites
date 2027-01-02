@@ -11,6 +11,28 @@ export interface ChangelogEntry {
 /** One entry per published release of Kition Desktop, newest first (the release notes on GitHub). */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.2.2027010117',
+    date: '2027-01-02',
+    highlights: [
+      'Slide shows play every transition with its options, Morph and Random among them, and each animation as what it is: a text can come in word by word or letter by letter. The video export plays the same.',
+      'In Slide, the animation pane lists a slide’s animations by click. Drag a row to move it, or its bar to set when it plays and how long. Choosing an effect plays it on the slide.',
+      'Transitions and animations can have a sound, and audio and video on a slide play in the show. The show passes hidden slides, and plays custom shows and the timings you rehearsed.',
+      'Objects you cut, copy or duplicate on a slide keep their animations.',
+      'Doc lays out Word documents closer to how their authors see them: table columns, lines of Chinese text, text beside pictures, headers, footnotes and equations.',
+      'Doc draws emphasis marks, wavy borders, pictures turned in 3-D and outlines with gradients, saves Quick Parts and AutoText with the document, and opens Markdown files with their formulas, footnotes and task lists.',
+      'In Sheet, deleting rows, clearing cells and formatting leave the rows a filter hid as they are, and a combination chart is the same on screen, in a saved .xlsx and opened again.',
+      'Sheet’s GROUPBY and PIVOTBY give subtotals and take several functions. PERCENTOF, TRIMRANGE and BAHTTEXT are new.',
+      'Excel workbooks and PowerPoint presentations that need a password to open now open: the editor asks for it, and the file stays under it when it is saved.',
+      'Doc, Sheet and Slide draw signs such as ✔ and ⚙, Thai and Hindi on every computer.',
+      'In Note, Insert › Property adds a text, a list, a number, a checkbox or a date to a note. A right-click on a menu row puts it in the quick access bar or hides it, and Kition keeps the choice.',
+      'Scene has hair, suns with a width and brick textures, renders scenes with very many copies of an object, and brings in more of a .blend file.',
+      'PDF opens files with Brotli streams, and an export names the pages that could not be read in full.',
+      'In Photo, changed contents of object layers are saved into their layers when they close. In Table, date and time fields sort by time. In CAD, Explode keeps elevations and closing edges.',
+      'On a Mac, the window stays responsive when you select a file’s name to rename it.',
+      'Every kit at 0.2.2027010117, on the Kition SDK 0.2.2027010117.',
+    ],
+  },
+  {
     version: '0.2.2026123007',
     date: '2026-12-30',
     highlights: [

@@ -80,7 +80,7 @@
 - *可测试。* 一个命令接收一个文档和参数，给出修改后的文档和一个回答，所以每个命令都可以在 headless 下测试，不需要浏览器。
 - *可学习。* 一个共有的操作在每个 kit 里都是同一个 id（`edit.delete`、`comment.add`），所以你为一个 kit 写的东西在下一个 kit 里也能用。批注命令在每个 kit 里也是同一种形式；包里还没有这种形式的 kit，和这些命令列在一起（[批注](/docs/comments#commands)）。
 
-**对你而言。** 从 kit 的命令目录（`editor.commands.list`、`command.list`、[生成的参考](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/integration-reference.md)）读取命令，而不是从菜单里读取。
+**对你而言。** 从 kit 的命令目录（`editor.commands.list`、`command.list`、[生成的参考](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/integration-reference.md)）读取命令，而不是从菜单里读取。
 
 ### 同一个引擎，在浏览器里，也在 headless 下
 
@@ -130,6 +130,6 @@
 
 ## 没有页面时：headless 和 agent
 
-`kition serve --workspace <folder>` 为一个文件夹运行已安装的 kit：你的程序可以用任何语言，在它的标准输入上发送 JSON 行（`documents.open`、`command.execute`、`documents.save`）（[Hosts (kition serve)](/docs/hosts)）。`kition mcp` 把同样的命令作为 MCP 工具提供给 agent（[Agents (MCP)](/docs/agent)）。当你自己的应用也显示编辑器时，`kition gateway` 为它提供一个工作区，这样 agent 对一个已打开文件的编辑会立即出现在编辑器中（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)）。在这几种方式中，kit 都看不到路径：它通过 `kition`、按句柄、在工作区内读写文件，而且只有当文件仍是 kit 读取时的那个版本时，保存才会提交。
+`kition serve --workspace <folder>` 为一个文件夹运行已安装的 kit：你的程序可以用任何语言，在它的标准输入上发送 JSON 行（`documents.open`、`command.execute`、`documents.save`）（[Hosts (kition serve)](/docs/hosts)）。`kition mcp` 把同样的命令作为 MCP 工具提供给 agent（[Agents (MCP)](/docs/agent)）。当你自己的应用也显示编辑器时，`kition gateway` 为它提供一个工作区，这样 agent 对一个已打开文件的编辑会立即出现在编辑器中（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/gateway-page.md)）。在这几种方式中，kit 都看不到路径：它通过 `kition`、按句柄、在工作区内读写文件，而且只有当文件仍是 kit 读取时的那个版本时，保存才会提交。
 
 agent 也可以通过 `editor.agentPort()` 在你页面中打开的编辑器里工作：它在打开的文档上得到同样的工具，所能编辑的不超过该用户被允许的范围，它的编辑会进入一个草稿，由用户审阅（[Embed: in your page](/docs/embed)）。

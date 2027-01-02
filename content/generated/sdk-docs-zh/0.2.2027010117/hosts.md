@@ -23,7 +23,7 @@ kition serve --workspace <folder>
 
 标准输入关闭时，进程先等正在执行的调用结束，再关闭它的各个 kit（它们会保存自己持有的内容），然后结束。它不会等待一个不再读取应答的宿主。
 
-这个程序和 `kition mcp` 都提供 `--sandbox`、`--no-system-fonts`、`--call-timeout-secs`（120）、`--idle-timeout-secs`（600）以及可选的 `--memory-limit-mib`。对同一个文档的调用按先进先出（FIFO）处理；不同文档有各自独立的工作进程。空闲回收会先保存未保存的状态。平台层面的强制执行、恢复以及 MCP 控制方面的缺口，见[进程控制](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/process-control.md)。
+这个程序和 `kition mcp` 都提供 `--sandbox`、`--no-system-fonts`、`--call-timeout-secs`（120）、`--idle-timeout-secs`（600）以及可选的 `--memory-limit-mib`。对同一个文档的调用按先进先出（FIFO）处理；不同文档有各自独立的工作进程。空闲回收会先保存未保存的状态。平台层面的强制执行、恢复以及 MCP 控制方面的缺口，见[进程控制](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/process-control.md)。
 
 ## 与它通信
 
@@ -102,7 +102,7 @@ kition serve --workspace <folder>
    ```
 
    在 stdout 上读取就绪行，并从它指明的锁文件中读取启动令牌（[kition CLI](/docs/cli#the-gateway)）。gateway 在它的 stdin 关闭时停止、保存并删除它的锁文件，所以它绝不会比应用活得更久。
-3. 在应用的 Web 视图中，通过一个同源代理显示编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/2b0ed6e6d6c2d486bab3ec2fa17c76e8e207a076/docs/sdk/gateway-page.md)），该代理添加 `Kition-Token`，并去掉 `Origin`、`Cookie` 和 `Referer`。
+3. 在应用的 Web 视图中，通过一个同源代理显示编辑器页面（[gateway-page.md](https://github.com/KitionAI/kition-sdk/blob/sdk-v0.2.2027010117/docs/sdk/gateway-page.md)），该代理添加 `Kition-Token`，并去掉 `Origin`、`Cookie` 和 `Referer`。
 4. 在你自己的一个连接（`Kition-Mcp-Connection`）上，通过 `POST /api/v1/mcp/kits` 写入，使用的工具与 agent 拥有的相同。对于应用自己的写入，把它们标记为应用的：
 
    ```sh

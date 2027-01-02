@@ -69,7 +69,7 @@ export default {
       lead: 'Show the slides and collect feedback.',
       items: [
         'Slide show from the start or the current slide, with a presenter panel beside it (next slide and speaker notes)',
-        'Rehearsed timings, hidden slides and custom shows, kept in the file (the slide show does not apply them yet)',
+        'Transitions, animations, sound and video play in the show, which can go on by itself with rehearsed timings, passes hidden slides and plays custom shows',
         'Comments with replies and resolve, saved in the .pptx file',
         'Export the slides, or some of them, as a PDF, an MP4 video, or PNG or JPEG pictures, or a .kslide as a PowerPoint file, from File › Export',
       ],
@@ -131,9 +131,8 @@ export default {
     },
   ],
   limits: [
-    'The slide show plays animations, but not transitions, sound or video, and it shows hidden slides like any other. All of these are kept in the file.',
-    'Legacy .ppt, macro-enabled .pptm, .odp and password-protected files do not open.',
-    'Presenter view is a panel on the same screen as the slide, without a timer.',
+    'Legacy .ppt, macro-enabled .pptm and .odp files do not open.',
+    'Presenter view is a panel on the same screen as the slide, without a timer, and the slide show has no pen, laser pointer or magnifier.',
     'The spelling check only knows a short list of common English misspellings.',
     'Waterfall, funnel, treemap, sunburst, histogram and box charts from another program show as a picture: you can move and resize them, and they stay charts in the file, but their data cannot be edited.',
   ],
@@ -160,7 +159,7 @@ export default {
     },
     {
       q: 'Does it have presenter view?',
-      a: 'Yes, as a panel beside the slide with the next slide and your speaker notes. Animations play in the slide show, step by step as you click; transitions between slides do not play yet, and custom shows and rehearsed timings are kept in the file but not applied.',
+      a: 'Yes, as a panel beside the slide with the next slide and your speaker notes. Transitions and animations play in the slide show, step by step as you click, with their sounds and the slides’ video, and the show can go on by itself with the timings you rehearsed.',
     },
   ],
   sources: [
@@ -181,9 +180,9 @@ export default {
     'kition-slide agent/checks.json, agent/guide.md, bindings/wasm/src/check.rs (diagnostic codes and fixes)',
     'kition-slide crates/engine/engine/src/design.rs (design advice: contrast, size, hierarchy, coverage, alignment)',
     'kition-slide cases/slide.agent.draft/closing-slide/case.yaml (draft leaves file unchanged)',
-    'kition-slide features.yaml slide.editor.slideshow, slide.show.animations; docs/parity/slideshow-parity.md (animations play; transitions, media, custom shows and timings do not)',
+    'kition-slide features.yaml slide.editor.slideshow, slide.show.animations; CHANGELOG.md 0.2.2027010100 (transitions, media, custom shows, timings and hidden slides in the show); docs/gaps.md (no pen, laser pointer or magnifier)',
     'kition-slide web/src/DesignIdeas.tsx (theme previews of current slide)',
     'kition-slide docs/attribution.md (metric-compatible font stand-ins); web/src/chartSeries.ts (trendlines and error bars in the editor)',
-    'kition-slide docs/parity/file-format-parity.md, docs/gaps.md (no .ppt/.pptm/.odp/encryption, no chartex)',
+    'kition-slide docs/parity/file-format-parity.md, docs/gaps.md (no .ppt/.pptm/.odp, no chartex); CHANGELOG.md 0.2.2026123020 (presentations with a password to open)',
   ],
 }

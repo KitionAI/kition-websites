@@ -19,6 +19,8 @@ export const DOCS_VERIFIED_AGAINST = `Kition Desktop ${DOCS_DESKTOP_VERSION} (${
 /** A Kition Desktop release a guide was checked against: its version, its source commit and the day. */
 export interface CheckedRelease { version: string; sha: string; at: string }
 const DOCS_CHECKED: CheckedRelease = { version: DOCS_DESKTOP_VERSION, sha: DOCS_SOURCE_SHA, at: DOCS_VERIFIED_AT }
+/** Kition Desktop 0.2.2027010117 (tag v0.2.2027010117), for the guides that changed with it. */
+export const CHECKED_2027010117: CheckedRelease = { version: '0.2.2027010117', sha: '13b4651dd60d77043ea58839de952671e19f1c58', at: '2027-01-02' }
 
 export const currentSourceFile = (path: string, sha: string = DOCS_SOURCE_SHA) => `https://github.com/KitionAI/kition/blob/${sha}/${path}`
 

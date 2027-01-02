@@ -1,5 +1,5 @@
 import type { DocPage } from './types'
-import { guide } from './guide'
+import { CHECKED_2027010117, guide } from './guide'
 
 // Film, Motion, CAD and Scene as Kition Desktop ships them (kits/kits.lock.json). Every kit fact below
 // is from the release commits named here; the File menu, the export dialog and the top bar they share
@@ -8,6 +8,8 @@ const FILM = 'kition-film@fd27ef75'
 const MOTION = 'kition-motion@131660ba'
 const CAD = 'kition-cad@e0f636cc'
 const SCENE = 'kition-scene@078f3ca6'
+// Scene as 0.2.2027010117 ships it, for the guide checked against that release.
+const SCENE_2027010117 = 'kition-scene@70a3694a'
 const SDK = 'kition-base@9bf253dc'
 
 const agentStrings = { label: 'Agent strings (How the agent writes, change card)', path: 'src/i18n/locales/en-US/agent.json' }
@@ -636,6 +638,7 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
     path: 'kits/scene/get-started', group: 'scene',
     title: 'Get started with Scene: 3D scenes with .glb, .fbx and .usd models',
     summary: 'Scene is the 3D editor in Kition Desktop: model with primitives and modifiers, give objects materials, light and animate them, and bring in .glb, .gltf, .obj, .stl, .fbx, .usd or .blend models, all saved in a .kscene file.',
+    checked: CHECKED_2027010117,
     body: [
       {
         heading: 'What Scene is for',
@@ -694,22 +697,22 @@ export const DOCS_KIT_MEDIA: DocPage[] = [
       {
         heading: 'What Scene does not do yet',
         paragraphs: [
-          'You cannot save back to `.blend`, and importing one leaves out images that are not packed in the file and some material nodes, such as sky and brick textures. An `.obj` brings its material names only.',
+          'You cannot save back to `.blend`, and importing one leaves out images that are not packed in the file and some material nodes, such as sky textures. An `.obj` brings its material names only.',
           'You cannot choose a font for text objects. The built-in ones cover Latin, Greek, Cyrillic, Chinese, Japanese and Korean; emoji and other scripts come out as question marks. The timeline holds no sound: you add sound when you export a video. Motion blur and compositing show only in final renders, not in the viewport.',
         ],
       },
     ],
     related: ['kits/scene/export', 'kits/scene/agent', 'kits/overview', 'kits/display-modes', 'kits/save-and-export'],
     sources: [
-      { label: 'Scene manifest (formats, imports, menus)', path: `${SCENE}:kit.json` },
-      { label: 'Scene README', path: `${SCENE}:README.md` },
-      { label: 'Add and View menus', path: `${SCENE}:web/src/menus.ts` },
-      { label: 'Scene strings', path: `${SCENE}:web/src/strings.ts` },
-      { label: 'Scene gaps', path: `${SCENE}:docs/gaps.md` },
-      { label: 'Command menus, keys and modes (Import in Object Mode)', path: `${SCENE}:bindings/wasm/src/commands.rs` },
-      { label: 'Menu order and Object › Add Modifier…', path: `${SCENE}:web/src/App.tsx` },
-      { label: 'Menus shown per mode', path: `${SCENE}:web/src/scene.ts` },
-      { label: 'Side panel sections', path: `${SCENE}:web/src/SidePanel.tsx` },
+      { label: 'Scene manifest (formats, imports, menus)', path: `${SCENE_2027010117}:kit.json` },
+      { label: 'Scene README', path: `${SCENE_2027010117}:README.md` },
+      { label: 'Add and View menus', path: `${SCENE_2027010117}:web/src/menus.ts` },
+      { label: 'Scene strings', path: `${SCENE_2027010117}:web/src/strings.ts` },
+      { label: 'Scene gaps', path: `${SCENE_2027010117}:docs/gaps.md` },
+      { label: 'Command menus, keys and modes (Import in Object Mode)', path: `${SCENE_2027010117}:bindings/wasm/src/commands.rs` },
+      { label: 'Menu order and Object › Add Modifier…', path: `${SCENE_2027010117}:web/src/App.tsx` },
+      { label: 'Menus shown per mode', path: `${SCENE_2027010117}:web/src/scene.ts` },
+      { label: 'Side panel sections', path: `${SCENE_2027010117}:web/src/SidePanel.tsx` },
       { label: 'Create menu groups', path: 'kits/menu.json' },
       kitCommon,
     ],
