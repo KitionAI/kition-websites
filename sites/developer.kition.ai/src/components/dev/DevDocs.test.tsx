@@ -18,22 +18,25 @@ const note = (page: Parameters<typeof DevDocBody>[0]['page'], locale: string) =>
   return text
 }
 
-describe('a guide that names kits the sites do not', () => {
-  it.each(LANGUAGES)('says which kits it means, on every such guide and on no other (%s)', (locale) => {
-    let named = 0
-    for (const guide of devDocGuides()) {
-      const page = locale === 'en' ? guide : getDevDocZh(guide.slug)
-      if (!page) continue
-      const markdown = devDocMarkdown(page.slug, locale)
-      const old = RETIRED.some((id) => markdown.includes(`kit.${id}`) || new RegExp(`\\b${id[0].toUpperCase()}${id.slice(1)}\\b`).test(markdown))
-      const text = note(page, locale)
-      if (!old) { expect(text, page.slug).toBeNull(); continue }
-      named++
-      expect(text, page.slug).toContain(DOCS_LATEST)
-      for (const kit of Object.keys(RELEASED_AS)) expect(text, page.slug).toContain(NAMES[kit as keyof typeof NAMES])
-      for (const id of RETIRED) expect(text?.toLowerCase(), page.slug).toContain(id)
-    }
-    // The overview lists every kit, so there is one while the release has a kit the sites do not name.
-    expect(named > 0).toBe(RETIRED.length > 0)
+const namesOld = (page: { slug: string }, locale: string) => {
+  const markdown = devDocMarkdown(page.slug, locale)
+  return RETIRED.some((id) => markdown.includes(`kit.${id}`) || new RegExp(`\\b${id[0].toUpperCase()}${id.slice(1)}\\b`).test(markdown))
+}
+
+// A test for each guide: all of them in one took longer, with every guide added, than a test may take.
+describe.each(LANGUAGES)('a guide that names kits the sites do not (%s)', (locale) => {
+  const pages = devDocGuides().map((guide) => (locale === 'en' ? guide : getDevDocZh(guide.slug))).filter((page) => page != null)
+
+  it.each(pages.map((page) => [page.slug, page] as const))('says which kits it means, and no other guide does: %s', (slug, page) => {
+    const text = note(page, locale)
+    if (!namesOld(page, locale)) { expect(text, slug).toBeNull(); return }
+    expect(text, slug).toContain(DOCS_LATEST)
+    for (const kit of Object.keys(RELEASED_AS)) expect(text, slug).toContain(NAMES[kit as keyof typeof NAMES])
+    for (const id of RETIRED) expect(text?.toLowerCase(), slug).toContain(id)
+  })
+
+  // The overview lists every kit, so there is one while the release has a kit the sites do not name.
+  it('is there while the release has a kit the sites do not name', () => {
+    expect(pages.some((page) => namesOld(page, locale))).toBe(RETIRED.length > 0)
   })
 })
